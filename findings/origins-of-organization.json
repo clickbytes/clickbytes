@@ -2,10 +2,10 @@
   "schema": "clickbytes-findings/1",
   "title": "Origins of Organization",
   "repository": "https://github.com/clickbytes/origins-of-organization",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "state": "released",
   "released": {
-    "version": "0.3.0",
+    "version": "0.3.1",
     "date": "2026-12-04"
   },
   "hypothesis": null,
@@ -15,7 +15,7 @@
       "reported": 0,
       "checked": 0,
       "reproduced": 0,
-      "computed": 4,
+      "computed": 6,
       "derived": 0,
       "open": 0,
       "refuted": 0,
@@ -29,7 +29,7 @@
     "changes": {
       "for": 0,
       "against": 0,
-      "neutral": 4
+      "neutral": 5
     }
   },
   "claims": [
@@ -47,7 +47,7 @@
     {
       "id": "C-0002",
       "path": "claims/C-0002.md",
-      "title": "Endpoint interpolation improves on a uniform profile for the published chamber means",
+      "title": "Log-linear interpolation beat the uniform reference for 25 of 28 chamber solutes and the normalization-only reference for 20 in a post hoc comparison",
       "type": "computation",
       "status": "computed",
       "novelty": "unknown",
@@ -69,7 +69,7 @@
     {
       "id": "C-0004",
       "path": "claims/C-0004.md",
-      "title": "The two implementations recover the prescribed labelled pulse within the protocol tolerances",
+      "title": "Two tracer solvers agreed within 5.56e-16 µM on the finest grid while mesh refinement changed local concentrations by up to 0.06422 µM",
       "type": "computation",
       "status": "computed",
       "novelty": "unknown",
@@ -80,7 +80,7 @@
     {
       "id": "C-0005",
       "path": "claims/C-0005.md",
-      "title": "The locked exchange model misses the extracted curve but source precision does not support a settled physical decision",
+      "title": "Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved",
       "type": "computation",
       "status": "computed",
       "novelty": "unknown",
@@ -98,6 +98,28 @@
       "statement_check": "not compared",
       "introduced": "0.3.0",
       "statement": "For I-0003's forecast only, old PS-h in the liquid is set to zero immediately after replacement by PS-d, old PS-h cannot rebind, and its normalized wall amount decays at one effective rate shared across 30-minute, 6-hour, 12-hour and 24-hour preparations. In the source's unspecified plotted log base this gives `log(Γ/Γ₀) = −beta*t`. This is a reduced limit of the finite-site ledger, not a measure…"
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "Restarting the shared-site model from the same liquid and wall inventories preserves the response to the next feed",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.1",
+      "statement": "In the synthetic shared-site restart control replayed on 4 December 2026, restarting at 1 s from the liquid and wall inventories of old A, old B and fresh A reproduced the uninterrupted run at 3 s. For each of the three labels, the final liquid amount, wall amount and amount discharged during the remaining 2 s agreed to within 1e-10 amol under identical feed, flow and kinetics."
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "Resolving depth alone recovers the 3D mean product in the laterally uniform reaction benchmark",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.1",
+      "statement": "In the laterally uniform synthetic benchmark of 3 December 2026, resolving depth alone with FiPy reproduced the 3D mean product at 0.2 s for both reactant arrangements on a 32-cell depth grid. The absolute differences were 0.000373 µM for aligned layers and 0.000210 µM for opposed layers. At eight depth cells both differences exceeded the 0.002 µM fine-grid criterion."
     }
   ],
   "overturned": [],
@@ -142,13 +164,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "40d283a20b82d4e34da51a1310ab4f2459eed37c",
+    "sha": "7eb73aed8ab06aa130589b0d7594865f4e7a761c",
     "generator": 2,
     "name": "origins-of-organization",
     "url": "https://github.com/clickbytes/origins-of-organization",
     "description": "",
     "pushed": "2026-12-04",
     "stale": false,
-    "read_sha": "40d283a20b82d4e34da51a1310ab4f2459eed37c"
+    "read_sha": "7eb73aed8ab06aa130589b0d7594865f4e7a761c"
   }
 }

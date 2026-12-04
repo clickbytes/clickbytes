@@ -8,14 +8,14 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 ## Most interesting findings
 
-- In the two carbon-richest ferrihydrite–polygalacturonic acid coprecipitates, about a third of the iron is new after 840 hours at the highest iron(II) dose, while diffraction still finds 85 and 94 percent ferrihydrite [C-0010](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0010.md).
-- A second method, Mössbauer spectroscopy at 5 K, puts a third to a half of the iron-57 of the carbon-rich coprecipitates in lepidocrocite-like sites, where diffraction finds almost no lepidocrocite [C-0011](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0011.md).
-- A first-iteration prediction that lake-particle size after a calcium and iron binder would not depend on binder concentration was refuted and kept as a claim because it failed [C-0021](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0021.md).
-- A checked card records a bright structure in rewetted soil crust where the dry panel shows none, and closed as no record with only two supplementary PDFs and no accession, repository or deposit [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md).
-- A computed result finds that in the synthetic periodic domain at 0.2 s, co-located reactants produced more product than the homogeneous reference and opposed layers produced less at each of three mesh spacings [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md).
-- The nanobacteria claim is refuted as a claim of heredity: the particles proved to be mineral–protein complexes that seed further complexes, no heritable variation has been shown, and the authors call them non-living [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md).
-- The claim that all of gravity is a property of matter is refuted; within general relativity, light bending, the Sagnac effect, gravitational waves and the curvature of empty space are the same in every description in which matter carries the rate of clocks, so causal structure cannot be assigned to matter [D3-003](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md).
-- In a display film that is the only record of one aggregate becoming two, two of three prediction parts held, but the projected-area ratio across the transition was 0.891, below the null's 5th percentile of 0.982, and the card closed as does not distinguish [OC-0002-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0002.md).
+- A computed finding reports that in the two carbon-rich ferrihydrite–polygalacturonic acid coprecipitates, about a third of the iron is new after five weeks at the highest dose, while diffraction still finds 85 and 94 percent ferrihydrite. [C-0010](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0010.md)
+- A second method puts a third to a half of the iron-57 in carbon-rich coprecipitates in lepidocrocite-like sites, where diffraction finds almost no lepidocrocite. [C-0011](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0011.md)
+- The prediction that lake particle size after a calcium and iron binder shows no dependence on the binder’s concentration was refuted. [C-0021](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0021.md)
+- The claim that all of gravity is a property of matter was refuted; the repository states that causal structure, unlike clock rates, cannot be assigned to matter. [D3-003](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md)
+- The nanobacteria claim ended as a claim of heredity: the particles proved to be mineral-protein complexes that seed further complexes, but no heritable variation was shown and the authors call them non-living. [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md)
+- A computed finding reports that depth alignment changes product yield at fixed depth-averaged inputs, with co-located reactants producing more P and opposed layers producing less at each of three mesh spacings. [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md)
+- In a display film, a prediction was wrong: two parts held, but the projected-area ratio across the transition was 0.891, below the null’s 5th percentile of 0.982, so the measurement says material left the panel. [OC-0002-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0002.md)
+- Shape persistence is claimed from one vessel’s five photographs, but the repository says tracking an identified object through a stated interval with a prespecified shape tolerance is still needed, so the finding remains open. [CLM-001](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md)
 
 | Finding | Project | Status | Novelty |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 | --- | --- | --- | --- | --- | --- |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.1.0 | 20 | 2 | 2026-12-04 | vendored |
 | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-04 | project |
-| [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.3.0 | 6 | 0 | 2026-12-04 | project |
+| [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.3.1 | 8 | 0 | 2026-12-04 | project |
 | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | – | 11 | 1 | 2026-12-04 | summary |
 | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | – | 9 | 0 | 2026-12-04 | summary |
 | [HRCM — the relational time of matter](https://github.com/clickbytes/time-matters) | – | 11 | 1 | 2026-12-04 | summary |
@@ -65,9 +65,10 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 - **Last decision** (I-0003, 2026-12-04 · cut neutral): Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound.
 - [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md) · computed · Depth alignment changes product yield at fixed depth-averaged inputs
-- [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) · computed · The locked exchange model misses the extracted curve but source precision does not support a settled physical decision
-- [C-0002](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0002.md) · computed · Endpoint interpolation improves on a uniform profile for the published chamber means
-- [C-0004](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0004.md) · computed · The two implementations recover the prescribed labelled pulse within the protocol tolerances
+- [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) · computed · Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved
+- [C-0007](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0007.md) · computed · Restarting the shared-site model from the same liquid and wall inventories preserves the response to the next feed
+- [C-0008](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0008.md) · computed · Resolving depth alone recovers the 3D mean product in the laterally uniform reaction benchmark
+- [C-0002](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0002.md) · computed · Log-linear interpolation beat the uniform reference for 25 of 28 chamber solutes and the normalization-only reference for 20 in a post hoc comparison
 
 ### [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis)
 
