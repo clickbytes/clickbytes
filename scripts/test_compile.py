@@ -80,6 +80,28 @@ class Normalise(unittest.TestCase):
         self.assertEqual([c.get("weight") for c in d["claims"]], [2, None, 2, None, None])
         self.assertGreater(C.score(d["claims"][0], d), C.score(d["claims"][1], d))
 
+    def test_the_road_the_clues_and_a_claims_place_and_dois_are_kept_and_nothing_else_is(self):
+        raw = {"claims": [{"id": "C-1", "title": "t", "status": "computed", "step": "chains", "shown": "laboratory",
+                           "cites": ["a2020", None, ["x"]], "dois": ["10.1/x"], "secret": "dropped"}, {"id": "C-2", "title": "u"}],
+               "road": {"steps": [{"step": "chains", "shown": ["laboratory"], "claims": ["C-1"]}, "x", {}]},
+               "clues": [{"id": "L-1", "title": "c", "certainty": "B", "discriminates": "1", "dois": ["10.1/y"],
+                          "other": "dropped"}, {"id": "L-2"}, None]}
+        d = C.normalise(raw, "p", URL)
+        first, second = d["claims"]
+        self.assertEqual((first["step"], first["shown"], first["cites"], first["dois"]),
+                         ("chains", "laboratory", ["a2020"], ["10.1/x"]))
+        self.assertNotIn("secret", first)
+        self.assertNotIn("step", second)
+        self.assertEqual(d["road"], {"steps": [{"step": "chains", "shown": ["laboratory"], "claims": ["C-1"]}]})
+        self.assertEqual([c["id"] for c in d["clues"]], ["L-1"])
+        self.assertEqual(d["clues"][0]["dois"], ["10.1/y"])
+        self.assertNotIn("other", d["clues"][0])
+        # A project that prints neither is read exactly as before, and the weight is not touched by any of it.
+        plain = C.normalise({"claims": [{"id": "C-1", "title": "t"}]}, "p", URL)
+        self.assertNotIn("road", plain)
+        self.assertNotIn("clues", plain)
+        self.assertEqual(C.normalise(d, "p", URL), d)
+
     def test_normalising_twice_changes_nothing(self):
         once = C.normalise({"title": "P", "claims": [{"id": "A", "title": "x"}, {"id": "A", "title": "y"}],
                             "last_iteration": {"id": "I-1", "decision": "d"}, "source": "summary"}, "p", URL)
