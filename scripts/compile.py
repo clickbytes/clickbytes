@@ -1,0 +1,396 @@
+#!/usr/bin/env python3
+"""Compile the findings of every clickbytes project into README.md. Standard library only (plus `git`, `gh`,
+and optionally `opencode` on PATH).
+
+    python scripts/compile.py                 every project; reuse the cache where the project has not moved
+    python scripts/compile.py --force         read every project again
+    python scripts/compile.py --only NAME     one project (repeatable)
+    python scripts/compile.py --no-llm        never call opencode; projects without records get a plain entry
+
+How a project is read, in order:
+
+1. `tools/findings.py` exists: it is run, and its JSON (schema `clickbytes-findings/1`) is taken as is.
+2. `tools/records.py` and `tools/generate.py` exist (a project made from research-boilerplate before
+   findings.py was added): `scripts/vendor/findings.py` is copied into its tools and run.
+3. Otherwise opencode reads the clone and writes a summary in the same shape, marked `"source": "summary"`.
+   If opencode is missing or fails, the entry holds the description and the README's first paragraph.
+
+Each project's JSON is cached in `findings/<name>.json` with the commit it was read at, so a project that has not
+moved costs nothing. The README is rewritten only between `<!-- findings:start -->` and `<!-- findings:end -->`.
+"""
+
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG = os.path.join(ROOT, "index.json")
+CACHE = os.path.join(ROOT, "findings")
+README = os.path.join(ROOT, "README.md")
+VENDOR = os.path.join(ROOT, "scripts", "vendor", "findings.py")
+PROMPTS = os.path.join(ROOT, "scripts", "prompts")
+# The written highlights, keyed by the facts they were written from: the same facts never cost a second call,
+# and the README does not change from one run to the next while no project moves.
+HIGHLIGHTS = os.path.join(ROOT, "highlights.cache.json")
+START, END = "<!-- findings:start -->", "<!-- findings:end -->"
+# Bump when the way a project is read changes, so that the cache is read again.
+GENERATOR = 1
+
+STATUS_WEIGHT = {"derived": 5, "reproduced": 4, "refuted": 4, "computed": 3, "checked": 3, "supported": 3,
+                 "reported": 1, "open": 1, "assumed": 0, "withdrawn": 0}
+NOVELTY_WEIGHT = {"new": 3, "reformulation": 1, "unknown": 0, "known": -1}
+STANDING_OUT = ("refuted", "withdrawn")
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def run(args, cwd=None, timeout=600, env=None):
+    return subprocess.run(args, cwd=cwd, capture_output=True, timeout=timeout, env=env)
+
+
+def text(b):
+    return (b or b"").decode("utf-8", "replace")
+
+
+def read(path):
+    with open(path, encoding="utf-8") as f:
+        return f.read()
+
+
+def write(path, content):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(content)
+
+
+# --- which projects -------------------------------------------------------------------------------------------
+
+def projects(cfg, only):
+    r = run(["gh", "repo", "list", cfg["owner"], "--limit", "500", "--json",
+             "name,description,url,isArchived,isFork,isPrivate,pushedAt"])
+    if r.returncode != 0:
+        sys.exit("gh repo list failed: " + text(r.stderr))
+    skip = set(cfg.get("exclude", [])) | {cfg.get("index_repo", "clickbytes")}
+    out = []
+    for p in json.loads(text(r.stdout)):
+        if p["name"] in skip or p["isArchived"] or p["isFork"]:
+            continue
+        if p["isPrivate"] and not cfg.get("include_private", False):
+            continue
+        if only and p["name"] not in only:
+            continue
+        out.append(p)
+    order = cfg.get("order", [])
+    out.sort(key=lambda p: (order.index(p["name"]) if p["name"] in order else len(order), p["name"]))
+    return out
+
+
+def head(owner, name):
+    r = run(["gh", "api", "repos/%s/%s/commits/HEAD" % (owner, name), "--jq", ".sha"], timeout=60)
+    return text(r.stdout).strip() if r.returncode == 0 else ""
+
+
+def clone(owner, name, into):
+    r = run(["gh", "repo", "clone", "%s/%s" % (owner, name), into, "--", "--depth", "1", "-q"], timeout=300)
+    if r.returncode != 0:
+        raise RuntimeError("clone failed: " + text(r.stderr))
+
+
+# --- reading one project --------------------------------------------------------------------------------------
+
+def from_records(work):
+    """Strategies 1 and 2: the project's own findings.py, or the vendored one in a boilerplate-shaped project."""
+    own = os.path.join(work, "tools", "findings.py")
+    if os.path.isfile(own):
+        script, source = own, "project"
+    elif os.path.isfile(os.path.join(work, "tools", "records.py")) and \
+            os.path.isfile(os.path.join(work, "tools", "generate.py")):
+        script = os.path.join(work, "tools", "_index_findings.py")
+        shutil.copyfile(VENDOR, script)
+        source = "vendored"
+    else:
+        return None
+    r = run([sys.executable, script], cwd=work, timeout=180)
+    if r.returncode != 0:
+        log("  findings.py failed (%s): %s" % (source, text(r.stderr).strip()[-400:]))
+        return None
+    try:
+        data = json.loads(text(r.stdout))
+    except ValueError as e:
+        log("  findings.py (%s) printed no JSON: %s" % (source, e))
+        return None
+    if not isinstance(data, dict) or not str(data.get("schema", "")).startswith("clickbytes-findings/"):
+        log("  findings.py (%s) printed another shape" % source)
+        return None
+    data["source"] = source
+    return data
+
+
+def extract_json(out):
+    m = re.search(r"```(?:json)?\s*(\{.*\})\s*```", out, re.S)
+    raw = m.group(1) if m else out[out.find("{"):out.rfind("}") + 1]
+    return json.loads(raw)
+
+
+def opencode(prompt, cwd, model, timeout=900):
+    exe = shutil.which("opencode")
+    if not exe:
+        raise RuntimeError("opencode is not on PATH")
+    r = run([exe, "run", "-m", model, prompt], cwd=cwd, timeout=timeout)
+    if r.returncode != 0:
+        raise RuntimeError("opencode failed: " + text(r.stderr).strip()[-400:])
+    return text(r.stdout)
+
+
+def first_paragraph(work):
+    for name in ("README.md", "README.MD", "readme.md"):
+        p = os.path.join(work, name)
+        if os.path.isfile(p):
+            for block in re.split(r"\n\s*\n", read(p)):
+                block = block.strip()
+                if block and not block.startswith(("#", "<!--", "[!", "![", "|", "```")):
+                    return " ".join(block.split())[:600]
+    return ""
+
+
+def from_summary(work, p, cfg, use_llm):
+    """Strategy 3: opencode reads the clone and answers in the shape of clickbytes-findings/1."""
+    base = {"schema": "clickbytes-findings/1", "title": p["name"], "repository": p["url"], "version": None,
+            "state": None, "released": None, "hypothesis": p.get("description") or first_paragraph(work) or None,
+            "counts": None, "claims": [], "overturned": [], "last_iteration": None, "open_questions": []}
+    if not use_llm:
+        base["source"] = "plain"
+        return base
+    try:
+        prompt = read(os.path.join(PROMPTS, "summarize.md")).replace("{{name}}", p["name"]).replace(
+            "{{description}}", p.get("description") or "")
+        got = extract_json(opencode(prompt, work, cfg["model"]))
+    except Exception as e:  # the index is compiled anyway; the entry says how it was made
+        log("  summary failed: %s" % e)
+        base["source"] = "plain"
+        return base
+    if not isinstance(got, dict):
+        log("  summary was not a JSON object")
+        base["source"] = "plain"
+        return base
+    s = lambda v: " ".join(str(v).split()) if v is not None else ""
+    base["title"] = s(got.get("title")) or base["title"]
+    base["hypothesis"] = s(got.get("hypothesis")) or base["hypothesis"]
+    findings = got.get("findings") if isinstance(got.get("findings"), list) else []
+    for i, f in enumerate([f for f in findings if isinstance(f, dict)][:12], start=1):
+        status = f.get("status") if f.get("status") in ("supported", "refuted", "open", "reported") else "reported"
+        # A path the model names is linked only if the file is there: a link to nothing is worse than none.
+        path = re.sub(r"^(\./)+", "", s(f.get("path"))).lstrip("/")
+        if path and not os.path.exists(os.path.join(work, path)):
+            path = ""
+        if not s(f.get("title")):
+            continue
+        base["claims"].append({"id": s(f.get("id")) or "F-%02d" % i, "path": path,
+                               "title": s(f.get("title")), "type": "summary", "status": status,
+                               "novelty": "unknown", "statement_check": "not compared", "introduced": "",
+                               "statement": s(f.get("statement"))})
+    base["overturned"] = [c["id"] for c in base["claims"] if c["status"] == "refuted"]
+    questions = got.get("open_questions") if isinstance(got.get("open_questions"), list) else []
+    base["open_questions"] = [{"id": "", "title": s(q), "needs": []} for q in questions[:5] if s(q)]
+    base["source"] = "summary"
+    return base
+
+
+def read_project(p, cfg, force, use_llm):
+    owner, name = cfg["owner"], p["name"]
+    cached_path = os.path.join(CACHE, name + ".json")
+    sha = head(owner, name)
+    if not force and os.path.isfile(cached_path):
+        cached = json.loads(read(cached_path))
+        meta = cached.get("_index", {})
+        if sha and meta.get("sha") == sha and meta.get("generator") == GENERATOR and \
+                not (use_llm and cached.get("source") == "plain" and meta.get("tried_llm") is False):
+            log("  unchanged at %s, from the cache" % sha[:7])
+            return cached
+    tmp = tempfile.mkdtemp(prefix="index-")
+    try:
+        work = os.path.join(tmp, name)
+        clone(owner, name, work)
+        data = from_records(work) or from_summary(work, p, cfg, use_llm)
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    data["_index"] = {"sha": sha, "generator": GENERATOR, "tried_llm": use_llm,
+                      "name": name, "url": p["url"], "description": p.get("description") or "",
+                      "pushed": (p.get("pushedAt") or "")[:10]}
+    write(cached_path, json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+    log("  read from %s at %s" % (data.get("source"), sha[:7]))
+    return data
+
+
+# --- ranking and the page -------------------------------------------------------------------------------------
+
+def score(claim, project):
+    if claim.get("type") == "assumption" or claim.get("status") == "withdrawn":
+        return None
+    s = STATUS_WEIGHT.get(claim.get("status"), 0) + NOVELTY_WEIGHT.get(claim.get("novelty"), 0)
+    if claim.get("statement_check") in ("found", "found in part"):
+        s += 0.5
+    v = project.get("version") or ""
+    if v and claim.get("introduced") and claim["introduced"].split(".")[:2] == v.split(".")[:2]:
+        s += 1  # introduced in the version now on main: recent
+    return s
+
+
+def link(project, claim):
+    url = project["_index"]["url"]
+    if claim.get("path"):
+        return "%s/blob/HEAD/%s" % (url, claim["path"])
+    return url
+
+
+def cell(s, limit=0):
+    s = " ".join((s or "").split()).replace("|", "\\|")
+    return s if not limit or len(s) <= limit else s[:limit - 1].rstrip() + "…"
+
+
+def candidates(data, per_project, total):
+    out = []
+    for proj in data:
+        scored = [(score(c, proj), c) for c in proj.get("claims", [])]
+        scored = sorted([x for x in scored if x[0] is not None], key=lambda x: -x[0])[:per_project]
+        out += [(s, proj, c) for s, c in scored]
+    out.sort(key=lambda x: -x[0])
+    return out[:total]
+
+
+def narrative(top, cfg, use_llm):
+    if not use_llm or not top or not cfg.get("narrative", True):
+        return ""
+    facts = [{"project": p["title"], "id": c["id"], "link": link(p, c), "title": c["title"],
+              "status": c["status"], "novelty": c["novelty"], "statement": c["statement"]} for _, p, c in top]
+    key = hashlib.sha256(json.dumps([facts, cfg["model"]], sort_keys=True).encode("utf-8")).hexdigest()
+    if os.path.isfile(HIGHLIGHTS):
+        cached = json.loads(read(HIGHLIGHTS))
+        if cached.get("key") == key:
+            return cached.get("text", "")
+    prompt = read(os.path.join(PROMPTS, "highlights.md")).replace("{{facts}}", json.dumps(facts, indent=1,
+                                                                                       ensure_ascii=False))
+    try:
+        out = opencode(prompt, ROOT, cfg["model"], timeout=600).strip()
+    except Exception as e:
+        log("highlights failed: %s" % e)
+        return ""
+    m = re.search(r"<highlights>(.*?)</highlights>", out, re.S)
+    body = (m.group(1) if m else "").strip()
+    # Keep only bullets that link to a fact given: a sentence that cites nothing is not taken.
+    links = {f["link"] for f in facts}
+    kept = "\n".join(line for line in body.split("\n") if line.startswith("- ") and any(l in line for l in links))
+    if kept:
+        write(HIGHLIGHTS, json.dumps({"key": key, "text": kept}, indent=2, ensure_ascii=False) + "\n")
+    return kept
+
+
+def standing(p):
+    claims = p.get("claims", [])
+    return len([c for c in claims if c["status"] not in STANDING_OUT]), len(p.get("overturned", []))
+
+
+def page(data, cfg, use_llm):
+    top = candidates(data, cfg.get("per_project", 3), cfg.get("top", 10))
+    out = [START, "",
+           "<!-- Compiled by .github/workflows/compile.yml from every project's findings. Edits between the "
+           "markers are overwritten. -->", ""]
+    out += ["## Most interesting findings", ""]
+    story = narrative(top, cfg, use_llm)
+    if story:
+        out += [story, ""]
+    if top:
+        out += ["| Finding | Project | Status | Novelty |", "| --- | --- | --- | --- |"]
+        for _, p, c in top:
+            out.append("| [%s](%s) %s | [%s](%s) | %s | %s |" % (
+                c["id"], link(p, c), cell(c["title"], 160), cell(p["title"]), p["_index"]["url"],
+                c["status"], c["novelty"] if c["novelty"] != "unknown" else "–"))
+        out.append("")
+    else:
+        out += ["No project has recorded a finding yet.", ""]
+    out += ["## Projects", "", "| Project | Version | Claims standing | Overturned | Last push | Read from |",
+            "| --- | --- | --- | --- | --- | --- |"]
+    for p in data:
+        up, down = standing(p)
+        ver = p.get("version") or "–"
+        if p.get("state") == "in progress":
+            ver += " (in progress)"
+        out.append("| [%s](%s) | %s | %s | %s | %s | %s |" % (
+            cell(p["title"]), p["_index"]["url"], ver, up, down, p["_index"]["pushed"] or "–", p.get("source")))
+    out.append("")
+    for p in data:
+        out += ["### [%s](%s)" % (cell(p["title"]), p["_index"]["url"]), ""]
+        if p.get("hypothesis"):
+            out += ["> " + cell(p["hypothesis"], 700).replace("\\|", "|"), ""]
+        it = p.get("last_iteration")
+        if it:
+            way = (" · cut %s" % it["direction"]) if it.get("direction") else ""
+            out += ["- **Last decision** (%s, %s%s): %s" % (it["id"], it.get("closed") or "–", way,
+                                                            cell(it.get("decision") or it.get("title"), 300))]
+        ranked = sorted([(s, c) for s, c in ((score(c, p), c) for c in p.get("claims", [])) if s is not None],
+                        key=lambda x: -x[0])
+        for s, c in ranked[:cfg.get("per_project_list", 5)]:
+            out.append("- [%s](%s) · %s · %s" % (c["id"], link(p, c), c["status"], cell(c["title"], 200)))
+        fallen = [c for c in p.get("claims", []) if c["status"] in STANDING_OUT]
+        if fallen:
+            out.append("- **Overturned:** " + "; ".join("[%s](%s) %s" % (c["id"], link(p, c), cell(c["title"], 120))
+                                                       for c in fallen[:5]))
+        if p.get("source") in ("summary", "plain"):
+            out.append("- *This entry is a %s of the repository, not computed from records.*" %
+                       ("machine summary" if p["source"] == "summary" else "plain description"))
+        out.append("")
+    out.append(END)
+    return "\n".join(out)
+
+
+def splice(readme, block, cfg):
+    if START in readme and END in readme:
+        return readme[:readme.index(START)] + block + readme[readme.index(END) + len(END):]
+    head = readme.rstrip() if readme.strip() else "# %s\n\n%s" % (cfg.get("title", "clickbytes"), cfg.get("intro", ""))
+    return head.rstrip() + "\n\n" + block + "\n"
+
+
+def main(argv):
+    cfg = json.loads(read(CONFIG))
+    force, use_llm = "--force" in argv, "--no-llm" not in argv
+    only = [argv[i + 1] for i, a in enumerate(argv) if a == "--only" and i + 1 < len(argv)]
+    data, failed = [], []
+    for p in projects(cfg, only):
+        log("%s" % p["name"])
+        try:
+            data.append(read_project(p, cfg, force, use_llm))
+        except Exception as e:  # one broken project does not stop the index
+            log("  FAILED: %s" % e)
+            failed.append(p["name"])
+            cached = os.path.join(CACHE, p["name"] + ".json")
+            if os.path.isfile(cached):
+                data.append(json.loads(read(cached)))
+    if only:
+        names = {p["_index"]["name"] for p in data}
+        for n in sorted(os.listdir(CACHE)) if os.path.isdir(CACHE) else []:
+            if n.endswith(".json") and n[:-5] not in names:
+                data.append(json.loads(read(os.path.join(CACHE, n))))
+        order = cfg.get("order", [])
+        data.sort(key=lambda d: (order.index(d["_index"]["name"]) if d["_index"]["name"] in order else len(order),
+                                 d["_index"]["name"]))
+    old = read(README) if os.path.isfile(README) else ""
+    new = splice(old, page(data, cfg, use_llm), cfg)
+    if new != old:
+        write(README, new)
+        log("README.md rewritten")
+    else:
+        log("README.md unchanged")
+    if failed:
+        log("failed: %s" % ", ".join(failed))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

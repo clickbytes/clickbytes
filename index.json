@@ -1,0 +1,14 @@
+{
+  "owner": "clickbytes",
+  "index_repo": "clickbytes",
+  "title": "clickbytes",
+  "intro": "Research programmes, each in its own repository. Not peer reviewed. The section below is compiled automatically from every project's records.",
+  "exclude": ["research-boilerplate"],
+  "include_private": false,
+  "order": [],
+  "model": "opencode/deepseek-v4-flash-free",
+  "narrative": true,
+  "top": 10,
+  "per_project": 3,
+  "per_project_list": 5
+}

@@ -1,0 +1,67 @@
+# Compiles README.md from the findings of every clickbytes project.
+#
+# Runs every day, by hand, and whenever a project's `findings` workflow says it changed. Each project is read only
+# when its head commit moved (the cache is findings/<name>.json), so a quiet day costs nothing.
+#
+# Secrets, both optional:
+#   OPENCODE_API_KEY    for opencode Zen, if the model in index.json needs one (the free ones may not)
+#   INDEX_READ_TOKEN    a token that can read private projects; without it only public ones are read
+name: compile
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Read every project again, ignoring the cache"
+        type: boolean
+        default: false
+  repository_dispatch:
+    types: [project-updated]
+  push:
+    branches: [main]
+    paths: ["index.json", "scripts/**", ".github/workflows/compile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compile
+  cancel-in-progress: false
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: opencode
+        run: npm install -g opencode-ai
+
+      - name: Compile
+        env:
+          GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python scripts/compile.py $FORCE
+
+      - name: Commit what changed
+        run: |
+          git config user.name "clickbytes-index"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md findings highlights.cache.json 2>/dev/null || git add README.md findings
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "Compile the findings of the projects" && git push
