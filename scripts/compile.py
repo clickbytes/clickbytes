@@ -39,7 +39,7 @@ PROMPTS = os.path.join(ROOT, "scripts", "prompts")
 HIGHLIGHTS = os.path.join(ROOT, "highlights.cache.json")
 START, END = "<!-- findings:start -->", "<!-- findings:end -->"
 # Bump when the way a project is read changes, so that the cache is read again.
-GENERATOR = 1
+GENERATOR = 2
 
 STATUS_WEIGHT = {"derived": 5, "reproduced": 4, "refuted": 4, "computed": 3, "checked": 3, "supported": 3,
                  "reported": 1, "open": 1, "assumed": 0, "withdrawn": 0}
@@ -53,6 +53,14 @@ def log(msg):
 
 def run(args, cwd=None, timeout=600, env=None):
     return subprocess.run(args, cwd=cwd, capture_output=True, timeout=timeout, env=env)
+
+
+SECRET = re.compile(r"TOKEN|SECRET|PASSWORD|API_KEY|CREDENTIAL", re.I)
+
+
+def clean_env():
+    """The environment for code that comes from a project: nothing that looks like a credential."""
+    return {k: v for k, v in os.environ.items() if not SECRET.search(k)}
 
 
 def text(b):
@@ -103,34 +111,128 @@ def clone(owner, name, into):
         raise RuntimeError("clone failed: " + text(r.stderr))
 
 
+# --- one shape for everything that reaches the page -----------------------------------------------------------
+
+SCHEMA = "clickbytes-findings/1"
+
+
+def s_(v, limit=0):
+    """Any value as one line of text; None, lists and objects become ''."""
+    if not isinstance(v, (str, int, float)) or isinstance(v, bool):
+        return ""
+    v = " ".join(str(v).split())
+    return v if not limit or len(v) <= limit else v[:limit - 1].rstrip() + "…"
+
+
+def safe_path(v):
+    """A path inside the repository, or ''."""
+    v = re.sub(r"^(\./)+", "", s_(v))
+    if not v or v.startswith(("/", "~")) or ".." in v.split("/") or "://" in v or "\\" in v:
+        return ""
+    return v
+
+
+def normalise(d, name, url):
+    """Whatever a project printed, a model answered or the cache held, in the one shape the page is built from.
+    Nothing here raises: a field of the wrong type becomes empty, a claim without a title is dropped, a claim
+    printed twice is kept once, and two claims that share an id get distinct ones."""
+    d = d if isinstance(d, dict) else {}
+    out = {"schema": SCHEMA, "title": s_(d.get("title"), 120) or name, "repository": url,
+           "version": s_(d.get("version"), 30) or None, "state": s_(d.get("state"), 30) or None,
+           "released": d.get("released") if isinstance(d.get("released"), dict) else None,
+           "hypothesis": s_(d.get("hypothesis"), 1200) or None,
+           "counts": d.get("counts") if isinstance(d.get("counts"), dict) else None,
+           "claims": [], "overturned": [], "last_iteration": None, "open_questions": [],
+           "source": s_(d.get("source"), 20) or "project"}
+    seen, used = set(), set()
+    claims = d.get("claims") if isinstance(d.get("claims"), list) else []
+    for n, c in enumerate([c for c in claims if isinstance(c, dict)], start=1):
+        title = s_(c.get("title"), 300)
+        if not title:
+            continue
+        cid = s_(c.get("id"), 40) or "F-%02d" % n
+        if (cid, title) in seen:
+            continue
+        seen.add((cid, title))
+        base, k = re.sub(r" \(\d+\)$", "", cid), 1
+        cid = base
+        while cid in used:
+            k += 1
+            cid = "%s (%d)" % (base, k)
+        used.add(cid)
+        out["claims"].append({"id": cid, "path": safe_path(c.get("path")), "title": title,
+                              "type": s_(c.get("type"), 30), "status": s_(c.get("status"), 30) or "reported",
+                              "novelty": s_(c.get("novelty"), 30) or "unknown",
+                              "statement_check": s_(c.get("statement_check"), 30) or "not compared",
+                              "introduced": s_(c.get("introduced"), 30), "statement": s_(c.get("statement"), 600)})
+    out["overturned"] = [c["id"] for c in out["claims"] if c["status"] in STANDING_OUT]
+    it = d.get("last_iteration")
+    if isinstance(it, dict) and (s_(it.get("decision")) or s_(it.get("title"))):
+        out["last_iteration"] = {"id": s_(it.get("id"), 40), "path": safe_path(it.get("path")),
+                                 "title": s_(it.get("title"), 300), "question": s_(it.get("question"), 40),
+                                 "closed": s_(it.get("closed"), 20), "decision": s_(it.get("decision"), 400),
+                                 "direction": s_(it.get("direction"), 20) or None}
+    questions = d.get("open_questions") if isinstance(d.get("open_questions"), list) else []
+    for q in questions:
+        t = s_(q.get("title"), 300) if isinstance(q, dict) else s_(q, 300)
+        if t:
+            needs = q.get("needs") if isinstance(q, dict) and isinstance(q.get("needs"), list) else []
+            out["open_questions"].append({"id": s_(q.get("id"), 40) if isinstance(q, dict) else "", "title": t,
+                                          "needs": [s_(x, 30) for x in needs if s_(x)]})
+    return out
+
+
+def load_cache(path):
+    """A cached project, normalised, or None when the file is missing or is not one."""
+    try:
+        d = json.loads(read(path))
+        meta = d["_index"]
+        if not (isinstance(meta, dict) and s_(meta.get("name")) and s_(meta.get("url")).startswith("https://")):
+            return None
+    except Exception:
+        return None
+    out = normalise(d, s_(meta["name"]), s_(meta["url"]))
+    out["_index"] = {"sha": s_(meta.get("sha")), "generator": meta.get("generator"), "name": s_(meta["name"]),
+                     "url": s_(meta["url"]), "description": s_(meta.get("description")),
+                     "pushed": s_(meta.get("pushed"), 10), "stale": bool(meta.get("stale")),
+                     "read_sha": s_(meta.get("read_sha")) or s_(meta.get("sha"))}
+    return out
+
+
 # --- reading one project --------------------------------------------------------------------------------------
 
 def from_records(work):
-    """Strategies 1 and 2: the project's own findings.py, or the vendored one in a boilerplate-shaped project."""
+    """Strategies 1 and 2: the project's own findings.py, then the vendored one in a boilerplate-shaped project.
+    The code is the project's, so it runs without this job's credentials."""
+    tries = []
     own = os.path.join(work, "tools", "findings.py")
     if os.path.isfile(own):
-        script, source = own, "project"
-    elif os.path.isfile(os.path.join(work, "tools", "records.py")) and \
+        tries.append((own, "project"))
+    if os.path.isfile(os.path.join(work, "tools", "records.py")) and \
             os.path.isfile(os.path.join(work, "tools", "generate.py")):
         script = os.path.join(work, "tools", "_index_findings.py")
         shutil.copyfile(VENDOR, script)
-        source = "vendored"
-    else:
-        return None
-    r = run([sys.executable, script], cwd=work, timeout=180)
-    if r.returncode != 0:
-        log("  findings.py failed (%s): %s" % (source, text(r.stderr).strip()[-400:]))
-        return None
-    try:
-        data = json.loads(text(r.stdout))
-    except ValueError as e:
-        log("  findings.py (%s) printed no JSON: %s" % (source, e))
-        return None
-    if not isinstance(data, dict) or not str(data.get("schema", "")).startswith("clickbytes-findings/"):
-        log("  findings.py (%s) printed another shape" % source)
-        return None
-    data["source"] = source
-    return data
+        tries.append((script, "vendored"))
+    for script, source in tries:
+        try:
+            r = run([sys.executable, script], cwd=work, timeout=180, env=clean_env())
+        except subprocess.TimeoutExpired:
+            log("  findings.py (%s) timed out" % source)
+            continue
+        if r.returncode != 0:
+            log("  findings.py failed (%s): %s" % (source, text(r.stderr).strip()[-400:]))
+            continue
+        try:
+            data = json.loads(text(r.stdout))
+        except ValueError as e:
+            log("  findings.py (%s) printed no JSON: %s" % (source, e))
+            continue
+        if not isinstance(data, dict) or not str(data.get("schema", "")).startswith("clickbytes-findings/"):
+            log("  findings.py (%s) printed another shape" % source)
+            continue
+        data["source"] = source
+        return data
+    return None
 
 
 def extract_json(out):
@@ -246,25 +348,18 @@ def from_summary(work, p, cfg, use_llm):
         log("  summary failed: %s" % str(e)[:600])
         base["source"] = "plain"
         return base
-    s = lambda v: " ".join(str(v).split()) if v is not None else ""
-    base["title"] = s(got.get("title")) or base["title"]
-    base["hypothesis"] = s(got.get("hypothesis")) or base["hypothesis"]
-    findings = got.get("findings") if isinstance(got.get("findings"), list) else []
-    for i, f in enumerate([f for f in findings if isinstance(f, dict)][:12], start=1):
+    base["title"] = got.get("title") or base["title"]
+    base["hypothesis"] = got.get("hypothesis") or base["hypothesis"]
+    for f in [f for f in got["findings"] if isinstance(f, dict)][:12]:
         status = f.get("status") if f.get("status") in ("supported", "refuted", "open", "reported") else "reported"
         # A path the model names is linked only if the file is there: a link to nothing is worse than none.
-        path = re.sub(r"^(\./)+", "", s(f.get("path"))).lstrip("/")
+        path = safe_path(f.get("path"))
         if path and not os.path.exists(os.path.join(work, path)):
             path = ""
-        if not s(f.get("title")):
-            continue
-        base["claims"].append({"id": s(f.get("id")) or "F-%02d" % i, "path": path,
-                               "title": s(f.get("title")), "type": "summary", "status": status,
-                               "novelty": "unknown", "statement_check": "not compared", "introduced": "",
-                               "statement": s(f.get("statement"))})
-    base["overturned"] = [c["id"] for c in base["claims"] if c["status"] == "refuted"]
+        base["claims"].append({"id": f.get("id"), "path": path, "title": f.get("title"), "type": "summary",
+                               "status": status, "statement": f.get("statement")})
     questions = got.get("open_questions") if isinstance(got.get("open_questions"), list) else []
-    base["open_questions"] = [{"id": "", "title": s(q), "needs": []} for q in questions[:5] if s(q)]
+    base["open_questions"] = questions[:5]
     base["source"] = "summary"
     return base
 
@@ -272,27 +367,44 @@ def from_summary(work, p, cfg, use_llm):
 def read_project(p, cfg, force, use_llm):
     owner, name = cfg["owner"], p["name"]
     cached_path = os.path.join(CACHE, name + ".json")
+    cached = load_cache(cached_path)
     sha = head(owner, name)
-    if not force and os.path.isfile(cached_path):
-        cached = json.loads(read(cached_path))
-        meta = cached.get("_index", {})
-        # A plain entry is read again whenever opencode may be called: the summary it lacks may work this time.
-        if sha and meta.get("sha") == sha and meta.get("generator") == GENERATOR and \
-                not (use_llm and cached.get("source") == "plain"):
+    if not force and cached:
+        meta = cached["_index"]
+        # An entry that lacks its summary, or holds the summary of an earlier commit, is read again whenever
+        # opencode may be called: it may answer this time.
+        again = use_llm and (cached["source"] in ("plain", "unread") or meta["stale"])
+        if sha and meta["sha"] == sha and meta["generator"] == GENERATOR and not again:
             log("  unchanged at %s, from the cache" % sha[:7])
             return cached
     tmp = tempfile.mkdtemp(prefix="index-")
     try:
         work = os.path.join(tmp, name)
         clone(owner, name, work)
-        data = from_records(work) or from_summary(work, p, cfg, use_llm)
+        data = normalise(from_records(work) or from_summary(work, p, cfg, use_llm), name, p["url"])
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    data["_index"] = {"sha": sha, "generator": GENERATOR, "tried_llm": use_llm,
-                      "name": name, "url": p["url"], "description": p.get("description") or "",
-                      "pushed": (p.get("pushedAt") or "")[:10]}
+    index = {"sha": sha, "generator": GENERATOR, "name": name, "url": p["url"],
+             "description": p.get("description") or "", "pushed": (p.get("pushedAt") or "")[:10],
+             "stale": False, "read_sha": sha}
+    if data["source"] == "plain" and cached and cached["source"] == "summary":
+        # No model answered. The summary of an earlier commit says more than a bare description, so it stays,
+        # marked, until a model answers.
+        data, index["read_sha"] = cached, cached["_index"]["read_sha"]
+        index["stale"] = index["read_sha"] != sha
+        log("  no summary this time: the one of %s is kept" % index["read_sha"][:7])
+    data["_index"] = index
     write(cached_path, json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-    log("  read from %s at %s" % (data.get("source"), sha[:7]))
+    log("  read from %s at %s" % (data["source"], sha[:7]))
+    return data
+
+
+def unread(p):
+    """A project that could not be read and has no cache: its name and description, so that it is not dropped."""
+    data = normalise({"hypothesis": p.get("description"), "source": "unread"}, p["name"], p["url"])
+    data["_index"] = {"sha": "", "generator": GENERATOR, "name": p["name"], "url": p["url"],
+                      "description": p.get("description") or "", "pushed": (p.get("pushedAt") or "")[:10],
+                      "stale": False, "read_sha": ""}
     return data
 
 
@@ -333,19 +445,27 @@ def candidates(data, per_project, total):
 
 
 def narrative(top, cfg, use_llm):
-    if not use_llm or not top or not cfg.get("narrative", True):
+    if not top or not cfg.get("narrative", True):
         return ""
     facts = [{"project": p["title"], "id": c["id"], "link": link(p, c), "title": c["title"],
               "status": c["status"], "novelty": c["novelty"], "statement": c["statement"]} for _, p, c in top]
     key = hashlib.sha256(json.dumps([facts, cfg["model"]], sort_keys=True).encode("utf-8")).hexdigest()
-    if os.path.isfile(HIGHLIGHTS):
+    previous = ""
+    try:
         cached = json.loads(read(HIGHLIGHTS))
-        if cached.get("key") == key:
-            return cached.get("text", "")
+        previous = cached["text"] if isinstance(cached.get("text"), str) else ""
+        if cached.get("key") == key and previous:
+            return previous
+    except Exception:
+        pass
+    links = {f["link"] for f in facts}
+    # What was written last time and still cites a finding in the table. It stands in when no model may be
+    # called or none answers; the cache keeps its key, so the next run with a model asks again.
+    standing_in = "\n".join(line for line in previous.split("\n") if any(l in line for l in links))
+    if not use_llm:
+        return standing_in
     prompt = read(os.path.join(PROMPTS, "highlights.md")).replace("{{facts}}", json.dumps(facts, indent=1,
                                                                                        ensure_ascii=False))
-    links = {f["link"] for f in facts}
-
     def take(out):
         m = re.search(r"<highlights>(.*?)</highlights>", out, re.S)
         if not m:
@@ -361,7 +481,7 @@ def narrative(top, cfg, use_llm):
         kept = opencode(prompt, cfg["model"], take)
     except Exception as e:
         log("highlights failed: %s" % str(e)[:600])
-        return ""
+        return standing_in
     if kept:
         write(HIGHLIGHTS, json.dumps({"key": key, "text": kept}, indent=2, ensure_ascii=False) + "\n")
     return kept
@@ -370,6 +490,11 @@ def narrative(top, cfg, use_llm):
 def standing(p):
     claims = p.get("claims", [])
     return len([c for c in claims if c["status"] not in STANDING_OUT]), len(p.get("overturned", []))
+
+
+def label(text):
+    """The text of a link, in a table or out of one: no pipe that ends a cell, no bracket that ends the link."""
+    return cell(text).replace("[", "\\[").replace("]", "\\]")
 
 
 def page(data, cfg, use_llm):
@@ -385,8 +510,8 @@ def page(data, cfg, use_llm):
         out += ["| Finding | Project | Status | Novelty |", "| --- | --- | --- | --- |"]
         for _, p, c in top:
             out.append("| [%s](%s) %s | [%s](%s) | %s | %s |" % (
-                c["id"], link(p, c), cell(c["title"], 160), cell(p["title"]), p["_index"]["url"],
-                c["status"], c["novelty"] if c["novelty"] != "unknown" else "–"))
+                label(c["id"]), link(p, c), cell(c["title"], 160), label(p["title"]), p["_index"]["url"],
+                cell(c["status"]), cell(c["novelty"]) if c["novelty"] != "unknown" else "–"))
         out.append("")
     else:
         out += ["No project has recorded a finding yet.", ""]
@@ -394,42 +519,68 @@ def page(data, cfg, use_llm):
             "| --- | --- | --- | --- | --- | --- |"]
     for p in data:
         up, down = standing(p)
-        ver = p.get("version") or "–"
+        ver = cell(p.get("version")) or "–"
         if p.get("state") == "in progress":
             ver += " (in progress)"
         out.append("| [%s](%s) | %s | %s | %s | %s | %s |" % (
-            cell(p["title"]), p["_index"]["url"], ver, up, down, p["_index"]["pushed"] or "–", p.get("source")))
+            label(p["title"]), p["_index"]["url"], ver, up, down, cell(p["_index"]["pushed"]) or "–", cell(p["source"])))
     out.append("")
     for p in data:
-        out += ["### [%s](%s)" % (cell(p["title"]), p["_index"]["url"]), ""]
+        out += ["### [%s](%s)" % (label(p["title"]), p["_index"]["url"]), ""]
         if p.get("hypothesis"):
             out += ["> " + cell(p["hypothesis"], 700).replace("\\|", "|"), ""]
         it = p.get("last_iteration")
         if it:
             way = (" · cut %s" % it["direction"]) if it.get("direction") else ""
-            out += ["- **Last decision** (%s, %s%s): %s" % (it["id"], it.get("closed") or "–", way,
+            out += ["- **Last decision** (%s, %s%s): %s" % (cell(it["id"]) or "–", it.get("closed") or "–", way,
                                                             cell(it.get("decision") or it.get("title"), 300))]
         ranked = sorted([(s, c) for s, c in ((score(c, p), c) for c in p.get("claims", [])) if s is not None],
                         key=lambda x: -x[0])
         for s, c in ranked[:cfg.get("per_project_list", 5)]:
-            out.append("- [%s](%s) · %s · %s" % (c["id"], link(p, c), c["status"], cell(c["title"], 200)))
+            out.append("- [%s](%s) · %s · %s" % (label(c["id"]), link(p, c), cell(c["status"]), cell(c["title"], 200)))
         fallen = [c for c in p.get("claims", []) if c["status"] in STANDING_OUT]
         if fallen:
-            out.append("- **Overturned:** " + "; ".join("[%s](%s) %s" % (c["id"], link(p, c), cell(c["title"], 120))
+            out.append("- **Overturned:** " + "; ".join("[%s](%s) %s" % (label(c["id"]), link(p, c), cell(c["title"], 120))
                                                        for c in fallen[:5]))
-        if p.get("source") in ("summary", "plain"):
+        if p["source"] == "unread":
+            out.append("- *This repository could not be read on the last run.*")
+        elif p["source"] in ("summary", "plain"):
             out.append("- *This entry is a %s of the repository, not computed from records.*" %
                        ("machine summary" if p["source"] == "summary" else "plain description"))
+        if p["_index"].get("stale"):
+            out.append("- *The summary is of an earlier commit (%s); the repository has moved since.*"
+                       % p["_index"]["read_sha"][:7])
         out.append("")
     out.append(END)
     return "\n".join(out)
 
 
 def splice(readme, block, cfg):
-    if START in readme and END in readme:
+    """The README with the block between the markers replaced. A README with one marker missing, or with markers
+    twice or out of order, keeps what stands before the first marker and gets one block."""
+    ok = readme.count(START) == 1 and readme.count(END) == 1 and readme.index(START) < readme.index(END)
+    if ok:
         return readme[:readme.index(START)] + block + readme[readme.index(END) + len(END):]
-    head = readme.rstrip() if readme.strip() else "# %s\n\n%s" % (cfg.get("title", "clickbytes"), cfg.get("intro", ""))
+    cut = min([readme.index(m) for m in (START, END) if m in readme] or [len(readme)])
+    head = readme[:cut].rstrip()
+    if not head:
+        head = "# %s\n\n%s" % (cfg.get("title", "clickbytes"), cfg.get("intro", ""))
     return head.rstrip() + "\n\n" + block + "\n"
+
+
+def verify(readme, data):
+    """What must hold of the page before it is written. A list of what does not."""
+    wrong = []
+    if readme.count(START) != 1 or readme.count(END) != 1 or readme.index(START) > readme.index(END):
+        wrong.append("the markers are not one pair in order")
+    for p in data:
+        if "](%s)" % p["_index"]["url"] not in readme:
+            wrong.append("%s is not on the page" % p["_index"]["name"])
+    inside = readme[readme.index(START):readme.index(END)] if not wrong else ""
+    for line in inside.split("\n"):
+        if line.startswith("|") and len(re.findall(r"(?<!\\)\|", line)) not in (5, 7):
+            wrong.append("a table row has the wrong number of cells: %s" % line[:80])
+    return wrong
 
 
 def main(argv):
@@ -437,33 +588,42 @@ def main(argv):
     force, use_llm = "--force" in argv, "--no-llm" not in argv
     only = [argv[i + 1] for i, a in enumerate(argv) if a == "--only" and i + 1 < len(argv)]
     data, failed = [], []
-    for p in projects(cfg, only):
+    listed = projects(cfg, [])
+    for p in listed:
+        cached = load_cache(os.path.join(CACHE, p["name"] + ".json"))
+        if only and p["name"] not in only and cached:
+            data.append(cached)
+            continue
         log("%s" % p["name"])
         try:
             data.append(read_project(p, cfg, force, use_llm))
-        except Exception as e:  # one broken project does not stop the index
-            log("  FAILED: %s" % e)
+        except Exception as e:  # one broken project does not stop the index, and does not leave it
+            log("  FAILED: %s" % str(e)[:600])
             failed.append(p["name"])
-            cached = os.path.join(CACHE, p["name"] + ".json")
-            if os.path.isfile(cached):
-                data.append(json.loads(read(cached)))
-    if only:
-        names = {p["_index"]["name"] for p in data}
-        for n in sorted(os.listdir(CACHE)) if os.path.isdir(CACHE) else []:
-            if n.endswith(".json") and n[:-5] not in names:
-                data.append(json.loads(read(os.path.join(CACHE, n))))
-        order = cfg.get("order", [])
-        data.sort(key=lambda d: (order.index(d["_index"]["name"]) if d["_index"]["name"] in order else len(order),
-                                 d["_index"]["name"]))
+            data.append(cached or unread(p))
+    # A cache file of a repository that is gone, archived or excluded is removed: findings/ holds what is shown.
+    names = {p["name"] for p in listed}
+    for n in sorted(os.listdir(CACHE)) if os.path.isdir(CACHE) else []:
+        if n.endswith(".json") and n[:-5] not in names:
+            os.remove(os.path.join(CACHE, n))
+            log("removed findings/%s: the repository is no longer listed" % n)
     old = read(README) if os.path.isfile(README) else ""
     new = splice(old, page(data, cfg, use_llm), cfg)
+    wrong = verify(new, data)
+    if wrong:
+        for w in wrong:
+            log("::error::README not written: %s" % w)
+        return 2
     if new != old:
         write(README, new)
         log("README.md rewritten")
     else:
         log("README.md unchanged")
     if failed:
-        log("failed: %s" % ", ".join(failed))
+        log("::warning::could not be read, shown from the cache or by description: %s" % ", ".join(failed))
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+            f.write("failed=%s\n" % " ".join(failed))
     return 0
 
 

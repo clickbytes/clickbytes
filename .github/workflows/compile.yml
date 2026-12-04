@@ -3,8 +3,15 @@
 # Runs every day, by hand, and whenever a project's `findings` workflow says it changed. Each project is read only
 # when its head commit moved (the cache is findings/<name>.json), so a quiet day costs nothing.
 #
+# What keeps the page right:
+#   - scripts/test_compile.py runs first: a broken compiler writes nothing;
+#   - a project's code runs without this job's credentials, and whatever it prints is normalised;
+#   - a project that cannot be read is shown from its cache, never dropped, and the run ends red after the commit;
+#   - the README is verified before it is written (one pair of markers, every project present, whole table rows);
+#   - a push that loses a race is rebuilt on the new main from the cache and pushed again.
+#
 # Secrets, both optional:
-#   OPENCODE_API_KEY    for opencode Zen, if the model in index.json needs one (the free ones may not)
+#   OPENCODE_API_KEY    for opencode Zen, if the models in index.json need one (the free ones do not)
 #   INDEX_READ_TOKEN    a token that can read private projects; without it only public ones are read
 name: compile
 
@@ -22,12 +29,13 @@ on:
   push:
     branches: [main]
     paths: ["index.json", "scripts/**", ".github/workflows/compile.yml"]
+  pull_request:
 
 permissions:
   contents: write
 
 concurrency:
-  group: compile
+  group: compile-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
   cancel-in-progress: false
 
 jobs:
@@ -36,19 +44,31 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The token is not left in .git/config, where a project's code could read it.
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: The compiler's own tests
+        run: python -m unittest scripts/test_compile.py
+
       - uses: actions/setup-node@v4
+        if: github.event_name != 'pull_request'
         with:
           node-version: "22"
 
+      # Without opencode the page is still compiled; summaries keep their last version.
       - name: opencode
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
         run: npm install -g opencode-ai
 
       - name: Compile
+        id: compile
+        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
@@ -56,12 +76,50 @@ jobs:
         run: python scripts/compile.py $FORCE
 
       - name: Commit what changed
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
+          PUSH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "clickbytes-index"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md findings highlights.cache.json 2>/dev/null || git add README.md findings
-          if git diff --cached --quiet; then
-            echo "nothing changed"
-            exit 0
-          fi
-          git commit -m "Compile the findings of the projects" && git push
+          git remote set-url origin "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          keep="$RUNNER_TEMP/generated"
+          for attempt in 1 2 3; do
+            git add -A README.md findings
+            [ -f highlights.cache.json ] && git add highlights.cache.json
+            if git diff --cached --quiet; then
+              # GitHub stops a schedule after 60 days without a commit.
+              last=$(git log -1 --format=%ct)
+              if [ $(( $(date +%s) - last )) -gt $(( 45 * 86400 )) ]; then
+                git commit --allow-empty -m "Keep the daily schedule alive: nothing changed in 45 days"
+              else
+                echo "nothing changed"
+                exit 0
+              fi
+            else
+              git commit -m "Compile the findings of the projects"
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            # main moved under this run. What was read is kept, and the page is built again on the new main:
+            # every project comes from the cache, so this costs no model call.
+            echo "::notice::push refused (attempt $attempt): rebuilding on the new main"
+            rm -rf "$keep" && mkdir -p "$keep" && cp -r findings "$keep/findings"
+            [ -f highlights.cache.json ] && cp highlights.cache.json "$keep/"
+            git fetch origin main
+            git reset --hard origin/main
+            rm -rf findings && cp -r "$keep/findings" findings
+            [ -f "$keep/highlights.cache.json" ] && cp "$keep/highlights.cache.json" .
+            python -m unittest scripts/test_compile.py
+            python scripts/compile.py --no-llm
+          done
+          echo "::error::could not push after three attempts"
+          exit 1
+
+      - name: Every project was read
+        if: github.event_name != 'pull_request' && steps.compile.outputs.failed != ''
+        run: |
+          echo "::error::could not be read on this run: ${{ steps.compile.outputs.failed }}. They are shown from the cache."
+          exit 1
