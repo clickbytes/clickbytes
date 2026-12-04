@@ -139,14 +139,84 @@ def extract_json(out):
     return json.loads(raw)
 
 
-def opencode(prompt, cwd, model, timeout=900):
+ANSI = re.compile(r"\x1b\[[0-9;]*m")
+
+
+def opencode(prompt, models, accept, timeout=300):
+    """What the first model of the list answers in a form `accept` takes, or an error.
+
+    The model is run in an empty directory with everything it needs in the prompt: let loose as an agent in a
+    clone, it went looking outside it and took minutes. Free models come and go, so the config names several."""
     exe = shutil.which("opencode")
     if not exe:
         raise RuntimeError("opencode is not on PATH")
-    r = run([exe, "run", "-m", model, prompt], cwd=cwd, timeout=timeout)
-    if r.returncode != 0:
-        raise RuntimeError("opencode failed: " + text(r.stderr).strip()[-400:])
-    return text(r.stdout)
+    errors = []
+    empty = tempfile.mkdtemp(prefix="index-llm-")
+    try:
+        for model in ([models] if isinstance(models, str) else models):
+            try:
+                r = run([exe, "run", "-m", model, prompt], cwd=empty, timeout=timeout)
+            except subprocess.TimeoutExpired:
+                errors.append("%s: timed out" % model)
+                continue
+            out = ANSI.sub("", text(r.stdout))
+            try:
+                return accept(out)
+            except Exception as e:
+                errors.append("%s: %s" % (model, (ANSI.sub("", text(r.stderr)) or out).strip()[-160:] or e))
+    finally:
+        shutil.rmtree(empty, ignore_errors=True)
+    raise RuntimeError("no model answered; " + " | ".join(errors))
+
+
+# What a summary is written from, read from the clone by this script: the README, the other top-level notes, and
+# the head of every record in the folders where research repositories keep them.
+NOTES_SKIP = {"AGENTS.md", "CLAUDE.md", "TODO.md", "CHANGELOG.md", "VERSIONS.md", "CONTRIBUTING.md"}
+RECORD_DIRS = ["claims", "registry", "register", "cards", "conjectures", "research", "findings", "results",
+               "questions", "threads", "paradoxes", "directions", "analyses", "analysis"]
+# Characters of repository text in one prompt. The prompt is one command-line argument, which Linux caps at 128 KiB.
+BUDGET = 45000
+
+
+def context(work):
+    parts, used = [], 0
+
+    def add(label, body, cap):
+        nonlocal used
+        body = body.strip()
+        if not body or used >= BUDGET:
+            return
+        body = body[:min(cap, BUDGET - used)]
+        parts.append("=== %s ===\n%s" % (label, body))
+        used += len(body)
+
+    tops = sorted(os.listdir(work))
+    add("top-level entries", "\n".join(n + ("/" if os.path.isdir(os.path.join(work, n)) else "")
+                                       for n in tops if not n.startswith(".")), 3000)
+    readme = next((n for n in tops if n.lower() == "readme.md"), None)
+    if readme:
+        add(readme, read(os.path.join(work, readme)), 15000)
+    for n in tops:
+        if n.lower().endswith(".md") and n != readme and n not in NOTES_SKIP:
+            add(n, read(os.path.join(work, n)), 6000)
+    for d in RECORD_DIRS:
+        base = os.path.join(work, d)
+        if not os.path.isdir(base):
+            continue
+        for folder, dirs, names in os.walk(base):
+            dirs.sort()
+            for n in sorted(names):
+                if n.endswith(".md"):
+                    p = os.path.join(folder, n)
+                    add(os.path.relpath(p, work), read(p), 1200)
+    return "\n\n".join(parts)
+
+
+def take_summary(out):
+    got = extract_json(out)
+    if not isinstance(got, dict) or not isinstance(got.get("findings"), list):
+        raise ValueError("not a summary")
+    return got
 
 
 def first_paragraph(work):
@@ -170,14 +240,10 @@ def from_summary(work, p, cfg, use_llm):
         return base
     try:
         prompt = read(os.path.join(PROMPTS, "summarize.md")).replace("{{name}}", p["name"]).replace(
-            "{{description}}", p.get("description") or "")
-        got = extract_json(opencode(prompt, work, cfg["model"]))
+            "{{description}}", p.get("description") or "").replace("{{files}}", context(work))
+        got = opencode(prompt, cfg["model"], take_summary)
     except Exception as e:  # the index is compiled anyway; the entry says how it was made
-        log("  summary failed: %s" % e)
-        base["source"] = "plain"
-        return base
-    if not isinstance(got, dict):
-        log("  summary was not a JSON object")
+        log("  summary failed: %s" % str(e)[:600])
         base["source"] = "plain"
         return base
     s = lambda v: " ".join(str(v).split()) if v is not None else ""
@@ -278,16 +344,24 @@ def narrative(top, cfg, use_llm):
             return cached.get("text", "")
     prompt = read(os.path.join(PROMPTS, "highlights.md")).replace("{{facts}}", json.dumps(facts, indent=1,
                                                                                        ensure_ascii=False))
-    try:
-        out = opencode(prompt, ROOT, cfg["model"], timeout=600).strip()
-    except Exception as e:
-        log("highlights failed: %s" % e)
-        return ""
-    m = re.search(r"<highlights>(.*?)</highlights>", out, re.S)
-    body = (m.group(1) if m else "").strip()
-    # Keep only bullets that link to a fact given: a sentence that cites nothing is not taken.
     links = {f["link"] for f in facts}
-    kept = "\n".join(line for line in body.split("\n") if line.startswith("- ") and any(l in line for l in links))
+
+    def take(out):
+        m = re.search(r"<highlights>(.*?)</highlights>", out, re.S)
+        if not m:
+            raise ValueError("no <highlights> block")
+        # Keep only bullets that link to a fact given: a sentence that cites nothing is not taken.
+        lines = [line.strip() for line in m.group(1).split("\n")]
+        kept = "\n".join(line for line in lines if line.startswith("- ") and any(l in line for l in links))
+        if not kept:
+            raise ValueError("no bullet cites a given finding")
+        return kept
+
+    try:
+        kept = opencode(prompt, cfg["model"], take)
+    except Exception as e:
+        log("highlights failed: %s" % str(e)[:600])
+        return ""
     if kept:
         write(HIGHLIGHTS, json.dumps({"key": key, "text": kept}, indent=2, ensure_ascii=False) + "\n")
     return kept

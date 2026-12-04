@@ -2,6 +2,8 @@ Below are findings from several independent research projects, as JSON. They are
 peer reviewed. Write between five and eight bullets, in English, on the findings a curious reader would find
 most interesting, across projects.
 
+Do not use any tool; answer from this text alone.
+
 Rules:
 - Use only the facts given. Add no outside knowledge, no numbers that are not in a statement, no praise.
 - Keep each finding's standing honest: a `refuted` finding is a result that something does not hold; an `open`

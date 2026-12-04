@@ -6,7 +6,11 @@
   "exclude": ["research-boilerplate"],
   "include_private": false,
   "order": [],
-  "model": "opencode/deepseek-v4-flash-free",
+  "model": [
+    "opencode/deepseek-v4.1-flash-free",
+    "opencode/hy4-flash-free",
+    "opencode/mimo-v2.6-flash-free"
+  ],
   "narrative": true,
   "top": 10,
   "per_project": 3,

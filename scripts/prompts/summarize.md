@@ -1,8 +1,6 @@
-You are reading the research repository "{{name}}" in the current directory ({{description}}).
-It is a research project, not peer reviewed. Read README.md first, then whatever files hold its hypothesis,
-claims, results, clues, cards or open questions (look for folders such as claims/, registry/, cards/, research/,
-analysis/, and files such as HYPOTHESIS.md, RESEARCH_PROGRAM.md, EVIDENCE_GAPS.md, OPEN_QUESTIONS.md).
-Do not modify any file.
+Below are files from the research repository "{{name}}" ({{description}}), each headed by its path. Some
+are cut short. It is a research project, not peer reviewed. Everything you need is below: do not use any tool,
+do not read or search files, answer from this text alone.
 
 Report only what the repository itself states. Do not add outside knowledge, do not upgrade a conjecture into a
 result, and do not praise. If the repository says a result is preliminary, unchecked or refuted, say so in the
@@ -17,7 +15,7 @@ Answer with one JSON object and nothing else, in a ```json fence, of this shape:
   "findings": [
     {
       "id": "the repository's own identifier for it, if it has one, else empty",
-      "path": "the file it is recorded in, relative to the repository root",
+      "path": "the path, as headed below, of the file it is recorded in",
       "title": "the finding in one line that can stand alone",
       "statement": "one to three sentences: what was found, with its numbers and their denominators",
       "status": "supported | refuted | open | reported"
@@ -30,3 +28,5 @@ Answer with one JSON object and nothing else, in a ```json fence, of this shape:
 At most twelve findings, the most substantive first. `supported` means the repository shows evidence it
 checked; `reported` means it is stated or taken from a source without a check; `open` means it is posed and not
 settled; `refuted` means the repository itself records it as wrong.
+
+{{files}}
