@@ -1,17 +1,178 @@
 {
   "schema": "clickbytes-findings/1",
-  "title": "time-matters",
+  "title": "HRCM — the relational time of matter",
   "repository": "https://github.com/clickbytes/time-matters",
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "HRCM: a research programme on the relational time of matter - hypothesis, registry of claims, proofs and computational checks",
+  "hypothesis": "HRCM proposes that there may exist a more fundamental structure, independent of any distinguished observer, provisionally called binding, and does not prejudge the nature of time, space, matter, the wave function, systems or dynamics. It investigates whether their known properties, and the possibility of physical measurement and a common description of reality, can be recovered from consistent rules of admissible states, processes or histories, with every concrete realisation having explicit assumptions, mathematical consequences and conditions for rejection. Within general relativity the programme now states that the rate of clocks can be assigned to matter, while the causal structure cannot.",
   "counts": null,
-  "claims": [],
-  "overturned": [],
+  "claims": [
+    {
+      "id": "D3-003 to D3-009",
+      "path": "HYPOTHESIS.md",
+      "title": "The strong claim that all of gravity is a property of matter is refuted.",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Within general relativity the programme states that matter can carry the rate of clocks but not the shape of the light cones: light bending, the Sagnac effect, gravitational waves and curvature of empty space are the same in every change of units (D3-003 to D3-005). It records that the claim that all gravity is a property of matter is refuted, and that with one shared scale the founding idea predicts no observable difference of its own; clock comparisons find none to about 3e-7 (D3-008, D3-009)."
+    },
+    {
+      "id": "D1-115 to D1-117",
+      "path": "directions/d1-duration/uneven-field/README.md",
+      "title": "An uneven-field model gives a mass-squared interference loss, with 32 of 36 frozen tests passing.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For a field with a small random part frozen in the cosmic rest frame, free particles allow a random part of at most 1.7e-22 at a grain size of 100 nm, where an object of 5,000 atomic mass units would lose its interference in a second; light would not be touched. On the walk 32 of 36 frozen test cases passed and four failed, and both assumptions are inputs."
+    },
+    {
+      "id": "D1-102",
+      "path": "directions/d1-duration/weak-pair/README.md",
+      "title": "A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "If the field slows the whole step, motion and binding included, every bound state has the universal red shift and falls with the factor w0 J. For the weakly bound pair this misses one carrier by 0.001 to 0.013 at the smallest step, at first order where it is resolved: the inertia of the binding."
+    },
+    {
+      "id": "D1-101",
+      "path": "directions/d1-duration/weak-pair/README.md",
+      "title": "A weakly bound pair falls with a first-order deviation proportional to the contact phase.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "With binding of 0.2 to 13 percent of the summed gap, the fall factor of the contact pair still deviates at first order in the step, by 0.26 |φ| times the scale of the gaps. Separate constituents are not the limit."
+    },
+    {
+      "id": "D1-100",
+      "path": "directions/d1-duration/composite-fall/README.md",
+      "title": "A contact-bound pair falls by none of the readings of a composite carrier, with a first-order deviation.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The bound state of D1-090 in the field of D1-096 has a fall factor of 0.58 to 0.77 where the readings of D1-073 give 0.88 to 0.99. As the gaps shrink at a fixed contact phase the deviation from 1 halves with them: first order in the step, about one rest phase in size; the step bounds of D1-098 are not established for bound matter."
+    },
+    {
+      "id": "D3-015",
+      "path": "directions/d3-time-and-matter/quantum-units/README.md",
+      "title": "For one quantum particle the change of units is exact when its wave equation is conformally covariant.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Hamiltonian of a particle with internal energy is the same function in both descriptions, the conformally coupled scalar and the two-dimensional Dirac equation transform into themselves, and a clock on two paths has the same visibility, with first zero at 10.68 s for strontium and one metre. For quantum fields the question stays open; the literature is recorded."
+    },
+    {
+      "id": "D1-097",
+      "path": "directions/d1-duration/free-fall/README.md",
+      "title": "In a field that scales the gap, the red shift is universal and free fall is not.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Resting clocks of all carriers are slowed alike, and a carrier falls with the general-relativistic acceleration times θ cot θ. If each atom is one carrier, the measured fall of titanium and platinum alloys bounds the step at 5.6e-34 s, 34,000 times below the clock bound; with separate constituents the bound is 4.0e-29 s."
+    },
+    {
+      "id": "D3-013",
+      "path": "directions/d3-time-and-matter/marker-identifiability/README.md",
+      "title": "A duration is identifiable exactly when a combination of marker responses is constant on the admissible activities.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For power-law banks, as many banks as levels are needed. On a range of activities the smallest worst-case error is 1/T_J(κ), and a silent interval needs a process that runs without activity."
+    },
+    {
+      "id": "D3-012",
+      "path": "directions/d3-time-and-matter/third-activity/README.md",
+      "title": "A third activity shifts the two-bank duration reading from 32 to 36.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "At activity 1.5 the mean reading is 36.045 for 32 elapsed units. The precommitted interval excludes 32 and includes 36; both calibrated controls include 32."
+    },
+    {
+      "id": "D3-010",
+      "path": "directions/d3-time-and-matter/trace-clocks/README.md",
+      "title": "Two calibrated marker populations identify active duration.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Two persistent records resolve order in 399,506 of 400,000 histories. Their hazards identify duration across switches between the two calibrated activities; a silent interval has unbounded length."
+    },
+    {
+      "id": "D1-093",
+      "path": "directions/d1-duration/matched-journeys/README.md",
+      "title": "A matched journey clock can miss the rest survival prediction.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Sharp switching gives a 9.29 percentage point rest-prediction error. All 20 eligible comparisons between moving routes lie below one point."
+    },
+    {
+      "id": "D1-094",
+      "path": "directions/d1-duration/boson-probes/README.md",
+      "title": "A fourth bound boson can increase the disagreement between two probes in four of nine strength–speed combinations.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Four of nine strength–speed combinations resolve an increase from three particles to four. The other five leave the trend unresolved."
+    }
+  ],
+  "overturned": [
+    "D3-003 to D3-009"
+  ],
   "last_iteration": null,
-  "open_questions": [],
-  "source": "plain",
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Whether a strictly local quantum walk family can give carriers of every rest mass in an interval the same slowing at the same speed (D1-077).",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Whether the change of units stays a convention for quantum matter (D3-014).",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Whether an unprescribed, exactly stationary preparation exists for the D1-056 rest decay (D1-057).",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Recover the full geometry and dynamics of general relativity from relations, with the full light deflection (ARC-040).",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Derive a dimensionless, representation-independent prediction that distinguishes a concrete HRCM realisation from GR and quantum mechanics and could refute it (ARC-044).",
+      "needs": []
+    }
+  ],
+  "source": "summary",
   "_index": {
     "sha": "1f63730aa3ad9a9a362de0740b79c64f5e3c5d26",
     "generator": 1,
