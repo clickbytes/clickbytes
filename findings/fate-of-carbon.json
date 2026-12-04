@@ -2,34 +2,34 @@
   "schema": "clickbytes-findings/1",
   "title": "Fate of Carbon",
   "repository": "https://github.com/clickbytes/fate-of-carbon",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "state": "released",
   "released": {
-    "version": "0.1.0",
-    "date": "2026-12-03"
+    "version": "0.2.0",
+    "date": "2026-12-04"
   },
-  "hypothesis": null,
+  "hypothesis": "Life may still be arising on the Earth. This is the hypothesis of the parent project, *Recurrent Abiogenesis on Earth*, which states it of heredity: systems that copy themselves with heritable variation continue to form from matter that was not part of an existing lineage. This repository holds the same hypothesis and no other. It is held loosely. What can be noticed now are materials at stages on the way. The whole may never be observed, because it is a matter of chance and no laboratory holds the setting it needs. It may have been easier early, which does not exclude that it still happens. What this repository does is follow carbon along the road, atom by atom: from the compounds of a single carbon atom that form where nothing lives, to an entity that is copied, and to a material that keeps or rebuilds itself without being copied, since life need not replicate. It ties together the processes that are known and those that can be shown, and says of each step how far it is shown: found where nothing lives, made in a laboratory with nothing that a living thing made, made only with something that a living thing made, or not shown. The scenario is the chain of these steps, and it is a…",
   "counts": {
     "claims": {
-      "assumed": 3,
-      "reported": 0,
+      "assumed": 6,
+      "reported": 50,
       "checked": 6,
       "reproduced": 1,
-      "computed": 9,
+      "computed": 11,
       "derived": 0,
       "open": 1,
-      "refuted": 2,
+      "refuted": 3,
       "withdrawn": 0
     },
-    "questions_open": 5,
-    "questions": 6,
-    "decisions_in_force": 2,
-    "iterations_closed": 1,
-    "sources": 11,
+    "questions_open": 14,
+    "questions": 16,
+    "decisions_in_force": 5,
+    "iterations_closed": 2,
+    "sources": 59,
     "changes": {
       "for": 0,
       "against": 0,
-      "neutral": 18
+      "neutral": 41
     }
   },
   "claims": [
@@ -274,19 +274,636 @@
       "statement_check": "not compared",
       "introduced": "0.1.0",
       "statement": "This is part (3) of prediction F1 of I-0001, kept as a claim because it failed. It was written from the titles of three papers and from memory of one abstract, before any table was read. Within a study, the more carbon per iron, the more of the starting mineral remains, and yet the exchange of iron does not fall in step: at the highest carbon per iron the share of iron exchanged is at least half…"
+    },
+    {
+      "id": "C-0023",
+      "path": "claims/C-0023.md",
+      "title": "By formula, hydrogen cyanide is 44.44 percent carbon by mass beside the 44.45 of cellulose, formaldehyde 40.00 as glucose is, and methane 74.87 beside the 74.94 of palmitic acid",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "The mass of carbon over the mass of the formula, for eight small compounds, with the two repeating units of C-0017 beside them: | Compound | Formula | Mass, g/mol | Carbon, % of mass | Taken here as | | --- | --- | --- | --- | --- | | methane | CH4 | 16.043 | 74.87 | known from places without life | | hydrogen cyanide | HCN | 27.026 | 44.44 | known from places without life | | formaldehyde | CH2O…"
+    },
+    {
+      "id": "C-0024",
+      "path": "claims/C-0024.md",
+      "title": "Steps of the road that were each shown apart are taken to be able to follow one another in one place",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "The scenario of this repository sets in one chain steps that were each shown apart: by different experiments, in different places, under different conditions, and each from material supplied afresh. It is taken that the product of one step can be the starting material of the next, where it forms. This is an input of the scenario and no result. For no pair of neighbouring steps is it shown until a…"
+    },
+    {
+      "id": "C-0025",
+      "path": "claims/C-0025.md",
+      "title": "What a source says was supplied to an experiment is taken as all that was supplied",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "A claim is placed on the road by what its source says was supplied. Where the source says that nothing made by a living thing entered an experiment or a sample, or where its account of what was used names no such thing, the claim is marked as shown without one. That nothing else entered unnoticed is taken on the source's word."
+    },
+    {
+      "id": "C-0026",
+      "path": "claims/C-0026.md",
+      "title": "No step of the road makes or unmakes an atom, and a balance of formulas says which atoms a product needs and nothing of the path",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "Every step of the road rearranges atoms and makes or unmakes none. So the carbon of a product can be counted from the formulas of what it is made from, and a product whose formula is a sum of the formulas of simpler compounds, less water, can be made from them as far as the atoms go. Such a balance says which atoms are needed. It does not say that the product forms from those compounds, by what p…"
+    },
+    {
+      "id": "C-0027",
+      "path": "claims/C-0027.md",
+      "title": "Aromatic amino acids formed without living things are reported from rock at depth beneath the Atlantis Massif (abstract of Ménez and others 2018)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Ménez and others 2018 reports evidence that aromatic amino acids were formed without living things, and then preserved, at depth in the altered mantle rock beneath the Atlantis Massif on the Mid-Atlantic Ridge. It says that until then the formation of amino acids without living things had not been demonstrated in any setting on the Earth, and that for hydrocarbons and carboxylic a…"
+    },
+    {
+      "id": "C-0028",
+      "path": "claims/C-0028.md",
+      "title": "Water sprayed into nitrogen, methane, carbon dioxide and ammonia gives compounds in which carbon is joined to nitrogen, with no voltage applied (abstract of Meng and others 2025)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Meng and others 2025 reports that when water at room temperature is sprayed as fine droplets into a gas of nitrogen, methane, carbon dioxide and ammonia, organic molecules form in which carbon is joined to nitrogen. The droplets carry opposite charges and discharge between themselves, with no voltage applied from outside."
+    },
+    {
+      "id": "C-0029",
+      "path": "claims/C-0029.md",
+      "title": "Nucleoside triphosphates left on rock glass join into strands of RNA averaging 100 to 300 units, at two thousandths of a picomole an hour for each gram of glass (abstract of Jerome and others 2022)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Jerome and others 2022 reports that ribonucleoside triphosphates, incubated with rock glasses, are converted to strands of RNA that average 100 to 300 nucleotides in length. The rate it gives is 2 × 10^-3 picomoles of triphosphate joined each hour for each gram of glass, at 25 °C and pH 7.5, and the strands lasted for months. It concludes that such strands were available on the ea…"
+    },
+    {
+      "id": "C-0030",
+      "path": "claims/C-0030.md",
+      "title": "The copying enzyme of a virus, given building blocks and no strand, makes strands of RNA that are then copied and that differ from one experiment to the next (abstract of Biebricher, Eigen and Luce 1986)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Biebricher, Eigen and Luce 1986 reports that the replicase of the virus Q beta, given nucleoside triphosphates and no strand to copy, makes strands of RNA of defined lengths whose sequences are not repetitive and differ between experiments run under the same conditions. It reports that the enzyme joins the triphosphates into more or less random short strands. It says that the find…"
+    },
+    {
+      "id": "C-0031",
+      "path": "claims/C-0031.md",
+      "title": "A second enzyme, given building blocks and no strand, makes strands of RNA of 60 to 120 units that it then copies, differing from sample to sample (abstract of Biebricher and Luce 1996)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Biebricher and Luce 1996 reports that the RNA polymerase of the virus T7, kept at a high concentration with its building blocks for a long time and with no strand to copy, gives rise to many different strands of RNA that the same enzyme then copies. The strands differed from sample to sample in size and in sequence, were 60 to 120 units long, and shared no common sequence. No such…"
+    },
+    {
+      "id": "C-0032",
+      "path": "claims/C-0032.md",
+      "title": "Ring molecules built of amino acids and bases copy themselves with exponential growth, starting from units of a single base (abstract of Liu and others 2020)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Liu and others 2020 reports ring molecules, built of units that hold amino acids and bases of nucleic acids, that copy themselves and grow exponentially. It says that the copying starts from units that hold a single base each, where earlier systems of this kind needed short strands made beforehand, and that the copying goes together with the gathering of the rings into ordered sta…"
+    },
+    {
+      "id": "C-0033",
+      "path": "claims/C-0033.md",
+      "title": "From one mixture of two synthetic molecules two different copiers emerge, in proportions that differ from one repeat to the next under the same conditions (abstract of Schaeffer and others 2022)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Schaeffer and others 2022 reports that from a mixture of two synthetic molecules two different self-replicators emerge, and that over repeats of the experiment under the same conditions the two form in differing proportions. It puts the difference down to chance in the first forming of each copier."
+    },
+    {
+      "id": "C-0034",
+      "path": "claims/C-0034.md",
+      "title": "A strand of RNA of 45 units makes its complementary strand and, from chosen building blocks, a copy of itself, each at a yield of about 0.2 percent in 72 days (abstract of Gianni and others 2026)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Gianni and others 2026 describes a strand of RNA of 45 nucleotides, found among random sequences, that joins building blocks of three nucleotides along a strand of RNA given to it, in ice. It reports that the strand makes its own complementary strand from a random pool of such building blocks, with 94.1 percent of the nucleotides right, and makes a copy of itself from building blo…"
+    },
+    {
+      "id": "C-0035",
+      "path": "claims/C-0035.md",
+      "title": "Vesicles of a synthetic polymer form from a uniform mixture under green light, grow, and multiply by throwing off pieces that become vesicles in turn (abstract of Katla, Lin and Pérez-Mercader 2025)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Katla, Lin and Pérez-Mercader 2025 reports that, in one vessel and under green light, a uniform mixture of molecules that do not assemble gives vesicles of a polymer that grow and multiply. It ascribes the faster-than-linear rise in their number to pieces thrown off by vesicles that were already there, and says that the vesicles of the second and later generations do the same."
+    },
+    {
+      "id": "C-0036",
+      "path": "claims/C-0036.md",
+      "title": "A strand of RNA copied by the enzyme it encodes diversifies into five lineages that persist together and help or exploit one another (abstract of Mizuuchi, Furubayashi and Ichihashi 2022)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Mizuuchi, Furubayashi and Ichihashi 2022 reports a long experiment with RNA that is copied by a replicase which the RNA itself encodes. The RNA diversifies into several lineages that exist together, which the abstract calls hosts and parasites, and whose shares in the population swing at first and then settle. The final population holds five lineages, which act on one another in s…"
+    },
+    {
+      "id": "C-0037",
+      "path": "claims/C-0037.md",
+      "title": "Rods of the mineral goethite exchange nearly all their iron atoms with dissolved iron in thirty days and keep their mineral form, their size and their shape (abstract of Handler and others 2009)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Handler and others 2009 reports that small rods of goethite, an oxide of iron, kept in water that holds dissolved iron(II), exchanged nearly all their iron atoms with the water over thirty days, as followed with a tracer isotope. No other mineral formed, and the size and the shape of the rods did not change appreciably."
+    },
+    {
+      "id": "C-0038",
+      "path": "claims/C-0038.md",
+      "title": "About nine tenths of the iron of goethite is exchanged with dissolved iron at pH 7.5 with no change in the mineral, the particle size, the crystallinity or the reactivity, and far less at pH 5 (abstract of Handler and others 2014)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Handler and others 2014 reports, from a model of mass balance applied to the group's measurements with a tracer isotope, that about 90 percent of the iron of goethite was exchanged with dissolved iron(II) at pH 7.5, in particles of two sizes alike, and that the mineral, the average size of the particles, their crystallinity and their reactivity were unchanged. At pH 5.0 much less…"
+    },
+    {
+      "id": "C-0039",
+      "path": "claims/C-0039.md",
+      "title": "In a stirred solution of sodium chlorate nearly every crystal of a batch takes the same one of two mirror forms, and in a still solution the two appear in equal numbers (abstract of Kondepudi, Kaufman and Singh 1990)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Kondepudi, Kaufman and Singh 1990 reports that crystals of sodium chlorate come in two mirror forms although the dissolved compound has none; that from a solution left still the two forms appear in statistically equal numbers; and that from a stirred solution 99.7 percent of the crystals of one sample have the same form, one or the other. It puts this down to crystals bringing abo…"
+    },
+    {
+      "id": "C-0040",
+      "path": "claims/C-0040.md",
+      "title": "Fibrils of a peptide of forty amino acids come in forms of different molecular structure, and a fibril grown from a seed takes the form and the structure of the seed (abstract of Petkova and others 2005)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Petkova and others 2005 reports that fibrils formed by a peptide of 40 amino acids, the beta-amyloid peptide of Alzheimer's disease, come in forms that differ in their molecular structure; that slight differences in the conditions of growth decide which structure prevails; and that the form and the molecular structure are passed on when fibrils grow from seeds made beforehand."
+    },
+    {
+      "id": "C-0041",
+      "path": "claims/C-0041.md",
+      "title": "The organic matter that solvents take out of the Murchison meteorite holds tens of thousands of different molecular compositions (abstract of Schmitt-Kopplin and others 2010)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Schmitt-Kopplin and others 2010 reports that an analysis not aimed at chosen classes of compounds finds, in the organic matter that solvents take out of the Murchison meteorite under mild conditions, tens of thousands of different molecular compositions, which it says are likely to stand for millions of different structures. It says that this variety is high beside that of the com…"
+    },
+    {
+      "id": "C-0042",
+      "path": "claims/C-0042.md",
+      "title": "Samples brought back from the asteroid Bennu hold amino acids, among them 14 of the 20 that living things use, and all five bases of DNA and RNA (abstract of Glavin and others 2025)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Glavin and others 2025 reports that samples brought back from the asteroid Bennu, kept from uncontrolled contact with the living things of the Earth, hold amino acids, among them 14 of the 20 that living things use, together with amines, carboxylic acids, aromatic hydrocarbons of several rings, and ring compounds of nitrogen that include all five bases of DNA and RNA. It reports a…"
+    },
+    {
+      "id": "C-0043",
+      "path": "claims/C-0043.md",
+      "title": "Samples brought back from the asteroid Bennu hold formaldehyde (abstract of Glavin and others 2025)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Glavin and others 2025 lists formaldehyde, a compound of one carbon atom, among the compounds detected in samples brought back from the asteroid Bennu."
+    },
+    {
+      "id": "C-0044",
+      "path": "claims/C-0044.md",
+      "title": "Methane dissolved in the fluids that vent at the Lost City field has isotopes that fit its formation without living things (abstract of Proskurowski and others 2008)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Proskurowski and others 2008 reports that the hydrocarbons of one to four carbon atoms dissolved in the hydrogen-rich fluids that vent at the Lost City field, which lies in rock of the mantle, show a trend in the isotopes of their carbon and hydrogen that is compatible with their formation without living things, by reactions of the Fischer-Tropsch type. The hydrocarbon of one carb…"
+    },
+    {
+      "id": "C-0045",
+      "path": "claims/C-0045.md",
+      "title": "Hydrocarbons of two to four carbon atoms in the fluids of the Lost City field have isotopes that fit their formation without living things (abstract of Proskurowski and others 2008)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Proskurowski and others 2008 reports that hydrocarbons of up to four carbon atoms, dissolved in the hydrogen-rich fluids that vent at the Lost City field, show a trend in the isotopes of their carbon and hydrogen that is compatible with their formation without living things, by reactions of the Fischer-Tropsch type. In a hydrocarbon of two to four carbon atoms carbon is joined to…"
+    },
+    {
+      "id": "C-0046",
+      "path": "claims/C-0046.md",
+      "title": "Carbon dioxide and hydrogen in alkaline water at 100 °C, on any of three minerals of hydrothermal vents, give formate at up to 200 millimolar, with methanol and methane (abstract of Preiner and others 2020)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Preiner and others 2020 reports that three minerals of hydrothermal vents, greigite, magnetite and awaruite, catalyse the reaction of carbon dioxide with hydrogen in alkaline water at 100 °C, and that among the products are formate, at up to 200 millimolar, methanol, at up to 100 micromolar, and methane. Each is a compound of one carbon atom."
+    },
+    {
+      "id": "C-0047",
+      "path": "claims/C-0047.md",
+      "title": "The reaction of carbon dioxide and hydrogen on three minerals joins carbon to carbon: acetate at up to 100 micromolar and pyruvate at up to 10 (abstract of Preiner and others 2020)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Preiner and others 2020 reports, among the products of carbon dioxide and hydrogen on three minerals in alkaline water at 100 °C, acetate, at up to 100 micromolar, and pyruvate, at up to 10 micromolar. Acetate holds two carbon atoms and pyruvate three, joined to one another."
+    },
+    {
+      "id": "C-0048",
+      "path": "claims/C-0048.md",
+      "title": "The extracts kept from a spark experiment of the 1950s that was run with a mist of hot water hold a wider variety of amino acids than those of the classic apparatus (abstract of Johnson and others 2008)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Johnson and others 2008 reports that the extracts of a spark experiment of the 1950s, run in an apparatus that sent a mist of hot water into the spark flask, were found among the experimenter's material and analysed again, and that this apparatus had produced a wider variety of amino acids than the classic one."
+    },
+    {
+      "id": "C-0049",
+      "path": "claims/C-0049.md",
+      "title": "Activated nucleotides of the pyrimidine bases are made from four small compounds of carbon and phosphate, by a route that passes through neither the free sugar nor the free base (abstract of Powner, Gerland and Sutherland 2009)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Powner, Gerland and Sutherland 2009 reports that activated ribonucleotides of the pyrimidine bases are formed in a short sequence of reactions from cyanamide, cyanoacetylene, glycolaldehyde, glyceraldehyde and inorganic phosphate, and that the sequence passes through neither free ribose nor the free bases. It says that the direct way, joining a base to ribose, does not occur at al…"
+    },
+    {
+      "id": "C-0050",
+      "path": "claims/C-0050.md",
+      "title": "Ribose and other sugars are reported in three meteorites, with carbon isotopes that mark them as formed beyond the Earth (abstract of Furukawa and others 2019)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Furukawa and others 2019 reports evidence of ribose and of other sugars that living things need in three meteorites of the carbon-rich kind, and that the isotopes of the carbon of these sugars, rich in the heavy one, show that they are of origin beyond the Earth. From the mixture of five-carbon sugars, set beside the products of an experiment, it suggests that they formed by react…"
+    },
+    {
+      "id": "C-0051",
+      "path": "claims/C-0051.md",
+      "title": "Pyruvate and glyoxylate in water with ferrous iron build up nine of the eleven compounds of the Krebs cycle, and with hydroxylamine and metallic iron four amino acids (abstract of Muchowska, Varma and Moran 2019)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Muchowska, Varma and Moran 2019 reports a network of reactions, with no enzyme and promoted by ferrous iron, in which pyruvate and glyoxylate in water build up 9 of the 11 compounds of the Krebs cycle of living things, among them all five from which living things build the rest of what they are made of. The compounds break down to carbon dioxide at the same time. With hydroxylamin…"
+    },
+    {
+      "id": "C-0052",
+      "path": "claims/C-0052.md",
+      "title": "Activated nucleotides and amino acids fed again and again onto mineral surfaces join into chains of up to 55 units, where in solution they reach about ten (abstract of Ferris and others 1996)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Ferris and others 1996 reports that activated building blocks, nucleotides in one case and amino acids in the other, join in solution into short chains only, the longest typically of ten units, and that on mineral surfaces, a clay for the nucleotides and a clay or a phosphate mineral for the amino acids, chains of up to 55 units form when the building blocks are fed again and agai…"
+    },
+    {
+      "id": "C-0053",
+      "path": "claims/C-0053.md",
+      "title": "Carbonyl sulfide, a volcanic gas, joins amino acids into peptides in water at room temperature, in yields of up to 80 percent within minutes to hours (abstract of Leman, Orgel and Ghadiri 2004)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Leman, Orgel and Ghadiri 2004 reports that carbonyl sulfide, which it calls a simple volcanic gas, brings about the formation of peptides from amino acids in water under mild conditions, and that, depending on the conditions and on what else is added, the yield of peptides reaches 80 percent within minutes to hours at room temperature."
+    },
+    {
+      "id": "C-0054",
+      "path": "claims/C-0054.md",
+      "title": "Amino acids and hydroxy acids, wetted cool and dried hot in turn, join into chains with ester and amide links, and the chains grow richer in amino acids with time (abstract of Forsythe and others 2015)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Forsythe and others 2015 reports that amino acids together with hydroxy acids, taken through cycles of wet and cool and of dry and hot, form chains that hold both ester links and amide links, and that with time the chains come to hold a larger share of amino acids, as ester links are broken by water and exchanged for amide links."
+    },
+    {
+      "id": "C-0055",
+      "path": "claims/C-0055.md",
+      "title": "Substances extracted from the Murchison meteorite form boundary structures that resemble membranes (abstract of Deamer 1986)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Deamer 1986, a review, reports that non-polar substances were extracted from the Murchison meteorite and analysed, and that at least some of them can produce boundary structures which resemble membranes."
+    },
+    {
+      "id": "C-0056",
+      "path": "claims/C-0056.md",
+      "title": "Fatty acids in water close into vesicles of their own accord, faster on particles of clay, and the vesicles take in more fatty acid and grow (abstract of Hanczyc, Fujikawa and Szostak 2003)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Hanczyc, Fujikawa and Szostak 2003 reports that micelles of fatty acid turn into vesicles spontaneously and that particles of the clay montmorillonite speed this; that particles of clay, and RNA held on them, are often enclosed in the vesicles; and that the vesicles grow by taking in fatty acid supplied as micelles, and divide, without thinning what they hold, when they are presse…"
+    },
+    {
+      "id": "C-0057",
+      "path": "claims/C-0057.md",
+      "title": "Vesicles of a synthetic polymer form in one vessel, under green light, from a uniform mixture of molecules that do not assemble (abstract of Katla, Lin and Pérez-Mercader 2025)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Katla, Lin and Pérez-Mercader 2025 reports that, in one vessel and under green light, a uniform mixture of molecules that do not assemble gives a polymer that gathers into vesicles, as seen under the microscope."
+    },
+    {
+      "id": "C-0058",
+      "path": "claims/C-0058.md",
+      "title": "Synthetic molecules assemble into a material that lasts while a chemical fuel is consumed, and whose lifetime, stiffness and capacity to regenerate are set by the supply of fuel (abstract of Boekhoven and others 2015)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Boekhoven and others 2015 reports that synthetic molecules assemble for a time into materials, driven by the consumption of a chemical fuel, and that in these materials the rates of reaction and the amount of fuel, and not the composition at equilibrium, set properties such as the lifetime, the stiffness and the capacity to regenerate. The fibres of the material grow and shrink at…"
+    },
+    {
+      "id": "C-0059",
+      "path": "claims/C-0059.md",
+      "title": "Strands of six nucleotide units form from halves of three on strands already there, with no enzyme, and adding one of four strands selectively speeds the making of strands (abstract of Sievers and von Kiedrowski 1994)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Sievers and von Kiedrowski 1994 reports strands of six units, derivatives of the units of DNA, that are made from halves of three units on strands already there. Two of the four strands are their own complement and two are each other's, and the four compete for the same four halves. It reports that the two that are each other's complement are made about as efficiently as those tha…"
+    },
+    {
+      "id": "C-0060",
+      "path": "claims/C-0060.md",
+      "title": "A peptide of 32 amino acids speeds its own making from two pieces of 15 and 17 in dilute water, at a rate that goes with the square root of the amount of peptide (abstract of Lee and others 1996)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Lee and others 1996 reports that a peptide of 32 amino acids, built on a part of a protein of yeast, acts as a template for its own making: it speeds the joining of two pieces, of 15 and of 17 amino acids, of which one carries a thioester, in dilute water at neutral pH. It describes the growth as parabolic: the first rate of making goes with the square root of the amount of peptid…"
+    },
+    {
+      "id": "C-0061",
+      "path": "claims/C-0061.md",
+      "title": "Two RNA enzymes make each other from four pieces of RNA and double in about an hour, with no protein and no other material of living things (abstract of Lincoln and Joyce 2009)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Lincoln and Joyce 2009 reports two enzymes made of RNA, each of which brings about the making of the other from two pieces of RNA, four pieces in all. It reports that the pair multiplies exponentially, doubling in about an hour, in the absence of proteins or other biological materials, and that the multiplying can be continued indefinitely."
+    },
+    {
+      "id": "C-0062",
+      "path": "claims/C-0062.md",
+      "title": "Among several kinds of RNA enzymes that make each other and compete for the same pieces, new kinds arise by recombination and come to dominate (abstract of Lincoln and Joyce 2009)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Lincoln and Joyce 2009 reports that populations of various pairs of RNA enzymes that make each other were constructed and left to compete for one pool of pieces, and that recombinant copiers arose and grew to dominate the population."
+    },
+    {
+      "id": "C-0063",
+      "path": "claims/C-0063.md",
+      "title": "Strands of RNA are copied without an enzyme inside vesicles of fatty acid, from activated nucleotides in the water around them, when citrate is present (abstract of Adamala and Szostak 2013)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Adamala and Szostak 2013 reports that citrate protects membranes of fatty acid from the magnesium that the copying of RNA needs, and protects single strands of RNA from being broken by it, and that this allowed strands of RNA to be copied by chemistry alone inside vesicles of fatty acid. The copying went better when the vesicles were bathed in a solution of activated nucleotides t…"
+    },
+    {
+      "id": "C-0064",
+      "path": "claims/C-0064.md",
+      "title": "A viroid, a strand of RNA that codes for no protein and is copied by the enzymes of the plant it infects, is copied with one error in 400 units, the highest rate reported for any biological entity (abstract of Gago and others 2009)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Gago and others 2009 reports that a viroid of the chrysanthemum, a strand of RNA that codes for no protein and whose copying is done by the RNA polymerases of its host and by short parts of the strand that cut themselves, is copied with a mutation rate of one in 400 for each site, the highest reported for any biological entity. The rate was reckoned from the share of copies in whi…"
+    },
+    {
+      "id": "C-0065",
+      "path": "claims/C-0065.md",
+      "title": "Prions, proteins that pass on a fold and hold no nucleic acid, vary and are selected: populations grown from one become mixed, and which kind prevails follows the surroundings (abstract of Li and others 2010)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Li and others 2010 reports that populations of prions grown from a single one gradually became mixed, and that different kinds came to prevail under different pressures: kinds adapted to cultured cells outgrew kinds adapted to the brain when the prions were moved from brain to cells, and the reverse when they were moved back; an inhibitor selected a kind that resists it, and witho…"
+    },
+    {
+      "id": "C-0066",
+      "path": "claims/C-0066.md",
+      "title": "The smallest genome with which a cell is known to grow was reached by taking genes out of a bacterium's: 473 genes in 531 thousand base pairs, 149 of them of unknown function (abstract of Hutchison and others 2016)",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "The abstract of Hutchison and others 2016 reports that the genome of a bacterium, made by chemical synthesis, was cut down by design in three rounds to 531 thousand base pairs and 473 genes, which is smaller than the genome of any cell found in nature that replicates on its own. A first design, from what was known of the biology of cells, did not give a cell that lives. Of the 473 genes, 149 have…"
+    },
+    {
+      "id": "C-0067",
+      "path": "claims/C-0067.md",
+      "title": "By formula, adenine holds the atoms of five hydrogen cyanides, ribose of five formaldehydes, glycine of one of each with a water, and a nucleotide of its base, its sugar and phosphoric acid less two waters",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "Counted by formula, each of these compounds holds exactly the atoms of the parts beside it. A part with a minus sign is given off. | Compound | Formula | Holds the atoms of | Carbon atoms | Waters given off | | --- | --- | --- | --- | --- | | adenine | C5H5N5 | 5 HCN | 5 | 0 | | ribose | C5H10O5 | 5 CH2O | 5 | 0 | | glycine | C2H5NO2 | HCN + CH2O + H2O | 2 | 0 | | adenosine monophosphate | C10H14…"
+    },
+    {
+      "id": "C-0068",
+      "path": "claims/C-0068.md",
+      "title": "Linear and cyclic glycine dimers were reported in processed extracts of two meteorites",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "In 2002 Shimoyama and Ogasawara reported linear glycylglycine at 11 pmol/g of Yamato-791198 and 4 pmol/g of Murchison, and its cyclic counterpart at 18 and 23 pmol/g of the respective meteorites. They assigned the dimers to the stones. The linear dimer is the chain counted here."
+    },
+    {
+      "id": "C-0069",
+      "path": "claims/C-0069.md",
+      "title": "An independent search in Murchison gave a method-specific non-detection and a tentative glycine-dimer signal",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Parker and colleagues reported in 2023 that targeted homopeptides in an unhydrolyzed room-temperature water extract from Murchison USNM 5453 were below identification by their chromatographic assay. A second mass-spectrometric method on the extract gave a tentative glycylglycine assignment."
+    },
+    {
+      "id": "C-0070",
+      "path": "claims/C-0070.md",
+      "title": "Hollow organic globules occur in the matrix of the Tagish Lake meteorite",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Hollow organic globules were observed within sections of the Tagish Lake meteorite. They persisted when the team changed the embedding material. Isotope measurements on organic globules from that fall support an extraterrestrial origin for their organic material."
+    },
+    {
+      "id": "C-0071",
+      "path": "claims/C-0071.md",
+      "title": "Added amphiphiles formed vesicles in water from two Yellowstone hot springs",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Milshteyn and colleagues reported vesicles after adding dodecanoic acid to water from Bison Pool outflow and the Midway Geyser Basin in Yellowstone. The 2018 study measured the water chemistry at two sites and imaged the product in prepared samples."
+    },
+    {
+      "id": "C-0072",
+      "path": "claims/C-0072.md",
+      "title": "An isotope clock bounds acetate turnover at Kidd Creek under a steady-state assumption",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Mueller and colleagues (2024) inferred an acetate residence time below one million years in Kidd Creek and Birchtree fracture fluids. Under their steady-state assumption this implies production and consumption above 1 nmol per litre per year at Kidd Creek and above 0.1 nmol per litre per year at Birchtree."
+    },
+    {
+      "id": "C-0073",
+      "path": "claims/C-0073.md",
+      "title": "Kidd Creek fracture waters contain formate with evidence for an abiotic contribution",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Sherwood Lollar and colleagues reported 480–1000 µmol of formate per litre of Kidd Creek fracture water, alongside 1200–1900 µmol/L acetate. They interpreted the concentrations and carbon isotope signatures as evidence for an abiotic contribution. The road placement here concerns the one-carbon formate."
+    },
+    {
+      "id": "C-0074",
+      "path": "claims/C-0074.md",
+      "title": "A newly coupled triazole phospholipid assembled into vesicles in its reaction mixture",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "In Budin and Devaraj's 2012 experiment, the reaction that formed a discrete triazole phospholipid also yielded dye-enclosing vesicles in the same aqueous dispersion. The researchers added a copper catalyst to two precursors. They did not supply a starting vesicle, isolate the product, or move it to a new vessel before assembly."
+    },
+    {
+      "id": "C-0075",
+      "path": "claims/C-0075.md",
+      "title": "An organic extract of Murchison yielded boundary structures after laboratory processing",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Deamer's 1985 abstract reports that components of a nonpolar extract from Murchison have properties that lead to boundary structures."
+    },
+    {
+      "id": "C-0076",
+      "path": "claims/C-0076.md",
+      "title": "A serial experiment outside cells selected among RNAs supplied with biological copying machinery",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Mills, Peterson and Spiegelman reported in 1967 that a population of viral RNA copied outside cells with supplied biological machinery became shorter and copied faster over serial transfer."
+    },
+    {
+      "id": "C-0077",
+      "path": "claims/C-0077.md",
+      "title": "Two supplied precursors yielded a discrete triazole phospholipid in a copper-catalyzed reaction",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Budin and Devaraj reported formation of a membrane-forming triazole phospholipid when they coupled a supplied alkyne lysolipid analogue and oleyl azide in an aqueous emulsion. The reaction makes a new carbon–nitrogen linkage in a discrete molecule."
+    },
+    {
+      "id": "C-0078",
+      "path": "claims/C-0078.md",
+      "title": "No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration)",
+      "type": "conjecture",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "This is the second half of prediction R2 of I-0002, kept as a claim because it did not stand. It was written on 4 December 2026 before any abstract of that iteration was opened: the steps `chains` and `bodies` have no claim marked `earth` or `space`. The condition written beside it was that it fails if an abstract reports a chain or a body formed in nature with no living thing making it. The iter…"
     }
   ],
   "overturned": [
     "C-0021",
-    "C-0022"
+    "C-0022",
+    "C-0078"
   ],
   "last_iteration": {
-    "id": "I-0001",
-    "path": "iterations/I-0001.md",
-    "title": "Where the carbon of the particles, the exchange of their material and what they keep meet on the same samples",
-    "question": "Q-0003",
-    "closed": "2026-12-03",
-    "decision": "Q-0003 is answered *yes*.",
+    "id": "I-0002",
+    "path": "iterations/I-0002.md",
+    "title": "From the carbon atom on, how far is each step of the road shown, and where does the showing first need something that a living thing made?",
+    "question": "Q-0009",
+    "closed": "2026-12-04",
+    "decision": "Q-0009 is answered at the level of its reading, as its own text allows.",
     "direction": "neutral"
   },
   "open_questions": [
@@ -324,17 +941,80 @@
       "needs": [
         "data"
       ]
+    },
+    {
+      "id": "Q-0007",
+      "title": "Does keeping a form through an exchange need the organic carbon: does a solid of the same kind without it, or with another substance in its place, keep the same form?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0008",
+      "title": "Is there a sample in which the carbon compounds made without life are not spread over all that is possible: a few in quantity, or one hand over the other?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0010",
+      "title": "Which steps of the road go on somewhere on the Earth of today, at what rate, and what removes their products there?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0011",
+      "title": "Has one experiment, or one place, carried material through two neighbouring steps of the road?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0012",
+      "title": "What is the smallest entity known to be copied, counted in carbon atoms, and what does its copying take from outside it?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0013",
+      "title": "Is there a material with nothing in it that a living thing made, that keeps or rebuilds itself while its material is replaced?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0014",
+      "title": "What singles out carbon among the elements: the number of forms its compounds can take, or that the forms last?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0015",
+      "title": "What span does the word still cover: a moment, a window of years, the conditions of the present Earth, or the time a place has been running?",
+      "needs": [
+        "author"
+      ]
+    },
+    {
+      "id": "Q-0016",
+      "title": "What clues are there, at each step of the road and at each span of time, that carbon takes it with no living thing making it?",
+      "needs": [
+        "data"
+      ]
     }
   ],
   "source": "project",
   "_index": {
-    "sha": "da178e02e939b9be47e0086a7cc8a92c3db70eb9",
+    "sha": "2a56f65b4d02de928744c5920612afee3bf098e9",
     "generator": 2,
     "name": "fate-of-carbon",
     "url": "https://github.com/clickbytes/fate-of-carbon",
     "description": "Research compendium on the fate of carbon in natural structures that keep a property while their material is exchanged",
     "pushed": "2026-12-04",
     "stale": false,
-    "read_sha": "da178e02e939b9be47e0086a7cc8a92c3db70eb9"
+    "read_sha": "2a56f65b4d02de928744c5920612afee3bf098e9"
   }
 }

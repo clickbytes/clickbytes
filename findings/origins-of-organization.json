@@ -2,10 +2,10 @@
   "schema": "clickbytes-findings/1",
   "title": "Origins of Organization",
   "repository": "https://github.com/clickbytes/origins-of-organization",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "state": "released",
   "released": {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "date": "2026-12-04"
   },
   "hypothesis": null,
@@ -15,7 +15,7 @@
       "reported": 0,
       "checked": 0,
       "reproduced": 0,
-      "computed": 9,
+      "computed": 11,
       "derived": 0,
       "open": 0,
       "refuted": 0,
@@ -24,12 +24,12 @@
     "questions_open": 4,
     "questions": 6,
     "decisions_in_force": 3,
-    "iterations_closed": 5,
+    "iterations_closed": 6,
     "sources": 18,
     "changes": {
       "for": 0,
       "against": 0,
-      "neutral": 7
+      "neutral": 8
     }
   },
   "claims": [
@@ -153,16 +153,38 @@
       "statement_check": "not compared",
       "introduced": "0.5.0",
       "statement": "On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparation/time combinations. All four preparations lack a justified complete interpolation interval at 0.5 and 1 hour; the 30-minute preparation also lacks one at 3 h…"
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "Matched pre-challenge inventories erase history-label differences in the specified synthetic challenge",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 4 December 2026, restarting the C-0009 synthetic chamber at 15 s from the same complete A→B bulk and wall inventories, with the same fresh challenge and wash, gave the same fresh-A wall amount under all three history labels: 0.01269216923449924 amol, or 0.634608461724962 of the 0.02 amol delivered dose at absolute time 30 s. Restarts from each history’s own state reproduced its uninterrupted r…"
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 4 December 2026, the fixed C-0009 synthetic shared-site scenario varied capacity and four kinetic constants one at a time by 0.5, 1 and 2, across three preparation histories. At 30 s, maximum absolute changes from each history’s baseline in fresh wall amount divided by the 0.02 amol fresh dose ranked: capacity_uM 0.236334469; kon_A_uM_inv_s 0.124162072; koff_A_s 0.079382263; koff_B_s 0.0271384…"
     }
   ],
   "overturned": [],
   "last_iteration": {
-    "id": "I-0005",
-    "path": "iterations/I-0005.md",
-    "title": "Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?",
-    "question": "Q-0005",
+    "id": "I-0006",
+    "path": "iterations/I-0006.md",
+    "title": "Does exposure order change fresh uptake on a finite-capacity surface?",
+    "question": "Q-0004",
     "closed": "2026-12-04",
-    "decision": "Record C-0011; keep T-0006 open because nine required intervals remain missing.",
+    "decision": "Record only the synthetic computations as C-0012 and C-0013.",
     "direction": "neutral"
   },
   "open_questions": [
@@ -197,13 +219,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "65d8bf3c09b1a83123214c9f5a6b2f623e8fd35e",
+    "sha": "334a072a5da7b823752572aee49688507fa329d5",
     "generator": 2,
     "name": "origins-of-organization",
     "url": "https://github.com/clickbytes/origins-of-organization",
     "description": "",
     "pushed": "2026-12-04",
     "stale": false,
-    "read_sha": "65d8bf3c09b1a83123214c9f5a6b2f623e8fd35e"
+    "read_sha": "334a072a5da7b823752572aee49688507fa329d5"
   }
 }

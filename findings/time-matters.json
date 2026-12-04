@@ -2,11 +2,11 @@
   "schema": "clickbytes-findings/1",
   "title": "HRCM: the relational time of matter",
   "repository": "https://github.com/clickbytes/time-matters",
-  "version": "0.10.62",
+  "version": "0.10.63",
   "state": "released",
   "released": {
-    "version": "0.10.62",
-    "date": "2026-12-03"
+    "version": "0.10.63",
+    "date": "2026-12-04"
   },
   "hypothesis": "There may exist a more fundamental structure, independent of any distinguished observer, provisionally called binding. We do not prejudge its nature, nor do we regard time, space, matter, the wave function, the division into systems or even dynamics as fundamental in advance. We investigate whether their known properties can be recovered from consistent rules of admissible states, processes or histories. The aim is not only to reproduce the laws of physics, but also to explain where the possibility of physical measurement and of a common description of reality comes from. Every concrete realisation must have explicit assumptions, mathematical consequences and conditions for rejection.",
   "counts": {
@@ -15,7 +15,7 @@
       "derived": 73,
       "checked": 3,
       "reproduced": 24,
-      "computed": 53,
+      "computed": 54,
       "reported": 10,
       "open": 48,
       "answered": 18,
@@ -24,7 +24,7 @@
     },
     "by_direction": {
       "d5": 22,
-      "d1": 129,
+      "d1": 130,
       "d4": 16,
       "d3": 25,
       "core": 52
@@ -2419,6 +2419,17 @@
       "statement": "For the walk U = S C(theta) with 0 < theta < pi/2 there is no self-adjoint operator T (possibly unbounded) with U^dagger exp(isT) U = exp(is) exp(isT) for all real s. The reason: this covariance makes the spectrum of U invariant under every rotation, so it would be the whole circle, while the spectrum of U is {exp(i omega): theta <= |omega| <= pi - theta} and omits a neighbourhood of 1 of radius…"
     },
     {
+      "id": "D1-126",
+      "path": "claims/README.md#d1-126",
+      "title": "The frozen finite-range pair study has an unresolved acceptance verdict",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.10.63",
+      "statement": "For the smooth scalar-kick pair with masses (0.2,0.4), depth 0.04, physical ranges 8 and 16 and the six frozen refinements, the sparse and independent transfer estimates agree within 2e-7 in Q and 1e-8 in physical rest energy on all eight replicated larger rings. Nevertheless 17 of 24 primary rings fail the cut-tail requirement, no complete numerical level/gap enclosure is supplied, and both cont…"
+    },
+    {
       "id": "D3-001",
       "path": "claims/README.md#d3-001",
       "title": "A change of units leaves every cycle count unchanged",
@@ -2721,12 +2732,12 @@
     "D3-003"
   ],
   "last_iteration": {
-    "id": "0.10.62",
+    "id": "0.10.63",
     "path": "CHANGELOG.md",
-    "title": "Release 0.10.62",
+    "title": "Release 0.10.63",
     "question": "",
-    "closed": "2026-12-03",
-    "decision": "Correction of the mechanical bounds (WP4 step 1, #19). Checked against the original papers, three numbers of the uneven-field literature note (section A4) did not hold: the bulk heating bound is 3.1e-11 s^-1 in its source (the 2022 review prints 3.3e-11); the cantilever bound of 2.0e-10 s^-1 is not stated in its source (only a force-noise limit and a curve); the LISA Pathfinder bound of 3.8e-9 s^…",
+    "closed": "2026-12-04",
+    "decision": "Finite-range pair execution limit (#14, D1-126). Three independently sealed methods reproduce 24 sparse-ring, 8 transfer and 36 continuum samples. All eight discrete comparisons pass the numerical agreement tolerances, but 17 primary rings fail the cut-tail rule, numerical spectral/error enclosures are absent and both continuum error indicators exceed the frozen target. Both ranges remain unresol…",
     "direction": null
   },
   "open_questions": [
@@ -2938,13 +2949,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "11588c079274f8689f1222ec2f2a00e6fd66b418",
+    "sha": "feae255f6586d0d20c9c13c5c4d04a217dfb2345",
     "generator": 2,
     "name": "time-matters",
     "url": "https://github.com/clickbytes/time-matters",
     "description": "HRCM: a research programme on the relational time of matter - hypothesis, registry of claims, proofs and computational checks",
     "pushed": "2026-12-04",
     "stale": false,
-    "read_sha": "11588c079274f8689f1222ec2f2a00e6fd66b418"
+    "read_sha": "feae255f6586d0d20c9c13c5c4d04a217dfb2345"
   }
 }
