@@ -2,185 +2,1540 @@
   "schema": "clickbytes-findings/1",
   "title": "Recurrent Abiogenesis on Earth",
   "repository": "https://github.com/clickbytes/recurrent-abiogenesis",
-  "version": null,
+  "version": "5.204",
   "state": null,
   "released": null,
-  "hypothesis": "The project asks whether life is still arising on Earth and whether it ever stopped. It frames the question as a bound on an origination rate rather than as a verdict. The repository states that no independent origin has been observed, no rate of origin measured and no bound set.",
-  "counts": null,
+  "hypothesis": "Is life still arising on Earth, and did it ever stop? The question is posed as a bound on an origination rate rather than as a verdict. No independent origin has been observed, no rate of origin measured and no bound set.",
+  "counts": {
+    "clues": 81,
+    "by_certainty": {
+      "A": 48,
+      "B": 22,
+      "C": 11
+    },
+    "by_discriminating_power": {
+      "0": 45,
+      "1": 31,
+      "2": 5
+    },
+    "conjectures": 25,
+    "questions": 50,
+    "questions_open": 30
+  },
   "claims": [
     {
-      "id": "F-01",
-      "path": "README.md",
-      "title": "No independent origin has been observed, and no origin rate or bound has been set.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The register holds 21 records, none at the top evidentiary level of an established origin. Of 81 graded clues, 5 discriminate fully, 31 partly and 45 not at all; the README states that no independent origin has been observed, no rate of origin measured and no bound set."
-    },
-    {
-      "id": "F-02",
-      "path": "EVIDENCE_GAPS.md",
-      "title": "The origin rates the hypothesis needs have not been measured in the systems listed.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository's rate table says no clade of obelisks has been dated and no mutation rate published, viroids have only within-population mutation measured and never origination, protein-state heredity outside cells has no assay, and any replicon with no precursor has never been searched for. It records one measurement for one named element in one cohort, but says this is not the table's per-lineage appearance-and-loss quantity."
-    },
-    {
-      "id": "Q-001",
-      "path": "OPEN_QUESTIONS.md",
-      "title": "A whole-cohort obelisk search is complete, but no appearance rate has been fitted.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The whole-cohort stage completed on 2 December 2026 covers all 762 metatranscriptomes from 104 donors; an independent implementation reproduced the four fragment counts for every run and verified all 768 retained-file digests, with 756 SRA exports and six complete ENA pairs each contributing one input set. The question remains open until a fitted appearance rate with an interval, a measured detection floor, and separation of local origination from import and earlier occupancy are available."
-    },
-    {
-      "id": "3.7",
-      "path": "claims/clue-03.07.md",
-      "title": "The nanobacteria claim has ended as a claim of heredity.",
-      "type": "summary",
-      "status": "refuted",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Particles once described as nanobacteria proved to be mineral-protein complexes that seed further complexes, but no heritable variation has been shown and the authors call them non-living. The repository records that the case has ended as heredity and remains only as a thing that propagates without being a lineage."
-    },
-    {
-      "id": "4.1",
-      "path": "claims/clue-04.01.md",
-      "title": "Virus taxonomy recognises ten realms with no established ancestry between them.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The 2025 ICTV master species list, read in full by the repository's analysis script, records ten realms at the highest rank with no established ancestry between them. Three were created in 2026 by dividing one realm whose kingdoms proved unrelated."
-    },
-    {
-      "id": "3.2",
-      "path": "claims/clue-03.02.md",
-      "title": "Prions are widespread in wild yeast and occur in bacteria.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A survey of 690 wild yeast strains found [PSI+] in 10 (1.45 percent) and [RNQ+] in 43 (6.23 percent), replacing earlier figures of 1 and about 6 percent that came from a commentary. A Clostridium botulinum protein forms a prion in a screen of about 60,000 bacterial genomes."
-    },
-    {
-      "id": "3.3",
-      "path": "claims/clue-03.03.md",
-      "title": "Nearly 30,000 obelisk kinds are catalogued, with a distinct geothermal family.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository records 29,959 kinds of obelisks catalogued in human microbiomes in 2024 and a 2026 survey identifying a distinct family in geothermal acidic hot springs in Japan. The class encodes a single protein, Oblin-1, probably essential for replication; obelisks are about 1 kb RNAs with no sequence or structural similarity to any known agent, and their circular assemblies do not by themselves show a covalently closed molecule."
-    },
-    {
-      "id": "2.5",
-      "path": "claims/clue-02.05.md",
-      "title": "One RNA replicator diversified into five lineages within 1,200 hours.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A serial-transfer experiment continued to 240 rounds (1,200 hours), and one RNA replicator diversified into a network of five lineages. The repository records that the experiment started from a supplied replicase and translation system."
-    },
-    {
-      "id": "2.3",
-      "path": "claims/clue-02.03.md",
-      "title": "A 45-nucleotide ribozyme copies itself and its complement at low yield.",
-      "type": "summary",
+      "id": "1.1",
+      "path": "claims/clue-01.01.md",
+      "title": "Tryptophan and other aromatic amino acids formed without life Corrected in version 5.203 (task T-0353): 173.15 m, the depth the paper gives, below the sea floor in the Atlantis Massif.",
+      "type": "observation",
       "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A 45-nucleotide polymerase ribozyme can synthesize both its complementary strand and itself. The repository gives the yield as near 0.2 percent in 72 days in separate reactions."
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Tryptophan and other aromatic amino acids formed without life Corrected in version 5.203 (task T-0353): 173.15 m, the depth the paper gives, below the sea floor in the Atlantis Massif. Under the hypothesis: The first step of an origin runs in present-day rock.",
+      "weight": 0
+    },
+    {
+      "id": "1.2",
+      "path": "claims/clue-01.02.md",
+      "title": "Acetate and formate of abiotic isotopic signature make up more than half of the dissolved organic carbon in fracture water 2.4 km deep.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Acetate and formate of abiotic isotopic signature make up more than half of the dissolved organic carbon in fracture water 2.4 km deep. Under the hypothesis: Organic feedstock accumulates out of reach of the surface biosphere.",
+      "weight": 0
+    },
+    {
+      "id": "1.3",
+      "path": "claims/clue-01.03.md",
+      "title": "Lightning produced the reactive phosphorus mineral schreibersite in a modern fulgurite.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Lightning produced the reactive phosphorus mineral schreibersite in a modern fulgurite. Under the hypothesis: Phosphorus, the scarcest ingredient, is still delivered.",
+      "weight": 0
+    },
+    {
+      "id": "1.4",
+      "path": "claims/clue-01.04.md",
+      "title": "Discharges between sprayed water droplets form carbon-nitrogen compounds, uracil among them.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Discharges between sprayed water droplets form carbon-nitrogen compounds, uracil among them. Under the hypothesis: Every waterfall and breaking wave is a small reactor.",
+      "weight": 0
     },
     {
       "id": "1.5",
       "path": "claims/clue-01.05.md",
-      "title": "A soda lake reaches about 37 mM phosphate as a peak, not as a standing value.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Dissolved phosphate reaches about 37 mM in Last Chance Lake, British Columbia, as a maximum; at two sites in September 2022 it was about 20 mmol/l before heavy rain and 3 to 5 mmol/l after, within a single day at one site. The repository corrected an earlier clue that gave the peak with no site, date or range."
+      "title": "Corrected in version 4.7: the lake is named and the figure dated.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Corrected in version 4.7: the lake is named and the figure dated. Dissolved phosphate reaches about 37 mM in Last Chance Lake, British Columbia, which is a maximum and not a standing value. At two sites in that lake in September 2022 the measured phosphate was about 20 mmol/l before heavy rain and 3 to 5 mmol/l after it, within a single day at one of them. The clue quoted the peak with no site, n…",
+      "weight": 0
     },
     {
-      "id": "4.3",
-      "path": "claims/clue-04.03.md",
-      "title": "DNA replication machinery is not homologous across the three domains.",
-      "type": "summary",
-      "status": "reported",
+      "id": "1.6",
+      "path": "claims/clue-01.06.md",
+      "title": "RNA chains averaging 100 to 300 nucleotides form on basaltic glass.",
+      "type": "observation",
+      "status": "open",
       "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Bacterial DNA polymerases and primases are not homologous to those of archaea and eukaryotes, so the repository reads the machinery that copies the genome as invented at least twice. This is hard to reconcile with one ancestor that already had DNA, while the standard explanation is two inventions."
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "RNA chains averaging 100 to 300 nucleotides form on basaltic glass. [Discrepancy found in version 5.10: the abstract of the source says the polyribonucleic acid \"averages 100-300 nucleotides in length\", not 100 to 200. Corrected in version 5.26 to the abstract's figure; the full text is still not read.] Under the hypothesis: Polymers can form on common rock.",
+      "weight": 0
+    },
+    {
+      "id": "2.1",
+      "path": "claims/clue-02.01.md",
+      "title": "An RNA polymerase given only nucleotides, with no template, produces replicating RNA whose sequence differs from run to run.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "An RNA polymerase given only nucleotides, with no template, produces replicating RNA whose sequence differs from run to run. No such RNA was found in cells expressing the same polymerase. Under the hypothesis: New hereditary sequences are born from monomers wherever such enzymes exist, which today is everywhere.",
+      "weight": 0
+    },
+    {
+      "id": "2.2",
+      "path": "claims/clue-02.02.md",
+      "title": "Self-replicating molecules emerge in mixtures of interconverting compounds; two different replicators can arise by chance from the same building blocks.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Self-replicating molecules emerge in mixtures of interconverting compounds; two different replicators can arise by chance from the same building blocks. Under the hypothesis: Replication is a common outcome of chemistry, and more than one solution exists.",
+      "weight": 0
+    },
+    {
+      "id": "2.3",
+      "path": "claims/clue-02.03.md",
+      "title": "A ribozyme of 45 nucleotides copies itself and its complement.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A ribozyme of 45 nucleotides copies itself and its complement. Under the hypothesis: The threshold for an RNA that makes RNA is low.",
+      "weight": 0
+    },
+    {
+      "id": "2.4",
+      "path": "claims/clue-02.04.md",
+      "title": "Polymer vesicles made without any biochemistry grow, reproduce and pass on loose variation.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Polymer vesicles made without any biochemistry grow, reproduce and pass on loose variation. Under the hypothesis: Compartments can inherit without genes.",
+      "weight": 0
+    },
+    {
+      "id": "2.5",
+      "path": "claims/clue-02.05.md",
+      "title": "One RNA replicator diversified into a network of five lineages within 1,200 hours.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "One RNA replicator diversified into a network of five lineages within 1,200 hours. Under the hypothesis: Once copying starts, ecology follows quickly.",
+      "weight": 0
+    },
+    {
+      "id": "2.6",
+      "path": "claims/clue-02.06.md",
+      "title": "Corrected in version 5.203 (task T-0354): Self-replicating programs tend to arise from random code with no explicit fitness function, in about 40 percent of the runs of the preprint's main setting; the runs compete for scarce resources, wh…",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Corrected in version 5.203 (task T-0354): Self-replicating programs tend to arise from random code with no explicit fitness function, in about 40 percent of the runs of the preprint's main setting; the runs compete for scarce resources, which the preprint calls an implicit competition. Under the hypothesis: The appearance of replicators is a general property of interacting systems.",
+      "weight": 0
+    },
+    {
+      "id": "3.1",
+      "path": "claims/clue-03.01.md",
+      "title": "Prions have no nucleic acid, yet they mutate and are selected.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Prions have no nucleic acid, yet they mutate and are selected. In cell culture, variants adapted to the cells outcompeted variants adapted to brain, and the reverse on return to brain. New strains have also been generated de novo in cell-free systems. Under the hypothesis: A second kind of heredity, carried by protein shape, exists and can start from nothing but the protein.",
+      "weight": 1
+    },
+    {
+      "id": "3.2",
+      "path": "claims/clue-03.02.md",
+      "title": "Prions are not confined to disease.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Prions are not confined to disease. A survey of 690 wild yeast strains found the [PSI+] prion in 10 of them and [RNQ+] in 43, which is 1.45 and 6.23 percent; the figures quoted in earlier versions, 1 and about 6 percent, came from a commentary and the primary counts are now given. A protein of Clostridium botulinum forms a prion, found by screening about 60,000 bacterial genomes. Under the hypoth…",
+      "weight": 0
+    },
+    {
+      "id": "3.3",
+      "path": "claims/clue-03.03.md",
+      "title": "Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their discoverers write \"apparently circular\"), with no sequence or structural simi…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their discoverers write \"apparently circular\"), with no sequence or structural similarity to any known agent. Corrected in version 5.203 (task T-0353): 29,959 kinds were catalogued in human microbiomes in 2024, and a 2026 survey identified a d…",
+      "weight": 2
+    },
+    {
+      "id": "3.4",
+      "path": "claims/clue-03.04.md",
+      "title": "Narnaviruses and mitoviruses consist of one RNA under 4,000 nucleotides and, in most cases, one protein: a polymerase.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Narnaviruses and mitoviruses consist of one RNA under 4,000 nucleotides and, in most cases, one protein: a polymerase. In the survey behind this clue 36 of 40 mitovirus representatives carry a single reading frame and the remaining four carry additional predicted genes, so this is a tendency and not a rule. They have no capsid. Struck in version 5.202 (task T-0336): the source says only that they…",
+      "weight": 1
     },
     {
       "id": "3.5",
       "path": "claims/clue-03.05.md",
-      "title": "More than 20,000 candidate viroid-like circular RNAs are found in environmental data.",
-      "type": "summary",
-      "status": "supported",
+      "title": "More than 20,000 candidate viroid-like circular RNAs were found in environmental data.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "More than 20,000 candidate viroid-like circular RNAs were found in environmental data. Ambiviruses of fungi combine a viroid-like self-cleaving RNA with a viral polymerase gene; the type case is Cryphonectria parasitica ambivirus 1. Under the hypothesis: The space between a bare replicating RNA and a virus is populated today.",
+      "weight": 1
+    },
+    {
+      "id": "3.6",
+      "path": "claims/clue-03.06.md",
+      "title": "Simulations show a route by which viroid-like replicons form de novo from minimal circular RNAs, and a late origin from mobile elements is judged more parsimonious than descent from an RNA world.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Simulations show a route by which viroid-like replicons form de novo from minimal circular RNAs, and a late origin from mobile elements is judged more parsimonious than descent from an RNA world. Under the hypothesis: Some replicators may be young.",
+      "weight": 1
+    },
+    {
+      "id": "3.7",
+      "path": "claims/clue-03.07.md",
+      "title": "Particles once described as nanobacteria proved to be complexes of mineral and protein that seed further complexes.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Particles once described as nanobacteria proved to be complexes of mineral and protein that seed further complexes. Under the hypothesis: Propagation without any genetic material occurs in ordinary serum.",
+      "weight": 0
+    },
+    {
+      "id": "4.1",
+      "path": "claims/clue-04.01.md",
+      "title": "Official virus taxonomy recognises ten realms, the highest rank, with no established ancestry between them.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Official virus taxonomy recognises ten realms, the highest rank, with no established ancestry between them. Three were created in 2026 by dividing one realm whose kingdoms proved unrelated. Under the hypothesis: At least ten separate beginnings of hereditary lineages, and the count is rising as the data improve.",
+      "weight": 1
+    },
+    {
+      "id": "4.2",
+      "path": "claims/clue-04.02.md",
+      "title": "Narrowed in version 5.31 to what the source states.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Narrowed in version 5.31 to what the source states. Its scenario is that \"different types of primordial, selfish replicons gave rise to viruses by recruiting host proteins for virion formation\": the module that builds the particle came from hosts, and the module that replicates the genome descends from pre-cellular replicons. Corrected in version 5.203 (task T-0354): The source outlines this as a…",
+      "weight": 1
+    },
+    {
+      "id": "4.3",
+      "path": "claims/clue-04.03.md",
+      "title": "Bacterial DNA polymerases and primases are not homologous to those of archaea and eukaryotes.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Bacterial DNA polymerases and primases are not homologous to those of archaea and eukaryotes. Under the hypothesis: The machinery that copies the genome was invented at least twice, which is hard to reconcile with one ancestor that already had DNA.",
+      "weight": 2
+    },
+    {
+      "id": "4.4",
+      "path": "claims/clue-04.04.md",
+      "title": "The genetic code is not one code.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The genetic code is not one code. Over 30 lineages use variants; one protist, Blastocrithidia, has given a meaning to all three stop codons, with UAA carrying the double role of sense codon and terminator rather than UGA; some phages use a code predicted to be incompatible with their host's machinery, and such recoding evolved repeatedly among close relatives. Under the hypothesis: The universal…",
+      "weight": 1
+    },
+    {
+      "id": "4.5",
+      "path": "claims/clue-04.05.md",
+      "title": "Corrected in version 5.202 (task T-0334), against the full texts.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Corrected in version 5.202 (task T-0334), against the full texts. Borgs are giant, highly divergent extrachromosomal elements of archaea \"with a distinct evolutionary origin\" (`alshayeb2022`). Inocles are giant plasmid-like circular elements of 395 kb with Streptococcus as a host bacterium, found in 74 percent of the population and in the oral cavity (`kiguchi2025`); the paper does not say they a…",
+      "weight": 1
+    },
+    {
+      "id": "4.6",
+      "path": "claims/clue-04.06.md",
+      "title": "Archaea and bacteria build membranes from different lipids.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Archaea and bacteria build membranes from different lipids. Some bacteria carry both pathways. Under the hypothesis: The membrane was invented twice, or the ancestor had neither.",
+      "weight": 0
+    },
+    {
+      "id": "4.7",
+      "path": "claims/clue-04.07.md",
+      "title": "Nanoarchaeum equitans assembles several tRNAs from halves encoded by separate genes.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Nanoarchaeum equitans assembles several tRNAs from halves encoded by separate genes. Under the hypothesis: A molecular fossil of how tRNA first formed.",
+      "weight": 0
+    },
+    {
+      "id": "4.8",
+      "path": "claims/clue-04.08.md",
+      "title": "Bacteria and phages make RNAs that fold, without protein, into cages larger than a ribosome.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Bacteria and phages make RNAs that fold, without protein, into cages larger than a ribosome. Their function is unknown. Under the hypothesis: Elaborate RNA machines of the kind an RNA-based life would need still exist.",
+      "weight": 0
+    },
+    {
+      "id": "4.9",
+      "path": "claims/clue-04.09.md",
+      "title": "Pandoraviruses carry many genes with no relatives, differing even between close strains.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Pandoraviruses carry many genes with no relatives, differing even between close strains. Tupanvirus encodes nearly a full translation apparatus except the ribosome. Under the hypothesis: Genomes with a borrowed translation system and an unrelated remainder.",
+      "weight": 1
+    },
+    {
+      "id": "4.10",
+      "path": "claims/clue-04.10.md",
+      "title": "The proteins that build virus particles arose on about twenty separate occasions, and for several of them the ancestor has been identified among cellular proteins.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.9",
+      "statement": "The proteins that build virus particles arose on about twenty separate occasions, and for several of them the ancestor has been identified among cellular proteins. The authors describe some recruitments as relatively recent: the alphavirus capsid from a host-type protease, the arenavirus matrix from a RING-finger protein, the mononegavirus matrix from a cyclophilin. Under the hypothesis: New viru…",
+      "weight": 1
+    },
+    {
+      "id": "5.1",
+      "path": "claims/clue-05.01.md",
+      "title": "The planet exceeds all experiments by about 10^16 in litre-years per year.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The planet exceeds all experiments by about 10^16 in litre-years per year. Under the hypothesis: Laboratory failure says almost nothing about nature.",
+      "weight": 0
+    },
+    {
+      "id": "5.2",
+      "path": "claims/clue-05.02.md",
+      "title": "Sediment hotter than 45 degrees C holds zones up to 192 m thick with no detectable cells, while life persists nearby at 120 degrees C.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Sediment hotter than 45 degrees C holds zones up to 192 m thick with no detectable cells, while life persists nearby at 120 degrees C. Under the hypothesis: Warm, wet, organic-rich rock exists where nothing eats a newcomer.",
+      "weight": 1
+    },
+    {
+      "id": "5.3",
+      "path": "claims/clue-05.03.md",
+      "title": "Hyperacid brines at Dallol contain liquid water and no detectable life.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Hyperacid brines at Dallol contain liquid water and no detectable life. Under the hypothesis: A second kind of empty niche, at the surface and accessible.",
+      "weight": 0
+    },
+    {
+      "id": "5.4",
+      "path": "claims/clue-05.04.md",
+      "title": "Marine bacteria shed vesicles loaded with DNA, RNA and protein.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Marine bacteria shed vesicles loaded with DNA, RNA and protein. Wall-less bacteria divide by blebbing with no division machinery. Under the hypothesis: The biosphere floods its surroundings with compartments, polymers and enzymes: the best-stocked pond that ever existed.",
+      "weight": 0
+    },
+    {
+      "id": "5.5",
+      "path": "claims/clue-05.05.md",
+      "title": "Known life appeared soon after the Earth became habitable; the ancestor of all cells dates to about 4.2 billion years.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Known life appeared soon after the Earth became habitable; the ancestor of all cells dates to about 4.2 billion years. Under the hypothesis: If it happened fast once, it is not rare.",
+      "weight": 0
+    },
+    {
+      "id": "5.6",
+      "path": "claims/clue-05.06.md",
+      "title": "Cloud water holds so few cells that, by our estimate, at most about one droplet in 20,000 contains one.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Cloud water holds so few cells that, by our estimate, at most about one droplet in 20,000 contains one. Under the hypothesis: Countless cell-free reactors cycle through wetting, drying and light.",
+      "weight": 0
+    },
+    {
+      "id": "5.7",
+      "path": "claims/clue-05.07.md",
+      "title": "A Bayesian analysis of when life appeared, corrected for the fact that observers need an early start, gives odds of at least 3 to 1 that the origin of life is a fast process on a planet like the early Earth.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.9",
+      "statement": "A Bayesian analysis of when life appeared, corrected for the fact that observers need an early start, gives odds of at least 3 to 1 that the origin of life is a fast process on a planet like the early Earth. Under the hypothesis: A fast process on a sterile planet would be expected to succeed more than once.",
+      "weight": 0
+    },
+    {
+      "id": "6.1",
+      "path": "claims/clue-06.01.md",
+      "title": "Narrowed in version 5.202 (task T-0336) to what the source states.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Narrowed in version 5.202 (task T-0336) to what the source states. Both the natural and the mirror-image PCR systems \"operate with strict chiral specificity\", and \"a practical l-DNA sequencing technology is currently unavailable\". That every survey of the biosphere is a survey of the natural polymers is this paper's inference and not the source's. Under the hypothesis: For most conceivable kinds…",
+      "weight": 1
+    },
+    {
+      "id": "6.2",
+      "path": "claims/clue-06.02.md",
+      "title": "Obelisks are present in about 7% of human stool and half of oral samples analysed, Corrected in version 5.203 (task T-0353): and were first described in 2024; their reads may stand in earlier public data.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Obelisks are present in about 7% of human stool and half of oral samples analysed, Corrected in version 5.203 (task T-0353): and were first described in 2024; their reads may stand in earlier public data. Inocles occur in 74% of people. Narrowed in version 5.202 (task T-0336): the source gives two reasons for the miss, hedged: that sequencing depth \"could be\" one, and that several regions are har…",
+      "weight": 1
+    },
+    {
+      "id": "6.3",
+      "path": "claims/clue-06.03.md",
+      "title": "A structure-aware search found 161,979 putative RNA virus species, in 10,487 metatranscriptomes, \"including many previously poorly studied groups\".",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A structure-aware search found 161,979 putative RNA virus species, in 10,487 metatranscriptomes, \"including many previously poorly studied groups\". Narrowed in version 5.31: that most were already in public databases is not in the abstract of the paper this clue cites, so the clue no longer states it. What stands in its place is that paper's own framing, which cuts the other way: \"Current metagen…",
+      "weight": 0
+    },
+    {
+      "id": "6.4",
+      "path": "claims/clue-06.04.md",
+      "title": "The one known heredity without nucleic acid, the prion, was discovered through disease.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The one known heredity without nucleic acid, the prion, was discovered through disease. Under the hypothesis: A harmless equivalent would never have been noticed.",
+      "weight": 1
+    },
+    {
+      "id": "6.5",
+      "path": "claims/clue-06.05.md",
+      "title": "A bacterium engineered with a swapped genetic code resists all tested viruses and exchanges no genes.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A bacterium engineered with a swapped genetic code resists all tested viruses and exchanges no genes. [Checked against the abstract in version 5.10. It says the swapped code \"renders cells resistant to viral infections\" and \"prevents the escape of synthetic genetic information\". \"All tested viruses\" is this record's wording and is not in the abstract; the full text was not reachable. ] Under the…",
+      "weight": 1
+    },
+    {
+      "id": "6.6",
+      "path": "claims/clue-06.06.md",
+      "title": "Corrected in version 5.31 against the full text, which this source makes open.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Corrected in version 5.31 against the full text, which this source makes open. The reporting standards for genomes of uncultivated bacteria and archaea grade an assembly into four tiers by completeness and contamination, both estimated from single-copy marker genes, and reserve the top tier for genomes that \"encode the 23S, 16S, and 5S rRNA genes, and tRNAs for at least 18 of the 20 possible amin…",
+      "weight": 1
+    },
+    {
+      "id": "7.1",
+      "path": "claims/clue-07.01.md",
+      "title": "LUCA lived in an ecosystem; its metabolism made a niche for other microbes.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "LUCA lived in an ecosystem; its metabolism made a niche for other microbes. Under the hypothesis: Other lineages lived beside it. Whether they shared its origin is unknown, because none left sequenced descendants.",
+      "weight": 1
+    },
+    {
+      "id": "7.2",
+      "path": "claims/clue-07.02.md",
+      "title": "LUCA was as complex as a modern prokaryote.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "LUCA was as complex as a modern prokaryote. Under the hypothesis: Life had been evolving, and perhaps arising, for a long time before it.",
+      "weight": 1
+    },
+    {
+      "id": "7.3",
+      "path": "claims/clue-07.03.md",
+      "title": "LUCA had an immune system.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "LUCA had an immune system. Under the hypothesis: Parasitic replicators already existed; they are as old as cells or older, and need not share their origin.",
+      "weight": 1
+    },
+    {
+      "id": "7.4",
+      "path": "claims/clue-07.04.md",
+      "title": "The age of LUCA was estimated from gene duplications older than LUCA itself.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The age of LUCA was estimated from gene duplications older than LUCA itself. Under the hypothesis: A record of the time before LUCA survives in living genomes and can be read.",
+      "weight": 0
+    },
+    {
+      "id": "7.5",
+      "path": "claims/clue-07.05.md",
+      "title": "Gene trees record transfers from lineages that are extinct or unsampled.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Gene trees record transfers from lineages that are extinct or unsampled. In one study of 36 cyanobacteria, 28% of transfers carried that signature. Under the hypothesis: Genomes hold genes from vanished lineages, some of which could be LUCA's neighbours.",
+      "weight": 0
+    },
+    {
+      "id": "7.6",
+      "path": "claims/clue-07.06.md",
+      "title": "A model of early life as gene-sharing communities yields a single universal code without a single ancestor.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A model of early life as gene-sharing communities yields a single universal code without a single ancestor. Under the hypothesis: The universal code is what many early lineages agreed on, not what one lineage bequeathed.",
+      "weight": 1
+    },
+    {
+      "id": "7.7",
+      "path": "claims/clue-07.07.md",
+      "title": "With as many as ten origins, a single surviving genealogy is still the expected outcome.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "With as many as ten origins, a single surviving genealogy is still the expected outcome. Under the hypothesis: One tree today is compatible with many beginnings.",
+      "weight": 0
+    },
+    {
+      "id": "8.1",
+      "path": "claims/clue-08.01.md",
+      "title": "A rail from Madagascar colonised Aldabra and became flightless.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A rail from Madagascar colonised Aldabra and became flightless. Corrected in version 5.203 (task T-0353): The atoll was submerged, and its rail with the rest of its fauna was lost; the announcement of the paper by its first author's university puts this about 136,000 years ago, and the paper itself was not reached. A rail of the same family colonised it again, most likely from Madagascar by the a…",
+      "weight": 0
+    },
+    {
+      "id": "8.2",
+      "path": "claims/clue-08.02.md",
+      "title": "C4 photosynthesis evolved 62 times.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "C4 photosynthesis evolved 62 times. Reviews of repeated evolution find strikingly similar solutions in some cases and divergent ones in others. Under the hypothesis: Complex solutions are found repeatedly when the problem recurs.",
+      "weight": 0
+    },
+    {
+      "id": "8.3",
+      "path": "claims/clue-08.03.md",
+      "title": "A photosynthetic organelle arose a second time in Paulinella, and a nitrogen-fixing organelle, UCYN-A, arose in the marine alga Braarudosphaera bigelowii, where it divides in coordination with the host and imports host-encoded proteins.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A photosynthetic organelle arose a second time in Paulinella, and a nitrogen-fixing organelle, UCYN-A, arose in the marine alga Braarudosphaera bigelowii, where it divides in coordination with the host and imports host-encoded proteins. Under the hypothesis: Even the great mergers of cell history are not unique.",
+      "weight": 0
+    },
+    {
+      "id": "8.4",
+      "path": "claims/clue-08.04.md",
+      "title": "Multicellular forms evolved from single cells within 60 days in yeast and within about 750 generations in an alga under predation.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Multicellular forms evolved from single cells within 60 days in yeast and within about 750 generations in an alga under predation. Under the hypothesis: Major transitions can be fast.",
+      "weight": 0
+    },
+    {
+      "id": "8.5",
+      "path": "claims/clue-08.05.md",
+      "title": "A dog tumour has lived as a free-spreading parasite for 4,000 to 8,500 years.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A dog tumour has lived as a free-spreading parasite for 4,000 to 8,500 years. Corrected in version 5.77 to the count of its source: contagious cancers have arisen independently several times in shellfish; in 2016 its source counted \"five lineages circulating in four species of molluscs, including one example of cross-species transmission\". The figure of at least ten was not in the source, the clu…",
+      "weight": 0
+    },
+    {
+      "id": "8.6",
+      "path": "claims/clue-08.06.md",
+      "title": "Synechococcus, the genus of unicellular cyanobacteria, proved extremely polyphyletic, which the authors found in no other cyanobacteria, and they proposed a model of cyanobacterial evolution characterised by serial convergence of features.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Synechococcus, the genus of unicellular cyanobacteria, proved extremely polyphyletic, which the authors found in no other cyanobacteria, and they proposed a model of cyanobacterial evolution characterised by serial convergence of features. Under the hypothesis: The same simple cell form is arrived at repeatedly by unrelated lineages, so similar form is not evidence of close kinship.",
+      "weight": 0
+    },
+    {
+      "id": "8.7",
+      "path": "claims/clue-08.07.md",
+      "title": "A cicada symbiont split into interdependent cell lineages at least six times within four million years.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A cicada symbiont split into interdependent cell lineages at least six times within four million years. Under the hypothesis: The same reorganisation of a cell recurs under the same pressure.",
+      "weight": 0
+    },
+    {
+      "id": "8.8",
+      "path": "claims/clue-08.08.md",
+      "title": "New species have formed within living memory or recorded history: Corrected in version 5.203 (task T-0353): a clonal crayfish whose first known appearance was in the German aquarium trade in 1995 (the paper is open and its text is held), a…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "New species have formed within living memory or recorded history: Corrected in version 5.203 (task T-0353): a clonal crayfish whose first known appearance was in the German aquarium trade in 1995 (the paper is open and its text is held), a finch lineage reproductively isolated within three generations, polyploid plants about 140 years old. [Corrected in version 5.26 against the abstract of the so…",
+      "weight": 0
+    },
+    {
+      "id": "8.9",
+      "path": "claims/clue-08.09.md",
+      "title": "Narrowed in version 5.202 (task T-0044) to what the sources held state.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Narrowed in version 5.202 (task T-0044) to what the sources held state. In the long-term evolution experiment with Escherichia coli the experiment has reached 75,000 generations (`lenski2023`) and 77,000 (`barrick2023`); a fit of mean fitness to a power law is reported to 50,000 generations, where fitness \"appears to increase without bound, consistent with a power law\" (`wiser2013`), and to 60,00…",
+      "weight": 0
+    },
+    {
+      "id": "9.1",
+      "path": "claims/clue-09.01.md",
+      "title": "Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. [Unverified in part, marked in version 5.9. The abstract, which is all of the source that could be read, gives the deep sea off Japan, the size and the single nucleoid membrane; it does not give the depth, the worm or the count of one cell.] Its nucleoid is enclosed by a single membrane, a…",
+      "weight": 2
+    },
+    {
+      "id": "9.2",
+      "path": "claims/clue-09.02.md",
+      "title": "Shared ancestry has been tested by sequence only for living organisms and a few recent remains.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Shared ancestry has been tested by sequence only for living organisms and a few recent remains. Every other species is placed in the tree by form, development or biomarkers. Under the hypothesis: Most species that ever lived are in the tree by resemblance, and resemblance is what Line 8 shows to be unreliable. Corrected in version 5.145.1: the line that argues from resemblance is Line 8, Life rep…",
+      "weight": 1
+    },
+    {
+      "id": "10.1",
+      "path": "claims/clue-10.01.md",
+      "title": "The author of the proposal that viroids are relics of an RNA world later found no unequivocal evidence of ancient origin and suggested that they may have evolved de novo more recently.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The author of the proposal that viroids are relics of an RNA world later found no unequivocal evidence of ancient origin and suggested that they may have evolved de novo more recently. [Confirmed in version 5.10 against the full text, which says: \"My analysis reveals no unequivocal evidence for an ancient origin of viroids, but suggests, alternatively, that viroids may have evolved de novo more r…",
+      "weight": 2
+    },
+    {
+      "id": "10.2",
+      "path": "claims/clue-10.02.md",
+      "title": "Bacterial molecular clocks have no calibration of their own.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Bacterial molecular clocks have no calibration of their own. Rates were assumed from eukaryotes or from geological events, and when compared across lineages they varied widely enough that the authors warned against a universal clock. Under the hypothesis: For most microbes and all replicators, an age has never been measured. Our hypothesis needs measured ages and so does the objection to it.",
+      "weight": 2
+    },
+    {
+      "id": "10.3",
+      "path": "claims/clue-10.03.md",
+      "title": "Tuberculosis was held to have accompanied humans for about 70,000 years.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Tuberculosis was held to have accompanied humans for about 70,000 years. Genomes from 1,000-year-old skeletons gave a common ancestor less than 6,000 years old; a later analysis gave 2,190 to 4,501 years. Under the hypothesis: When the age of a microbe was measured from dated material instead of inferred from its host's history, it fell more than tenfold.",
+      "weight": 1
+    },
+    {
+      "id": "10.4",
+      "path": "claims/clue-10.04.md",
+      "title": "Mutation rates measured over short times exceed long-term rates by an order of magnitude or more, in viruses, bacteria and animals alike.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Mutation rates measured over short times exceed long-term rates by an order of magnitude or more, in viruses, bacteria and animals alike. Under the hypothesis: Clocks that are measured run fast; clocks that are assumed run slow.",
+      "weight": 1
+    },
+    {
+      "id": "10.5",
+      "path": "claims/clue-10.05.md",
+      "title": "Calibrations on dated samples give virus timescales much shorter than those obtained by assuming that viruses split when their hosts split.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Calibrations on dated samples give virus timescales much shorter than those obtained by assuming that viruses split when their hosts split. Under the hypothesis: Corrected in version 5.203 (task T-0148): The old dates of viruses are held to depend on an assumption of co-divergence. For the one family the source names, the lentiviruses, that reading fails: the old date comes from copies of the vir…",
+      "weight": 1
+    },
+    {
+      "id": "10.6",
+      "path": "claims/clue-10.06.md",
+      "title": "A deep-subsurface bacterium has genomes more than 99.2% identical on three continents.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A deep-subsurface bacterium has genomes more than 99.2% identical on three continents. The authors rejected recent dispersal and concluded that it barely evolved since the populations were separated. Under the hypothesis: The same data fit a young lineage that spread recently. Dispersal was rejected partly because the organism was not found in surface samples, which is an argument from non-detect…",
+      "weight": 1
+    },
+    {
+      "id": "10.7",
+      "path": "claims/clue-10.07.md",
+      "title": "Precambrian microfossils are matched to living cyanobacteria by shape.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Precambrian microfossils are matched to living cyanobacteria by shape. The concept of extreme morphological stasis built on them Corrected in version 5.202 (task T-0337), against the full text: `schopf2015` quotes `schopf1994` that the concept of hypobradytely \"does not necessarily imply genomic, biochemical, or physiological identity between modern and fossil taxa\", and names the matches as \"hab…",
+      "weight": 1
+    },
+    {
+      "id": "11.1",
+      "path": "claims/clue-11.01.md",
+      "title": "Replicators are formally divided into those with a closed set of heritable states and those with an open one.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Replicators are formally divided into those with a closed set of heritable states and those with an open one. Corrected in version 5.202 (task T-0337), against the full text: `szathmary2006` does not name prions among the replicators of limited heredity (its examples are composomes and metabolic replicators); `li2010` finds that prions, \"devoid of a nucleic acid genome, are thus subject to mutati…",
+      "weight": 1
+    },
+    {
+      "id": "11.2",
+      "path": "claims/clue-11.02.md",
+      "title": "Across 50 published rate estimates for 28 entities, Corrected in version 5.202 (task T-0337), against the full text: this is the paper's own compilation of 50 estimates for 28 entities.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Across 50 published rate estimates for 28 entities, Corrected in version 5.202 (task T-0337), against the full text: this is the paper's own compilation of 50 estimates for 28 entities. `sanjuan2010` gives the rates of 23 viruses, says the RNA genome with the highest rate, a hammerhead viroid, is Corrected in version 5.203 (task T-0353): \"1 order of magnitude smaller than the smallest RNA virus g…",
+      "weight": 1
+    },
+    {
+      "id": "11.3",
+      "path": "claims/clue-11.03.md",
+      "title": "Many strains of a yeast prion were resolved into three basic conformational types.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Many strains of a yeast prion were resolved into three basic conformational types. The study inferred those relationships from cross-propagation between alleles; it did not determine three atomic structures, and earlier versions of this paper described it as if it had. Under the hypothesis: The alphabet of protein-based heredity is small, which is what a closed set of states looks like in practic…",
+      "weight": 1
+    },
+    {
+      "id": "11.4",
+      "path": "claims/clue-11.04.md",
+      "title": "Qualified in version 5.202 (task T-0335), against the full text of `vasas2015`.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Qualified in version 5.202 (task T-0335), against the full text of `vasas2015`. The abstract of `vasas2010` says that compositional inheritance in such networks lets them \"propagate compositional information\" but \"cannot substantially depart from the asymptotic steady-state solution already built-in\" (full text not open). `vasas2015` finds that an autocatalytic set \"produced multiple attractors .…",
+      "weight": 1
+    },
+    {
+      "id": "11.5",
+      "path": "claims/clue-11.05.md",
+      "title": "The largest RNA genomes known are those of nidoviruses, up to 64 kilobases, and the lineage crossed the 20 kilobase barrier after an ancestor acquired a proofreading exoribonuclease.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The largest RNA genomes known are those of nidoviruses, up to 64 kilobases, and the lineage crossed the 20 kilobase barrier after an ancestor acquired a proofreading exoribonuclease. [Corrected in version 5.26 against the abstract of the source, which gives 41.1 kilobases as the largest before its own survey and reports in that survey \"a 64 kb RNA genome\".] The smallest nidovirus family, at 12 to…",
+      "weight": 0
+    },
+    {
+      "id": "11.6",
+      "path": "claims/clue-11.06.md",
+      "title": "Full-text correction, 1 December 2026. In the 0–7 m Aarhus Bay profile, estimated mean generation time increased with depth from months to tens of years.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Full-text correction, 1 December 2026. In the 0–7 m Aarhus Bay profile, estimated mean generation time increased with depth from months to tens of years. Figure 1C infers this from cellular carbon turnover under the assumption that biomass production supports division. Genetic diversity in the examined populations varied little over millennia of burial. The longer range cited in the introduction…",
+      "weight": 0
+    },
+    {
+      "id": "11.7",
+      "path": "claims/clue-11.07.md",
+      "title": "Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, Corrected in version 5.203 (task T-0353): 10,181 show no detectable sequence similarity to known viroids, which is 89.5 percent by this paper's division.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.9",
+      "statement": "Of 11,378 viroid-like circular RNAs recovered from 5,131 metatranscriptomes, Corrected in version 5.203 (task T-0353): 10,181 show no detectable sequence similarity to known viroids, which is 89.5 percent by this paper's division. They fall into 4,409 species-level clusters (abstract of `lee2023`; the body gives 4,823 clusters at 90 percent average nucleotide identity for the combined data), and…",
+      "weight": 0
+    },
+    {
+      "id": "12.1",
+      "path": "claims/clue-12.01.md",
+      "title": "In vitro selection from an unbiased sample of random sequences, under near-physiological conditions, recovered the hammerhead motif as the most common self-cleaving RNA structure.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "In vitro selection from an unbiased sample of random sequences, under near-physiological conditions, recovered the hammerhead motif as the most common self-cleaving RNA structure. The authors titled the result as evidence of multiple origins for that ribozyme. Under the hypothesis: A functional replicator component can be found from nothing, repeatedly, with no ancestry involved. Independent begi…",
+      "weight": 0
+    },
+    {
+      "id": "12.2",
+      "path": "claims/clue-12.02.md",
+      "title": "A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, Corrected in version 5.202 (task T-0337), against the full text: `zheludev2024` finds that \"some Obelisks appear to include a bidirectional pair\" of these…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A subset of obelisks encodes specific variants of the type-III hammerhead ribozyme, Corrected in version 5.202 (task T-0337), against the full text: `zheludev2024` finds that \"some Obelisks appear to include a bidirectional pair\" of these ribozymes; the hot-spring paper says most lie on the strand complementary to the Oblin-1 strand and only a few on the sense strand. That the subset shares no si…",
+      "weight": 1
+    },
+    {
+      "id": "12.3",
+      "path": "claims/clue-12.03.md",
+      "title": "The map from RNA sequence to shape is highly biased: relatively few structures are common and most are rare, every common structure can be reached from an arbitrary sequence by far fewer mutations than the chain length, and sequences foldi…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The map from RNA sequence to shape is highly biased: relatively few structures are common and most are rare, every common structure can be reached from an arbitrary sequence by far fewer mutations than the chain length, and sequences folding into the same shape form networks that percolate sequence space. Under the hypothesis: The set of findable RNA shapes is small and easy to reach, so any orig…",
+      "weight": 0
+    },
+    {
+      "id": "12.4",
+      "path": "claims/clue-12.04.md",
+      "title": "Samples returned from asteroid Bennu contained 14 of the 20 protein amino acids and all five nucleobases, formed without life.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Samples returned from asteroid Bennu contained 14 of the 20 protein amino acids and all five nucleobases, formed without life. Under the hypothesis: The starting kit is the same wherever this chemistry runs, so separate origins would begin with the same alphabet.",
+      "weight": 0
+    },
+    {
+      "id": "12.5",
+      "path": "claims/clue-12.05.md",
+      "title": "Some amino acids bind RNA sequences enriched in their own codons.",
+      "type": "observation",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Some amino acids bind RNA sequences enriched in their own codons. Under the hypothesis: Part of the genetic code may be dictated by chemistry, and would be found again by any origin.",
+      "weight": 0
+    },
+    {
+      "id": "12.6",
+      "path": "claims/clue-12.06.md",
+      "title": "Corrected in version 5.77 to what its source says: the SAR11 clade has compact genomes, with a \"mean genome size of 1.337 ± 0.08 Mbp\", which \"provided crucial support for the theory that streamlining selection can drive genome reduction in…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Corrected in version 5.77 to what its source says: the SAR11 clade has compact genomes, with a \"mean genome size of 1.337 ± 0.08 Mbp\", which \"provided crucial support for the theory that streamlining selection can drive genome reduction in low-nutrient environments\"; the source names Prochlorococcus as the other marine lineage whose genomes gave evidence of the same selection. A genome size for P…",
+      "weight": 0
+    },
+    {
+      "id": "12.7",
+      "path": "claims/clue-12.07.md",
+      "title": "The hammerhead ribozyme occurs sporadically in highly divergent organisms: plant viroids, a newt, schistosomes, cave crickets.",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The hammerhead ribozyme occurs sporadically in highly divergent organisms: plant viroids, a newt, schistosomes, cave crickets. Under the hypothesis: A distribution with no phylogenetic pattern is what repeated invention produces.",
+      "weight": 0
+    },
+    {
+      "id": "W1",
+      "path": "conjectures/W-01.md",
+      "title": "Most beginnings are stuck on a lower rung and persist there.",
+      "type": "conjecture",
+      "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository records more than 20,000 candidate viroid-like circular RNAs in environmental data and ambiviruses of fungi that combine a viroid-like self-cleaving RNA with a viral polymerase gene, with Cryphonectria parasitica ambivirus 1 as the type case. It states that the space between a bare replicating RNA and a virus is populated today."
+      "introduced": "v1.7-or-earlier",
+      "statement": "Most beginnings are stuck on a lower rung and persist there.",
+      "weight": 0
+    },
+    {
+      "id": "W2",
+      "path": "conjectures/W-02.md",
+      "title": "No replicator reaches the size of a cell unless it carries proofreading or borrows a ribosome, which is why there is one tree.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "No replicator reaches the size of a cell unless it carries proofreading or borrows a ribosome, which is why there is one tree.",
+      "weight": 0
+    },
+    {
+      "id": "W3",
+      "path": "conjectures/W-03.md",
+      "title": "New hereditary entities form from the debris of the biosphere.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "New hereditary entities form from the debris of the biosphere.",
+      "weight": 0
+    },
+    {
+      "id": "W4",
+      "path": "conjectures/W-04.md",
+      "title": "Viruses are the visible second genealogies.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Viruses are the visible second genealogies.",
+      "weight": 0
+    },
+    {
+      "id": "W5",
+      "path": "conjectures/W-05.md",
+      "title": "Heredity on carriers other than nucleic acid is common.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Heredity on carriers other than nucleic acid is common.",
+      "weight": 0
+    },
+    {
+      "id": "W6",
+      "path": "conjectures/W-06.md",
+      "title": "The ages of simple entities are overestimated wherever they are assumed.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The ages of simple entities are overestimated wherever they are assumed.",
+      "weight": 0
+    },
+    {
+      "id": "W7",
+      "path": "conjectures/W-07.md",
+      "title": "Each origin converges on the same chemistry and the same small repertoire of folds.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Each origin converges on the same chemistry and the same small repertoire of folds.",
+      "weight": 0
+    },
+    {
+      "id": "W8",
+      "path": "conjectures/W-08.md",
+      "title": "There was never a single LUCA.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "There was never a single LUCA.",
+      "weight": 0
+    },
+    {
+      "id": "W9",
+      "path": "conjectures/W-09.md",
+      "title": "LUCA had neighbours of separate origin.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "LUCA had neighbours of separate origin.",
+      "weight": 0
+    },
+    {
+      "id": "W10",
+      "path": "conjectures/W-10.md",
+      "title": "The same forms arose repeatedly and died out.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The same forms arose repeatedly and died out.",
+      "weight": 0
+    },
+    {
+      "id": "W11",
+      "path": "conjectures/W-11.md",
+      "title": "A newcomer is absorbed and loses its identity.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "A newcomer is absorbed and loses its identity.",
+      "weight": 0
+    },
+    {
+      "id": "W12",
+      "path": "conjectures/W-12.md",
+      "title": "Findings labelled abiotic are an early stage of organisation.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "Findings labelled abiotic are an early stage of organisation.",
+      "weight": 0
+    },
+    {
+      "id": "W13",
+      "path": "conjectures/W-13.md",
+      "title": "We see only what we can read.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "We see only what we can read.",
+      "weight": 0
+    },
+    {
+      "id": "W14",
+      "path": "conjectures/W-14.md",
+      "title": "The threshold to unlimited evolution can be crossed again.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7-or-earlier",
+      "statement": "The threshold to unlimited evolution can be crossed again.",
+      "weight": 0
+    },
+    {
+      "id": "W15",
+      "path": "conjectures/W-15.md",
+      "title": "There is a length threshold above which no structure can be found twice independently, and it can be measured.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v1.7",
+      "statement": "There is a length threshold above which no structure can be found twice independently, and it can be measured.",
+      "weight": 0
+    },
+    {
+      "id": "W16",
+      "path": "conjectures/W-16.md",
+      "title": "Replicon lineages have a measurable birth and death rate in nature, and it is not zero.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v2.2",
+      "statement": "Replicon lineages have a measurable birth and death rate in nature, and it is not zero.",
+      "weight": 0
+    },
+    {
+      "id": "W17",
+      "path": "conjectures/W-17.md",
+      "title": "The catalogue of life records filing decisions, and its empty categories are properties of the instrument.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v2.2",
+      "statement": "The catalogue of life records filing decisions, and its empty categories are properties of the instrument.",
+      "weight": 0
+    },
+    {
+      "id": "W18",
+      "path": "conjectures/W-18.md",
+      "title": "A substantial fraction of predicted protein folds has no sequence homolog, and that fraction is a control the paper has not applied to its own records.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v2.2",
+      "statement": "A substantial fraction of predicted protein folds has no sequence homolog, and that fraction is a control the paper has not applied to its own records.",
+      "weight": 0
+    },
+    {
+      "id": "W19",
+      "path": "conjectures/W-19.md",
+      "title": "Protein-state heredity outside cells would be detectable with an assay that already exists and has not been used as a discovery screen.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v2.2",
+      "statement": "Protein-state heredity outside cells would be detectable with an assay that already exists and has not been used as a discovery screen.",
+      "weight": 0
+    },
+    {
+      "id": "W20",
+      "path": "conjectures/W-20.md",
+      "title": "The rate of origination has been intermittent rather than constant or null, and gaps are expected.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v2.2",
+      "statement": "The rate of origination has been intermittent rather than constant or null, and gaps are expected.",
+      "weight": 0
+    },
+    {
+      "id": "W21",
+      "path": "conjectures/W-21.md",
+      "title": "Counting observed entities yields no estimator of the number of independent origins, and the total historical number is non-identifiable whatever the data.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v2.2",
+      "statement": "Counting observed entities yields no estimator of the number of independent origins, and the total historical number is non-identifiable whatever the data.",
+      "weight": 0
+    },
+    {
+      "id": "W22",
+      "path": "conjectures/W-22.md",
+      "title": "The disagreement about whether life still arises is a disagreement about one factor, and that factor has never been bounded for any setting.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v2.2",
+      "statement": "The disagreement about whether life still arises is a disagreement about one factor, and that factor has never been bounded for any setting.",
+      "weight": 0
+    },
+    {
+      "id": "W23",
+      "path": "conjectures/W-23.md",
+      "title": "The vocabulary of the subject encodes unrevised assumptions, and the imprecision is measurable in the primary literature.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v2.2",
+      "statement": "The vocabulary of the subject encodes unrevised assumptions, and the imprecision is measurable in the primary literature.",
+      "weight": 0
+    },
+    {
+      "id": "W24",
+      "path": "conjectures/W-24.md",
+      "title": "The barrier between a one-off copying reaction and a self-sustaining lineage is not the chemistry of copying but access to functions the host already has: template recognition, completion of a copy, separation of the products, processing o…",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v3.2",
+      "statement": "The barrier between a one-off copying reaction and a self-sustaining lineage is not the chemistry of copying but access to functions the host already has: template recognition, completion of a copy, separation of the products, processing of the ends, stabilisation, and re-use of the product as a template.",
+      "weight": 0
+    },
+    {
+      "id": "W25",
+      "path": "conjectures/W-25.md",
+      "title": "Replication competence is not a thing born once but a state an ordinary nucleic acid enters and leaves, repeatedly, wherever a polymerase and a pool of templates coexist.",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "v3.4",
+      "statement": "Replication competence is not a thing born once but a state an ordinary nucleic acid enters and leaves, repeatedly, wherever a polymerase and a pool of templates coexist. The single tree then says nothing about how often that happens, and everything about how rarely the state is held once reached.",
+      "weight": 0
     }
   ],
-  "overturned": [
-    "3.7"
-  ],
-  "last_iteration": null,
+  "overturned": [],
+  "last_iteration": {
+    "id": "D-0045",
+    "path": "decisions/D-0045.md",
+    "title": "Outstanding work is a kind of record, the task, and the list of it is generated",
+    "question": "",
+    "closed": "",
+    "decision": "A thing owed is a task: `tasks/T-NNNN.md`, with a `status` (open, done, dropped, superseded), a `sort` (work, decide, blocked: the three marks of the old list), a `needs` with the values a question has, the version or date that `raised` it, and `checked`, which says whether anyone has confirmed it since it was written.",
+    "direction": null
+  },
   "open_questions": [
     {
-      "id": "",
-      "title": "At what rate do replicon lineages appear and disappear in nature? (Q-001)",
-      "needs": []
+      "id": "Q-001",
+      "title": "At what rate do replicon lineages appear and disappear in nature?",
+      "needs": [
+        "data"
+      ]
     },
     {
-      "id": "",
-      "title": "Is there any detector that does not assume the answer? (Q-007)",
-      "needs": []
+      "id": "Q-004",
+      "title": "Does protein-state heredity occur outside cells?",
+      "needs": [
+        "laboratory"
+      ]
     },
     {
-      "id": "",
-      "title": "Has the rate ever been zero? (Q-008)",
-      "needs": []
+      "id": "Q-005",
+      "title": "How many particles are active but yield no reads?",
+      "needs": [
+        "laboratory"
+      ]
     },
     {
-      "id": "",
-      "title": "Which presences and absences in the public data can be trusted? (Q-020)",
-      "needs": []
+      "id": "Q-006",
+      "title": "Would a polymer of the other handedness be detectable at all, and at what abundance?",
+      "needs": [
+        "laboratory"
+      ]
     },
     {
-      "id": "",
-      "title": "What is the effective exposure of every search ever run? (Q-026)",
-      "needs": []
+      "id": "Q-007",
+      "title": "Is there any detector that does not assume the answer?",
+      "needs": [
+        "laboratory",
+        "data"
+      ]
+    },
+    {
+      "id": "Q-008",
+      "title": "Has the rate ever been zero?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-009",
+      "title": "Does the biosphere raise or lower the rate, and can the two effects be separated?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-010",
+      "title": "Can a precursor and its product be captured in one series of observations outside a flask?",
+      "needs": [
+        "field",
+        "laboratory"
+      ]
+    },
+    {
+      "id": "Q-013",
+      "title": "Are species boundaries in the simplest organisms set by data or by a threshold?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-014",
+      "title": "Could origination happen deep in the crust, with slow transport explaining the geography?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-016",
+      "title": "What distinguishes an RNA that yields a single product from one that sustains successive generations?",
+      "needs": [
+        "laboratory",
+        "data"
+      ]
+    },
+    {
+      "id": "Q-017",
+      "title": "Is an RNA appearing, or is its host?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-018",
+      "title": "Which appearance events survive a change in the definition of a lineage?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-019",
+      "title": "Can the pipeline discover the object, or only recover it when given its sequence?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-020",
+      "title": "Which presences and absences in the public data can be trusted?",
+      "needs": [
+        "data",
+        "laboratory"
+      ]
+    },
+    {
+      "id": "Q-021",
+      "title": "What did Biebricher and Orgel (1973) and Wettich and Biebricher (2001) actually establish?",
+      "needs": [
+        "access"
+      ]
+    },
+    {
+      "id": "Q-022",
+      "title": "In a closed vessel, what is the rate at which a product becomes a template for a second round?",
+      "needs": [
+        "laboratory",
+        "author"
+      ]
+    },
+    {
+      "id": "Q-023",
+      "title": "Do the laboratory products share a recognisable property?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-027",
+      "title": "How many unrecognised events of this kind lie in the enzymology literature?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-029",
+      "title": "Does conditional replication make this paper's category of an origin event incoherent?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-031",
+      "title": "On a soda lake shore watched through one re-flooding, does a boundary form around matter that was already there?",
+      "needs": [
+        "field",
+        "author"
+      ]
+    },
+    {
+      "id": "Q-032",
+      "title": "Has any single particle or microgel been watched keeping an activity while its active material was replaced?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-033",
+      "title": "Is Line 11's mechanism incapacity or removal: do beginnings stall, or are they eaten before capacity is tested?",
+      "needs": [
+        "data",
+        "author"
+      ]
+    },
+    {
+      "id": "Q-034",
+      "title": "Are prokaryotes and eukaryotes two rungs, and in which sense: a step of integration, or a different limit on heredity?",
+      "needs": [
+        "access"
+      ]
+    },
+    {
+      "id": "Q-036",
+      "title": "What stands next to each not-yet-living structure on the living side, and has any crossing between them been measured?",
+      "needs": [
+        "data",
+        "laboratory"
+      ]
+    },
+    {
+      "id": "Q-042",
+      "title": "What is the longest functional structure recoverable twice from independent random pools?",
+      "needs": [
+        "laboratory",
+        "data"
+      ]
+    },
+    {
+      "id": "Q-044",
+      "title": "For every lineage with both an assumed and a measured age, what is the ratio, and what does each assumed age's calibration rest on?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-046",
+      "title": "Does the satellite RNA that appeared in 2009 have a precursor in its helper virus or in the genome of its host?",
+      "needs": [
+        "laboratory"
+      ]
+    },
+    {
+      "id": "Q-047",
+      "title": "Which clades of obelisks, viroid-like RNAs and mycoviroids can be dated by their sequence, and which can only be bounded?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-050",
+      "title": "Does the carbon enrichment of large cryoconite granules require organic matter to be added, or can sorting of particles already rich in carbon produce it?",
+      "needs": [
+        "data"
+      ]
     }
   ],
-  "source": "summary",
+  "source": "project",
   "_index": {
-    "sha": "39a287b951e2b6226c45346b9873db92e605173e",
+    "sha": "94365ba8c9b5b039088ecaec45d21a7d518f13db",
     "generator": 2,
     "name": "recurrent-abiogenesis",
     "url": "https://github.com/clickbytes/recurrent-abiogenesis",
     "description": "Recurrent Abiogenesis on Earth: hypothesis paper, dossier and v2 working split. Not peer reviewed.",
     "pushed": "2026-12-04",
     "stale": false,
-    "read_sha": "39a287b951e2b6226c45346b9873db92e605173e"
+    "read_sha": "94365ba8c9b5b039088ecaec45d21a7d518f13db"
   }
 }

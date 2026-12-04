@@ -326,15 +326,15 @@
       ]
     }
   ],
-  "source": "vendored",
+  "source": "project",
   "_index": {
-    "sha": "f5750f67024f4c77fe15358ef36f2189d27c4651",
+    "sha": "da178e02e939b9be47e0086a7cc8a92c3db70eb9",
     "generator": 2,
     "name": "fate-of-carbon",
     "url": "https://github.com/clickbytes/fate-of-carbon",
     "description": "Research compendium on the fate of carbon in natural structures that keep a property while their material is exchanged",
     "pushed": "2026-12-04",
     "stale": false,
-    "read_sha": "f5750f67024f4c77fe15358ef36f2189d27c4651"
+    "read_sha": "da178e02e939b9be47e0086a7cc8a92c3db70eb9"
   }
 }
