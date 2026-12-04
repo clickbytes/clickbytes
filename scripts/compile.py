@@ -165,6 +165,10 @@ def normalise(d, name, url):
                               "novelty": s_(c.get("novelty"), 30) or "unknown",
                               "statement_check": s_(c.get("statement_check"), 30) or "not compared",
                               "introduced": s_(c.get("introduced"), 30), "statement": s_(c.get("statement"), 600)})
+        # Optional: how much the project itself says the claim weighs, 0 to 2. It only orders; nothing else reads it.
+        w = c.get("weight")
+        if isinstance(w, (int, float)) and not isinstance(w, bool) and w == w:
+            out["claims"][-1]["weight"] = max(0, min(2, w))
     out["overturned"] = [c["id"] for c in out["claims"] if c["status"] in STANDING_OUT]
     it = d.get("last_iteration")
     if isinstance(it, dict) and (s_(it.get("decision")) or s_(it.get("title"))):
@@ -416,6 +420,7 @@ def score(claim, project):
     s = STATUS_WEIGHT.get(claim.get("status"), 0) + NOVELTY_WEIGHT.get(claim.get("novelty"), 0)
     if claim.get("statement_check") in ("found", "found in part"):
         s += 0.5
+    s += claim.get("weight", 0)
     v = project.get("version") or ""
     if v and claim.get("introduced") and claim["introduced"].split(".")[:2] == v.split(".")[:2]:
         s += 1  # introduced in the version now on main: recent

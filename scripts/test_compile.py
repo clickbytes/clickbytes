@@ -73,6 +73,13 @@ class Normalise(unittest.TestCase):
         d = project({"claims": [{"id": "A", "title": "x", "path": "./.github/x.md"}]})
         self.assertEqual(d["claims"][0]["path"], ".github/x.md")
 
+    def test_a_weight_orders_and_a_weight_that_is_not_a_number_is_dropped(self):
+        d = C.normalise({"claims": [{"id": "a", "title": "a", "weight": 2}, {"id": "b", "title": "b", "weight": "9"},
+                                    {"id": "c", "title": "c", "weight": 1e9}, {"id": "d", "title": "d", "weight": True},
+                                    {"id": "e", "title": "e", "weight": float("nan")}]}, "p", "https://x/p")
+        self.assertEqual([c.get("weight") for c in d["claims"]], [2, None, 2, None, None])
+        self.assertGreater(C.score(d["claims"][0], d), C.score(d["claims"][1], d))
+
     def test_normalising_twice_changes_nothing(self):
         once = C.normalise({"title": "P", "claims": [{"id": "A", "title": "x"}, {"id": "A", "title": "y"}],
                             "last_iteration": {"id": "I-1", "decision": "d"}, "source": "summary"}, "p", URL)
