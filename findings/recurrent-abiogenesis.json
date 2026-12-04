@@ -1,0 +1,24 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "recurrent-abiogenesis",
+  "repository": "https://github.com/clickbytes/recurrent-abiogenesis",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "Recurrent Abiogenesis on Earth: hypothesis paper, dossier and v2 working split. Not peer reviewed.",
+  "counts": null,
+  "claims": [],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [],
+  "source": "plain",
+  "_index": {
+    "sha": "39a287b951e2b6226c45346b9873db92e605173e",
+    "generator": 1,
+    "tried_llm": true,
+    "name": "recurrent-abiogenesis",
+    "url": "https://github.com/clickbytes/recurrent-abiogenesis",
+    "description": "Recurrent Abiogenesis on Earth: hypothesis paper, dossier and v2 working split. Not peer reviewed.",
+    "pushed": "2026-12-03"
+  }
+}

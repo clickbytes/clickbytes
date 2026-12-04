@@ -1,0 +1,24 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "recurrent-abiogenesis-supplement",
+  "repository": "https://github.com/clickbytes/recurrent-abiogenesis-supplement",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "Supplementary photogranule study, evidence catalogue and reproducible publication pipeline",
+  "counts": null,
+  "claims": [],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [],
+  "source": "plain",
+  "_index": {
+    "sha": "a4668e3b2e5b900f65907e1ccba80bf59320757d",
+    "generator": 1,
+    "tried_llm": true,
+    "name": "recurrent-abiogenesis-supplement",
+    "url": "https://github.com/clickbytes/recurrent-abiogenesis-supplement",
+    "description": "Supplementary photogranule study, evidence catalogue and reproducible publication pipeline",
+    "pushed": "2026-12-02"
+  }
+}

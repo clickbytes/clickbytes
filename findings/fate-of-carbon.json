@@ -1,0 +1,339 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Fate of Carbon",
+  "repository": "https://github.com/clickbytes/fate-of-carbon",
+  "version": "0.1.0",
+  "state": "released",
+  "released": {
+    "version": "0.1.0",
+    "date": "2026-12-03"
+  },
+  "hypothesis": null,
+  "counts": {
+    "claims": {
+      "assumed": 3,
+      "reported": 0,
+      "checked": 6,
+      "reproduced": 1,
+      "computed": 9,
+      "derived": 0,
+      "open": 1,
+      "refuted": 2,
+      "withdrawn": 0
+    },
+    "questions_open": 5,
+    "questions": 6,
+    "decisions_in_force": 2,
+    "iterations_closed": 1,
+    "sources": 11,
+    "changes": {
+      "for": 0,
+      "against": 0,
+      "neutral": 18
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "Wu and others 2016 give carbon for the waters and none for the particles that formed in them",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "In the article of Wu and others 2016 and in its supplementary file, no value gives the carbon of the particles as a share of their mass, by any method. Carbon is measured for the five waters only, as dissolved organic carbon in ppm of the water (Supplementary Table S1). What the article says of the particles' composition either leaves carbon out or names it without an amount: - The elements seen…"
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "The lake paper and its data give carbon for the lake water and none for the particles",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "In the text of the article of Reche and others 2025 held here, and in its supplementary spreadsheet, no value gives the carbon of the particles, their mass, or carbon as a share of anything. The one measurement of carbon is the dissolved organic carbon of the two lake waters, 18.2 and 4.2 mg per litre of water. The spreadsheet holds sizes by light scattering and no cell of text on carbon or on ma…"
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "Dissolved organic carbon does not order the five waters of Wu and others 2016 by whether particles formed",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "Of the five waters of Wu and others 2016, four showed a size increase that the authors mark as significant after filtration through 0.22 µm and one week, and one, the water extract of soil, did not. The soil water holds 3.206 ppm of dissolved organic carbon: more than three of the four waters that formed particles (seawater 0.547, Jiaoxi spring 1.520, Wulai spring 1.436) and less than the fourth…"
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "In the lake paper's own data, the size after the binder falls with its concentration",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "The supplementary spreadsheet of Reche and others 2025 holds, in its sheet `Exp. EDTA`, sizes by dynamic light scattering after a binder of cations (EDTA) was added at 2, 4, 6, 8 and 10 mmol/L, two vials at each: ten vials, 520 readings. The unit is a vial; a reading of the instrument is not an independent sample. The size falls as the concentration rises. Over the ten vials the rank correlation…"
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "At no concentration of the binder does the size return to that of the lake water before assembly",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "In the supplementary spreadsheet of Reche and others 2025, the smallest size of any of the ten vials after the binder is 1674 nm by the mean of its readings, 1257 nm by their median and 1606 nm by the source's own vial mean. All three are at the highest concentration, 10 mmol/L. The source's own mean size of the same water at the start of the first phase, before anything had assembled, is 543 nm…"
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "The five concentrations of the binder are in the lake paper's data and not in its text",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "The supplementary spreadsheet of Reche and others 2025 holds sizes after the binder at five concentrations, 2, 4, 6, 8 and 10 mmol/L, two vials at each (its sheet `Exp. EDTA`, and the block `Experimento EDTA` of its sheet `Final Data`). The text of the article names two concentrations, 10 mmol/L in its first experiment and 6 mmol/L in its second, and no series: a search of the text for 2, 4 or 8…"
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "A share of iron exchanged, computed from the dissolved iron, assumes that the exchanged iron is mixed evenly",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "The share of a solid's iron said to be exchanged with dissolved iron, when it is computed from the fraction of the label left in the dissolved iron, is the output of a model and not a measurement of exchange. The model is that a share x of the solid's iron and all of the added iron form one pool mixed evenly, and that the rest of the solid takes no part: x = N_added (f_spike - f) / (N_solid (f -…"
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "The measure of mixed iron gives back the exchange that ThomasArrigo and others 2017 print",
+      "type": "computation",
+      "status": "reproduced",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "The measure stated in C-0007, applied to the amounts and isotope fractions printed in Tables S4 to S6 of the supporting information of ThomasArrigo and others 2017, gives back the column of iron atoms exchanged that the authors print beside them. There are 56 printed values: eight series, each at seven times from 3 to 168 hours. All 56 are given back within 0.5 percentage points and 51 within 0.1…"
+    },
+    {
+      "id": "C-0009",
+      "path": "claims/C-0009.md",
+      "title": "Across the six solids of ThomasArrigo and others 2018, the more carbon a solid holds, the more of its ferrihydrite diffraction still finds after five weeks",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "Six solids were reacted for 840 hours with dissolved iron(II) at three doses (S-0006). The fraction of ferrihydrite that X-ray diffraction finds at the end, over the fraction it found at the start, in percent: | Solid | Carbon, % of dry mass | Carbon per iron, mol/mol | 0.5 mmol/L | 1.0 mmol/L | 5.0 mmol/L | | --- | --- | --- | --- | --- | --- | | ferrihydrite alone (`Fh`) | 0.1 | 0.01 | 25.1 | 2…"
+    },
+    {
+      "id": "C-0010",
+      "path": "claims/C-0010.md",
+      "title": "In the two coprecipitates richest in carbon, about a third of the iron is new after five weeks at the highest dose, and diffraction still finds 85 and 94 percent ferrihydrite",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "reformulation",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "For the two coprecipitates of ferrihydrite with polygalacturonic acid that hold the most carbon, `Fh-PGA_1.2` (11.5 percent of dry mass, 1.19 moles per mole of iron) and `Fh-PGA_2.5` (16.7 percent, 2.47), reacted for 840 hours with 5.0 mmol/L of dissolved iron(II) enriched in iron-57 on 10 mmol/L of solid iron, the tables of the source give the following without any model of mixing (D-0002, point…"
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "A second method puts a third to a half of the iron-57 of the carbon-rich coprecipitates in lepidocrocite-like sites, where diffraction finds almost no lepidocrocite",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "reformulation",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "ThomasArrigo and others 2018 measured the reacted solids by a second method, Mössbauer spectroscopy at 5 K, and print for each fitted spectrum the share of the signal in each kind of site (their Table S11). For the two coprecipitates richest in carbon there are five fitted spectra: | Solid, dose | Signal in lepidocrocite-like sites, % | Lepidocrocite by diffraction at 840 hours, % | Added iron as…"
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "The natural floc keeps its share of ferrihydrite, and the iron it started with is enough to account for all of it",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "One of the six solids of ThomasArrigo and others 2018 is not made in the laboratory: a floc from a peatland, sieved under 40 µm (`Floc 5S`), with 18.1 percent carbon of dry mass and 2.18 moles of carbon per mole of iron. By diffraction it starts as 56.50 percent ferrihydrite, 35.71 percent lepidocrocite and 6.23 percent goethite. After 840 hours with dissolved iron(II): | Added iron(II), mmol/L |…"
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "With little iron supplied, the coprecipitate rich in carbon exchanged an eighth of what ferrihydrite without carbon did; with more supplied, the same kind of solid came near it",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "In ThomasArrigo and others 2017 the dissolved iron(II) added was 0.1 mmol/L, under one percent of the iron of the solid it met. After 168 hours at pH 7 the share of the solid's iron exchanged, as the authors print it (the measure of C-0007), was: | Solid | Carbon, % of dry mass | Carbon per iron, mol/mol | Added iron, % of the solid's iron | Exchanged, % | | --- | --- | --- | --- | --- | | ferrih…"
+    },
+    {
+      "id": "C-0014",
+      "path": "claims/C-0014.md",
+      "title": "In Zhou and others 2018 the solids that turned to goethite hold the most carbon per iron, so the amount of carbon cannot be the reason the others stayed ferrihydrite",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "Zhou and others 2018 precipitated ferrihydrite with five kinds of natural organic matter, all at an intended molar ratio of carbon to iron of 1.6, and reacted the solids with dissolved iron(II). Their Table S2 gives the ratio as measured and the minerals at the end: | Organic matter | Carbon per iron as measured, mol/mol | Minerals at the end | | --- | --- | --- | | Pahokee Peat humic acid | 1.6…"
+    },
+    {
+      "id": "C-0015",
+      "path": "claims/C-0015.md",
+      "title": "The carbon share Zhou and others 2018 print for their solids is computed from a molar ratio, over a denominator that leaves most of the organic matter out",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "Table S2 of the supporting information of Zhou and others 2018 has a column headed as the carbon content of the solid, in percent. Its note says the values are calculated from the molar ratio of carbon to iron, with the mineral taken as FeOOH. They are not measurements of carbon per mass of the solid. Recomputed here from the measured ratio in two ways, in percent: | Organic matter | Printed | Ca…"
+    },
+    {
+      "id": "C-0016",
+      "path": "claims/C-0016.md",
+      "title": "The iron solids that kept their ferrihydrite hold 11 to 18 percent carbon of dry mass, and no solid read stands near the carbon share of biomass",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "The carbon of every iron solid read in this iteration, stated as D-0002 requires: | Solid | Carbon | Numerator and denominator | Unit observed | | --- | --- | --- | --- | | ferrihydrite alone (ThomasArrigo and others 2018) | 0.1 % | total carbon per mass of the freeze-dried solid | a batch | | the four coprecipitates with polygalacturonic acid (the same) | 0.6, 6.7, 11.5 and 16.7 % | the same | a…"
+    },
+    {
+      "id": "C-0017",
+      "path": "claims/C-0017.md",
+      "title": "By its formula the repeating unit of cellulose is 44.45 percent carbon by mass, and that of polygalacturonic acid 40.92 percent",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "The mass of carbon over the mass of the repeating unit is 44.45 percent for cellulose, C6H10O5 (162.141 g/mol), and 40.92 percent for polygalacturonic acid, C6H8O6 (176.124 g/mol). The research prompt gives about 44.4 percent for cellulose, computed from the repeating unit, as an example to check. The calculation agrees with it. These are shares of a formula. Stated as D-0002 requires: carbon of…"
+    },
+    {
+      "id": "C-0018",
+      "path": "claims/C-0018.md",
+      "title": "About 48 percent of the dry mass of cells of Escherichia coli is carbon (attributed to Table 1 of Bratbak and Dundas 1984)",
+      "type": "observation",
+      "status": "open",
+      "novelty": "known",
+      "statement_check": "not found",
+      "introduced": "0.1.0",
+      "statement": "The research prompt of this repository gives, as an example to check, a carbon content of about 48 percent of the dry mass of cells of *Escherichia coli*, and names Table 1 of Bratbak and Dundas 1984 as its place. The statement is recorded here as the prompt gives it. It is the reference biomass against which the prompt asks a carbon share to be set, so nothing in this repository should be called…"
+    },
+    {
+      "id": "C-0019",
+      "path": "claims/C-0019.md",
+      "title": "In a Mössbauer spectrum of these solids, the share of the signal in a kind of site is the share of the solid's iron-57 in it",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Two things are taken, and both are general knowledge of the method that was not read in a source for this repository. 1. The method records iron-57 and no other isotope of iron. In a solid that has taken up iron enriched in iron-57, the spectrum is therefore weighted toward the iron that arrived: a kind of site that holds a tenth of the solid's iron and half of its iron-57 gives half of the signa…"
+    },
+    {
+      "id": "C-0020",
+      "path": "claims/C-0020.md",
+      "title": "The iron of the six solids of ThomasArrigo and others 2018 holds the natural share of iron-57 before the reaction",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.1.0",
+      "statement": "Before the reaction, 2.12 percent of the iron of each of the six solids is iron-57, the share in naturally occurring iron. The source does not measure it for these solids: it takes it from its authors' earlier work and uses it in every calculation, and so does this repository. Every quantity here that separates new iron from old rests on it: the share of new iron in the solid, the old iron now di…"
+    },
+    {
+      "id": "C-0021",
+      "path": "claims/C-0021.md",
+      "title": "The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a prediction of the first iteration)",
+      "type": "conjecture",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "This is part (b) of prediction L1 of I-0001, kept as a claim because it failed. It was written before the sheet that holds the series was opened. Every concentration of the binder exceeds the calcium and iron of the lake water together, so the size after the binder shows no dependence on the concentration: the rank correlation of concentration and size lies between -0.7 and +0.7, and the sizes at…"
+    },
+    {
+      "id": "C-0022",
+      "path": "claims/C-0022.md",
+      "title": "In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon per iron it is at least half of what it is at the lowest (a prediction of the first iteration)",
+      "type": "conjecture",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "This is part (3) of prediction F1 of I-0001, kept as a claim because it failed. It was written from the titles of three papers and from memory of one abstract, before any table was read. Within a study, the more carbon per iron, the more of the starting mineral remains, and yet the exchange of iron does not fall in step: at the highest carbon per iron the share of iron exchanged is at least half…"
+    }
+  ],
+  "overturned": [
+    "C-0021",
+    "C-0022"
+  ],
+  "last_iteration": {
+    "id": "I-0001",
+    "path": "iterations/I-0001.md",
+    "title": "Where the carbon of the particles, the exchange of their material and what they keep meet on the same samples",
+    "question": "Q-0003",
+    "closed": "2026-12-03",
+    "decision": "Q-0003 is answered *yes*.",
+    "direction": "neutral"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0001",
+      "title": "What is the hypothesis, stated so that an observation could refute it?",
+      "needs": [
+        "author"
+      ]
+    },
+    {
+      "id": "Q-0002",
+      "title": "Does a carbon share near that of biomass pick out structures that keep a function while their material is exchanged, or do the form, binding and supply of the carbon explain more?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0004",
+      "title": "Does the natural iron floc go on holding its arsenic while its iron is exchanged, and can the iron that never left account for all of it?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0005",
+      "title": "Has the carbon of the particles themselves been measured, per mass, for either of the two groups the prompt names?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0006",
+      "title": "Is there a second system, of another kind than iron oxyhydroxide with organic matter, in which the carbon of the objects, a traced exchange and what is kept were measured on the same samples?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "vendored",
+  "_index": {
+    "sha": "f5750f67024f4c77fe15358ef36f2189d27c4651",
+    "generator": 1,
+    "tried_llm": true,
+    "name": "fate-of-carbon",
+    "url": "https://github.com/clickbytes/fate-of-carbon",
+    "description": "Research compendium on the fate of carbon in natural structures that keep a property while their material is exchanged",
+    "pushed": "2026-12-04"
+  }
+}

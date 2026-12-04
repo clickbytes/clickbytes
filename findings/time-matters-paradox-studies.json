@@ -1,0 +1,132 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Time Matters Paradox Studies",
+  "repository": "https://github.com/clickbytes/time-matters-paradox-studies",
+  "version": "0.2.0",
+  "state": "released",
+  "released": {
+    "version": "0.2.0",
+    "date": "2026-12-03"
+  },
+  "hypothesis": "The change in delay in the OPERA GPS-fibre-to-master-clock path caused by the improperly connected fibre is sufficient, within the published measurement uncertainties, to explain the difference between the corrected means of OPERA–LVD cosmic-muon timing in 2011 and January–March 2012.",
+  "counts": {
+    "claims": {
+      "assumed": 3,
+      "reported": 0,
+      "checked": 0,
+      "reproduced": 1,
+      "computed": 2,
+      "derived": 0,
+      "open": 0,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 1,
+    "questions": 5,
+    "decisions_in_force": 3,
+    "iterations_closed": 2,
+    "sources": 16,
+    "changes": {
+      "for": 1,
+      "against": 0,
+      "neutral": 3
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "MINOS timing summaries reproduce the published fractional speed result",
+      "type": "computation",
+      "status": "reproduced",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "For the MINOS March-April 2012 measurement, the rounded published time-of-flight summaries give `v/c - 1 = 9.798662392762e-7` and a combined timing uncertainty of `1.062306618295e-6`, rounding to the published `(1.0 +/- 1.1)e-6`."
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "Stability of the LVD timing reference across the selected periods",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "The mean LVD time-reference offset is stable between the 2011 and January–March 2012 muon samples at the precision needed for the contrast."
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "Comparable mean flight paths of the selected muons",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "The mean muon flight time between the two detector timing points is comparable across the selected periods at the precision of the contrast."
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "Adequacy of the OPERA oscillator correction for the period contrast",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "The published oscillator correction removes the period-dependent OPERA clock drift to the precision needed for this contrast."
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "The fibre delay passes the selected muon timing check and zero fails",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "For 107 shared cosmic muons in 2011 and nine in January–March 2012, the pre-minus-post corrected mean changes by +100 ns. The +74.5 ns OPERA fibre prediction passes the fixed residual criterion and the zero prediction fails."
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "The LVD timing endpoints do not bound a January–March shift",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "The LVD neutrino time-of-flight residuals reported for the end of 2011 and May 2012 differ by +2.2 ns. Under the fixed three-times-sum rule, their comparison limit is 51.3 ns, so both a zero endpoint shift and +37 ns pass. These endpoint checks do not bound a shift specific to the January–March 2012 muon period."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": {
+    "id": "I-0003",
+    "path": "iterations/I-0003.md",
+    "title": "Test the OPERA fibre reconnection against two cosmic-muon periods",
+    "question": "Q-0004",
+    "closed": "2026-12-03",
+    "decision": "Q-0004 is answered by C-0007; the independent-reference question Q-0005 is answered by C-0008.",
+    "direction": "for"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0006",
+      "title": "Can a period-matched LVD calibration bound the January–March 2012 reference shift?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "vendored",
+  "_index": {
+    "sha": "53a4e9f10db52327de2af3001cf487d1adfd1acc",
+    "generator": 1,
+    "tried_llm": true,
+    "name": "time-matters-paradox-studies",
+    "url": "https://github.com/clickbytes/time-matters-paradox-studies",
+    "description": "Research compendium on time, motion, and paradox studies",
+    "pushed": "2026-12-04"
+  }
+}

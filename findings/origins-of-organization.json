@@ -1,0 +1,117 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Origins of Organization",
+  "repository": "https://github.com/clickbytes/origins-of-organization",
+  "version": "0.2.0",
+  "state": "released",
+  "released": {
+    "version": "0.2.0",
+    "date": "2026-12-04"
+  },
+  "hypothesis": null,
+  "counts": {
+    "claims": {
+      "assumed": 1,
+      "reported": 0,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 3,
+      "derived": 0,
+      "open": 0,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 2,
+    "questions": 4,
+    "decisions_in_force": 2,
+    "iterations_closed": 2,
+    "sources": 12,
+    "changes": {
+      "for": 0,
+      "against": 0,
+      "neutral": 3
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "Depth alignment changes product yield at fixed depth-averaged inputs",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "In the I-0001 synthetic periodic domain at 0.2 s, co-located reactants produced more P than the homogeneous reference and opposed layers produced less, at each of three mesh spacings. The linear control agreed between 2D and depth-averaged 3D within 1e-10 µM."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Endpoint interpolation improves on a uniform profile for the published chamber means",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "On 3 December 2026, across 56 interior fraction means from 28 solutes in the Matreux chamber workbook (Extended Data Figure 8), endpoint log-linear interpolation had a mean absolute error of 0.1445 in normalized concentration, against 0.2499 for the uniform reference."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "The open-chamber transport inputs are uniform through depth",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "In the synthetic I-0002 spatial transport runs, the initial substrate, inlet composition, imposed velocity and diffusivity are uniform along the depth axis of the chamber."
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "The two implementations recover the prescribed labelled pulse within the protocol tolerances",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "On 3 December 2026 both finite-volume implementations satisfied the prespecified Q-0003 tracer recovery criteria for the depth-uniform synthetic chamber, including label conservation, the well-mixed washout curve and concentration-field comparisons across backends and dimensions."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": {
+    "id": "I-0002",
+    "path": "iterations/I-0002.md",
+    "title": "Can two transport backends conserve and recover the same labelled pulse after washout?",
+    "question": "Q-0003",
+    "closed": "2026-12-04",
+    "decision": "Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003.",
+    "direction": "neutral"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0001",
+      "title": "What is the hypothesis, stated so that an observation could refute it?",
+      "needs": [
+        "author"
+      ]
+    },
+    {
+      "id": "Q-0004",
+      "title": "Does exposure order change fresh uptake on a finite-capacity surface?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "vendored",
+  "_index": {
+    "sha": "b5b878f509ca282779e04df9d8c53a33a8941d87",
+    "generator": 1,
+    "tried_llm": true,
+    "name": "origins-of-organization",
+    "url": "https://github.com/clickbytes/origins-of-organization",
+    "description": "",
+    "pushed": "2026-12-04"
+  }
+}
