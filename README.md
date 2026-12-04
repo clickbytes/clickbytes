@@ -14,7 +14,7 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 | [C-0011](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0011.md) A second method puts a third to a half of the iron-57 of the carbon-rich coprecipitates in lepidocrocite-like sites, where diffraction finds almost no lepidocr… | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | computed | reformulation |
 | [C-0021](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0021.md) The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a prediction of the first iteration) | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | refuted | – |
 | [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md) Depth alignment changes product yield at fixed depth-averaged inputs | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | reformulation |
-| [C-0004](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0004.md) The two implementations recover the prescribed labelled pulse within the protocol tolerances | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | – |
+| [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) The locked exchange model misses the extracted curve but source precision does not support a settled physical decision | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | – |
 | [C-0003](https://github.com/clickbytes/time-matters-paradox-studies/blob/HEAD/claims/C-0003.md) MINOS timing summaries reproduce the published fractional speed result | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | reproduced | known |
 | [C-0007](https://github.com/clickbytes/time-matters-paradox-studies/blob/HEAD/claims/C-0007.md) The fibre delay passes the selected muon timing check and zero fails | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | computed | known |
 | [C-0002](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0002.md) Endpoint interpolation improves on a uniform profile for the published chamber means | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | – |
@@ -26,7 +26,7 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 | --- | --- | --- | --- | --- | --- |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.1.0 | 20 | 2 | 2026-12-04 | vendored |
 | [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies) | – | 0 | 0 | 2026-12-04 | plain |
-| [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.2.0 | 4 | 0 | 2026-12-04 | vendored |
+| [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.3.0 | 6 | 0 | 2026-12-04 | project |
 | [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis) | – | 0 | 0 | 2026-12-04 | plain |
 | [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | – | 0 | 0 | 2026-12-04 | plain |
 | [time-matters](https://github.com/clickbytes/time-matters) | – | 0 | 0 | 2026-12-04 | plain |
@@ -50,10 +50,11 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 ### [Origins of Organization](https://github.com/clickbytes/origins-of-organization)
 
-- **Last decision** (I-0002, 2026-12-04 · cut neutral): Accept either backend and the volume-preserving 2D projection for the specified Q-0003 comparisons under C-0003.
+- **Last decision** (I-0003, 2026-12-04 · cut neutral): Accept D-0003: preserve the numerical miss and better 12-hour reference, but keep the material-level result unresolved because source extraction failed its declared bound.
 - [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md) · computed · Depth alignment changes product yield at fixed depth-averaged inputs
-- [C-0004](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0004.md) · computed · The two implementations recover the prescribed labelled pulse within the protocol tolerances
+- [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) · computed · The locked exchange model misses the extracted curve but source precision does not support a settled physical decision
 - [C-0002](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0002.md) · computed · Endpoint interpolation improves on a uniform profile for the published chamber means
+- [C-0004](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0004.md) · computed · The two implementations recover the prescribed labelled pulse within the protocol tolerances
 
 ### [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis)
 
