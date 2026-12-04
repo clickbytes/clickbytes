@@ -122,11 +122,12 @@
   "source": "vendored",
   "_index": {
     "sha": "53a4e9f10db52327de2af3001cf487d1adfd1acc",
-    "generator": 1,
-    "tried_llm": true,
+    "generator": 2,
     "name": "time-matters-paradox-studies",
     "url": "https://github.com/clickbytes/time-matters-paradox-studies",
     "description": "Research compendium on time, motion, and paradox studies",
-    "pushed": "2026-12-04"
+    "pushed": "2026-12-04",
+    "stale": false,
+    "read_sha": "53a4e9f10db52327de2af3001cf487d1adfd1acc"
   }
 }

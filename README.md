@@ -8,14 +8,14 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 ## Most interesting findings
 
-- In two carbon-rich ferrihydrite–polygalacturonic acid coprecipitates reacted with iron-57-enriched iron(II), about a third of the iron was new after 840 hours at the highest dose, while diffraction still found 85 and 94 percent ferrihydrite. [C-0010](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0010.md)
-- A second method, Mössbauer spectroscopy at 5 K, placed a third to a half of the iron-57 in lepidocrocite-like sites in those carbon-rich coprecipitates, where diffraction found almost no lepidocrocite. [C-0011](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0011.md)
-- A first-iteration prediction that the size of lake particles after a calcium-and-iron binder would show no dependence on the binder's concentration was refuted. [C-0021](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0021.md)
-- A bright structure appeared in rewetted soil crust where the dry panel showed none, but the card closed as no record because the article offered only two PDF supplements and no accession, repository or deposit. [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md)
-- One aggregate became two in a display film, and the projected-area ratio across the transition was 0.891, below the no-event null's 5th percentile of 0.982, so the measurement says material left the panel; the card closed as does not distinguish. [OC-0002-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0002.md)
-- In a synthetic periodic domain at 0.2 s, co-located reactants produced more P than the homogeneous reference while opposed layers produced less at each of three mesh spacings; the linear control agreed between 2D and depth-averaged 3D within 1e-10 µM. [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md)
-- Particles once described as nanobacteria proved to be mineral–protein complexes that seed further complexes; no heritable variation has been shown and the authors call them non-living, so the repository records the claim as refuted. [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md)
-- Within general relativity, the programme states matter can carry the rate of clocks but not the shape of the light cones, and it records that the claim all gravity is a property of matter is refuted; clock comparisons find no observable difference of its own to about 3e-7. [D3-003 to D3-009](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md)
+- In computed results for the two carbon-richest coprecipitates, about a third of the iron is new after five weeks at the highest dose, while diffraction still finds 85 and 94 percent ferrihydrite [C-0010](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0010.md).
+- A second method puts a third to a half of the iron-57 of the carbon-rich coprecipitates in lepidocrocite-like sites, where diffraction finds almost no lepidocrocite [C-0011](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0011.md).
+- A prediction that the size of lake particles after a calcium and iron binder would not depend on the binder's concentration was refuted [C-0021](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0021.md).
+- The prediction held that a bright structure would appear in rewetted soil crust where the dry panel shows none, but the card closed as no record; the article offers two supplementary PDFs and no accession, repository or deposit, with raw image data and segmentation models available upon request [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md).
+- Two of three parts of a prediction about a display film where one aggregate becomes two held, but the projected-area ratio across the transition was 0.891, below the null's 5th percentile of 0.982, so the measurement says material left the panel at the moment; the card closed as does not distinguish [OC-0002-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0002.md).
+- In the synthetic periodic domain at 0.2 s, co-located reactants produced more P than the homogeneous reference and opposed layers produced less at each of three mesh spacings, while the linear control agreed between 2D and depth-averaged 3D within 1e-10 µM [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md).
+- Particles once described as nanobacteria proved to be mineral-protein complexes that seed further complexes, but no heritable variation has been shown and the authors call them non-living, so the case ended as a claim of heredity [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md).
+- Within general relativity, light bending, the Sagnac effect, gravitational waves and the curvature of empty space are the same in every description in which matter carries the rate of clocks; the repository therefore states that the causal structure cannot be assigned to matter and that the claim all of gravity is a property of matter is refuted [D3-003](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md).
 
 | Finding | Project | Status | Novelty |
 | --- | --- | --- | --- |
@@ -27,8 +27,8 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 | [OC-0003-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0003.md) Three FR2 windows exceed a null whose four parameters nobody measured: the card closed as no record | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | checked | – |
 | [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md) Depth alignment changes product yield at fixed depth-averaged inputs | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | reformulation |
 | [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) The locked exchange model misses the extracted curve but source precision does not support a settled physical decision | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | – |
-| [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md) Nanobacteria propagation is not heredity | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | refuted | – |
-| [D3-003 to D3-009](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md) The strong claim that all of gravity is a property of matter is refuted. | [HRCM — the relational time of matter](https://github.com/clickbytes/time-matters) | refuted | – |
+| [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md) The nanobacteria claim has ended as a claim of heredity. | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | refuted | – |
+| [D3-003](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md) The claim that all of gravity is a property of matter is refuted | [HRCM — the relational time of matter](https://github.com/clickbytes/time-matters) | refuted | – |
 
 ## Projects
 
@@ -38,7 +38,7 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-04 | project |
 | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.3.0 | 6 | 0 | 2026-12-04 | project |
 | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | – | 11 | 1 | 2026-12-04 | summary |
-| [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | – | 11 | 0 | 2026-12-04 | summary |
+| [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | – | 9 | 0 | 2026-12-04 | summary |
 | [HRCM — the relational time of matter](https://github.com/clickbytes/time-matters) | – | 11 | 1 | 2026-12-04 | summary |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | 0.2.0 | 6 | 0 | 2026-12-04 | vendored |
 
@@ -71,37 +71,37 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 ### [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis)
 
-> The project proposes recurrent abiogenesis on Earth: it asks whether life is still arising and whether it ever stopped, framing the question as a bound on an origination rate rather than a verdict. It assembles graded records of clues, questions, decisions and sources, and classifies candidates by the step observed, the unit measured and the observation missing for the next step. It states that no independent origin has been observed, no rate measured and no bound set.
+> The project asks whether life is still arising on Earth and whether it ever stopped. It frames the question as a bound on an origination rate rather than as a verdict. The repository states that no independent origin has been observed, no rate of origin measured and no bound set.
 
-- [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md) · refuted · Nanobacteria propagation is not heredity
-- [Q-001](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/OPEN_QUESTIONS.md) · supported · The Q-001 whole-cohort stage was completed and independently reproduced
-- [4.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-04.01.md) · supported · Virus taxonomy recognises ten realms with no established ancestry
-- [3.3](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.03.md) · supported · Obelisks are diverse small RNAs with no known sequence or structural similarity
-- [2.5](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-02.05.md) · supported · One RNA replicator diversified into five lineages in 1,200 hours
-- **Overturned:** [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md) Nanobacteria propagation is not heredity
+- [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md) · refuted · The nanobacteria claim has ended as a claim of heredity.
+- [4.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-04.01.md) · supported · Virus taxonomy recognises ten realms with no established ancestry between them.
+- [3.2](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.02.md) · supported · Prions are widespread in wild yeast and occur in bacteria.
+- [3.3](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.03.md) · supported · Nearly 30,000 obelisk kinds are catalogued, with a distinct geothermal family.
+- [2.5](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-02.05.md) · supported · One RNA replicator diversified into five lineages within 1,200 hours.
+- **Overturned:** [3.7](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.07.md) The nanobacteria claim has ended as a claim of heredity.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement)
 
-> The project asks what persists when a photogranule breaks and proposes that shape persists, that oxygen function persists across breakup, and that a fragment recovers function. It also asks whether retained structure shortens recovery. The current two-paper catalogue is used to bound these verdicts.
+> The project proposes that shape and oxygen function persist when a photogranule breaks, and that a fragment recovers function. It proposes to test these claims using the parent as the pairing unit and a tracked fragment compared with matched rearranged material. It also proposes to search published records for parent–split–fragment connections with repeated functional measurements.
 
-- [CLM-001](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md) · open · Shape persistence is not established by the current evidence
-- [CLM-001](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md) · open · Oxygen-function persistence across breakup is not established
-- [CLM-001](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md) · open · Fragment recovery is not supported by the two-paper catalogue
-- [Q-001](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/Q-001.md) · open · The current catalogue leaves the parent–fragment comparison open
-- [SRC-001](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/SRC-001.md) · reported · One vial formed a rounded object across five photographs
+- [CLM-001](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md) · open · Shape persistence is claimed from one vessel's five photographs, but tracking is still needed
+- [CLM-001 (2)](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md) · open · Oxygen function across breakup is not established by intact-granule profiles
+- [CLM-001 (3)](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md) · open · No existing record follows fragment recovery of function
+- [SRC-002](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/SRC-002.md) · reported · Oxygen activity was resolved within an intact photogranule but not across breakup
+- [SRC-001](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/SRC-001.md) · reported · Activated sludge consolidated into a rounded object in one vial across five photographs
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [HRCM — the relational time of matter](https://github.com/clickbytes/time-matters)
 
-> HRCM proposes that there may exist a more fundamental structure, independent of any distinguished observer, provisionally called binding, and does not prejudge the nature of time, space, matter, the wave function, systems or dynamics. It investigates whether their known properties, and the possibility of physical measurement and a common description of reality, can be recovered from consistent rules of admissible states, processes or histories, with every concrete realisation having explicit assumptions, mathematical consequences and conditions for rejection. Within general relativity the programme now states that the rate of clocks can be assigned to matter, while the causal structure cann…
+> HRCM proposes that there may exist a more fundamental structure, independent of any distinguished observer, provisionally called binding. It does not prejudge the nature of binding or treat time, space, matter, the wave function, the division into systems or dynamics as fundamental in advance. It investigates whether their known properties can be recovered from consistent rules of admissible states, processes or histories, with explicit assumptions, mathematical consequences and conditions for rejection.
 
-- [D3-003 to D3-009](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md) · refuted · The strong claim that all of gravity is a property of matter is refuted.
-- [D1-102](https://github.com/clickbytes/time-matters/blob/HEAD/directions/d1-duration/weak-pair/README.md) · supported · A field that scales the whole step makes the red shift universal and leaves free fall to the inertia of the binding.
-- [D1-101](https://github.com/clickbytes/time-matters/blob/HEAD/directions/d1-duration/weak-pair/README.md) · supported · A weakly bound pair falls with a first-order deviation proportional to the contact phase.
-- [D1-100](https://github.com/clickbytes/time-matters/blob/HEAD/directions/d1-duration/composite-fall/README.md) · supported · A contact-bound pair falls by none of the readings of a composite carrier, with a first-order deviation.
-- [D3-015](https://github.com/clickbytes/time-matters/blob/HEAD/directions/d3-time-and-matter/quantum-units/README.md) · supported · For one quantum particle the change of units is exact when its wave equation is conformally covariant.
-- **Overturned:** [D3-003 to D3-009](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md) The strong claim that all of gravity is a property of matter is refuted.
+- [D3-003](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md) · refuted · The claim that all of gravity is a property of matter is refuted
+- [D3-008](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md) · supported · The founding idea has no observable content of its own in its present form
+- [D1-097](https://github.com/clickbytes/time-matters/blob/HEAD/directions/d1-duration/free-fall/README.md) · supported · In a field that scales the gap, the red shift is universal and free fall is not
+- [D1-100](https://github.com/clickbytes/time-matters/blob/HEAD/directions/d1-duration/composite-fall/README.md) · supported · A contact-bound pair falls by none of the readings of a composite carrier, with a deviation of first order in the step
+- [D1-101](https://github.com/clickbytes/time-matters/blob/HEAD/directions/d1-duration/weak-pair/README.md) · supported · A weakly bound pair also falls with a deviation of first order in the step, proportional to the contact phase
+- **Overturned:** [D3-003](https://github.com/clickbytes/time-matters/blob/HEAD/HYPOTHESIS.md) The claim that all of gravity is a property of matter is refuted
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies)

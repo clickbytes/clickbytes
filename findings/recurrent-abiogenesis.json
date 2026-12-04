@@ -5,140 +5,140 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The project proposes recurrent abiogenesis on Earth: it asks whether life is still arising and whether it ever stopped, framing the question as a bound on an origination rate rather than a verdict. It assembles graded records of clues, questions, decisions and sources, and classifies candidates by the step observed, the unit measured and the observation missing for the next step. It states that no independent origin has been observed, no rate measured and no bound set.",
+  "hypothesis": "The project asks whether life is still arising on Earth and whether it ever stopped. It frames the question as a bound on an origination rate rather than as a verdict. The repository states that no independent origin has been observed, no rate of origin measured and no bound set.",
   "counts": null,
   "claims": [
     {
       "id": "F-01",
       "path": "README.md",
-      "title": "No independent origin has been observed, no rate measured and no bound set",
+      "title": "No independent origin has been observed, and no origin rate or bound has been set.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that no independent origin has been observed, no rate of origin measured and no bound set. It reports 21 records in the register, of which 0 are at the top evidentiary level of an established origin."
+      "statement": "The register holds 21 records, none at the top evidentiary level of an established origin. Of 81 graded clues, 5 discriminate fully, 31 partly and 45 not at all; the README states that no independent origin has been observed, no rate of origin measured and no bound set."
     },
     {
       "id": "F-02",
-      "path": "README.md",
-      "title": "Most graded clues do not discriminate the hypothesis",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Of 81 graded clues, 5 discriminate fully, 31 partly and 45 not at all. The repository reports 30 of 50 questions as open or proposed."
-    },
-    {
-      "id": "F-03",
       "path": "EVIDENCE_GAPS.md",
-      "title": "Full texts are unavailable for most cited sources",
+      "title": "The origin rates the hypothesis needs have not been measured in the systems listed.",
       "type": "summary",
-      "status": "reported",
+      "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Of 134 sources cited by a clue or a register record, the full text of 51 is open at Europe PMC and 83 are not. The statement was found whole in what was read of its source for 49 of 81 clues, 5 of 21 register records and 34 of 52 entries of the index of objects."
+      "statement": "The repository's rate table says no clade of obelisks has been dated and no mutation rate published, viroids have only within-population mutation measured and never origination, protein-state heredity outside cells has no assay, and any replicon with no precursor has never been searched for. It records one measurement for one named element in one cohort, but says this is not the table's per-lineage appearance-and-loss quantity."
     },
     {
       "id": "Q-001",
       "path": "OPEN_QUESTIONS.md",
-      "title": "The Q-001 whole-cohort stage was completed and independently reproduced",
+      "title": "A whole-cohort obelisk search is complete, but no appearance rate has been fitted.",
       "type": "summary",
-      "status": "supported",
+      "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The verified manifest, per-run counts and registered results cover all 762 metatranscriptomes of 104 donors, and an independent implementation reproduced the four fragment counts for every run and verified all 768 retained-file digests. The 756 SRA exports and six complete ENA pairs each contributed one input set."
-    },
-    {
-      "id": "4.1",
-      "path": "claims/clue-04.01.md",
-      "title": "Virus taxonomy recognises ten realms with no established ancestry",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Official virus taxonomy recognises ten realms, the highest rank, with no established ancestry between them; three were created in 2026 by dividing one realm whose kingdoms proved unrelated. The repository grades the clue A with 1 discriminating power."
-    },
-    {
-      "id": "3.3",
-      "path": "claims/clue-03.03.md",
-      "title": "Obelisks are diverse small RNAs with no known sequence or structural similarity",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles, which the discoverers call apparently circular, and they have no sequence or structural similarity to any known agent. A total of 29,959 kinds were catalogued in human microbiomes in 2024, and a 2026 survey identified a distinct family in geothermal acidic hot springs in Japan; the class encodes a single protein, Oblin-1."
-    },
-    {
-      "id": "2.5",
-      "path": "claims/clue-02.05.md",
-      "title": "One RNA replicator diversified into five lineages in 1,200 hours",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "One RNA replicator diversified into a network of five lineages within 1,200 hours, or up to 240 serial-transfer rounds. The experiment started from a supplied replicase and translation system, and the repository grades the clue A with 0 discriminating power."
-    },
-    {
-      "id": "2.3",
-      "path": "claims/clue-02.03.md",
-      "title": "A 45-nucleotide ribozyme copies itself and its complement",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A ribozyme of 45 nucleotides, QT45, copies itself and its complement. The repository records a yield near 0.2% in 72 days in separate reactions and grades the clue B with 0 discriminating power."
-    },
-    {
-      "id": "3.2",
-      "path": "claims/clue-03.02.md",
-      "title": "Prions are common in wild yeast but the clue does not discriminate the hypothesis",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A survey of 690 wild yeast strains found the [PSI+] prion in 10 (1.45%) and [RNQ+] in 43 (6.23%); a protein of Clostridium botulinum also forms a prion, found by screening about 60,000 bacterial genomes. The clue was regraded from A1 to A0 in version 5.146."
-    },
-    {
-      "id": "1.5",
-      "path": "claims/clue-01.05.md",
-      "title": "Phosphate reaches 37 mM in a soda lake but does not stay",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Dissolved phosphate reaches about 37 mM as a maximum in Last Chance Lake, British Columbia; at two sites in September 2022 it was about 20 mmol/l before heavy rain and 3 to 5 mmol/l after, within a single day at one site. The clue records that concentrations needed in the laboratory occur in nature but do not stay."
+      "statement": "The whole-cohort stage completed on 2 December 2026 covers all 762 metatranscriptomes from 104 donors; an independent implementation reproduced the four fragment counts for every run and verified all 768 retained-file digests, with 756 SRA exports and six complete ENA pairs each contributing one input set. The question remains open until a fitted appearance rate with an interval, a measured detection floor, and separation of local origination from import and earlier occupancy are available."
     },
     {
       "id": "3.7",
       "path": "claims/clue-03.07.md",
-      "title": "Nanobacteria propagation is not heredity",
+      "title": "The nanobacteria claim has ended as a claim of heredity.",
       "type": "summary",
       "status": "refuted",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Particles once described as nanobacteria proved to be complexes of mineral and protein that seed further complexes. No heritable variation has been shown and the authors call them non-living, so the repository records that this has ended as heredity."
+      "statement": "Particles once described as nanobacteria proved to be mineral-protein complexes that seed further complexes, but no heritable variation has been shown and the authors call them non-living. The repository records that the case has ended as heredity and remains only as a thing that propagates without being a lineage."
     },
     {
-      "id": "4.3",
-      "path": "claims/clue-04.03.md",
-      "title": "Bacterial DNA polymerases and primases are not homologous to archaeal and eukaryotic ones",
+      "id": "4.1",
+      "path": "claims/clue-04.01.md",
+      "title": "Virus taxonomy recognises ten realms with no established ancestry between them.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The 2025 ICTV master species list, read in full by the repository's analysis script, records ten realms at the highest rank with no established ancestry between them. Three were created in 2026 by dividing one realm whose kingdoms proved unrelated."
+    },
+    {
+      "id": "3.2",
+      "path": "claims/clue-03.02.md",
+      "title": "Prions are widespread in wild yeast and occur in bacteria.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A survey of 690 wild yeast strains found [PSI+] in 10 (1.45 percent) and [RNQ+] in 43 (6.23 percent), replacing earlier figures of 1 and about 6 percent that came from a commentary. A Clostridium botulinum protein forms a prion in a screen of about 60,000 bacterial genomes."
+    },
+    {
+      "id": "3.3",
+      "path": "claims/clue-03.03.md",
+      "title": "Nearly 30,000 obelisk kinds are catalogued, with a distinct geothermal family.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository records 29,959 kinds of obelisks catalogued in human microbiomes in 2024 and a 2026 survey identifying a distinct family in geothermal acidic hot springs in Japan. The class encodes a single protein, Oblin-1, probably essential for replication; obelisks are about 1 kb RNAs with no sequence or structural similarity to any known agent, and their circular assemblies do not by themselves show a covalently closed molecule."
+    },
+    {
+      "id": "2.5",
+      "path": "claims/clue-02.05.md",
+      "title": "One RNA replicator diversified into five lineages within 1,200 hours.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A serial-transfer experiment continued to 240 rounds (1,200 hours), and one RNA replicator diversified into a network of five lineages. The repository records that the experiment started from a supplied replicase and translation system."
+    },
+    {
+      "id": "2.3",
+      "path": "claims/clue-02.03.md",
+      "title": "A 45-nucleotide ribozyme copies itself and its complement at low yield.",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Bacterial DNA polymerases and primases are not homologous to those of archaea and eukaryotes, which the clue reads as the machinery that copies the genome having been invented at least twice. The excerpt records no source check for this clue."
+      "statement": "A 45-nucleotide polymerase ribozyme can synthesize both its complementary strand and itself. The repository gives the yield as near 0.2 percent in 72 days in separate reactions."
+    },
+    {
+      "id": "1.5",
+      "path": "claims/clue-01.05.md",
+      "title": "A soda lake reaches about 37 mM phosphate as a peak, not as a standing value.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Dissolved phosphate reaches about 37 mM in Last Chance Lake, British Columbia, as a maximum; at two sites in September 2022 it was about 20 mmol/l before heavy rain and 3 to 5 mmol/l after, within a single day at one site. The repository corrected an earlier clue that gave the peak with no site, date or range."
+    },
+    {
+      "id": "4.3",
+      "path": "claims/clue-04.03.md",
+      "title": "DNA replication machinery is not homologous across the three domains.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Bacterial DNA polymerases and primases are not homologous to those of archaea and eukaryotes, so the repository reads the machinery that copies the genome as invented at least twice. This is hard to reconcile with one ancestor that already had DNA, while the standard explanation is two inventions."
+    },
+    {
+      "id": "3.5",
+      "path": "claims/clue-03.05.md",
+      "title": "More than 20,000 candidate viroid-like circular RNAs are found in environmental data.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository records more than 20,000 candidate viroid-like circular RNAs in environmental data and ambiviruses of fungi that combine a viroid-like self-cleaving RNA with a viral polymerase gene, with Cryphonectria parasitica ambivirus 1 as the type case. It states that the space between a bare replicating RNA and a virus is populated today."
     }
   ],
   "overturned": [
@@ -158,7 +158,7 @@
     },
     {
       "id": "",
-      "title": "What is the effective exposure of every search ever run? (Q-026)",
+      "title": "Has the rate ever been zero? (Q-008)",
       "needs": []
     },
     {
@@ -168,18 +168,19 @@
     },
     {
       "id": "",
-      "title": "Has the rate ever been zero? (Q-008)",
+      "title": "What is the effective exposure of every search ever run? (Q-026)",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
     "sha": "39a287b951e2b6226c45346b9873db92e605173e",
-    "generator": 1,
-    "tried_llm": true,
+    "generator": 2,
     "name": "recurrent-abiogenesis",
     "url": "https://github.com/clickbytes/recurrent-abiogenesis",
     "description": "Recurrent Abiogenesis on Earth: hypothesis paper, dossier and v2 working split. Not peer reviewed.",
-    "pushed": "2026-12-04"
+    "pushed": "2026-12-04",
+    "stale": false,
+    "read_sha": "39a287b951e2b6226c45346b9873db92e605173e"
   }
 }

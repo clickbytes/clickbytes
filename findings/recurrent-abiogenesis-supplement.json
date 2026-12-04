@@ -5,129 +5,107 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The project asks what persists when a photogranule breaks and proposes that shape persists, that oxygen function persists across breakup, and that a fragment recovers function. It also asks whether retained structure shortens recovery. The current two-paper catalogue is used to bound these verdicts.",
+  "hypothesis": "The project proposes that shape and oxygen function persist when a photogranule breaks, and that a fragment recovers function. It proposes to test these claims using the parent as the pairing unit and a tracked fragment compared with matched rearranged material. It also proposes to search published records for parent–split–fragment connections with repeated functional measurements.",
   "counts": null,
   "claims": [
     {
       "id": "CLM-001",
       "path": "research/CLM-001.md",
-      "title": "Shape persistence is not established by the current evidence",
+      "title": "Shape persistence is claimed from one vessel's five photographs, but tracking is still needed",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The claim that shape persists rests on one vessel showing formation across five photographs and on outer-layer morphology visible in separate sections. The repository states that an identified object has not been tracked through a stated interval with a prespecified shape tolerance, so the claim remains unsettled."
+      "statement": "The repository records that one vessel shows formation across five photographs, with outer-layer morphology visible in separate sections, as evidence that shape persists. It states that tracking an identified object through a stated interval with a prespecified shape tolerance is still needed."
     },
     {
-      "id": "CLM-001",
+      "id": "CLM-001 (2)",
       "path": "research/CLM-001.md",
-      "title": "Oxygen-function persistence across breakup is not established",
+      "title": "Oxygen function across breakup is not established by intact-granule profiles",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The claim that oxygen function persists across breakup rests on depth profiles establishing oxygen activity in an intact granule. Activity in a tracked fragment immediately after separation has not been resolved frequently enough to detect loss."
+      "statement": "The repository states that depth profiles establish oxygen activity in an intact granule, but says activity in a tracked fragment immediately after separation must still be resolved frequently enough to detect loss. The catalogue therefore does not establish that oxygen function persists across breakup."
     },
     {
-      "id": "CLM-001",
+      "id": "CLM-001 (3)",
       "path": "research/CLM-001.md",
-      "title": "Fragment recovery is not supported by the two-paper catalogue",
+      "title": "No existing record follows fragment recovery of function",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Neither the reactor size distributions nor the intact-granule oxygen profiles follow a fragment recovery. The repository states that observing a resolved loss and sustained recovery against a matched within-parent comparison is still needed."
+      "statement": "The repository states that neither the reactor size distributions nor the intact-granule profiles follow a recovery. It says a resolved loss and sustained recovery must still be observed against a matched within-parent comparison."
+    },
+    {
+      "id": "SRC-002",
+      "path": "research/SRC-002.md",
+      "title": "Oxygen activity was resolved within an intact photogranule but not across breakup",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Figure 4A–C resolved activity within an intact photogranule: panel A measured dissolved oxygen by depth in one granule under three conditions, panel B derived production assuming spherical geometry, and panel C estimated instantaneous production from a 5–8 second dark shift with repeated readings at six depths. The figure contains no breakup event or longitudinal fragment identity."
+    },
+    {
+      "id": "SRC-001",
+      "path": "research/SRC-001.md",
+      "title": "Activated sludge consolidated into a rounded object in one vial across five photographs",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In figure 2, one vial was photographed at five time points and activated sludge consolidated into a rounded object. Identity and oxygen activity between photographs remain unresolved."
+    },
+    {
+      "id": "SRC-001 (2)",
+      "path": "research/SRC-001.md",
+      "title": "Microscopy resolved an outer filamentous layer and a structurally different interior",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Across figure 1b–d and f–h, granule cross-sections at sampling resolved an outer layer with filaments and an interior with different structure. Mechanical strength was not measured by these images."
+    },
+    {
+      "id": "SRC-001 (3)",
+      "path": "research/SRC-001.md",
+      "title": "Reactor particle-size distributions changed over time without individual parentage",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In figure 4a, particle sizes sampled across reactor operation showed size distributions changing over time. Parentage of individual particles cannot be read from a distribution."
     },
     {
       "id": "Q-001",
       "path": "research/Q-001.md",
-      "title": "The current catalogue leaves the parent–fragment comparison open",
+      "title": "The catalogue lacks a published parent–split–fragment record with repeated functional measurements",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The catalogue lists Q-001 as a missing parent–fragment comparison and leaves open which published records connect a parent to an observed split and an identifiable fragment with repeated functional measurements. The next audit is planned to screen references, citing studies, PubMed and OpenAlex and report inclusion decisions, observation intervals and accessible data."
-    },
-    {
-      "id": "SRC-001",
-      "path": "research/SRC-001.md",
-      "title": "One vial formed a rounded object across five photographs",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "In one vial photographed at five time points, activated sludge consolidated into a rounded object. Identity and oxygen activity between photographs remain unresolved, and the record supplies no paired fragment time series."
-    },
-    {
-      "id": "SRC-001",
-      "path": "research/SRC-001.md",
-      "title": "Microscopy resolved an outer layer and a differently structured interior",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Granule cross-sections at sampling showed an outer layer with filaments and an interior with different structure. Mechanical strength was not measured by these images."
-    },
-    {
-      "id": "SRC-001",
-      "path": "research/SRC-001.md",
-      "title": "Reactor particle-size distributions changed over time without readable parentage",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Particle sizes sampled across reactor operation showed distributions changing over time. Parentage of individual particles cannot be read from a distribution."
-    },
-    {
-      "id": "SRC-002",
-      "path": "research/SRC-002.md",
-      "title": "Oxygen was profiled by depth in one intact granule under three conditions",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Panel A measured dissolved oxygen by depth in one granule under three conditions. The sampling unit is a position within the granule, not a fragment."
-    },
-    {
-      "id": "SRC-002",
-      "path": "research/SRC-002.md",
-      "title": "Production was derived from profiles assuming spherical geometry",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Panel B derives production from the oxygen profiles while assuming spherical geometry. The figure contains no breakup event or longitudinal fragment identity."
-    },
-    {
-      "id": "SRC-002",
-      "path": "research/SRC-002.md",
-      "title": "Instantaneous production was estimated from a 5–8 second dark shift at six depths",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Panel C estimated instantaneous production from the change in oxygen concentration during a 5–8 second dark shift, with repeated readings at six depths. The sampling unit is a position within the granule, and the figure contains no breakup event or longitudinal fragment identity."
+      "statement": "The current catalogue leaves open which published records connect a parent to an observed split and an identifiable fragment, with repeated functional measurements. The next audit will screen references, citing studies, PubMed and OpenAlex and report inclusion decisions, observation intervals and accessible data."
     },
     {
       "id": "DEC-001",
       "path": "research/DEC-001.md",
-      "title": "Recovery is to be scored against matched material from the same parent",
+      "title": "Recovery is to be scored with the parent as pairing unit and a prespecified threshold",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The decision is to use the parent as the pairing unit and compare time to sustained recovery of biomass-normalised oxygen production for a tracked fragment and matched rearranged material from that parent. The threshold, duration and measurement resolution are to be recorded before analysis; the simulation uses 0.80 as an illustrative first-crossing threshold."
+      "statement": "Recovery is to be assessed by comparing time to sustained recovery of biomass-normalised oxygen production for a tracked fragment and matched rearranged material from that parent. Threshold, duration and measurement resolution are to be recorded before analysis; the simulation uses 0.80 as an illustrative first-crossing threshold."
     }
   ],
   "overturned": [],
@@ -135,38 +113,39 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Which published records connect a parent to an observed split and an identifiable fragment with repeated functional measurements?",
+      "title": "Which published records connect a parent to an observed split and an identifiable fragment with repeated functional measurements? (Q-001)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does retained structure shorten recovery?",
+      "title": "Does retained structure shorten recovery? (Q-001)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does shape persist for an identified object through a stated interval with a prespecified shape tolerance?",
+      "title": "Can an identified object be tracked through a stated interval with a prespecified shape tolerance? (CLM-001)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does oxygen activity persist in a tracked fragment immediately after separation, frequently enough to detect loss?",
+      "title": "Can activity in a tracked fragment be resolved immediately after separation and frequently enough to detect loss? (CLM-001)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does a fragment show a resolved loss and sustained recovery against a matched within-parent comparison?",
+      "title": "Can a resolved loss and sustained recovery be observed against a matched within-parent comparison? (CLM-001)",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
     "sha": "a4668e3b2e5b900f65907e1ccba80bf59320757d",
-    "generator": 1,
-    "tried_llm": true,
+    "generator": 2,
     "name": "recurrent-abiogenesis-supplement",
     "url": "https://github.com/clickbytes/recurrent-abiogenesis-supplement",
     "description": "Supplementary photogranule study, evidence catalogue and reproducible publication pipeline",
-    "pushed": "2026-12-04"
+    "pushed": "2026-12-04",
+    "stale": false,
+    "read_sha": "a4668e3b2e5b900f65907e1ccba80bf59320757d"
   }
 }

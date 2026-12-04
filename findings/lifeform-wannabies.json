@@ -112,81 +112,82 @@
       "id": "arrival",
       "title": "Can the camera see a particle on its way into view?",
       "needs": [
-        "Count known arrivals with a visible path in one timestamped sequence. Retain the eligible denominator and unscorable events."
+        "Count known arrivals with a v…"
       ]
     },
     {
       "id": "identity",
       "title": "Do we still follow the same object after it is hidden, and can we name its parts when it splits or disappears?",
       "needs": [
-        "Compare blinded calls with known events. Report confusion counts, ambiguous calls and last unambiguous frames by window length."
+        "Compare blinded calls with kn…"
       ]
     },
     {
       "id": "carryover",
       "title": "Can transferred material alone explain resemblance between wells?",
       "needs": [
-        "Calibrate optical measurement error and transfer variability, then test on an independent series with paired endpoint and pre-feed readings."
+        "Calibrate optical measurement…"
       ]
     },
     {
       "id": "persistence",
       "title": "After a gel has exchanged its polymers with the surrounding water, does its adhesion still differ from that of a freshly assembled gel of the same composition?",
       "needs": [
-        "Compare a lower bound on post-exchange adhesion with the upper force compatible with the residual active core on that particle."
+        "Compare a lower bound on post…"
       ]
     },
     {
       "id": "heredity",
       "title": "Do physically separate descendants rebuild a parent's distinctive property when they receive new material?",
       "needs": [
-        "Follow two families through two generations in shared water. On each identified fragment measure the old carrier, newly incorporated material and the property itself (for example adhesion force). Test how much of the signal a small surviving core could supply, and whether two families differ only because different organisms released their polymers."
+        "Follow two families through t…"
       ]
     },
     {
       "id": "site",
       "title": "Does a recurring property return with transferred material, or in the same place after rewetting?",
       "needs": [
-        "Swap residues of material between sites and test what the property follows. Compare crossed residue and substrate histories against fresh controls, with independent landmarks for registration."
+        "Swap residues of material bet…"
       ]
     },
     {
       "id": "independence",
       "title": "Where the material of an object comes from existing organisms, could its capacity to transmit a trait still have arisen without descending from one?",
       "needs": [
-        "Link object, producer history and material provenance in the same record. Trace what arrived with the water and what nearby cells released. Check which of these sources could have supplied a ready-made particle, its building material or the ability to transmit a trait. Identify alternatives that remain observationally equivalent."
+        "Link object, producer history…"
       ]
     },
     {
       "id": "timing",
       "title": "Did the capacity to transmit a trait arise during observation, or was it first noticed then?",
       "needs": [
-        "Compare the same particle before and after the change. Bracket a specified transition on one continuous track, quantify pre-event detectability and constrain arrival or earlier competence."
+        "Compare the same particle bef…"
       ]
     },
     {
       "id": "frequency",
       "title": "What event frequency could our search have missed?",
       "needs": [
-        "Define the event and independent opportunities. Record how long and where the search ran. Bound detection efficiency on known controls before deriving an upper rate limit."
+        "Define the event and independ…"
       ]
     },
     {
       "id": "preservation",
       "title": "Could preparation, sectioning or minerals produce a fossil-like image?",
       "needs": [
-        "Test blinded classifications of known biological and abiotic structures at matched coordinates across imaging methods."
+        "Test blinded classifications…"
       ]
     }
   ],
   "source": "project",
   "_index": {
     "sha": "78d441193411872b2be79de04d5c7ba7cb5a5505",
-    "generator": 1,
-    "tried_llm": true,
+    "generator": 2,
     "name": "lifeform-wannabies",
     "url": "https://github.com/clickbytes/lifeform-wannabies",
     "description": "Projekt LIFE. Czy życie nadal powstaje na Ziemi? Przegląd badań i analiza danych o mikrożelach, dziedziczeniu i zapisie kopalnym.",
-    "pushed": "2026-12-04"
+    "pushed": "2026-12-04",
+    "stale": false,
+    "read_sha": "78d441193411872b2be79de04d5c7ba7cb5a5505"
   }
 }
