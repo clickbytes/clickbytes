@@ -25,11 +25,11 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.1.0 | 20 | 2 | 2026-12-04 | vendored |
-| [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies) | – | 0 | 0 | 2026-12-03 | plain |
+| [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies) | – | 0 | 0 | 2026-12-04 | plain |
 | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.2.0 | 4 | 0 | 2026-12-04 | vendored |
-| [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis) | – | 0 | 0 | 2026-12-03 | plain |
-| [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | – | 0 | 0 | 2026-12-02 | plain |
-| [time-matters](https://github.com/clickbytes/time-matters) | – | 0 | 0 | 2026-12-03 | plain |
+| [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis) | – | 0 | 0 | 2026-12-04 | plain |
+| [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | – | 0 | 0 | 2026-12-04 | plain |
+| [time-matters](https://github.com/clickbytes/time-matters) | – | 0 | 0 | 2026-12-04 | plain |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | 0.2.0 | 6 | 0 | 2026-12-04 | vendored |
 
 ### [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon)
