@@ -210,8 +210,9 @@ def read_project(p, cfg, force, use_llm):
     if not force and os.path.isfile(cached_path):
         cached = json.loads(read(cached_path))
         meta = cached.get("_index", {})
+        # A plain entry is read again whenever opencode may be called: the summary it lacks may work this time.
         if sha and meta.get("sha") == sha and meta.get("generator") == GENERATOR and \
-                not (use_llm and cached.get("source") == "plain" and meta.get("tried_llm") is False):
+                not (use_llm and cached.get("source") == "plain"):
             log("  unchanged at %s, from the cache" % sha[:7])
             return cached
     tmp = tempfile.mkdtemp(prefix="index-")
