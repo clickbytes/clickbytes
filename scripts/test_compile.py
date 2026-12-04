@@ -124,6 +124,21 @@ class Page(unittest.TestCase):
         self.assertIn("earlier commit (0ld5ha0)", readme)
 
 
+class Candidates(unittest.TestCase):
+    def test_every_project_with_a_finding_is_shown_before_any_gets_a_second(self):
+        def project(name, status, novelty, n):
+            d = C.normalise({"claims": [{"id": "%s-%d" % (name, i), "title": "t%d" % i, "status": status,
+                                         "novelty": novelty} for i in range(n)]}, name, "https://x/" + name)
+            d["_index"] = {"name": name, "url": "https://x/" + name}
+            return d
+        data = [project("strong", "derived", "new", 5), project("modest", "computed", "known", 3),
+                project("empty", "derived", "new", 0)]
+        top = C.candidates(data, 3, 3)
+        self.assertEqual(sorted(p["title"] for _s, p, _c in top), ["modest", "strong", "strong"])
+        self.assertEqual([s for s, _p, _c in top], sorted([s for s, _p, _c in top], reverse=True))
+        self.assertEqual(len(C.candidates(data, 3, 1)), 1)
+
+
 class Cache(unittest.TestCase):
     def test_a_cache_file_that_is_not_one_is_ignored(self):
         with tempfile.TemporaryDirectory() as tmp:

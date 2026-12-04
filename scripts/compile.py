@@ -440,13 +440,20 @@ def cell(s, limit=0):
 
 
 def candidates(data, per_project, total):
-    out = []
+    """The findings shown first. Every project that has one is represented by its best before any project gets a
+    second: a project whose results are checks of known work would otherwise never be seen beside new ones."""
+    first, rest = [], []
     for proj in data:
         scored = [(score(c, proj), c) for c in proj.get("claims", [])]
         scored = sorted([x for x in scored if x[0] is not None], key=lambda x: -x[0])[:per_project]
-        out += [(s, proj, c) for s, c in scored]
+        first += [(s, proj, c) for s, c in scored[:1]]
+        rest += [(s, proj, c) for s, c in scored[1:]]
+    first.sort(key=lambda x: -x[0])
+    rest.sort(key=lambda x: -x[0])
+    out = first[:total]
+    out += rest[:max(0, total - len(out))]
     out.sort(key=lambda x: -x[0])
-    return out[:total]
+    return out
 
 
 def narrative(top, cfg, use_llm):
