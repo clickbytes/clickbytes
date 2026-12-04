@@ -36,7 +36,7 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 | --- | --- | --- | --- | --- | --- |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.1.0 | 20 | 2 | 2026-12-04 | project |
 | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-04 | project |
-| [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.4.0 | 10 | 0 | 2026-12-04 | project |
+| [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.5.0 | 11 | 0 | 2026-12-04 | project |
 | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.204 | 106 | 0 | 2026-12-04 | project |
 | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | v0.2 | 3 | 0 | 2026-12-04 | project |
 | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.62 | 242 | 2 | 2026-12-04 | project |
@@ -63,12 +63,12 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 ### [Origins of Organization](https://github.com/clickbytes/origins-of-organization)
 
-- **Last decision** (I-0004, 2026-12-04 · cut neutral): Record the conditional result as C-0009.
+- **Last decision** (I-0005, 2026-12-04 · cut neutral): Record C-0011; keep T-0006 open because nine required intervals remain missing.
 - [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md) · computed · Depth alignment changes product yield at fixed depth-averaged inputs
-- [C-0009](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0009.md) · computed · Preparation order changes fresh-A wall retention in the specified synthetic shared-site scenario
-- [C-0010](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0010.md) · computed · Directional pulse-wash mesh refinement preserves finite-bin tracer observables
+- [C-0011](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0011.md) · computed · Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable
 - [C-0002](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0002.md) · computed · Log-linear interpolation beat the uniform reference for 25 of 28 chamber solutes and the normalization-only reference for 20 in a post hoc comparison
 - [C-0004](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0004.md) · computed · Two tracer solvers agreed within 5.56e-16 µM on the finest grid while mesh refinement changed local concentrations by up to 0.06422 µM
+- [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) · computed · Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved
 
 ### [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis)
 

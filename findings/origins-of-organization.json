@@ -2,10 +2,10 @@
   "schema": "clickbytes-findings/1",
   "title": "Origins of Organization",
   "repository": "https://github.com/clickbytes/origins-of-organization",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "state": "released",
   "released": {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "date": "2026-12-04"
   },
   "hypothesis": null,
@@ -15,7 +15,7 @@
       "reported": 0,
       "checked": 0,
       "reproduced": 0,
-      "computed": 8,
+      "computed": 9,
       "derived": 0,
       "open": 0,
       "refuted": 0,
@@ -24,12 +24,12 @@
     "questions_open": 4,
     "questions": 6,
     "decisions_in_force": 3,
-    "iterations_closed": 4,
+    "iterations_closed": 5,
     "sources": 18,
     "changes": {
       "for": 0,
       "against": 0,
-      "neutral": 6
+      "neutral": 7
     }
   },
   "claims": [
@@ -142,16 +142,27 @@
       "statement_check": "not compared",
       "introduced": "0.4.0",
       "statement": "For the v0.3.1 pulse-wash input at fixed 0.01 s maximum step, the maximum difference from the independent continuum result over 32 axial volume averages and six observation times was 0.008511 µM with centered advection at 64 axial cells, and 0.006129 µM at 128 cells. The 128×8×8 3D grid had 8,192 cells and gave the same result as the corresponding 2D slab. At those two x resolutions, upwind error…"
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparation/time combinations. All four preparations lack a justified complete interpolation interval at 0.5 and 1 hour; the 30-minute preparation also lacks one at 3 h…"
     }
   ],
   "overturned": [],
   "last_iteration": {
-    "id": "I-0004",
-    "path": "iterations/I-0004.md",
-    "title": "Does exposure order change fresh uptake on a finite-capacity surface?",
-    "question": "Q-0004",
+    "id": "I-0005",
+    "path": "iterations/I-0005.md",
+    "title": "Can a shared-site model predict age-dependent loss of preadsorbed PS-h during PS-d exchange?",
+    "question": "Q-0005",
     "closed": "2026-12-04",
-    "decision": "Record the conditional result as C-0009.",
+    "decision": "Record C-0011; keep T-0006 open because nine required intervals remain missing.",
     "direction": "neutral"
   },
   "open_questions": [
@@ -186,13 +197,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "c2adb9c6ddeac9115c599ad141c32fcff9d05e6e",
+    "sha": "65d8bf3c09b1a83123214c9f5a6b2f623e8fd35e",
     "generator": 2,
     "name": "origins-of-organization",
     "url": "https://github.com/clickbytes/origins-of-organization",
     "description": "",
     "pushed": "2026-12-04",
     "stale": false,
-    "read_sha": "c2adb9c6ddeac9115c599ad141c32fcff9d05e6e"
+    "read_sha": "65d8bf3c09b1a83123214c9f5a6b2f623e8fd35e"
   }
 }
