@@ -1,0 +1,173 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "half-life-3-demo",
+  "repository": "https://github.com/clickbytes/half-life-3-demo",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "The project proposes a popular-science, interactive view of the clickbytes lab's radiocarbon axis: the ¹⁴C of the carbon in carbon-based structures, how old it is, where it came from, how little has been measured, and where to look next. Every number on the page is to come from a lab table at a pinned tag, and the bomb-pulse curve is a labelled schematic.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "F-01",
+      "path": "ROADMAP.md",
+      "title": "The lens data are thin",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Of the 12 census classes with two or more lenses, 5 are in the spine, and about 3 keep two independent lenses at reading level A. The roadmap says this was recounted, in spine and out of spine."
+    },
+    {
+      "id": "F-02",
+      "path": "ROADMAP.md",
+      "title": "No marker separates any recorded twin pair after cleaning",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "After cleaning, no marker separates any recorded pair. The only recorded twin vector has 2 of 9 dimensions known."
+    },
+    {
+      "id": "F-03",
+      "path": "ROADMAP.md",
+      "title": "The molecular-complexity hypothesis is a debated proposal, not a matrix column",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The roadmap describes the molecular-complexity hypothesis as debated and keeps it out of the matrix columns."
+    },
+    {
+      "id": "F-04",
+      "path": "ROADMAP.md",
+      "title": "The Lost City case file keeps a radiocarbon-separation panel for pairs 5–8",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The site keeps a \"what radiocarbon cannot separate\" panel covering pairs 5–8 in the Lost City case file; the full twins matrix is assigned to recurrent-abiogenesis."
+    },
+    {
+      "id": "D-0004",
+      "path": "ROADMAP.md",
+      "title": "The road of precursors follows fate-of-carbon D-0004",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The road of precursors follows fate-of-carbon D-0004; its statuses come from claims' `shown` marks, and biomarkers stay off the road."
+    },
+    {
+      "id": "F-06",
+      "path": "ROADMAP.md",
+      "title": "Several proposed features were cut and a short radiocarbon-event strip was kept",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The review cut 3D molecules because SMILES has no coordinates and there are no conformers for large lipids, along with the L/D mirror, the broad history of science, d3-sankey and Scrollama. A strip of about 10 radiocarbon events was kept."
+    },
+    {
+      "id": "F-07",
+      "path": "ROADMAP.md",
+      "title": "The spine covers 97 natural classes, one card per census row",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The spine has 97 natural classes, and a card exists for every census row."
+    },
+    {
+      "id": "F-08",
+      "path": "ROADMAP.md",
+      "title": "Carbon pools remain static until fluxes are read from a source",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Carbon pools are shown statically until fluxes are read from IPCC AR6 Fig. 5.12."
+    },
+    {
+      "id": "F-09",
+      "path": "ROADMAP.md",
+      "title": "Data are split across repositories and read at pinned tags",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Census, lenses and the component dictionary live in half-life-3; twins live in recurrent-abiogenesis; clocks, pools and the radiocarbon history strip live in this repository's `data/`. The site reads upstream data at pinned tags."
+    },
+    {
+      "id": "F-10",
+      "path": "ROADMAP.md",
+      "title": "The JS bomb-pulse model is planned to match bomb_profiles.py at 6 points",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The v0.3 scope calls for a JS bomb-pulse and structure-profile model equal to `bomb_profiles.py` at 6 points, with static source pools from AR6 and GLODAP and a radiocarbon history strip with checked dates."
+    },
+    {
+      "id": "F-11",
+      "path": "README.md",
+      "title": "The bomb-pulse curve is schematic and labelled",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that every number on the page comes from a pinned lab table, while the bomb-pulse curve is schematic and labelled as such."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Which licence should the project use?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Where should each data set live?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Which proposed cuts should be accepted?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "In what order should versions v0.2–v0.6 be released?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "How should the debated molecular-complexity proposal be handled?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "f0328e2ab218812d01cea11836886ac1a51b9020",
+    "generator": 2,
+    "name": "half-life-3-demo",
+    "url": "https://github.com/clickbytes/half-life-3-demo",
+    "description": "The carbon clock: a popular-science, interactive view of the clickbytes lab's radiocarbon census (half-life-3)",
+    "pushed": "2026-12-05",
+    "stale": false,
+    "read_sha": "f0328e2ab218812d01cea11836886ac1a51b9020"
+  }
+}

@@ -2,7 +2,7 @@
   "schema": "clickbytes-findings/1",
   "title": "Recurrent Abiogenesis on Earth",
   "repository": "https://github.com/clickbytes/recurrent-abiogenesis",
-  "version": "5.204",
+  "version": "5.208",
   "state": null,
   "released": null,
   "hypothesis": "Is life still arising on Earth, and did it ever stop? The question is posed as a bound on an origination rate rather than as a verdict. No independent origin has been observed, no rate of origin measured and no bound set.",
@@ -19,8 +19,8 @@
       "2": 5
     },
     "conjectures": 25,
-    "questions": 50,
-    "questions_open": 30
+    "questions": 52,
+    "questions_open": 32
   },
   "claims": [
     {
@@ -176,7 +176,7 @@
       "novelty": "known",
       "statement_check": "found in part",
       "introduced": "v1.7-or-earlier",
-      "statement": "Prions have no nucleic acid, yet they mutate and are selected. In cell culture, variants adapted to the cells outcompeted variants adapted to brain, and the reverse on return to brain. New strains have also been generated de novo in cell-free systems. Under the hypothesis: A second kind of heredity, carried by protein shape, exists and can start from nothing but the protein.",
+      "statement": "Prions have no nucleic acid, yet they mutate and are selected. In cell culture, variants adapted to the cells outcompeted variants adapted to brain, and the reverse on return to brain. New strains have also been generated de novo in cell-free systems. [Added under task T-0362.] Sense note (task T-0362): \"new\" here is ambiguous between `new:within-lineage` and `new:to-nature`; see VOCABULARY.md. U…",
       "weight": 1
     },
     {
@@ -812,7 +812,7 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "v1.7-or-earlier",
-      "statement": "A deep-subsurface bacterium has genomes more than 99.2% identical on three continents. The authors rejected recent dispersal and concluded that it barely evolved since the populations were separated. Under the hypothesis: The same data fit a young lineage that spread recently. Dispersal was rejected partly because the organism was not found in surface samples, which is an argument from non-detect…",
+      "statement": "A deep-subsurface bacterium has genomes more than 99.2% identical on three continents. The authors rejected recent dispersal and concluded that it barely evolved since the populations were separated. [added under task T-0361] The study analysed 126 of 150 single amplified genomes. Their completeness was <1–67%. The abstract gives average identity above 99.2%, while the results give above 99.5%. I…",
       "weight": 1
     },
     {
@@ -920,7 +920,7 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "v1.7-or-earlier",
-      "statement": "In vitro selection from an unbiased sample of random sequences, under near-physiological conditions, recovered the hammerhead motif as the most common self-cleaving RNA structure. The authors titled the result as evidence of multiple origins for that ribozyme. Under the hypothesis: A functional replicator component can be found from nothing, repeatedly, with no ancestry involved. Independent begi…",
+      "statement": "In vitro selection from an unbiased sample of random sequences, under near-physiological conditions, recovered the hammerhead motif as the most common self-cleaving RNA structure. The authors titled the result as evidence of multiple origins for that ribozyme. Under the hypothesis: A functional replicator component can be found again from random pools, repeatedly (`independent:from-lineage`, in v…",
       "weight": 0
     },
     {
@@ -1298,12 +1298,12 @@
   ],
   "overturned": [],
   "last_iteration": {
-    "id": "D-0045",
-    "path": "decisions/D-0045.md",
-    "title": "Outstanding work is a kind of record, the task, and the list of it is generated",
+    "id": "D-0046",
+    "path": "decisions/D-0046.md",
+    "title": "Adopt the controlled vocabulary of likeness",
     "question": "",
     "closed": "",
-    "decision": "A thing owed is a task: `tasks/T-NNNN.md`, with a `status` (open, done, dropped, superseded), a `sort` (work, decide, blocked: the three marks of the old list), a `needs` with the values a question has, the version or date that `raised` it, and `checked`, which says whether anyone has confirmed it since it was written.",
+    "decision": "The controlled vocabulary of likeness in recurrent-abiogenesis docs/VOCABULARY.md defines, for this repository, the six causes of likeness, the nine dimensions of comparison, the terms listed there and the senses of the general words.",
     "direction": null
   },
   "open_questions": [
@@ -1525,17 +1525,31 @@
       "needs": [
         "data"
       ]
+    },
+    {
+      "id": "Q-051",
+      "title": "Which substitutes for time (space, archives, acceleration, accumulated traces) can refute a conjecture about events rarer than the window of observation?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-052",
+      "title": "Which pattern of the D1-D9 vector, and which cause of likeness, would mark an independent start, and does any known pair show it?",
+      "needs": [
+        "data"
+      ]
     }
   ],
   "source": "project",
   "_index": {
-    "sha": "94365ba8c9b5b039088ecaec45d21a7d518f13db",
+    "sha": "cbf046ba55f1aa206c34ace1ce5a02bf581f34f1",
     "generator": 2,
     "name": "recurrent-abiogenesis",
     "url": "https://github.com/clickbytes/recurrent-abiogenesis",
     "description": "Recurrent Abiogenesis on Earth: hypothesis paper, dossier and v2 working split. Not peer reviewed.",
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "stale": false,
-    "read_sha": "94365ba8c9b5b039088ecaec45d21a7d518f13db"
+    "read_sha": "cbf046ba55f1aa206c34ace1ce5a02bf581f34f1"
   }
 }

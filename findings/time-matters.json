@@ -2,20 +2,20 @@
   "schema": "clickbytes-findings/1",
   "title": "HRCM: the relational time of matter",
   "repository": "https://github.com/clickbytes/time-matters",
-  "version": "0.10.63",
+  "version": "0.10.66",
   "state": "released",
   "released": {
-    "version": "0.10.63",
+    "version": "0.10.66",
     "date": "2026-12-04"
   },
   "hypothesis": "There may exist a more fundamental structure, independent of any distinguished observer, provisionally called binding. We do not prejudge its nature, nor do we regard time, space, matter, the wave function, the division into systems or even dynamics as fundamental in advance. We investigate whether their known properties can be recovered from consistent rules of admissible states, processes or histories. The aim is not only to reproduce the laws of physics, but also to explain where the possibility of physical measurement and of a common description of reality comes from. Every concrete realisation must have explicit assumptions, mathematical consequences and conditions for rejection.",
   "counts": {
     "claims": {
       "assumed": 13,
-      "derived": 73,
+      "derived": 74,
       "checked": 3,
       "reproduced": 24,
-      "computed": 54,
+      "computed": 56,
       "reported": 10,
       "open": 48,
       "answered": 18,
@@ -23,8 +23,8 @@
       "withdrawn": 1
     },
     "by_direction": {
-      "d5": 22,
-      "d1": 130,
+      "d5": 24,
+      "d1": 131,
       "d4": 16,
       "d3": 25,
       "core": 52
@@ -2430,6 +2430,17 @@
       "statement": "For the smooth scalar-kick pair with masses (0.2,0.4), depth 0.04, physical ranges 8 and 16 and the six frozen refinements, the sparse and independent transfer estimates agree within 2e-7 in Q and 1e-8 in physical rest energy on all eight replicated larger rings. Nevertheless 17 of 24 primary rings fail the cut-tail requirement, no complete numerical level/gap enclosure is supplied, and both cont…"
     },
     {
+      "id": "D1-127",
+      "path": "claims/README.md#d1-127",
+      "title": "Two mass-linear split steps cannot have an exact common rate on a regular open patch",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.10.66",
+      "statement": "For U=W_cd W_ab with the repository split-step convention, coin angles a*m,b*m,c*m,d*m and nonnegative constants a+b+c+d=1, no regular eigenphase patch admits omega_m=F(omega_k) for a continuously differentiable F. The exclusion includes every simplex face and vertex. A zero Hessian on any real open patch would force a locally simple complex branch point onto k=i*m/2; the resulting entire trace i…"
+    },
+    {
       "id": "D3-001",
       "path": "claims/README.md#d3-001",
       "title": "A change of units leaves every cycle count unchanged",
@@ -2725,6 +2736,28 @@
       "statement_check": "not compared",
       "introduced": "0.9.7",
       "statement": "In a network with gaps a_i and couplings J_ij, co-located clocks of different gaps are shifted by the same fraction for every configuration of the sources if and only if J_ij = a_i g_j, with g_j independent of the clock. Applied to every clock as a source as well, this gives J_ij = kappa_ij a_i a_j: a coupling between the energies of the clocks."
+    },
+    {
+      "id": "D5-013",
+      "path": "claims/README.md#d5-013",
+      "title": "Bounded clock agreement and a common factor are distinct tests",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.10.64",
+      "statement": "In the frozen three-rotor and four-qubit study of issue #17, all eligible rotor pair bounds hold, while differential rotor energy changes fail the rank-one rate test. In the quantum network, transported physical probes agree across five canonical descriptions: standard, ground-source and uniformly scaled controls have rank-one compatible calibrated rates, whereas doubling only one source coupling…"
+    },
+    {
+      "id": "D5-014",
+      "path": "claims/README.md#d5-014",
+      "title": "Basis records preserve information under supported storage, while agreement alone does not",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.10.65",
+      "statement": "In the frozen four-qubit record study, copying orthogonal source symbols into blank registers and then applying diagonal storage preserves disjoint physical conditional distributions and the fixed decoder. All eligible leakage checks under the specified source or register transitions satisfy min(1,t^2*(sum|g|)^2) to the frozen tolerance. Physical-observable transport preserves the predictions in…"
     }
   ],
   "overturned": [
@@ -2732,12 +2765,12 @@
     "D3-003"
   ],
   "last_iteration": {
-    "id": "0.10.63",
+    "id": "0.10.66",
     "path": "CHANGELOG.md",
-    "title": "Release 0.10.63",
+    "title": "Release 0.10.66",
     "question": "",
     "closed": "2026-12-04",
-    "decision": "Finite-range pair execution limit (#14, D1-126). Three independently sealed methods reproduce 24 sparse-ring, 8 transfer and 36 continuum samples. All eight discrete comparisons pass the numerical agreement tolerances, but 17 primary rings fail the cut-tail rule, numerical spectral/error enclosures are absent and both continuum error indicators exceed the frozen target. Both ranges remain unresol…",
+    "decision": "Exact restricted-locality exclusion (#16, D1-127). Two independently sealed proofs and exact symbolic checks exclude every coefficient tuple of the frozen mass-linear two-split-step family, including its boundary. A simple complex branch point would have to move along k=i*m/2, contradicting the entire trace's periodicity and rest normalization; independent exponential and harmonic-growth argument…",
     "direction": null
   },
   "open_questions": [
@@ -2949,13 +2982,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "feae255f6586d0d20c9c13c5c4d04a217dfb2345",
+    "sha": "7dbacb507d43f68610b8cdb52d71c147759b1d9d",
     "generator": 2,
     "name": "time-matters",
     "url": "https://github.com/clickbytes/time-matters",
     "description": "HRCM: a research programme on the relational time of matter - hypothesis, registry of claims, proofs and computational checks",
     "pushed": "2026-12-04",
     "stale": false,
-    "read_sha": "feae255f6586d0d20c9c13c5c4d04a217dfb2345"
+    "read_sha": "7dbacb507d43f68610b8cdb52d71c147759b1d9d"
   }
 }

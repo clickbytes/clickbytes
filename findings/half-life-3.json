@@ -1,0 +1,460 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Half-Life 3",
+  "repository": "https://github.com/clickbytes/half-life-3",
+  "version": "0.7.0",
+  "state": "released",
+  "released": {
+    "version": "0.7.0",
+    "date": "2026-12-05"
+  },
+  "hypothesis": null,
+  "counts": {
+    "claims": {
+      "assumed": 0,
+      "reported": 26,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 6,
+      "derived": 0,
+      "open": 0,
+      "refuted": 0,
+      "withdrawn": 1
+    },
+    "questions_open": 5,
+    "questions": 10,
+    "decisions_in_force": 10,
+    "iterations_closed": 7,
+    "sources": 30,
+    "changes": {
+      "for": 0,
+      "against": 7,
+      "neutral": 1
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "S01 Marine microgels and gel particles: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (Marine microgels and gel particles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "S02 Marine snow aggregates: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (Marine snow aggregates), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "S05 Photogranule fragments: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (Photogranule fragments), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "S06 BA3A borehole vesicles: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (BA3A borehole vesicles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "S07 Nanobes: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (Nanobes), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "S09 Lost City C2–C4 hydrocarbons: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (Lost City C2–C4 hydrocarbons), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "S11 Lake particles: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (Lake particles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "S13 Desulforudis audaxviator biomass: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (Desulforudis audaxviator biomass), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0009",
+      "path": "claims/C-0009.md",
+      "title": "S14 Obelisks and viroids: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No measurement of the radiocarbon content of the suspect's own carbon (Obelisks and viroids), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted."
+    },
+    {
+      "id": "C-0010",
+      "path": "claims/C-0010.md",
+      "title": "S03 Vesicle populations that grow and divide: radiocarbon does not apply",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "The suspect is a laboratory population whose carbon is the supplied reagents; a radiocarbon reading would date the reagents, not a natural process."
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "S12 Compartments of H1 and H2: radiocarbon does not apply",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "The suspect is a model in origins-of-organization; it has no carbon to measure."
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "S04 Bright structure in rewetted soil crust: the crust's organic carbon is measured, the structure is not",
+      "type": "observation",
+      "status": "withdrawn",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Dümig et al. 2014 measured the radiocarbon of the organic carbon of biological soil crusts (algae- and moss-dominated) on a natural and an experimental dune in NE Germany (location from a search summary). The preprint abstract reports two organic carbon pools: recent crust-derived carbon and old lignite-derived carbon in the substrate. The bright structure itself has no measurement; a secondary a…"
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "S08 Lost City methane: its carbon is radiocarbon-dead",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "0.1.0",
+      "statement": "Lang et al. (2018, Table 1) compile Lost City methane values from earlier work (their refs 13 and 21: Proskurowski et al. 2008; Kelley et al. 2005): F¹⁴C 0.002 to 0.006, δ¹³C −13.6 to −9.3 ‰, concentration 890 to 1,980 µmol/L. The authors describe it as \"¹⁴C-free methane\". Neither earlier source was read here."
+    },
+    {
+      "id": "C-0014",
+      "path": "claims/C-0014.md",
+      "title": "S10 Lost City formate and dissolved organic carbon: formate carbon is dead where least mixed, the DOC has no record",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "0.1.0",
+      "statement": "Lang et al. (2018, Table 1) measured formate F¹⁴C in Lost City vent fluids collected in 2003 by DSV Alvin: Marker 2, 0.09 ± 0.09 (one standard deviation; two-sigma upper bound about 0.27); Markers B and 3, 0.14 to 0.56; Marker C, too little formate. They read B and 3 as mixtures of ¹⁴C-free formate with modern seawater-derived carbon, with a ¹⁴C-free end-member of 112 ± 20 µmol/L at Markers C, 2…"
+    },
+    {
+      "id": "C-0015",
+      "path": "claims/C-0015.md",
+      "title": "S04 Bright structure in rewetted soil crust: no radiocarbon measurement of its own carbon was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found."
+    },
+    {
+      "id": "C-0016",
+      "path": "claims/C-0016.md",
+      "title": "S16 Lost City chimney organic matter: its carbon is mixed, and its lipids carry a large 14C-free component",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "0.2.0",
+      "statement": "Lang et al. (2018, Table 1) report the radiocarbon of chimney total organic carbon at Lost City as F¹⁴C 0.480 to 0.888. They report lipids from the Marker 7 chimney (sampled 2005) as F¹⁴C 0.13 ± 0.02 (C16:0 fatty acid), 0.68 ± 0.03 (C16:1 and C18:1 fatty acids), 0.17 ± 0.02 (squalene), 0.22 ± 0.02 (phytanic acid) and 0.24 to 0.49 (individual pentamethylicosanes; 0.39 ± 0.02 for the PMI plus unres…"
+    },
+    {
+      "id": "C-0017",
+      "path": "claims/C-0017.md",
+      "title": "In 4 of 18 solid-dose pairs, two carbon-rich ferrihydrite coprecipitates keep more ferrihydrite than their remaining old iron can account for",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "Of the eighteen solid-dose pairs of fate-of-carbon's iron-exchange experiment (ThomasArrigo et al. 2018 tables), four keep more ferrihydrite than the most their remaining old iron can account for. They are the two richest in carbon (Fh-PGA_1.2 and Fh-PGA_2.5), at 1.0 and 5.0 mmol/L: by 4.4, 7.6, 21.6 and 26.3 points. This holds if diffraction percentages are read as shares of the iron. The other…"
+    },
+    {
+      "id": "C-0018",
+      "path": "claims/C-0018.md",
+      "title": "A natural peatland floc keeps its ferrihydrite within what its remaining old iron can account for",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "For the natural peatland floc 5S of the same experiment, the ferrihydrite found is 60.27, 59.83 and 57.73 % at 0.5, 1.0 and 5.0 mmol/L. The most its old iron can account for is 94.3, 89.1 and 67.9 %, so it stays 34.0, 29.2 and 10.1 points within the old material, although up to 32.1 % of its iron is new."
+    },
+    {
+      "id": "C-0019",
+      "path": "claims/C-0019.md",
+      "title": "Other mineral exchange cases do not give form after exchange in a computable form",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "X10–X14: goethite (about 90 % and near-complete exchange, form reported unchanged in words), magnetite (54 to 71 %), hematite (about 5 and 25 %) and carbonates (⁴³Ca) give no percentage of form or function after exchange in what was read."
+    },
+    {
+      "id": "C-0020",
+      "path": "claims/C-0020.md",
+      "title": "Catalyst films with isotope-traced renewal do not separate kept function from a residual old core",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "For the Fe–Ni catalyst of Chung et al. 2020 (reanalysed in recurrent-abiogenesis FM-007), activity is 102.74 % with iron supply, with 72.39 % of the final iron new. It falls to 13.73 % without supply, with an old-iron signal of 26.90 %. Activity per old atom is unknown, and the isotope and activity measurements come from different specimens. The cobalt-phosphate film of Lutterman et al. 2009 give…"
+    },
+    {
+      "id": "C-0021",
+      "path": "claims/C-0021.md",
+      "title": "No non-living organic structure with isotope-traced exchange and a measured form or function was found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "The only non-living organic case found is the adsorbed polystyrene layer of origins-of-organization (its claim five and source thirteen: protonated chains replaced by deuterated ones; Frantz and Granick). It gives amounts in plotted log units and no form or function. Two abstract-level queries each for hydrogels, microgels and biofilm matrices returned no eligible case."
+    },
+    {
+      "id": "C-0022",
+      "path": "claims/C-0022.md",
+      "title": "Living tissues read here keep form either without renewing their material or while renewing it",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "The Achilles tendon core (Heinemeier et al. 2013) and the lens nucleus (Lynnerup et al. 2008) are essentially not renewed after growth (bomb radiocarbon). Adipose tissue keeps its cell number while about a tenth of its cells are replaced each year (Spalding et al. 2008). Long-lived brain proteins are known qualitatively (Savas et al. 2012; Toyama et al. 2013). None of these gives form or function…"
+    },
+    {
+      "id": "C-0023",
+      "path": "claims/C-0023.md",
+      "title": "S15 Dallol sterile brines: no organic structure and no carbon measurement are reported",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "Moors et al. 2023 report that in the Dallol waters that are saturated in NaCl and extremely acidic, no life could be detected by the methods they name (physico-chemistry, mineralogy, ATP, 16S rDNA, culture). For the Mg/Ca chaotropic brines, Belilla et al. 2019 describe barriers to life; their abstract does not say \"no life detected\" in those words. No organic structure, and no measurement of orga…"
+    },
+    {
+      "id": "C-0024",
+      "path": "claims/C-0024.md",
+      "title": "S17 Mponeng: H2 is measured in the setting, and life lives on it",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "At 2.8 km depth in Archaean metabasalt a microbial community is sustained by geologically produced H₂ and sulfate, with no apparent reliance on photosynthetic substrates (Lin et al. 2006, abstract). That the site is Mponeng, and that the H₂ and sulfate are radiolytic, comes from outside the abstract (the full text was not read). Radiolysis and hydration (serpentinization) in Precambrian continent…"
+    },
+    {
+      "id": "C-0025",
+      "path": "claims/C-0025.md",
+      "title": "S17 Kidd Creek: small organics reported as abiotic, in fluids with a noble-gas residence time of at least 1.5 billion years; no radiocarbon",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "Fluids in a deep mine at Timmins, Ontario (identified as Kidd Creek from outside the abstract) have a minimum mean residence time of about 1.5 billion years from noble gases (Holland et al. 2013). The age is that of the fluid's noble gases, not of its carbon; carbon that stayed closed in them would be radiocarbon-dead, but no ¹⁴C was measured, and mixing with younger water and contamination by mi…"
+    },
+    {
+      "id": "C-0026",
+      "path": "claims/C-0026.md",
+      "title": "S17 Radiolytic organic synthesis in uranium-rich rock: no measurement found",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "No measurement of radiolytic organic synthesis in uranium-rich rock was found. At the Oklo natural reactors, organic matter (bitumen) is associated with the reactors (Nagy et al. 1991, secondary); its origin and isotopes are not used here."
+    },
+    {
+      "id": "C-0027",
+      "path": "claims/C-0027.md",
+      "title": "Halite fluid inclusions about 830 million years old preserve putative cells and organic matter from a time when life existed",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "Primary halite fluid inclusions about 830 million years old hold putative cells and organic matter, seen by optical petrography (Schreder-Gomes et al. 2022); no carbon data are given. They record a time when life already existed and are an archive, not a setting without life."
+    },
+    {
+      "id": "C-0028",
+      "path": "claims/C-0028.md",
+      "title": "Of the proposed studies, only two inform models of nature at an acceptable cost; the rest test methods, because their material is made in the laboratory or by life",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "With house likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome and costs (analysis/voi.py, data/study-ranking.csv), four of ten proposed studies are about nature. The other six cannot meet claim A of the frame: two are simulations, and four use laboratory material or material made by life (P1 microgels, P3, P4 archives, P5). Their outcome is not more likely under one m…"
+    },
+    {
+      "id": "C-0029",
+      "path": "claims/C-0029.md",
+      "title": "A radiocarbon profile across a structure tells layered growth from replacement only for structures about a millimetre thick and layered since before about 1990, given an independent reservoir offset",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "On a schematic atmospheric curve, with laser-ablation spots of 100 µm, an assumed precision of 0.015 F¹⁴C per spot and a free reservoir offset (analysis/bomb_profiles.py, data/bomb-profiles.csv): - flat profiles cannot be told from one another, whatever their level: one-pool replacement at any turnover, two pools and a passive pool; - growth in layers since 2005 cannot be told from a flat profile…"
+    },
+    {
+      "id": "C-0030",
+      "path": "claims/C-0030.md",
+      "title": "The count of the lab's cases on the ladder cannot show whether the middle in nature is empty: no case could enter that cell as measured and not met",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life. With the mappings used, no case could have entered that cell as measured and not met, so the count is uninformative about it. Rung 1 without life is laboratory only (24 cases: 4 met as accounting, none against the fresh-structure null). Among the suspects, o…"
+    },
+    {
+      "id": "C-0031",
+      "path": "claims/C-0031.md",
+      "title": "Of 97 classes of natural carbon-based structures, the radiocarbon of the structure itself is measured in six, and an offset from the structure's own source pool is read in three",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "The census (Q-0009; D-0009 as amended by D-0010) holds 131 classes of carbon-based structure. Of these, 97 are structures in nature: the rest are dispersed molecules, laboratory references or duplicates. Among the 97: - **six measured at the structure itself:** soot and black carbon in ice and air (two classes), silica-sinter organics, structural biopolymer remains, proteinaceous deep-sea corals…"
+    },
+    {
+      "id": "C-0032",
+      "path": "claims/C-0032.md",
+      "title": "Two classes pass the gate for persons of interest, deep hot subseafloor sediments and serpentinite-hosted organic matter, and neither has its own carbon measured for radiocarbon",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "Under D-0010 a class passes the gate for persons of interest only when three things hold together: - it is a structure; - a search for life with a quoted limit failed; - its own carbon could be older than its local source pool. Two classes pass: - **organics of the Nankai Trough sediments** in zones without detected life (Heuer et al. 2020; quantification limit 16 cells per cm³, Beulig et al. 202…"
+    },
+    {
+      "id": "C-0033",
+      "path": "claims/C-0033.md",
+      "title": "Lenses other than radiocarbon reach few census classes: two natural structures have two independent lenses at abstract level, nine have any",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.7.0",
+      "statement": "Of the 97 structures in nature in the census, nine have at least one lens other than radiocarbon applied to their own material at abstract level or better. The lenses are: - other clocks; - pathway isotopes; - labels; - chirality; - distribution of compounds. Eleven have one if lenses read on a host mineral are counted too. Two structures have two independent lenses at that level: - GP06, methane…"
+    }
+  ],
+  "overturned": [
+    "C-0012"
+  ],
+  "last_iteration": {
+    "id": "I-0007",
+    "path": "iterations/I-0007.md",
+    "title": "Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses?",
+    "question": "Q-0010",
+    "closed": "2026-12-05",
+    "decision": "Lenses are lab data keyed by census class; the public site reads them at this version (half-life-3-demo issue 26).",
+    "direction": "against"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0001",
+      "title": "What is the hypothesis, stated so that an observation could refute it?",
+      "needs": [
+        "author"
+      ]
+    },
+    {
+      "id": "Q-0002",
+      "title": "Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0004",
+      "title": "When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0006",
+      "title": "Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0009",
+      "title": "Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "project",
+  "_index": {
+    "sha": "742004da3eedbb578716c27d95865fe6c097e6c3",
+    "generator": 2,
+    "name": "half-life-3",
+    "url": "https://github.com/clickbytes/half-life-3",
+    "description": "Round up the suspects: radiocarbon case files for structures that might be the start of life. Research programme, not peer reviewed.",
+    "pushed": "2026-12-05",
+    "stale": false,
+    "read_sha": "742004da3eedbb578716c27d95865fe6c097e6c3"
+  }
+}

@@ -12,7 +12,7 @@
   "counts": {
     "claims": {
       "assumed": 6,
-      "reported": 50,
+      "reported": 51,
       "checked": 6,
       "reproduced": 1,
       "computed": 11,
@@ -23,7 +23,7 @@
     },
     "questions_open": 14,
     "questions": 16,
-    "decisions_in_force": 5,
+    "decisions_in_force": 6,
     "iterations_closed": 2,
     "sources": 59,
     "changes": {
@@ -890,6 +890,17 @@
       "statement_check": "not compared",
       "introduced": "0.2.0",
       "statement": "This is the second half of prediction R2 of I-0002, kept as a claim because it did not stand. It was written on 4 December 2026 before any abstract of that iteration was opened: the steps `chains` and `bodies` have no claim marked `earth` or `space`. The condition written beside it was that it fails if an abstract reports a chain or a body formed in nature with no living thing making it. The iter…"
+    },
+    {
+      "id": "C-0079",
+      "path": "claims/C-0079.md",
+      "title": "Lost City methane has a documented living rival on carbon free of 14C, and its C2-C4 hydrocarbons have no radiocarbon",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "In the same Lost City field as the methane of C-0044 and the C2–C4 hydrocarbons of C-0045, lipids of the dominant archaea (Methanosarcinales, methanogens) \"largely lack ¹⁴C\" (Lang et al. 2018, Table 1, Marker 7: squalene F¹⁴C 0.17, phytanic acid 0.22, individual PMIs 0.24 to 0.49; bacterial fatty acids 0.13 to 0.68). In the same table the methane is ¹⁴C-free (F¹⁴C 0.002 to 0.006, compiled), while…"
     }
   ],
   "overturned": [
@@ -1008,13 +1019,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "2a56f65b4d02de928744c5920612afee3bf098e9",
+    "sha": "8a0af3ef2c620c86ca9420321d6ee9b9bdc8ea49",
     "generator": 2,
     "name": "fate-of-carbon",
     "url": "https://github.com/clickbytes/fate-of-carbon",
     "description": "Research compendium on the fate of carbon in natural structures that keep a property while their material is exchanged",
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "stale": false,
-    "read_sha": "2a56f65b4d02de928744c5920612afee3bf098e9"
+    "read_sha": "8a0af3ef2c620c86ca9420321d6ee9b9bdc8ea49"
   }
 }

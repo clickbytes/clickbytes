@@ -8,38 +8,40 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 ## Most interesting findings
 
-- A derived result says a harmonic oscillator reading its own Jacobi time with nominal energy (1 + eps) times its true energy undercounts each period by (2/pi) arctan(sqrt(eps)), which is (2/pi) sqrt(eps) to leading order, while free motion undercounts by 1 - (1 + eps)^(-1/2), which is eps/2 to leading order; for eps < 0 the oscillator's reading does not exist near its turning points. [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
-- In a derived tunnelling result for a pairwise-coupled network of n >= 3 clocks, the reading that leaves out flip F_b has only single-clock and pairwise terms if and only if g_b = 0, and the number of such readings equals the number of vanishing amplitudes: all n + 1 without tunnelling, exactly one when every clock of one reading tunnels. [D5-009](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d5-009)
-- A refuted claim held that no chain and no body is marked as found on the Earth or beyond it; its stated failure condition was that an abstract reports a chain or a body formed in nature with no living thing making it. [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md)
-- For the two coprecipitates richest in carbon, Fh-PGA_1.2 (11.5 percent of dry mass, 1.19 moles per mole of iron) and Fh-PGA_2.5 (16.7 percent, 2.47), a computed result reports that about a third of the iron is new after five weeks at the highest dose while diffraction still finds 85 and 94 percent ferrihydrite. [C-0010](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0010.md)
-- A checked prediction that a bright structure appears in rewetted soil crust where the dry panel shows none holds, but the card closed as no record because the article offers no accession, repository or deposit, only two PDF supplements, and says raw image data and segmentation models are available upon request. [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md)
-- A computed result in a synthetic periodic domain at 0.2 s found co-located reactants produced more P than the homogeneous reference and opposed layers produced less, at each of three mesh spacings, while the linear control agreed between 2D and depth-averaged 3D within 1e-10 µM. [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md)
-- An open claim describes Parakaryon myojinensis as one cell collected from a worm at 1,240 m depth and studied by electron microscopy, but an unverified-in-part note says the abstract gives the deep sea off Japan, the size and the single nucleoid membrane, not the depth, the worm or the count of one cell. [9.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-09.01.md)
-- A reproduced MINOS March-April 2012 result uses rounded published time-of-flight summaries to give v/c - 1 = 9.798662392762e-7 and a combined timing uncertainty of 1.062306618295e-6, rounding to the published (1.0 +/- 1.1)e-6. [C-0003](https://github.com/clickbytes/time-matters-paradox-studies/blob/HEAD/claims/C-0003.md)
+- A derived claim finds that a harmonic oscillator reading its own Jacobi time with nominal energy (1 + eps) times its true energy, eps >= 0, undercounts each period by (2/pi) arctan(sqrt(eps)), while a body in free motion undercounts by 1 - (1 + eps)^(-1/2). [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
+- A derived claim says a path-length clock stays accurate while kinetic energy stays above T_min and energy stays within dE <= T_min / 2, with an error bound whose first term is attained by free motion and cannot be improved. [D1-004](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-004)
+- A computed polymer-exchange result reports that correcting one calibration point changed forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved. [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md)
+- A refuted claim states that no chain and no body is marked as found on the Earth or beyond it. [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md)
+- A computed census finding reports that of 97 structures in nature, nine have at least one lens other than radiocarbon at abstract level or better, and two structures have two independent lenses at that level. [C-0033](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0033.md)
+- An open claim describes Parakaryon myojinensis as one cell, collected from a worm at 1,240 m depth and studied by electron microscopy, while marking the depth, the worm and the count of one cell as unverified in part. [9.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-09.01.md)
+- A reproduced claim finds that rounded MINOS March-April 2012 time-of-flight summaries give v/c - 1 = 9.798662392762e-7 and a combined timing uncertainty of 1.062306618295e-6, rounding to the published (1.0 +/- 1.1)e-6. [C-0003](https://github.com/clickbytes/time-matters-paradox-studies/blob/HEAD/claims/C-0003.md)
+- A checked card reports that two constructed ten-slice stacks give the same projection of a wet soil-crust patch even though they place it at different depths. The public supplements lack the individual slices for the dry and wet field in Fig. 4P–Q. [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md)
 
 | Finding | Project | Status | Novelty |
 | --- | --- | --- | --- |
 | [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002) An oscillator is a square-root clock | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | derived | new |
 | [D1-004](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-004) A clock read from the length of its path: when it is good | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | derived | new |
-| [D5-009](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d5-009) Tunnelling selects the reading | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | derived | new |
+| [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | new |
 | [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md) No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration) | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | refuted | – |
-| [C-0010](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0010.md) In the two coprecipitates richest in carbon, about a third of the iron is new after five weeks at the highest dose, and diffraction still finds 85 and 94 perce… | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | computed | reformulation |
-| [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md) A bright structure appears in rewetted soil crust where the dry panel shows none: the card closed as no record | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | checked | – |
-| [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md) Depth alignment changes product yield at fixed depth-averaged inputs | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | reformulation |
+| [C-0033](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0033.md) Lenses other than radiocarbon reach few census classes: two natural structures have two independent lenses at abstract level, nine have any | [Half-Life 3](https://github.com/clickbytes/half-life-3) | computed | – |
 | [9.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-09.01.md) Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | open | – |
 | [C-0003](https://github.com/clickbytes/time-matters-paradox-studies/blob/HEAD/claims/C-0003.md) MINOS timing summaries reproduce the published fractional speed result | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | reproduced | known |
+| [F-01](https://github.com/clickbytes/half-life-3-demo/blob/HEAD/ROADMAP.md) The lens data are thin | [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | supported | – |
+| [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md) A bright structure appears in rewetted soil crust where the dry panel shows none: the card closed as no record | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | checked | – |
 | [CLM-001.1](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md) Shape persists | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | open | – |
 
 ## Projects
 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
-| [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.2.0 | 75 | 3 | 2026-12-04 | project |
-| [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-04 | project |
-| [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.6.0 | 13 | 0 | 2026-12-04 | project |
-| [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.204 | 106 | 0 | 2026-12-04 | project |
+| [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.2.0 | 76 | 3 | 2026-12-05 | project |
+| [Half-Life 3](https://github.com/clickbytes/half-life-3) | 0.7.0 | 32 | 1 | 2026-12-05 | project |
+| [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | – | 11 | 0 | 2026-12-05 | summary |
+| [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-05 | project |
+| [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.8.0 | 16 | 0 | 2026-12-05 | project |
+| [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.208 | 106 | 0 | 2026-12-05 | project |
 | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | v0.2 | 3 | 0 | 2026-12-04 | project |
-| [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.63 | 243 | 2 | 2026-12-04 | project |
+| [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.66 | 246 | 2 | 2026-12-04 | project |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | 0.2.0 | 6 | 0 | 2026-12-04 | project |
 
 ### [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon)
@@ -54,6 +56,27 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 - [C-0022](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0022.md) · refuted · In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon per iron it is at least half of what it is at the lowest (a prediction of the fi…
 - **Overturned:** [C-0021](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0021.md) The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a pred…; [C-0022](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0022.md) In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon…; [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md) No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second itera…
 
+### [Half-Life 3](https://github.com/clickbytes/half-life-3)
+
+- **Last decision** (I-0007, 2026-12-05 · cut against): Lenses are lab data keyed by census class; the public site reads them at this version (half-life-3-demo issue 26).
+- [C-0033](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0033.md) · computed · Lenses other than radiocarbon reach few census classes: two natural structures have two independent lenses at abstract level, nine have any
+- [C-0028](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0028.md) · computed · Of the proposed studies, only two inform models of nature at an acceptable cost; the rest test methods, because their material is made in the laboratory or by life
+- [C-0029](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0029.md) · computed · A radiocarbon profile across a structure tells layered growth from replacement only for structures about a millimetre thick and layered since before about 1990, given an independent reservoir offset
+- [C-0030](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0030.md) · computed · The count of the lab's cases on the ladder cannot show whether the middle in nature is empty: no case could enter that cell as measured and not met
+- [C-0031](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0031.md) · computed · Of 97 classes of natural carbon-based structures, the radiocarbon of the structure itself is measured in six, and an offset from the structure's own source pool is read in three
+- **Overturned:** [C-0012](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0012.md) S04 Bright structure in rewetted soil crust: the crust's organic carbon is measured, the structure is not
+
+### [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo)
+
+> The project proposes a popular-science, interactive view of the clickbytes lab's radiocarbon axis: the ¹⁴C of the carbon in carbon-based structures, how old it is, where it came from, how little has been measured, and where to look next. Every number on the page is to come from a lab table at a pinned tag, and the bomb-pulse curve is a labelled schematic.
+
+- [F-01](https://github.com/clickbytes/half-life-3-demo/blob/HEAD/ROADMAP.md) · supported · The lens data are thin
+- [F-02](https://github.com/clickbytes/half-life-3-demo/blob/HEAD/ROADMAP.md) · supported · No marker separates any recorded twin pair after cleaning
+- [F-03](https://github.com/clickbytes/half-life-3-demo/blob/HEAD/ROADMAP.md) · open · The molecular-complexity hypothesis is a debated proposal, not a matrix column
+- [F-04](https://github.com/clickbytes/half-life-3-demo/blob/HEAD/ROADMAP.md) · reported · The Lost City case file keeps a radiocarbon-separation panel for pairs 5–8
+- [D-0004](https://github.com/clickbytes/half-life-3-demo/blob/HEAD/ROADMAP.md) · reported · The road of precursors follows fate-of-carbon D-0004
+- *This entry is a machine summary of the repository, not computed from records.*
+
 ### [Project LIFE](https://github.com/clickbytes/lifeform-wannabies)
 
 - **Last decision** (D-0003, –): Natural microgels are kept as a test bed.
@@ -65,18 +88,20 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 ### [Origins of Organization](https://github.com/clickbytes/origins-of-organization)
 
-- **Last decision** (I-0006, 2026-12-04 · cut neutral): Record only the synthetic computations as C-0012 and C-0013.
-- [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md) · computed · Depth alignment changes product yield at fixed depth-averaged inputs
-- [C-0012](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0012.md) · computed · Matched pre-challenge inventories erase history-label differences in the specified synthetic challenge
+> Adopted by D-0007 (4 December 2026), in part; revised on review before release (5 December 2026). Natural compartments such as microgels, vesicles, coacervates and mineral pores can hold many chemical species at once; whether these interact as networks is part of H1. Two senses of a new start are kept apart, in the words of the shared vocabulary (D-0006): - **Sense A**: `new:to-nature` with non-biological `origin:provenance`, that is, nothing in the system was made by a living thing. - **Sense B**: `new:unit-from-existing`, "a new unit of propagation formed from pre-existing, possibly biological, material". (`new:unit-from-existing` is a sense of *new*, not of *origin*.) A result in sense B…
+
+- **Last decision** (I-0008, 2026-12-04 · cut neutral): D-0007, `formulation: changed`.
+- [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) · computed · Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved
+- [C-0011](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0011.md) · computed · Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable
 - [C-0013](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0013.md) · computed · Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid
+- [C-0001](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0001.md) · computed · Depth alignment changes product yield at fixed depth-averaged inputs
 - [C-0002](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0002.md) · computed · Log-linear interpolation beat the uniform reference for 25 of 28 chamber solutes and the normalization-only reference for 20 in a post hoc comparison
-- [C-0004](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0004.md) · computed · Two tracer solvers agreed within 5.56e-16 µM on the finest grid while mesh refinement changed local concentrations by up to 0.06422 µM
 
 ### [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis)
 
 > Is life still arising on Earth, and did it ever stop? The question is posed as a bound on an origination rate rather than as a verdict. No independent origin has been observed, no rate of origin measured and no bound set.
 
-- **Last decision** (D-0045, –): A thing owed is a task: `tasks/T-NNNN.md`, with a `status` (open, done, dropped, superseded), a `sort` (work, decide, blocked: the three marks of the old list), a `needs` with the values a question has, the version or date that `raised` it, and `checked`, which says whether anyone has confirmed it…
+- **Last decision** (D-0046, –): The controlled vocabulary of likeness in recurrent-abiogenesis docs/VOCABULARY.md defines, for this repository, the six causes of likeness, the nine dimensions of comparison, the terms listed there and the senses of the general words.
 - [9.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-09.01.md) · open · Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy.
 - [3.3](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-03.03.md) · reported · Obelisks are RNAs of about 1 kb whose sequencing reads assemble into circles (a circular assembly does not by itself show a covalently closed molecule, and their discoverers write "apparently circula…
 - [4.3](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-04.03.md) · reported · Bacterial DNA polymerases and primases are not homologous to those of archaea and eukaryotes.
@@ -96,7 +121,7 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 > There may exist a more fundamental structure, independent of any distinguished observer, provisionally called binding. We do not prejudge its nature, nor do we regard time, space, matter, the wave function, the division into systems or even dynamics as fundamental in advance. We investigate whether their known properties can be recovered from consistent rules of admissible states, processes or histories. The aim is not only to reproduce the laws of physics, but also to explain where the possibility of physical measurement and of a common description of reality comes from. Every concrete realisation must have explicit assumptions, mathematical consequences and conditions for rejection.
 
-- **Last decision** (0.10.63, 2026-12-04): Finite-range pair execution limit (#14, D1-126). Three independently sealed methods reproduce 24 sparse-ring, 8 transfer and 36 continuum samples. All eight discrete comparisons pass the numerical agreement tolerances, but 17 primary rings fail the cut-tail rule, numerical spectral/error enclosures…
+- **Last decision** (0.10.66, 2026-12-04): Exact restricted-locality exclusion (#16, D1-127). Two independently sealed proofs and exact symbolic checks exclude every coefficient tuple of the frozen mass-linear two-split-step family, including its boundary. A simple complex branch point would have to move along k=i*m/2, contradicting the ent…
 - [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002) · derived · An oscillator is a square-root clock
 - [D1-004](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-004) · derived · A clock read from the length of its path: when it is good
 - [D5-009](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d5-009) · derived · Tunnelling selects the reading

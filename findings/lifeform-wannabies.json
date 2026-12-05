@@ -18,8 +18,8 @@
       "refuted": 0,
       "withdrawn": 0
     },
-    "questions_open": 10,
-    "questions": 10,
+    "questions_open": 11,
+    "questions": 11,
     "decisions_in_force": 3,
     "iterations_closed": 0,
     "sources": 3,
@@ -38,7 +38,7 @@
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not found",
-      "introduced": "0.6.10",
+      "introduced": "",
       "statement": "In a fixed, stained, dried and rewetted soil crust, the wet panel of one field carries bright structures that have no counterpart at the same coordinates in the dry panel of the same field."
     },
     {
@@ -49,8 +49,8 @@
       "status": "checked",
       "novelty": "unknown",
       "statement_check": "not compared",
-      "introduced": "0.6.10",
-      "statement": "The prediction holds. The article offers two supplementary files, both PDF, and no accession, repository or deposit anywhere. Its data-availability statement reads: \"All data are available in the main text or the supplemental information. The raw image data and the segmentation models are available upon request.\" Document S1 was downloaded and read page by page: nine supplemental figures, none of…"
+      "introduced": "",
+      "statement": "Two constructed ten-slice stacks give the same projection of a wet soil-crust patch even though they place it at different depths. The public supplements lack the individual slices for the dry and wet field in Fig. 4P–Q. Those slices would help distinguish swelling in place from material entering the imaged volume."
     },
     {
       "id": "OC-0002",
@@ -60,7 +60,7 @@
       "status": "open",
       "novelty": "unknown",
       "statement_check": "found",
-      "introduced": "0.6.10",
+      "introduced": "",
       "statement": "In the diatom section of the published supplement, a panel that holds one bright aggregate in earlier frames holds two separated aggregates in later frames."
     },
     {
@@ -71,8 +71,8 @@
       "status": "computed",
       "novelty": "unknown",
       "statement_check": "not compared",
-      "introduced": "0.6.10",
-      "statement": "The prediction was wrong. Two of its three parts held: no component touched the panel border in the twenty frames before the transition, and the no-event area null was narrow, plus or minus 5.7 per cent in the scored panel. The third failed. The projected-area ratio across the transition was 0.891, below the null's 5th percentile of 0.982, so the measurement says material left the panel at the mo…"
+      "introduced": "",
+      "statement": "In all four eligible diatom film panels, the projected-area ratio at separation fell below its own event-free range (5th–95th percentiles). In panel a, total brightness also fell. Neither measurement established that one aggregate broke rather than two overlapping aggregates moving apart. An independent view in depth could distinguish those histories."
     },
     {
       "id": "OC-0003",
@@ -82,7 +82,7 @@
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not found",
-      "introduced": "0.6.10",
+      "introduced": "",
       "statement": "On the FR2 well genealogy, three of sixteen eligible windows show a gain from knowing the earlier donor, after the recipient's pre-feed reading is added to both models, that lies above the 95th percentile of a passive-carryover null: drift G5-G7 (+0.00139 A400), selection G2-G4 (+0.00059) and selection G7-G9 (+0.00178). The null's retention, founder SD, innovation SD and measurement-error SD are…"
     },
     {
@@ -93,8 +93,8 @@
       "status": "checked",
       "novelty": "unknown",
       "statement_check": "not compared",
-      "introduced": "0.6.10",
-      "statement": "The protocol's rule gives no_record, and the prediction named that as an open outcome but bet on does_not_distinguish, so the bet was wrong. Estimated from fr2.csv alone, retention and founder SD cannot be identified without truncation in either arm: the point estimate of retention is truncated in both, and the founder variance comes out negative in both, because the generation-0 endpoint varianc…"
+      "introduced": "",
+      "statement": "Three of 16 eligible FR2 well comparisons still exceeded the passive-carryover model's 95th percentile after 2,000 replicates at its assumed parameters. The pre-feed readings could not calibrate that model: estimated reading noise conflicted with the initial wells' variance. Repeated readings of the same well would help separate optical error from variation in transferred material."
     }
   ],
   "overturned": [],
@@ -108,6 +108,13 @@
     "direction": null
   },
   "open_questions": [
+    {
+      "id": "ice-uptake",
+      "title": "Can the depth profile of an organic molecule identify how an ice grain acquired it?",
+      "needs": [
+        "Measure depth response and he…"
+      ]
+    },
     {
       "id": "arrival",
       "title": "Can the camera see a particle on its way into view?",
@@ -181,13 +188,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "78d441193411872b2be79de04d5c7ba7cb5a5505",
+    "sha": "ffcbfc5be2adb0f3c25423c67d29832dcde2550e",
     "generator": 2,
     "name": "lifeform-wannabies",
     "url": "https://github.com/clickbytes/lifeform-wannabies",
     "description": "Projekt LIFE. Czy życie nadal powstaje na Ziemi? Przegląd badań i analiza danych o mikrożelach, dziedziczeniu i zapisie kopalnym.",
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "stale": false,
-    "read_sha": "78d441193411872b2be79de04d5c7ba7cb5a5505"
+    "read_sha": "ffcbfc5be2adb0f3c25423c67d29832dcde2550e"
   }
 }

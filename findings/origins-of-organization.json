@@ -2,16 +2,16 @@
   "schema": "clickbytes-findings/1",
   "title": "Origins of Organization",
   "repository": "https://github.com/clickbytes/origins-of-organization",
-  "version": "0.6.0",
+  "version": "0.8.0",
   "state": "released",
   "released": {
-    "version": "0.6.0",
-    "date": "2026-12-04"
+    "version": "0.8.0",
+    "date": "2026-12-05"
   },
-  "hypothesis": null,
+  "hypothesis": "Adopted by D-0007 (4 December 2026), in part; revised on review before release (5 December 2026). Natural compartments such as microgels, vesicles, coacervates and mineral pores can hold many chemical species at once; whether these interact as networks is part of H1. Two senses of a new start are kept apart, in the words of the shared vocabulary (D-0006): - **Sense A**: `new:to-nature` with non-biological `origin:provenance`, that is, nothing in the system was made by a living thing. - **Sense B**: `new:unit-from-existing`, \"a new unit of propagation formed from pre-existing, possibly biological, material\". (`new:unit-from-existing` is a sense of *new*, not of *origin*.) A result in sense B does not count for sense A. The working conjectures: - **H1** [senses A and B]. In some natural compartments, such networks become autocatalytic. - **H2** [senses A and B, stated separately]. When compartments fuse and divide, the composition of such a network is passed on to descendant compartments better than the same material moved passively would be. H2 is adopted at risk: the carry-over and heredity tests of Project LIFE so far came out against it. - **H5** [method; sense-neutral]. A linea…",
   "counts": {
     "claims": {
-      "assumed": 2,
+      "assumed": 5,
       "reported": 0,
       "checked": 0,
       "reproduced": 0,
@@ -21,15 +21,15 @@
       "refuted": 0,
       "withdrawn": 0
     },
-    "questions_open": 4,
-    "questions": 6,
-    "decisions_in_force": 3,
-    "iterations_closed": 6,
+    "questions_open": 5,
+    "questions": 8,
+    "decisions_in_force": 7,
+    "iterations_closed": 8,
     "sources": 18,
     "changes": {
       "for": 0,
       "against": 0,
-      "neutral": 8
+      "neutral": 10
     }
   },
   "claims": [
@@ -83,7 +83,7 @@
       "title": "Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved",
       "type": "computation",
       "status": "computed",
-      "novelty": "unknown",
+      "novelty": "new",
       "statement_check": "not compared",
       "introduced": "0.3.0",
       "statement": "For the Frantz and Granick 1994 Figure 4 24-hour preparation, at the four preselected times 0.5, 1, 2 and 3 hours after PS-d replacement, the original 0.3 single-rate forecast has mean absolute error 0.36570 plotted log(Γ/Γ₀) units against the first extracted old-PS-h trace, versus 0.13000 for the 12-hour trace reference. A post-lock source-coordinate check found a 12-hour calibration marker diff…"
@@ -94,7 +94,7 @@
       "title": "The 0.3 exchange forecast uses an ideal feed replacement and one age-independent effective release rate",
       "type": "assumption",
       "status": "assumed",
-      "novelty": "unknown",
+      "novelty": "known",
       "statement_check": "not compared",
       "introduced": "0.3.0",
       "statement": "For I-0003's forecast only, old PS-h in the liquid is set to zero immediately after replacement by PS-d, old PS-h cannot rebind, and its normalized wall amount decays at one effective rate shared across 30-minute, 6-hour, 12-hour and 24-hour preparations. In the source's unspecified plotted log base this gives `log(Γ/Γ₀) = −beta*t`. This is a reduced limit of the finite-site ledger, not a measure…"
@@ -149,7 +149,7 @@
       "title": "Retrospective Frantz–Granick Figure 4 audit leaves the fixed forecast incompletely testable",
       "type": "computation",
       "status": "computed",
-      "novelty": "unknown",
+      "novelty": "new",
       "statement_check": "not compared",
       "introduced": "0.5.0",
       "statement": "On 4 December 2026, the retrospective Figure 4 audit of Frantz and Granick (1994), with two separate image-reading procedures and conservative source-coordinate intervals, yielded seven finite intervals out of sixteen prespecified preparation/time combinations. All four preparations lack a justified complete interpolation interval at 0.5 and 1 hour; the 30-minute preparation also lacks one at 3 h…"
@@ -171,30 +171,56 @@
       "title": "Capacity gives the largest retention change in a fixed synthetic fresh-A sensitivity grid",
       "type": "computation",
       "status": "computed",
-      "novelty": "unknown",
+      "novelty": "new",
       "statement_check": "not compared",
       "introduced": "0.6.0",
       "statement": "On 4 December 2026, the fixed C-0009 synthetic shared-site scenario varied capacity and four kinetic constants one at a time by 0.5, 1 and 2, across three preparation histories. At 30 s, maximum absolute changes from each history’s baseline in fresh wall amount divided by the 0.02 amol fresh dose ranked: capacity_uM 0.236334469; kon_A_uM_inv_s 0.124162072; koff_A_s 0.079382263; koff_B_s 0.0271384…"
+    },
+    {
+      "id": "C-0014",
+      "path": "claims/C-0014.md",
+      "title": "The unit that meets is a network of many species, of which a pair is a special case",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.8.0",
+      "statement": "Whatever meets in a compartment is treated as a network of N interacting species (A₁ + … + A_N), of which a reaction between two species, A + B → P, is the special case N = 2."
+    },
+    {
+      "id": "C-0015",
+      "path": "claims/C-0015.md",
+      "title": "The history of conditions is part of the system, not its background",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.8.0",
+      "statement": "The sequence of conditions a compartment goes through (wetting and drying, temperature, light, flow, freezing) is part of the system studied, so two systems with the same final conditions but different histories are different systems."
+    },
+    {
+      "id": "C-0016",
+      "path": "claims/C-0016.md",
+      "title": "Organization is judged against a passive-transfer null",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.8.0",
+      "statement": "A compartment lineage counts as organized only if it keeps or passes on a property better than the same material moved passively, without reactions, would."
     }
   ],
   "overturned": [],
   "last_iteration": {
-    "id": "I-0006",
-    "path": "iterations/I-0006.md",
-    "title": "Does exposure order change fresh uptake on a finite-capacity surface?",
-    "question": "Q-0004",
+    "id": "I-0008",
+    "path": "iterations/I-0008.md",
+    "title": "What is the hypothesis, stated so that an observation could refute it?",
+    "question": "Q-0001",
     "closed": "2026-12-04",
-    "decision": "Record only the synthetic computations as C-0012 and C-0013.",
+    "decision": "D-0007, `formulation: changed`.",
     "direction": "neutral"
   },
   "open_questions": [
-    {
-      "id": "Q-0001",
-      "title": "What is the hypothesis, stated so that an observation could refute it?",
-      "needs": [
-        "author"
-      ]
-    },
     {
       "id": "Q-0004",
       "title": "Does exposure order change fresh uptake on a finite-capacity surface?",
@@ -215,17 +241,31 @@
       "needs": [
         "data"
       ]
+    },
+    {
+      "id": "Q-0007",
+      "title": "Which computed claims of this repository restate published results, and which have no precedent in a recorded search?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0008",
+      "title": "In what region of parameters does a reaction network in compartments keep its composition along a lineage beyond passive transfer?",
+      "needs": [
+        "data"
+      ]
     }
   ],
   "source": "project",
   "_index": {
-    "sha": "a90ee971d24c93d945913291263691564f6e4f91",
+    "sha": "a7fe312739b320a7765252f7e9d6ef0ccf7ef222",
     "generator": 2,
     "name": "origins-of-organization",
     "url": "https://github.com/clickbytes/origins-of-organization",
     "description": "",
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "stale": false,
-    "read_sha": "a90ee971d24c93d945913291263691564f6e4f91"
+    "read_sha": "a7fe312739b320a7765252f7e9d6ef0ccf7ef222"
   }
 }
