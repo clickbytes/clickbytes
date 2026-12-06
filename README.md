@@ -8,41 +8,110 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 ## Most interesting findings
 
-- A derived claim finds that a harmonic oscillator reading its own Jacobi time with nominal energy (1 + eps) times its true energy, eps >= 0, undercounts each period by (2/pi) arctan(sqrt(eps)), while a body in free motion undercounts by 1 - (1 + eps)^(-1/2). [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
-- A derived claim says a path-length clock stays accurate while kinetic energy stays above T_min and energy stays within dE <= T_min / 2, with an error bound whose first term is attained by free motion and cannot be improved. [D1-004](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-004)
-- A computed polymer-exchange result reports that correcting one calibration point changed forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved. [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md)
-- A refuted claim states that no chain and no body is marked as found on the Earth or beyond it. [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md)
-- A computed census finding reports that of 97 structures in nature, nine have at least one lens other than radiocarbon at abstract level or better, and two structures have two independent lenses at that level. [C-0033](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0033.md)
-- An open claim describes Parakaryon myojinensis as one cell, collected from a worm at 1,240 m depth and studied by electron microscopy, while marking the depth, the worm and the count of one cell as unverified in part. [9.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-09.01.md)
-- A reproduced claim finds that rounded MINOS March-April 2012 time-of-flight summaries give v/c - 1 = 9.798662392762e-7 and a combined timing uncertainty of 1.062306618295e-6, rounding to the published (1.0 +/- 1.1)e-6. [C-0003](https://github.com/clickbytes/time-matters-paradox-studies/blob/HEAD/claims/C-0003.md)
-- A checked card reports that two constructed ten-slice stacks give the same projection of a wet soil-crust patch even though they place it at different depths. The public supplements lack the individual slices for the dry and wet field in Fig. 4P–Q. [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md)
+- A derived result is that a harmonic oscillator reading its own Jacobi time with a nominal energy (1 + eps) times its true energy undercounts each period by (2/pi) arctan(sqrt(eps)), which is (2/pi) sqrt(eps) to leading order, while a body in free motion undercounts by 1 - (1 + eps)^(-1/2), or eps/2 to leading order; for eps < 0 the oscillator's reading does not exist near its turning points [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002).
+- The claim that a galaxy's central black hole grew from the remnant of one first-generation star, with the galaxy gathering around it, is refuted [C-0009](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0009.md).
+- A claim made before any abstract of that iteration was opened—that no chain and no body is marked as found on the Earth or beyond it—was refuted [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md).
+- In a computed result, none of the five delta operators met the bound fixed in I-0004 on any of the four streams, and on audio, vision and touch their mean error was 0.077 to 0.127 of the event response [C-0016](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0016.md).
+- In a computed census result, nine of 97 structures in nature have at least one lens other than radiocarbon applied to their own material at abstract level or better, eleven have one if lenses read on a host mineral are counted too, and two have two independent lenses at that level [C-0033](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0033.md).
+- Parakaryon myojinensis—one cell collected from a worm at 1,240 m depth and studied by electron microscopy—remains open, with the abstract giving the deep sea off Japan, the size and the single nucleoid membrane but not the depth, the worm or the count of one cell [9.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-09.01.md).
+- For the MINOS March-April 2012 measurement, rounded published time-of-flight summaries were reproduced to give v/c - 1 = 9.798662392762e-7 and a combined timing uncertainty of 1.062306618295e-6, rounding to the published (1.0 +/- 1.1)e-6 [C-0003](https://github.com/clickbytes/time-matters-paradox-studies/blob/HEAD/claims/C-0003.md).
+- For the Frantz and Granick 1994 Figure 4 24-hour preparation, a computed correction of one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md).
 
 | Finding | Project | Status | Novelty |
 | --- | --- | --- | --- |
 | [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002) An oscillator is a square-root clock | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | derived | new |
-| [D1-004](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-004) A clock read from the length of its path: when it is good | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | derived | new |
+| [C-0002](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0002.md) Every Dudenhefner CM2 machine has an effective step-preserving translation into the REL counter source format | [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | derived | reformulation |
 | [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | new |
+| [C-0009](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0009.md) The central black hole of a galaxy grew from the remnant of one first-generation star | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | refuted | – |
 | [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md) No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration) | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | refuted | – |
+| [C-0016](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0016.md) No delta operator keeps its mean output error under 0.05 of the event response on synthetic streams, with or without a cap | [SENSILICA](https://github.com/clickbytes/SENSILICA) | computed | – |
 | [C-0033](https://github.com/clickbytes/half-life-3/blob/HEAD/claims/C-0033.md) Lenses other than radiocarbon reach few census classes: two natural structures have two independent lenses at abstract level, nine have any | [Half-Life 3](https://github.com/clickbytes/half-life-3) | computed | – |
 | [9.1](https://github.com/clickbytes/recurrent-abiogenesis/blob/HEAD/claims/clue-09.01.md) Parakaryon myojinensis: one cell, collected from a worm at 1,240 m depth and studied by electron microscopy. | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | open | – |
 | [C-0003](https://github.com/clickbytes/time-matters-paradox-studies/blob/HEAD/claims/C-0003.md) MINOS timing summaries reproduce the published fractional speed result | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | reproduced | known |
-| [F-01](https://github.com/clickbytes/half-life-3-demo/blob/HEAD/ROADMAP.md) The lens data are thin | [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | supported | – |
-| [OC-0001-R](https://github.com/clickbytes/lifeform-wannabies/blob/HEAD/cards/OC-0001.md) A bright structure appears in rewetted soil crust where the dry panel shows none: the card closed as no record | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | checked | – |
-| [CLM-001.1](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/HEAD/research/CLM-001.md) Shape persists | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | open | – |
+| [C-0003](https://github.com/clickbytes/NICEIL/blob/HEAD/claims/C-0003.md) The analytic Gaussian controls are empirically distinguishable using second-moment diagnostics in the exploratory pilot | [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL) | computed | – |
 
 ## Projects
 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
+| [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.1.0 (in progress) | 17 | 1 | 2026-12-06 | project |
+| [MATTER](https://github.com/clickbytes/MATTER) | 0.2.0 | 2 | 0 | 2026-12-06 | project |
+| [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL) | 0.3.0 | 3 | 0 | 2026-12-06 | project |
+| [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | 0.2.0 | 13 | 0 | 2026-12-06 | project |
+| [RELIVE](https://github.com/clickbytes/RELIVE) | – | 7 | 0 | 2026-12-06 | summary |
+| [SENSILICA](https://github.com/clickbytes/SENSILICA) | 0.4.0 | 18 | 0 | 2026-12-06 | project |
+| [UUL](https://github.com/clickbytes/UUL) | – | 0 | 0 | 2026-12-06 | summary |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.2.0 | 76 | 3 | 2026-12-05 | project |
 | [Half-Life 3](https://github.com/clickbytes/half-life-3) | 0.7.0 | 32 | 1 | 2026-12-05 | project |
 | [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | – | 11 | 0 | 2026-12-05 | summary |
 | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-05 | project |
 | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.8.0 | 16 | 0 | 2026-12-05 | project |
-| [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.208 | 106 | 0 | 2026-12-05 | project |
+| [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.208 | 106 | 0 | 2026-12-06 | project |
 | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | v0.2 | 3 | 0 | 2026-12-04 | project |
 | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.66 | 246 | 2 | 2026-12-04 | project |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | 0.2.0 | 6 | 0 | 2026-12-04 | project |
+
+### [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE)
+
+> BABE has two parts. Both are proposed for author review and neither is adopted. **The instrument.** BABE investigates whether local, conservation-constrained transformations of weighted matter populations can describe the evolution of matter across elementary, nuclear, atomic, chemical, thermodynamic, stellar and gravitational regimes, with observables that converge under numerical refinement. **The idea it is built to test.** The author proposes a primordial field holding only subatomic matter, with no atoms, out of which matter formed as it cooled (C-0011). The field was large enough that matter gathered at many places independently, and the first stars that formed there seeded the galaxi…
+
+- [C-0009](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0009.md) · refuted · The central black hole of a galaxy grew from the remnant of one first-generation star
+- [C-0017](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0017.md) · computed · The remnant of an ordinary first-generation star cannot be the seed of the earliest observed quasars
+- [C-0001](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0001.md) · open · One engine with one plugin per physical regime can evolve matter from elementary constituents to gravitating structures with its conserved quantities accounted for
+- [C-0002](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0002.md) · open · Named observables of the model converge as the number of parcels rises
+- [C-0003](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0003.md) · open · Stars form, die and return their matter in the model with no scheduled event
+- **Overturned:** [C-0009](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0009.md) The central black hole of a galaxy grew from the remnant of one first-generation star
+
+### [MATTER](https://github.com/clickbytes/MATTER)
+
+> The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core.** Such descriptions can be stored and transformed by one small, fixed relational core that has no operation made for a particular domain, with every piece of work done outside the core shown and counted. 3.…
+
+- **Last decision** (I-0002, 2026-12-06 · cut neutral): D-0002: the formulation is adopted as a direction, with `formulation: changed`.
+
+### [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL)
+
+- **Last decision** (I-0003, 2026-12-06 · cut neutral): Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership.
+- [C-0003](https://github.com/clickbytes/NICEIL/blob/HEAD/claims/C-0003.md) · computed · The analytic Gaussian controls are empirically distinguishable using second-moment diagnostics in the exploratory pilot
+- [C-0001](https://github.com/clickbytes/NICEIL/blob/HEAD/claims/C-0001.md) · computed · Example: the Monte Carlo estimator returns 3.14700 for pi at 100,000 draws with the fixed seed
+
+### [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA)
+
+> The candidate hypothesis is that one small, fixed REL core, with the same domain-independent semantics across a preregistered pilot, can represent and execute selected models from at least three domain families while preserving their specified outputs and declared invariants against independent references, without adding problem-specific core primitives during the pilot. The pilot is limited to five preregistered examples per family. It does not claim that every model is representable, that a shorter representation runs faster, that REL makes new physical predictions, or that REL resolves P versus NP. Transfer, fidelity, and compactness are separate sub-hypotheses in C-0004, C-0005, and C-0…
+
+- **Last decision** (I-0008, 2026-12-06 · cut neutral): D-0005 accepts ASM-002 as a bounded empirical conformance result.
+- [C-0002](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0002.md) · derived · Every Dudenhefner CM2 machine has an effective step-preserving translation into the REL counter source format
+- [C-0010](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0010.md) · checked · C17 and x86-64 Assembly REL steps matched across the ASM-002 20,000-program campaign
+- [C-0011](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0011.md) · checked · The ASM-002 linked-entity addition test yielded 207 successes and 49 explicit capacity errors
+- [C-0012](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0012.md) · checked · The ASM-002 unary, conditional, CM2, and directed reachability workloads matched independent oracles
+- [C-0013](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0013.md) · checked · ASM-002 collected 500 benchmark measurements per workload with separate execution and setup costs
+
+### [RELIVE](https://github.com/clickbytes/RELIVE)
+
+> RELIVE proposes an optional, motherboard-resident UEFI maintenance path for the motherboard's own BIOS/UEFI: identify the exact platform, discover or import a compatible authorized package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path, without an OS, mandatory network or arbitrary SPI writes. A broader retained statement proposes that, for a subset of consumer PC components exposing supported pre-boot update mechanisms, a UEFI maintenance coordinator can discover compatible firmware, verify and stage owner-approved updates, and preserve normal offline boot without modifying the O…
+
+- [F-06](https://github.com/clickbytes/RELIVE/blob/HEAD/analysis/README.md) · supported · The deterministic prototype model passed 13 of 13 assertions, with no hardware measurements
+- [F-07](https://github.com/clickbytes/RELIVE/blob/HEAD/analysis/README.md) · supported · Offline HTML source inspection found local assets only; browser behavior was not verified
+- [C-0004](https://github.com/clickbytes/RELIVE/blob/HEAD/claims/C-0004.md) · open · A recoverable pre-boot motherboard BIOS update path is conjectured, not demonstrated
+- [C-0001](https://github.com/clickbytes/RELIVE/blob/HEAD/claims/C-0001.md) · open · Pre-boot coordination may update a supported subset without kernel changes
+- [C-0002](https://github.com/clickbytes/RELIVE/blob/HEAD/claims/C-0002.md) · open · Normal boot is required to be independent of external services
+- *This entry is a machine summary of the repository, not computed from records.*
+
+### [SENSILICA](https://github.com/clickbytes/SENSILICA)
+
+> SENSILICA investigates whether systematic, hierarchical hardware-software co-design can discover a manufacturable, non-dominated sensory computing architecture for audio, vision and tactile sensing at matched task quality, latency and safety. CPU, DSP, miniGPU, NPU, event-driven, neuromorphic, fixed-function, near-memory, mixed-signal and hybrid designs compete; no architecture is predetermined. Temporal redundancy, local state, prediction and selective activation are candidate mechanisms, not mandatory features. The primary comparison is against strong optimized references on a declared workload envelope, including data movement and full-system energy.
+
+- **Last decision** (I-0004, 2026-12-06 · cut against): C-0016 to C-0018 are recorded, all `computed` at level L1.
+- [C-0016](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0016.md) · computed · No delta operator keeps its mean output error under 0.05 of the event response on synthetic streams, with or without a cap
+- [C-0017](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0017.md) · computed · The output error floor of thresholded delta at threshold 2 is set by the threshold, not by the cap
+- [C-0018](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0018.md) · computed · A cap on updates per step raises the output error of delta on a stream where nearly every input changes
+- [C-0009](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0009.md) · computed · Thresholded delta cuts counted MACs 14 to 27 times and bytes 3 to 5 times on three synthetic sensory streams, and loses rare events on touch
+- [C-0010](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0010.md) · computed · On three synthetic streams no delta operator lowers the worst-case step below the dense one
+
+### [UUL](https://github.com/clickbytes/UUL)
+
+> The supplied text does not include the repository contents, so no hypothesis is stated.
+
+- *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon)
 

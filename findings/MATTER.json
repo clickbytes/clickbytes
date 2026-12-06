@@ -1,0 +1,152 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "MATTER",
+  "repository": "https://github.com/clickbytes/MATTER",
+  "version": "0.2.0",
+  "state": "released",
+  "released": {
+    "version": "0.2.0",
+    "date": "2026-12-06"
+  },
+  "hypothesis": "The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core.** Such descriptions can be stored and transformed by one small, fixed relational core that has no operation made for a particular domain, with every piece of work done outside the core shown and counted. 3. **Across scales.** Descriptions of matter at different scales can be connected in that form by reductions that say which observables they keep and which they lose. It does not say that any of this is new, that it is better or cheaper than existing tools, that it is universal, or that it is a physical theory. Which precise version of parts 1 to 3 is true, false or empty is what the first iterations are to find out.",
+  "counts": {
+    "claims": {
+      "assumed": 2,
+      "reported": 0,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 0,
+      "derived": 0,
+      "open": 0,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 10,
+    "questions": 11,
+    "decisions_in_force": 2,
+    "iterations_closed": 2,
+    "sources": 0,
+    "changes": {
+      "for": 0,
+      "against": 0,
+      "neutral": 4
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "MATTER takes the NOVA relational machine at one pinned revision as its fixed core, with the limits NOVA reports",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "MATTER assumes, and does not test, that its fixed core is the bounded relational machine of NOVA at the one revision pinned as the submodule `vendor/NOVA` (5e6eeb9bd3b2f26028be299f1eb59fb1355a8975, tagged v0.2.0), with the instruction set and the limits that NOVA's own specification states at that revision."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Every MATTER test case is finite and is decided by a reference that shares no code with the candidate",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "MATTER assumes, and does not test, that every case it scores is finite, is fixed before the candidate is run, and is decided by a reference that shares no encoder and no solver with the candidate."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": {
+    "id": "I-0002",
+    "path": "iterations/I-0002.md",
+    "title": "What is the hypothesis, stated so that an observation could refute it?",
+    "question": "Q-0001",
+    "closed": "2026-12-06",
+    "decision": "D-0002: the formulation is adopted as a direction, with `formulation: changed`.",
+    "direction": "neutral"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0002",
+      "title": "Can ordered tuples of arity 0 to 4 be written to the pinned core and read back with no work hidden outside it?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0003",
+      "title": "Which existing formalisms already keep unknown, absent, inapplicable and contradictory apart, and what is left that they do not do?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0004",
+      "title": "Can exact integers and rationals be carried on the pinned core, and how much of its capacity do they take?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0005",
+      "title": "Does the form keep unknown, absent, inapplicable and contradictory apart on a finite world of 18 states?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0006",
+      "title": "Can quantities with units and a frame be carried so that a dimension error is refused and not computed?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0007",
+      "title": "Can a change of a system and a change of what is known about it be kept apart in one description?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0008",
+      "title": "Can a reduction state its own loss on the two-spin control?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0009",
+      "title": "What is the smallest description of the hydrogen atom that carries its observables and states what it leaves out?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0010",
+      "title": "Can the atom and the molecule be connected by a reduction that states its loss?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0011",
+      "title": "Is the form worth carrying below the atom, to the nucleus and the hadron?",
+      "needs": [
+        "author"
+      ]
+    }
+  ],
+  "source": "project",
+  "_index": {
+    "sha": "545efdc85a494ea906490592ff5a42fe5c336fd2",
+    "generator": 2,
+    "name": "MATTER",
+    "url": "https://github.com/clickbytes/MATTER",
+    "description": "",
+    "pushed": "2026-12-06",
+    "stale": false,
+    "read_sha": "545efdc85a494ea906490592ff5a42fe5c336fd2"
+  }
+}

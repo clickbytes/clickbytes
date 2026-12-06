@@ -1,0 +1,121 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape",
+  "repository": "https://github.com/clickbytes/NICEIL",
+  "version": "0.3.0",
+  "state": "released",
+  "released": {
+    "version": "0.3.0",
+    "date": "2026-12-06"
+  },
+  "hypothesis": null,
+  "counts": {
+    "claims": {
+      "assumed": 1,
+      "reported": 0,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 2,
+      "derived": 0,
+      "open": 0,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 4,
+    "questions": 6,
+    "decisions_in_force": 2,
+    "iterations_closed": 3,
+    "sources": 6,
+    "changes": {
+      "for": 0,
+      "against": 0,
+      "neutral": 4
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "Example: the Monte Carlo estimator returns 3.14700 for pi at 100,000 draws with the fixed seed",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "With seed 20261203, the estimator in `analysis/example_estimate.py` returns 3.16800 at 1,000 draws, 3.16720 at 10,000 and 3.14700 at 100,000. The last differs from pi by 0.0054, about one standard error (0.0052) of an estimate from 100,000 draws."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Example: Python's seeded generator returns the same sequence on every supported version",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "`random.Random(seed).random()` returns the same sequence of floats for the same seed on every Python version and platform this project supports, so a table computed from a seed can be compared with a saved one."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "The analytic Gaussian controls are empirically distinguishable using second-moment diagnostics in the exploratory pilot",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "For the finite Gaussian pilot (d=2…12; N=5,000 per replicate; three seeded replicates), the sample covariance anisotropy separates the isotropic standard-normal control from the diagonal anisotropic Gaussian control in every tested dimension in full coordinates. This is a computed result for these samples and this diagnostic; it is not evidence about physical geometry or all distributional symmet…"
+    }
+  ],
+  "overturned": [],
+  "last_iteration": {
+    "id": "I-0003",
+    "path": "iterations/I-0003.md",
+    "title": "Can FRDM2012 and HFB-24 support an independent R01 v2 prediction test?",
+    "question": "Q-0006",
+    "closed": "2026-12-06",
+    "decision": "Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership.",
+    "direction": "neutral"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0001",
+      "title": "What is the hypothesis, stated so that an observation could refute it?",
+      "needs": [
+        "author"
+      ]
+    },
+    {
+      "id": "Q-0003",
+      "title": "Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0004",
+      "title": "Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0005",
+      "title": "Is there a justified symmetry-unconstrained generator that can test construction versus emergence?",
+      "needs": [
+        "author"
+      ]
+    }
+  ],
+  "source": "project",
+  "_index": {
+    "sha": "c4745432513d947a24703affec4b04301556a219",
+    "generator": 2,
+    "name": "NICEIL",
+    "url": "https://github.com/clickbytes/NICEIL",
+    "description": "",
+    "pushed": "2026-12-06",
+    "stale": false,
+    "read_sha": "c4745432513d947a24703affec4b04301556a219"
+  }
+}

@@ -1543,13 +1543,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "cbf046ba55f1aa206c34ace1ce5a02bf581f34f1",
+    "sha": "577cc2808296938817860196bd6954e53b6f520c",
     "generator": 2,
     "name": "recurrent-abiogenesis",
     "url": "https://github.com/clickbytes/recurrent-abiogenesis",
     "description": "Recurrent Abiogenesis on Earth: hypothesis paper, dossier and v2 working split. Not peer reviewed.",
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-06",
     "stale": false,
-    "read_sha": "cbf046ba55f1aa206c34ace1ce5a02bf581f34f1"
+    "read_sha": "577cc2808296938817860196bd6954e53b6f520c"
   }
 }

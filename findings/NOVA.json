@@ -1,0 +1,224 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "REL (Relational Emergence Language)",
+  "repository": "https://github.com/clickbytes/NOVA",
+  "version": "0.2.0",
+  "state": "released",
+  "released": {
+    "version": "0.2.0",
+    "date": "2026-12-06"
+  },
+  "hypothesis": "The candidate hypothesis is that one small, fixed REL core, with the same domain-independent semantics across a preregistered pilot, can represent and execute selected models from at least three domain families while preserving their specified outputs and declared invariants against independent references, without adding problem-specific core primitives during the pilot. The pilot is limited to five preregistered examples per family. It does not claim that every model is representable, that a shorter representation runs faster, that REL makes new physical predictions, or that REL resolves P versus NP. Transfer, fidelity, and compactness are separate sub-hypotheses in C-0004, C-0005, and C-0009. A result for one does not imply a result for another. The umbrella is C-0003.",
+  "counts": {
+    "claims": {
+      "assumed": 3,
+      "reported": 1,
+      "checked": 4,
+      "reproduced": 0,
+      "computed": 0,
+      "derived": 1,
+      "open": 4,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 3,
+    "questions": 12,
+    "decisions_in_force": 5,
+    "iterations_closed": 8,
+    "sources": 1,
+    "changes": {
+      "for": 0,
+      "against": 0,
+      "neutral": 2
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "CM2 halting is undecidable for the instruction set defined by Dudenhefner (2022)",
+      "type": "theorem",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.1.0",
+      "statement": "Dudenhefner (2022) reports that the halting problem for CM2 machines with `inc_c` (increment and advance) and `dec_c q` (zero: advance; nonzero: decrement and jump to `q`) is undecidable. This is a literature-reported result, not a result proved by the REL project."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Every Dudenhefner CM2 machine has an effective step-preserving translation into the REL counter source format",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "reformulation",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "For every finite Dudenhefner CM2 program and every configuration, the translation defined in the proof produces a valid REL counter-source program and configuration that preserve each transition and halting status. The translation is total and effective. This is a theorem about the abstract natural-number source semantics; it does not assert unbounded physical execution by JavaScript."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "One frozen REL core can faithfully model preregistered cases across domains",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "For a preregistered pilot of five models in each of three domain families, one fixed finite REL core with domain-independent semantics can represent and execute every required model without adding problem-specific core primitives during the pilot, while matching each independent reference output within its preregistered tolerance and passing its declared invariants."
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "REL reuses the same core semantics across the selected pilot domains",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "The same frozen REL core semantics and reusable domain definitions can represent all 15 preregistered pilot cases across combinatorial/relational models, classical mechanics, and thermodynamics/statistical mechanics, without adding a problem-specific core primitive during the pilot."
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "REL pilot outputs and declared invariants match independent references",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "For every required case in the preregistered 15-case pilot, REL reproduces the independent reference outputs within the per-output tolerance fixed before execution and passes all declared invariants."
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "Independent references specify the intended behavior of pilot cases",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "For each eligible pilot case, its conventional reference implementation or concise mathematical specification represents the declared model behavior independently of the REL runtime, compiler, adapters, and implementation."
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "Pilot encodings and invariants capture the behavior being compared",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Each pilot case's canonical input encoding, units, observable outputs, declared invariants, and preregistered tolerances specify all behavior relevant to its comparison."
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "Pilot cost accounting can attribute complete representation and execution costs",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "The pilot can account for each required representation and execution component in a declared category, including shared definitions, adapters, inputs, runtime/compiler setup, execution, memory, output recovery, and verification, without silently omitting or double-counting costs."
+    },
+    {
+      "id": "C-0009",
+      "path": "claims/C-0009.md",
+      "title": "A tenfold byte reduction is reached in three pilot domain families",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "For each of three selected pilot domain families, the median across five cases of the conventional-reference to REL amortized complete-package UTF-8 byte ratio is at least 10, with adapters and shared definitions included. Standalone totals are also reported."
+    },
+    {
+      "id": "C-0010",
+      "path": "claims/C-0010.md",
+      "title": "C17 and x86-64 Assembly REL steps matched across the ASM-002 20,000-program campaign",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "On 2026-12-06, the independent C17 and x86-64 Assembly step functions had zero canonical-state divergences across 20,000 newly generated, bytecode-validated programs from SplitMix64 seed `20261206`. The harness recorded 300,874 canonical-state comparisons, including one terminal idempotence comparison per program. All six opcodes and both JEQ outcomes occurred. This finite campaign does not estab…"
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "The ASM-002 linked-entity addition test yielded 207 successes and 49 explicit capacity errors",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "On 2026-12-06, for all 256 pairs `A,B ∈ [0,15]`, the test initialized `A+B` input entities and attempted to allocate `B` result entities under the 32-entity limit. Exactly 207 programs halted successfully and 49 returned an explicit out-of-memory error. This is a capacity microtest, not evidence that addition is a VM instruction or a general arithmetic primitive."
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "The ASM-002 unary, conditional, CM2, and directed reachability workloads matched independent oracles",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "On 2026-12-06, the six-instruction backend matched independent results for 32 unary increment/decrement cases, two conditional cases, 16 two-counter CM2 initial configurations, and all 4,608 directed three-vertex reachability queries. The CM2 tests compared source configurations and halting; the graph results matched an independent BFS oracle. The evidence covers only these finite cases."
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "ASM-002 collected 500 benchmark measurements per workload with separate execution and setup costs",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "On 2026-12-06, each of five fresh Linux x86-64 processes performed 10 warmups and 100 measured repetitions for each of five workloads, yielding 500 samples per workload. The benchmark separately recorded construction, bytecode loading, decoding, state initialization, C execution, Assembly execution, and final-state verification, along with program/state memory and operation counts. The resulting…"
+    }
+  ],
+  "overturned": [],
+  "last_iteration": {
+    "id": "I-0008",
+    "path": "iterations/I-0008.md",
+    "title": "Test semantic agreement between independent C17 and x86-64 Assembly REL executors",
+    "question": "Q-0011",
+    "closed": "2026-12-06",
+    "decision": "D-0005 accepts ASM-002 as a bounded empirical conformance result.",
+    "direction": "neutral"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0009",
+      "title": "Which current REL prototypes share a precise core semantics suitable for a frozen baseline?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0010",
+      "title": "Can one frozen REL core faithfully model five cases in each of three domains?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0012",
+      "title": "Can two-edge relational chains be evaluated without adding REL instructions?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "project",
+  "_index": {
+    "sha": "5e6eeb9bd3b2f26028be299f1eb59fb1355a8975",
+    "generator": 2,
+    "name": "NOVA",
+    "url": "https://github.com/clickbytes/NOVA",
+    "description": "REL: Relational Emergence Language research programme",
+    "pushed": "2026-12-06",
+    "stale": false,
+    "read_sha": "5e6eeb9bd3b2f26028be299f1eb59fb1355a8975"
+  }
+}

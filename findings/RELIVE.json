@@ -1,0 +1,129 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "RELIVE",
+  "repository": "https://github.com/clickbytes/RELIVE",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "RELIVE proposes an optional, motherboard-resident UEFI maintenance path for the motherboard's own BIOS/UEFI: identify the exact platform, discover or import a compatible authorized package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path, without an OS, mandatory network or arbitrary SPI writes. A broader retained statement proposes that, for a subset of consumer PC components exposing supported pre-boot update mechanisms, a UEFI maintenance coordinator can discover compatible firmware, verify and stage owner-approved updates, and preserve normal offline boot without modifying the OS kernel or introducing a new bus. The repository describes this as a v0.1.0 research draft and a hypothesis, not a confirmed or proven platform implementation.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "A recoverable pre-boot motherboard BIOS update path is conjectured, not demonstrated",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository conjectures that a supported subset of motherboards could use an optional UEFI maintenance coordinator to identify the exact platform, import authorized compatible BIOS/UEFI packages, obtain approval and delegate activation to a supported recoverable platform update engine without an OS or mandatory internet. It states that no platform firmware write or recovery experiment has been performed and that I-0002 is partial read-only virtual-machine evidence, not proof of this claim."
+    },
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "Pre-boot coordination may update a supported subset without kernel changes",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository poses that a supported subset of PC devices can be updated by an optional UEFI maintenance coordinator without changing the OS kernel. It records only a prior-art reading queue and no real experiment yet."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Normal boot is required to be independent of external services",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The design requires a healthy supported PC to boot using its local baseline without contacting an external service. The repository calls this an author design requirement, not a measured property."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "Common device interfaces may reduce per-vendor OS drivers",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository conjectures that a stable class interface can let distinct device implementations use the same host class driver for a defined baseline. It lists USB, NVMe and VirtIO as prior-art candidates but says this is not validated here."
+    },
+    {
+      "id": "A-01–A-03",
+      "path": "README.md",
+      "title": "Partial read-only UEFI enumeration is recorded, while BIOS writes and recovery remain unvalidated",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that partial read-only UEFI enumeration A-01–A-03 is recorded in I-0002 and that Stage 0.2 is still open. It also states that actual BIOS writes, authenticated update implementation and hardware recovery are unvalidated."
+    },
+    {
+      "id": "F-06",
+      "path": "analysis/README.md",
+      "title": "The deterministic prototype model passed 13 of 13 assertions, with no hardware measurements",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On 2026-12-05, running node --test prototype/model.test.js from the repository root produced 13 passed and 0 failed in Windows PowerShell with Node v24.19.0. The repository states this checks only the fictional JavaScript model and that no hardware measurements or benchmarks exist."
+    },
+    {
+      "id": "F-07",
+      "path": "analysis/README.md",
+      "title": "Offline HTML source inspection found local assets only; browser behavior was not verified",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Manual inspection found that prototype/index.html references local model.js, has no external assets or network calls, and labels the demo as theoretical. A browser-rendered manual inspection was attempted, but no browser surface was available, so visual and interactive behavior remain unverified."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Q-0006: Can a motherboard update its own BIOS/UEFI through a recoverable, owner-controlled pre-boot path?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0001: Which real consumer devices expose usable pre-boot update interfaces?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0002: Which failure/recovery and trust mechanisms suffice without new hardware?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0003: Can factory-resident baseline support work across OS families without per-kernel binary drivers?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0004: Can federated repositories remain safe after vendor exit and key rotation?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "359d590773a9c53a610beace2b2de8ca810868fd",
+    "generator": 2,
+    "name": "RELIVE",
+    "url": "https://github.com/clickbytes/RELIVE",
+    "description": "",
+    "pushed": "2026-12-06",
+    "stale": false,
+    "read_sha": "359d590773a9c53a610beace2b2de8ca810868fd"
+  }
+}

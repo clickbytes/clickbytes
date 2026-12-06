@@ -1,0 +1,343 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "SENSILICA",
+  "repository": "https://github.com/clickbytes/SENSILICA",
+  "version": "0.4.0",
+  "state": "released",
+  "released": {
+    "version": "0.4.0",
+    "date": "2026-12-06"
+  },
+  "hypothesis": "SENSILICA investigates whether systematic, hierarchical hardware-software co-design can discover a manufacturable, non-dominated sensory computing architecture for audio, vision and tactile sensing at matched task quality, latency and safety. CPU, DSP, miniGPU, NPU, event-driven, neuromorphic, fixed-function, near-memory, mixed-signal and hybrid designs compete; no architecture is predetermined. Temporal redundancy, local state, prediction and selective activation are candidate mechanisms, not mandatory features. The primary comparison is against strong optimized references on a declared workload envelope, including data movement and full-system energy.",
+  "counts": {
+    "claims": {
+      "assumed": 1,
+      "reported": 0,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 10,
+      "derived": 0,
+      "open": 7,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 12,
+    "questions": 14,
+    "decisions_in_force": 6,
+    "iterations_closed": 4,
+    "sources": 16,
+    "changes": {
+      "for": 2,
+      "against": 3,
+      "neutral": 5
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "Temporal structure exists",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Representative sensory workloads contain exploitable temporal redundancy under task-specific error and latency constraints."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Incremental operators reduce executed work",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "For some sensory workloads incremental state updates can reduce executed arithmetic and transfers at matched quality relative to optimized dense implementations."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "Cross-modal sharing can improve efficiency",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "A shared or partially shared compute and state architecture can achieve a non-dominated operating point against separate optimized sensory pipelines."
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "Prediction and active sensing can save resources",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Prediction-aware sensing and bounded selective measurements can reduce total cost without degrading required rare-event detection."
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "Architecture search can identify useful candidates",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Hierarchical design-space exploration can identify a manufacturable non-dominated candidate not dominated by strong reference implementations in the specified workload envelope."
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "Sensory contracts distinguish silence and faults",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Explicit timestamps, freshness, sequence counters, health and bounded heartbeat can improve detection of communication faults relative to event-only streams."
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "Fixed-point implementations can meet task quality",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "At least one bounded fixed-point configuration can meet the pre-registered quality and latency gates for audio, vision and touch."
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "Physical safety must be evaluated separately",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "For a bounded prototype, an independent actuation supervisor can reject unsafe requests and enter a defined safe state under the specified fault model."
+    },
+    {
+      "id": "C-0009",
+      "path": "claims/C-0009.md",
+      "title": "Thresholded delta cuts counted MACs 14 to 27 times and bytes 3 to 5 times on three synthetic sensory streams, and loses rare events on touch",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "With threshold 2 least-significant bits and a full refresh every 64 steps, a thresholded delta operator executed 3.8 to 6.9 per cent of the dense MACs (14 to 27 times fewer) and moved 19 to 35 per cent of the dense bytes (3 to 5 times fewer) on the audio, vision and touch streams of I-0002, with the change in event recall within 2 percentage points on audio and vision, but on touch the recall fel…"
+    },
+    {
+      "id": "C-0010",
+      "path": "claims/C-0010.md",
+      "title": "On three synthetic streams no delta operator lowers the worst-case step below the dense one",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "On the three synthetic streams of I-0002 the most expensive step of exact delta and of every thresholded delta (thresholds 2 to 16, refresh 64) executed exactly as many MACs as the dense operator (ratio 1.000), and exact delta moved up to 2.7 per cent more bytes than dense on the vision stream in its worst step (it reads the stored reference and the accumulator as well as the frame). Level L1 (D-…"
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "Exact delta cuts counted MACs 13 to 500 times on noise-free synthetic streams but only 1.5 times at 0.8 LSB of sensor noise",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "The counted MACs of exact delta (bit-identical to dense) were 0.2 to 7.6 per cent of dense without sensor noise (13 to 500 times fewer, audio 500, vision 85, touch 13) and 67 to 69 per cent of dense at 0.8 LSB of noise (1.5 times fewer), and the fraction rose monotonically with noise on every stream at the noise levels 0, 0.1, 0.2, 0.4 and 0.8. Level L1 (D-0004): counted multiply-accumulates and…"
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "Dense with int4 weights moves as few bytes as exact delta on synthetic audio and touch streams",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "Dense with int4 weights (MACs unchanged) moved 54 to 58 per cent of the dense bytes on the audio, vision and touch streams of I-0002 at 0.4 LSB of noise; exact delta moved 57 per cent (audio), 50 per cent (vision) and 67 per cent (touch), so the quantised dense baseline moved as few bytes or fewer on audio and touch, and exact delta only slightly fewer on vision. Their recall was within 1.3 point…"
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "Capped int4 delta cuts counted MACs 8 to 35 times and bytes 1.8 to 3.2 times against dense int4 on four synthetic streams, under a stated worst-step bound",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "R2, int4 weights with threshold 2, at most n/8 accepted updates per step and a rotating forced block instead of a full recompute, executed 2.9 to 12.5 per cent of the MACs and moved 31 to 56 per cent of the bytes of dense int4 on audio, vision, touch and burst, with its worst step at most 12.5 per cent of one dense step in MACs and at most 65 per cent of dense int4's bytes, mean recall equal to d…"
+    },
+    {
+      "id": "C-0014",
+      "path": "claims/C-0014.md",
+      "title": "Uncapped int4 delta has no worst-case gain and does not beat dense int4 where change is dense or events are short",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "Uncapped int4 delta (R1: threshold 2, full recompute every 64 steps) had a worst step costing exactly as many MACs as dense int4 on every stream, was not eligible on touch (recall 2.7 points below dense int4, 0.4 labelled events per stream detected by dense int4 and missed), and on the burst stream, where nearly every input changes at every step, moved 1.4 per cent more bytes in total than dense…"
+    },
+    {
+      "id": "C-0015",
+      "path": "claims/C-0015.md",
+      "title": "Recall alone hides a several-fold larger output error of the capped delta operator on synthetic streams",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "The largest output error of R2 against dense int4 (largest absolute difference of an output over steps, mean over five seeds) was 6862 on the burst stream against 629 for uncapped R1 (11 times), and on audio rose from 792 at the cap n/8 to 4891 at the cap n/16 (6.2 times), while R2 at both caps stayed eligible on recall on all four streams. Recall within 2 points of the reference therefore does n…"
+    },
+    {
+      "id": "C-0016",
+      "path": "claims/C-0016.md",
+      "title": "No delta operator keeps its mean output error under 0.05 of the event response on synthetic streams, with or without a cap",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "Under the bound fixed in I-0004 (mean relative output error at most 0.05 and 99th percentile at most 0.25, both averaged over five seeds), none of the five delta operators (uncapped; caps n/16, n/8, n/4 at threshold 2; cap n/8 at threshold 1) met the bound on any of the four streams: on audio, vision and touch their mean error was 0.077 to 0.127 of the event response, and on burst 0.057 for the u…"
+    },
+    {
+      "id": "C-0017",
+      "path": "claims/C-0017.md",
+      "title": "The output error floor of thresholded delta at threshold 2 is set by the threshold, not by the cap",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On audio, vision and touch the mean relative output error of the delta operator at threshold 2 was 0.09 to 0.13 of the event response whether or not it was capped (uncapped 0.113, 0.089, 0.115; cap n/8 0.115, 0.090, 0.116), and at threshold 1 with the cap n/8 it was 0.094, 0.077 and 0.101, 13 to 18 per cent lower. The error floor is therefore set mainly by the threshold: with threshold 2 every in…"
+    },
+    {
+      "id": "C-0018",
+      "path": "claims/C-0018.md",
+      "title": "A cap on updates per step raises the output error of delta on a stream where nearly every input changes",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On the burst stream, where nearly every input changes at every step, the mean relative output error was 0.057 for the uncapped delta operator and 0.888, 0.601 and 0.329 of the event response for the caps n/16, n/8 and n/4, falling as the cap rises, and the capped operators stayed eligible on recall (the weakness of the recall rule recorded in C-0015). Level L1 (D-0004): int4 integer linear operat…"
+    }
+  ],
+  "overturned": [],
+  "last_iteration": {
+    "id": "I-0004",
+    "path": "iterations/I-0004.md",
+    "title": "Which bound on output error makes a capped delta operator's eligibility meaningful?",
+    "question": "Q-0013",
+    "closed": "2026-12-06",
+    "decision": "C-0016 to C-0018 are recorded, all `computed` at level L1.",
+    "direction": "against"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0002",
+      "title": "Do incremental operators help on bounded sensory workloads?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0003",
+      "title": "What is the minimum useful sensory interface?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0004",
+      "title": "Which compute families dominate under matched workloads?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0005",
+      "title": "Does cross-modal fusion beat independent pipelines?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0006",
+      "title": "Can active sensing and physical property estimation improve task cost?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0007",
+      "title": "What is the minimum safe actuation boundary?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0008",
+      "title": "Which integer arithmetic and memory architecture are sufficient?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0009",
+      "title": "Which physical designs are viable?",
+      "needs": [
+        "data",
+        "laboratory"
+      ]
+    },
+    {
+      "id": "Q-0010",
+      "title": "Can a real sensor prototype validate the system?",
+      "needs": [
+        "laboratory"
+      ]
+    },
+    {
+      "id": "Q-0011",
+      "title": "Does a bounded internal-state and appraisal core lower task cost without raising risk to people?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0012",
+      "title": "Does delta updating on top of quantised dense, with a bounded worst-case step, still beat quantised dense alone?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0014",
+      "title": "Can an adaptive threshold or error feedback bring the error of capped delta under the bound without losing the gain?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "project",
+  "_index": {
+    "sha": "e569858d92ea30425d677c57132c862e1972ae84",
+    "generator": 2,
+    "name": "SENSILICA",
+    "url": "https://github.com/clickbytes/SENSILICA",
+    "description": "",
+    "pushed": "2026-12-06",
+    "stale": false,
+    "read_sha": "e569858d92ea30425d677c57132c862e1972ae84"
+  }
+}
