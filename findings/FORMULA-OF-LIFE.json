@@ -1,0 +1,496 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "FORMULA-OF-LIFE",
+  "repository": "https://github.com/clickbytes/FORMULA-OF-LIFE",
+  "version": "0.12.0",
+  "state": "released",
+  "released": {
+    "version": "0.12.0",
+    "date": "2026-12-07"
+  },
+  "hypothesis": "Organised material of every kind the lab's projects study, from one-carbon compounds to lineages, obeys one balance: what is present at each organisation rung and age is what was supplied fresh, what arrived already old, and what existing material made, less what was lost (C-0001). The origin of a self-maintaining organisation is the crossing, on some rung and in a setting closed to influx, of the threshold R = r·q·τ above one, where r is the rate at which existing units make new ones, q the fidelity with which they keep their state, and τ their lifetime (C-0002, D-0002). Below the threshold a pattern lasts only as long as it is supplied; above it, it keeps itself. How probably a setting holds self-maintaining material by a time T is P(n(T) > 0) for the birth–death–immigration process of its organised units: founders arriving at a rate F(t), each unit making a heritable unit at rate r q g(n) with saturation g(n), and units lost at 1/τ (D-0011, restated with its sources and scope by D-0012; C-0032). For rare founders far from saturation this is 1 − e^(−Λ), with Λ = ∫ F π dt and π the time-varying survival of one founder, 1 − 1/R when the rates are constant; this holds for first-ord…",
+  "counts": {
+    "claims": {
+      "assumed": 3,
+      "reported": 1,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 25,
+      "derived": 0,
+      "open": 0,
+      "refuted": 0,
+      "withdrawn": 6
+    },
+    "questions_open": 6,
+    "questions": 18,
+    "decisions_in_force": 10,
+    "iterations_closed": 12,
+    "sources": 7,
+    "changes": {
+      "for": 5,
+      "against": 8,
+      "neutral": 10
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "The organised material of the lab's projects obeys an age-structured balance with loss, fresh supply, influx of already-old material and production by existing material",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Organised material of organisation state x and age a, n(x, a, t), obeys ∂n/∂t + ∂n/∂a = −λ(x, a, E) n + I(x, a, E), with n(x, 0, t) = J(x, E) + ∬ β(x | x′, a′, E) n(x′, a′, t) dx′ da′, where E are external drives, λ is loss, J fresh supply entering at age zero, I influx of material that arrives already old, and β production of new material by existing material."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Production by existing material factorises into a rate r, a fidelity q and a non-inherited part shaped like fresh supply",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "β(x | x′, a′, E) = r(x′, E) · s(a′) · [q(x′) δ(x − x′) + (1 − q(x′)) m(x)]: existing material of state x′ makes new material at rate r, weighted by its survival s to age a′; a fraction q (fidelity) keeps the parent's state and the rest is scattered with the shape m of fresh, non-inherited production."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "The parameter count is taken on nine organisation rungs, six age bins and five drives, each from a record of a sibling project",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "0.1.0",
+      "statement": "The parameter count of the balance equation is taken on nine organisation rungs (the carbon road of S-0003: atom, one-carbon, small compounds, chains, bodies, keeping, copied, variation, lineage), six age bins (the isotope-clock ladder of S-0001 Q-051, five clocks, plus labels for hours to days) and five drives (S-0001 docs/VOCABULARY.md section 4a: light, chemical disequilibrium, radiolysis, wet…"
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "Six lab projects define 504 parameters of the balance equation, of which 48 are measured and 347 assumed",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "new",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Across six lab projects (recurrent-abiogenesis, half-life-3, fate-of-carbon, origins-of-organization, Project LIFE and reasoning-trail), the inventory of 2026-12-06 finds 504 parameters that map onto the balance equation: 48 measured, 11 fitted, 52 from the literature, 347 assumed, the rest derived or without a value. 46 concern production by existing material (β), of which 6 are measured; reason…"
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "None of the six measured parameters of production by existing material concerns pre-life material in nature",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Of the six measured parameters of production by existing material in the inventory, four were measured in the laboratory (Project LIFE FR2 vesicle wells twice, an iron catalyst, ferrihydrite exchange) and two inside existing lineages (a yeast prion state, genetic mimics); none concerns pre-life material in a natural setting."
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "Discretised on the lab's axes, the balance equation has 3636 parameters; the projects' own identifiability limits reduce it to 243, a rung model to 217, of which 6 decide the origin question",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "new",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "On the axes of C-0003, the balance equation discretised in full has 3636 parameters, 2916 of them in the β kernel; the identifiability limits recorded by the sibling projects reduce it to 243; a rung model in which self-production starts at the rung *keeping* has 217, of which 6 decide the origin question (r, q and τ on the first two self-producing rungs). The 48 measured parameters of C-0004 are…"
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "Templated copying has been shown at nucleotide concentrations 3.3 to 3.9 orders of magnitude above those measured in the environment",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Templated copying has been demonstrated at 1 to 4 mM of each nucleotide, 3.3 to 3.9 orders of magnitude above the 0.48 µM of nucleotides measured in the environment and 6.9 to 7.5 above the 138 pM of dissolved ATP (summer value at one station), as S-0001 section 25 reports them."
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "With supply and influx known, a lifetime clock, a drive-cut series and repeated readings of one unit fix r, q and tau to within 50 percent at R from 0.5 to 2",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "In the test model of I-0001 with supply and influx known, a lifetime clock (D2), a series after the drive is cut (D3) and repeated readings of one unit's descendants (D4) identify r, q and τ with relative standard errors below 50 percent at R = 0.5, 0.9, 1.1 and 2, and separate R = 0.9 from R = 1.1 by more than two standard errors."
+    },
+    {
+      "id": "C-0009",
+      "path": "claims/C-0009.md",
+      "title": "With supply and influx unknown, R near 1 cannot be told from R below 1 unless the vessel is closed and the stock is measured",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "In the test model of I-0001 with supply J and influx I unknown, the standard error of log R from D2 + D3 + D4 is 1.8 at R = 0.9 and 0.7 at R = 1.1, so R just below and just above one cannot be told apart; with the stock (D1) and closure (D5) added it is 0.08 and 0.05, and they can, at two standard errors."
+    },
+    {
+      "id": "C-0010",
+      "path": "claims/C-0010.md",
+      "title": "A stock that counts error copies separates r from q without repeated readings, against the iteration's own prediction",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "In the test model of I-0001, a stock that counts the material copied with errors (D1) together with the clock and the drive-cut series separates r from q without repeated readings; without the stock (D2 + D3 only) r and q stay confounded and only their product is identified. Prediction 3 of I-0001, that r and q would not separate before D4, is refuted for designs that include D1."
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "A fit that leaves out saturation puts a saturating system above threshold below it: true R 1.1 is fitted below one in 99 of 100 replicates",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "When the true system saturates (production multiplied by 1 − (N + W)/K, K = 40) and the fitted model does not, the fitted R is biased downward: at a true R of 1.1 it falls below one in 99 of 100 replicates with all five designs of I-0001 (median 0.830), and at a true R of 0.9 its median is 0.723."
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "With saturation in the fitted model the bias goes but the threshold stays blurred: R 0.9 and 1.1 are placed on the correct side of one in only 68 to 71 percent of replicates",
+      "type": "computation",
+      "status": "withdrawn",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "With saturation in the fitted model and the capacity K free, the medians of the fitted R are within 3 percent of the truth at R = 0.9 and 1.1, but each replicate lands on the correct side of one in only 68 percent (R = 0.9) and 71 percent (R = 1.1) of 100 replicates with all five designs, and 63 and 70 percent without the stock and closure. The production rate r is the weak parameter (relative sp…"
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "A window of up to 24 lifetimes after the drive cut does not separate R 0.9 from 1.1: the correct side of one plateaus at 79 and 74 percent from 12 lifetimes on",
+      "type": "computation",
+      "status": "withdrawn",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "With the saturating fitted model, all parameters free, ten readings after the drive cut and 1,000 replicates per condition, the share of replicates on the correct side of one with all five designs rises from 0.658 (R = 0.9) and 0.669 (R = 1.1) at a window of 3 lifetimes to 0.788 and 0.744 at 12 lifetimes, and stays at 0.789 and 0.740 at 24: no window up to 24 lifetimes reaches 80 percent at both…"
+    },
+    {
+      "id": "C-0014",
+      "path": "claims/C-0014.md",
+      "title": "For compartments that inherit composition, the share of viable daughters equals (1 - 2^-m)^k for m copies of each of k essential kinds split at random",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "When copies of each of k essential kinds are made up to m before division and each copy goes to either daughter with probability 1/2, the share of daughters holding every kind is (1 − 2^−m)^k: a simulation of 200,000 divisions per cell (k from 1 to 100, m from 1 to 12) matches it within 0.0028. The share is estimated by counting viable daughters, with a standard error below 0.02 at 1,000 division…"
+    },
+    {
+      "id": "C-0015",
+      "path": "claims/C-0015.md",
+      "title": "Noise in copy number raises the copies a compartment lineage needs to keep itself by up to two, from about log2(k / ln 2) + 1",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "For a lineage in which each viable compartment divides into two (R = 2q), the smallest copy number with q above 1/2 is 2, 2, 3, 4, 5, 7 and 8 for k = 1, 2, 5, 10, 20, 50 and 100 essential kinds, about log2(k / ln 2) + 1; when the copies before division are Poisson around m instead of exactly m, it is 2, 3, 5, 6, 7, 9 and 10, higher by 0 to 2."
+    },
+    {
+      "id": "C-0016",
+      "path": "claims/C-0016.md",
+      "title": "Under closure for its 20-million-year water age, Desulforudis should carry 6,000 to 60,000 core changes between Siberia and South Africa; 30 are observed",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.4.0",
+      "statement": "For Candidatus Desulforudis audaxviator, if the Siberian and South African populations had been closed for the 20-million-year water age, at the measured doubling time of 1 to 10 years and a typical rate of 0.003 mutations per genome per generation, their core genomes would differ at 6,000 to 60,000 sites; 30 are reported. The measured doubling time excludes slow growth, leaving influx within 10,…"
+    },
+    {
+      "id": "C-0017",
+      "path": "claims/C-0017.md",
+      "title": "A set of kinds that make each other can cross the threshold when no kind does alone: the threshold is the spectral radius of the next-generation matrix",
+      "type": "computation",
+      "status": "withdrawn",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "With several kinds of unit, the threshold R = 1 becomes the spectral radius of the next-generation matrix K (K[i][j] = new units of kind i made by one unit of kind j over its lifetime): two kinds that only make each other with entries 2.0 and 0.8 give 1.26 although neither copies itself; a cycle of four is held back by its weakest link (2, 2, 2 and 0.1 give 0.95). For the self-copying ribozyme of…"
+    },
+    {
+      "id": "C-0018",
+      "path": "claims/C-0018.md",
+      "title": "In the Project LIFE FR2 wells, recipient readings split into a donor-tracking share of 63 to 73 percent and a donor-independent share, which fits better than a heavy-tailed regression",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "In the Project LIFE FR2 data (960 donor-to-recipient transfers per arm, generations 1 to 10), the recipient's final absorbance given its donor's is described better by a mixture than by a regression with heavy-tailed noise. In the mixture, a share of 0.726 (arm D) and 0.626 (arm S) of transfers follows the donor (slopes as fitted), and the rest are independent of the donor. The BIC improvement ov…"
+    },
+    {
+      "id": "C-0019",
+      "path": "claims/C-0019.md",
+      "title": "The donor-independent FR2 readings do not fall to the generation-0 background: they lose the donor's signal, not the state",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "The donor-independent component of C-0018 does not lie at the background of fresh wells. Generation-0 wells have a median of 0.097 (D) and 0.091 (S). The donor-independent level is 0.441 and 0.512, and the 5th percentile of all recipient readings is 0.252 and 0.316. Its spread is about twice that of the donor-tracking component (0.199 against 0.092 in D, 0.185 against 0.077 in S). With generation…"
+    },
+    {
+      "id": "C-0020",
+      "path": "claims/C-0020.md",
+      "title": "No recorded covariate removes the FR2 mixture: with the pre-feed reading the BIC margin falls from 18 and 37 to 12, and the donor-independent share from about a third to 14 percent",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On the 864 FR2 transfers per arm that have a pre-feed reading (generations 1 to 9), the mixture of a donor-tracking and a donor-independent share still beats a heavy-tailed regression with covariate-dependent scale by more than 10 in BIC with each recorded covariate: pre-feed reading, plate edge, generation. The pre-feed reading comes closest (12.0 and 11.8, against 18.5 and 37.2 without a covari…"
+    },
+    {
+      "id": "C-0021",
+      "path": "claims/C-0021.md",
+      "title": "Halving measurement noise lets the drive-cut measurements separate R 0.9 from 1.1: at 5 percent noise 83 and 80 percent of replicates fall on the correct side, at 2 percent 86 and 88",
+      "type": "computation",
+      "status": "withdrawn",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.7.0",
+      "statement": "With all five designs, a window of 12 lifetimes, the saturating fitted model and 1,000 replicates per condition, the share of replicates on the correct side of one (R = 0.9 / R = 1.1) is: | Readings | noise 0.10 | noise 0.05 | noise 0.02 | | --- | --- | --- | --- | | 10 | 0.784 / 0.742 | 0.826 / 0.803 | 0.857 / 0.882 | | 20 | 0.801 / 0.754 | 0.833 / 0.799 | 0.852 / 0.835 | | 40 | 0.806 / 0.757 |…"
+    },
+    {
+      "id": "C-0022",
+      "path": "claims/C-0022.md",
+      "title": "More readings after the drive cut do not help: at 2 percent noise 64 readings separate R 0.9 from 1.1 worse than 10",
+      "type": "computation",
+      "status": "withdrawn",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.7.0",
+      "statement": "In the same grid more readings do not raise the share on the correct side, and at 2 percent noise they lower it: 0.882 with 10 readings, 0.835 with 20, 0.824 with 40 and 0.802 with 64 at R = 1.1."
+    },
+    {
+      "id": "C-0023",
+      "path": "claims/C-0023.md",
+      "title": "With 1,000 optimiser iterations and five starts more readings no longer lower the share: at 2 percent noise R 0.9 and 1.1 fall on the correct side of one in 97 to 99 percent of replicates for 10 to 64 readings",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.8.0",
+      "statement": "With all five designs, a window of 12 lifetimes, the saturating fitted model, 2 percent measurement noise and 1,000 replicates per condition, a fit with 1,000 Nelder–Mead iterations and five starts places R = 0.9 and R = 1.1 on the correct side of one in 96.8 to 99.0 percent of replicates, and the share does not fall with the number of readings. On the same simulated data the budget of the earlie…"
+    },
+    {
+      "id": "C-0024",
+      "path": "claims/C-0024.md",
+      "title": "The optimiser budget of the earlier fit studies had not converged: more iterations and more starts each raise the share, and both together reach 97 and 98 percent at 10 readings",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.8.0",
+      "statement": "On the same simulated data (10 readings, 2 percent noise, window of 12 lifetimes, seed 7000, 1,000 replicates), the share of replicates on the correct side of one depends on the optimiser's budget: | Iterations, starts | R = 0.9 | R = 1.1 | | --- | --- | --- | | 220, three (the earlier studies) | 0.857 | 0.882 | | 220, five | 0.923 | 0.928 | | 1,000, three | 0.917 | 0.963 | | 1,000, five (I-0008)…"
+    },
+    {
+      "id": "C-0025",
+      "path": "claims/C-0025.md",
+      "title": "Without saturation the spark function overpredicts which sites keep a lineage: by 0.09 to 0.13 in the share, by up to 0.54 in bins, and the founding times of lasting lineages come 7 to 55 time units later than predicted",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.9.0",
+      "statement": "On 12,800 independent sites per scenario (the model of the 3D scene, no exchange, no influx, capacity K = 40, drive cut and closure at 20 lifetimes, end at 30), the spark function evaluated on the same sites predicts and the simulation gives: | Scenario | predicted share that keeps a lineage | observed | difference | worst bin (≥ 200 sites) | predicted median founding time | observed | | --- | --…"
+    },
+    {
+      "id": "C-0026",
+      "path": "claims/C-0026.md",
+      "title": "With a capacity ten times larger the spark function's shortfall falls to 0.015 to 0.021 and its median founding times agree within 1.4: saturation is what it leaves out",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.9.0",
+      "statement": "Run after the result, not predicted: on the same sites with a capacity ten times larger (K = 400), the shortfall of C-0025 nearly vanishes: | Scenario | predicted share | observed | worst bin (≥ 200 sites) | predicted median founding time | observed | | --- | --- | --- | --- | --- | --- | | fixed | 0.616 | 0.594 (K = 40: 0.481) | -0.135 | 32.5 | 33.9 (K = 40: 56.2) | | drying | 0.540 | 0.525 (K =…"
+    },
+    {
+      "id": "C-0027",
+      "path": "claims/C-0027.md",
+      "title": "A set of kinds that make each other can cross the threshold when no kind does alone: the threshold is the spectral radius of the next-generation matrix (restated without the ribozyme budget of C-0017)",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.10.0",
+      "statement": "With several kinds of unit, the threshold R = 1 becomes the spectral radius of the next-generation matrix K (K[i][j] = new units of kind i made by one unit of kind j over its lifetime): two kinds that only make each other with entries 2.0 and 0.8 give 1.26 although neither copies itself; a cycle of four is held back by its weakest link (2, 2, 2 and 0.1 give 0.95)."
+    },
+    {
+      "id": "C-0028",
+      "path": "claims/C-0028.md",
+      "title": "With r, q and tau from one paper, the 45-nucleotide polymerase ribozyme QT45 copying itself has R of about 1.8e-4: production, not fidelity, keeps it below one",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.10.0",
+      "statement": "From Gianni et al. (2026, Science 391:1022–1028, doi:10.1126/science.adt2760) alone: the (+) strand of QT45 made by QT45 reached 0.17 percent of 8 nM primer with 80 nM ribozyme in 72 days, r ≈ 2.4 × 10⁻⁶ per day per ribozyme; 43.4 percent of full-length products were perfect, q = 0.434; QT45's half-life is about 117 days, a mean lifetime of 169 days. R = r q τ ≈ 1.8 × 10⁻⁴ (log10 −3.75), about tw…"
+    },
+    {
+      "id": "C-0029",
+      "path": "claims/C-0029.md",
+      "title": "With a converged fit the drive-cut measurements at 10 percent noise place R 0.9 and 1.1 on the correct side of one in only 65 to 66 percent from a window of 12 lifetimes, and a window of 24 adds nothing",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.10.0",
+      "statement": "At 10 percent measurement noise, with 10 readings, all five designs, the saturating fitted model, 1,000 replicates and a converged fit (1,000 Nelder–Mead iterations, five starts), the share of replicates on the correct side of one (R = 0.9 / R = 1.1) against the window after the drive cut: | Window | old budget (C-0013) | converged | 16th–84th percentile of fitted R, converged | | --- | --- | ---…"
+    },
+    {
+      "id": "C-0030",
+      "path": "claims/C-0030.md",
+      "title": "With a converged fit and a window of 3 lifetimes the saturating model is biased low (median fitted R 0.84 and 1.03 for true 0.9 and 1.1) and places R 1.1 on the correct side in 52 percent of replicates",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.10.0",
+      "statement": "With a window of 3 lifetimes after the drive cut, 10 percent noise and a converged fit of the saturating model, the median fitted R is 0.838 for a true 0.9 and 1.028 for a true 1.1 (16th–84th percentiles 0.68–1.18 and 0.80–1.64), and the share on the correct side is 0.697 and 0.521. Putting saturation into the fitted model does not remove the bias at so short a window; R = 1.1 is placed on the co…"
+    },
+    {
+      "id": "C-0031",
+      "path": "claims/C-0031.md",
+      "title": "With a converged fit 10 readings separate R 0.9 from 1.1 in at least 80 percent of replicates only at 2 percent noise; at 5 percent it takes 20 readings or more",
+      "type": "computation",
+      "status": "withdrawn",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.10.0",
+      "statement": "With all five designs, a window of 12 lifetimes, the saturating fitted model, 1,000 replicates and a converged fit, the share on the correct side of one (R = 0.9 / R = 1.1), old budget → converged: | Readings | noise 0.10 | noise 0.05 | noise 0.02 (I-0008) | | --- | --- | --- | --- | | 10 | 0.784 / 0.742 → 0.676 / 0.652 | 0.826 / 0.803 → 0.778 / 0.798 | 0.857 / 0.882 → 0.968 / 0.983 | | 20 | 0.80…"
+    },
+    {
+      "id": "C-0032",
+      "path": "claims/C-0032.md",
+      "title": "The site as one chain, founders arriving and births limited by saturation, predicts which sites keep self-maintaining units: within 0.013 of the share and 0.048 in every bin at capacities 20, 40 and 80",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.11.0",
+      "statement": "On 12,800 independent sites per scenario and capacity (the model of the 3D scene, no exchange, no influx, drive cut and closure at 20 lifetimes, end at 30; fresh seeds), the share of sites that hold a heritable unit at the end, predicted by the site as one chain against observed: | Scenario | K = 20 | K = 40 | K = 80 | | --- | --- | --- | --- | | drying | 0.357 / 0.348 | 0.451 / 0.443 | 0.499 / 0…"
+    },
+    {
+      "id": "C-0033",
+      "path": "claims/C-0033.md",
+      "title": "Treating lineages one by one with saturation places the founding of lasting lineages too early, by 2 to 57 time units, most on small sites",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.11.0",
+      "statement": "On the same sites, the median founding time of the first lineage that lasts to the end, predicted by a lineage alone on a saturating site against observed: | Scenario | K = 20 | K = 40 | K = 80 | | --- | --- | --- | --- | | drying | 127.4 / 139.1 | 125.1 / 131.1 | 124.4 / 126.7 | | cycles | 93.7 / 144.3 | 67.2 / 104.5 | 57.5 / 73.9 | | mineral | 121.5 / 136.6 | 118.5 / 124.3 | 117.5 / 120.1 | | c…"
+    },
+    {
+      "id": "C-0034",
+      "path": "claims/C-0034.md",
+      "title": "With an independent random stream per replicate, 10 readings separate R 0.9 from 1.1 in at least 80 percent of replicates only at 2 percent noise; at 5 percent five seeds average 0.77 and 0.79",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.12.0",
+      "statement": "With all five designs, a window of 12 lifetimes, the saturating fitted model, a converged fit (1,000 iterations, five starts) and an independent random stream per replicate (hashed seeds), the share of replicates on the correct side of one (R = 0.9 / R = 1.1), linear seeds (C-0023, C-0031) against independent streams: | Noise, readings | linear seeds | independent streams | | --- | --- | --- | |…"
+    },
+    {
+      "id": "C-0035",
+      "path": "claims/C-0035.md",
+      "title": "Across five independent seeds the share at 5 percent noise and 10 readings varies by 0.025 and 0.018, more than one binomial standard error: a single run's share is uncertain by about 0.02",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.12.0",
+      "statement": "Five independent runs of 1,000 replicates each, at 5 percent noise, 10 readings and a window of 12 lifetimes, give shares on the correct side of 0.774, 0.780, 0.805, 0.765, 0.737 at R = 0.9 (standard deviation 0.025) and 0.773, 0.814, 0.803, 0.778, 0.804 at R = 1.1 (0.018). One binomial standard error is about 0.013. A share from one run is uncertain by about 0.02, and differences of a few hundre…"
+    }
+  ],
+  "overturned": [
+    "C-0012",
+    "C-0013",
+    "C-0017",
+    "C-0021",
+    "C-0022",
+    "C-0031"
+  ],
+  "last_iteration": {
+    "id": "I-0012",
+    "path": "iterations/I-0012.md",
+    "title": "Do the fit studies' shares hold when every replicate has an independent random stream?",
+    "question": "Q-0018",
+    "closed": "2026-12-07",
+    "decision": "By the rules fixed before the run: C-0031 is withdrawn and restated with independent streams as C-0034; the five-seed mean at 5 percent noise does not reach 0.80 at both values, so D-0010 stands; 2 percent noise still qualifies.",
+    "direction": "neutral"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0003",
+      "title": "Which natural setting can carry the five measurements on one and the same unit?",
+      "needs": [
+        "data",
+        "field"
+      ]
+    },
+    {
+      "id": "Q-0004",
+      "title": "In a graded series from sterile brine to biofilm, does an additive production term or the multiplicative rate model of recurrent-abiogenesis fit better?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0010",
+      "title": "Does a single-vesicle record of the FR2 transfers show which vesicles carry the donor's state and which do not?",
+      "needs": [
+        "data",
+        "laboratory"
+      ]
+    },
+    {
+      "id": "Q-0015",
+      "title": "Does the share of single-founder compartments in which a replicator takes off equal 1 - 1/R, with R measured independently from growth and decay?",
+      "needs": [
+        "laboratory"
+      ]
+    },
+    {
+      "id": "Q-0016",
+      "title": "When was the lineage that lasts founded: does a form with competition between lineages on one site place its founding time?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0017",
+      "title": "Does the origin term hold with exchange between neighbouring sites and with influx, when founders come from outside the site?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "project",
+  "_index": {
+    "sha": "9987a22b7d552818d798d9f237448ad9d21603dc",
+    "generator": 2,
+    "name": "FORMULA-OF-LIFE",
+    "url": "https://github.com/clickbytes/FORMULA-OF-LIFE",
+    "description": "One balance equation for organised matter, and the threshold R = r*q*tau at which it keeps itself. A research compendium of the clickbytes lab, with an interactive maquette.",
+    "pushed": "2026-12-07",
+    "stale": false,
+    "read_sha": "9987a22b7d552818d798d9f237448ad9d21603dc"
+  }
+}

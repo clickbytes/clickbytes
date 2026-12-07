@@ -1,0 +1,184 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "NOVA-X",
+  "repository": "https://github.com/clickbytes/NOVA-X",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "NOVA-X proposes observable-directed relational computation and a measurable, sound mechanism for goal-conditioned computation, adaptive representation, incremental updates and hardware execution, to reduce the work required for a specified result. It asks whether one bounded execution contract can discover, select, verify and maintain cheaper representations across computational domains. Exact persistent reduction is sufficient if Q=q∘R and R∘T_a=U_a∘R for all admitted states and inputs; approximate reductions require explicit full-horizon error contracts, numerical assumptions and monitoring.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "X10",
+      "path": "STATUS.md",
+      "title": "Frozen 24-category pilot holds soundness but misses coverage, parity and specialisation targets",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the frozen 24-category pilot, soundness held on 205 cases, but only 6/24 categories were expressible, parity was 0/24 and specialisation was 0 categories for the Python reference interpreter. On one loop shape the engine kept 6.76x fewer cycles than a Harvard-style PicoRV32."
+    },
+    {
+      "id": "X08",
+      "path": "STATUS.md",
+      "title": "Strict six-opcode RTL matches the C reference and passes formal properties",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The strict six-opcode RTL core matched the C reference on 1,182,755 compared steps with 0 divergences, and 8/8 RTL mutants were caught; an inductive proof covers the listed properties. The repository states this is synthesizable RTL only, with no fabricated hardware and no timing or area result."
+    },
+    {
+      "id": "X09",
+      "path": "STATUS.md",
+      "title": "Gather-reduce engine is bit-exact and uses fewer cycles, but the gain is mostly removed instruction fetch",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A fixed-function gather-reduce engine was bit-exact against an oracle on 500 matrices and used 8.35x fewer cycles than a matched-bus PicoRV32 fast core on a sparse multiply-accumulate loop. The repository attributes most of the gain to removed instruction fetch, notes the protocol was written after the first run, and reports no formal proof."
+    },
+    {
+      "id": "X11",
+      "path": "STATUS.md",
+      "title": "Sky130hd synthesis estimate puts the engine at about a quarter of PicoRV32 fast area, without signoff",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A pre-layout sky130hd synthesis estimate gives the engine 29,700 um^2 versus 116,437 um^2 for PicoRV32 fast, about a quarter of the area. Delays are ABC combinational bounds and energy is assumption-labelled accounting; there is no place-and-route, signoff timing or measured energy."
+    },
+    {
+      "id": "X06",
+      "path": "STATUS.md",
+      "title": "Certified support truncation saves work on a linear stencil but is dominated by a cached Green kernel on repeated queries",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "REL-REFINE passed 39,216 cases plus a mutation-power check on a linear symmetric 1D stencil; a certified support truncation was never violated and used 0.33x the exact-cone work. A cached Green kernel beats it on repeated homogeneous queries and online recovery can cost more than the exact cone; spatial coarsening was not attempted."
+    },
+    {
+      "id": "X07",
+      "path": "STATUS.md",
+      "title": "Calibrated RESOLVE selector helps on the heat catalog but not the graph catalog",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "RESOLVE's calibrated cost-aware selector achieved held-out geometric-mean regret 1.05 on the heat catalog, but probing loses to a fixed choice on the graph catalog. The repository reports wall-clock results as noisy."
+    },
+    {
+      "id": "X02",
+      "path": "STATUS.md",
+      "title": "Finite REL-QUOTIENT correctness passes but timing is negative",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The finite deterministic REL-QUOTIENT prototype passed its exhaustive bounded test, but was slower than the direct interpreter in cost control, so X02 records a negative performance result. X02-opt later reduced the slowdown against a validation-matched baseline."
+    },
+    {
+      "id": "X02-opt",
+      "path": "STATUS.md",
+      "title": "Optimized quotient shows no speed advantage and setup break-even is 84k-224k queries",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Against a validation-matched baseline the X02 slowdown falls from 2.2x to 1.2x; a persistent minimal machine reaches 0.97-0.99x parity, caching gives at most 1.16x, and the no-redundancy control shows the same parity. The repository reports no speed advantage of the quotient; setup break-even is 84k-224k queries."
+    },
+    {
+      "id": "X05b",
+      "path": "STATUS.md",
+      "title": "Bitset-reuse baseline is 3.7x to 270x faster than REL-DELTA on four graph workloads",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A bitset-reuse dynamic-closure baseline was 3.7x to 270x faster than REL-DELTA on four graph workloads, with preregistered predictions P1-P3 holding; the repository says this weakens the graph-reachability advantage claim. X05 correctness is stated to be unaffected."
+    },
+    {
+      "id": "X05",
+      "path": "STATUS.md",
+      "title": "REL-DELTA passes bounded dynamic graph and event tests, with workload-dependent timing",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "REL-DELTA passed bounded dynamic graph and event tests versus full recompute and strong incremental baselines, with exhaustive finite controls and cost measurements. Its timing is workload-dependent and does not establish superiority over strong incremental algorithms; it is not integrated into URF."
+    },
+    {
+      "id": "X03",
+      "path": "STATUS.md",
+      "title": "Exact rational center-of-mass reduction passes positive and negative controls",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "An exact rational center-of-mass prototype passed uniform-force positive controls and nonuniform-force/internal-observable negative controls in a bounded discrete model. It uses a caller-declared guard."
+    },
+    {
+      "id": "X04",
+      "path": "STATUS.md",
+      "title": "Bounded URF0 interpreter passes four kernel families",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A typed bounded URF0 interpreter for dense, CSR and affine domains passed independent BFS, GEMM, stencil and pair-force oracles. The repository describes it as host-driven with host loops."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Can one fixed execution contract reach H2 coverage of at least 20 of 24 frozen categories, given the current 6/24?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Can H3 parity reach at least 20/24 categories at no more than 1.25x a strong matched baseline, given the current 0/24 for the Python reference interpreter?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Can H4 specialization reach at least three categories at >=2x end-to-end speedup or <=0.5x energy to solution, given the current 0 categories and untested energy?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Does H5 hold beyond the single loop shape and the small non-pipelined core used so far?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Can any result be independently replicated, given that no independent replication exists and no external request was sent?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "dbb548de7076b85d0195130ffcfe7f892f4159bf",
+    "generator": 2,
+    "name": "NOVA-X",
+    "url": "https://github.com/clickbytes/NOVA-X",
+    "description": "",
+    "pushed": "2026-12-07",
+    "stale": false,
+    "read_sha": "dbb548de7076b85d0195130ffcfe7f892f4159bf"
+  }
+}

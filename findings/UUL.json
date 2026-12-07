@@ -5,7 +5,7 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The supplied text does not include the repository contents, so no hypothesis is stated.",
+  "hypothesis": "Not stated: no repository files were included in the provided text.",
   "counts": null,
   "claims": [],
   "overturned": [],
@@ -13,7 +13,7 @@
   "open_questions": [
     {
       "id": "",
-      "title": "The repository files were not provided, so no findings or open questions can be reported from the text.",
+      "title": "No file contents were supplied, so no findings, statuses, or identifiers can be reported from the text alone.",
       "needs": []
     }
   ],

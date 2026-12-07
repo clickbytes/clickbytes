@@ -1,0 +1,25 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "mass-confusion",
+  "repository": "https://github.com/clickbytes/mass-confusion",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "No repository files or text were included in the message, so the project's name, proposal, findings, and open questions cannot be reported from the supplied material.",
+  "counts": null,
+  "claims": [],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [],
+  "source": "summary",
+  "_index": {
+    "sha": "",
+    "generator": 2,
+    "name": "mass-confusion",
+    "url": "https://github.com/clickbytes/mass-confusion",
+    "description": "",
+    "pushed": "2026-12-07",
+    "stale": false,
+    "read_sha": ""
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Reasoning Trail",
+  "repository": "https://github.com/clickbytes/reasoning-trail",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "The project asks whether we have more signatures of the origin of life than we thought, especially around the stars within about 500 light-years. It presents an interactive map of how that question was reasoned about, explicitly as a trail of reasoning rather than evidence. It states that nothing in it is a detection of life or of its origin, and that it is unpublished and not peer reviewed.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "F-01",
+      "path": "README.md",
+      "title": "31 planets are compared with flare and quiescent NUV thresholds",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Pomiary 500 ly view compares the flare power of each host star against the flare criterion of Rimmer et al. 2018 and the quiescent NUV at each planet against their quiescent threshold, and lists the 31 planets in a sortable table. The README says every measured number on the page comes from data generated from data/inputs/ by scripts/build_data.py, while the analysis scripts have not been re-run from here."
+    },
+    {
+      "id": "F-02",
+      "path": "README.md",
+      "title": "Flare detector sensitivity is shown from injected artificial flares",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Czułość detektora view reports what the flare detector can and cannot see, based on injected artificial flares. Flare detection is done by flares.py in TESS light curves, with inject.py and inject2.py used for detector sensitivity."
+    },
+    {
+      "id": "F-03",
+      "path": "README.md",
+      "title": "The reasoning graph has 50 nodes and 25 cross-links",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Ślad rozumowania view shows the reasoning graph with 50 nodes and 25 cross-links, filterable by status and with a detail panel per node. Each node records a status, how it is known, what would refute it, and its history; wrong claims are struck through and dated rather than deleted."
+    },
+    {
+      "id": "F-04",
+      "path": "README.md",
+      "title": "Per-planet provenance records measured, partial, model and missing values",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Luki view records for each planet where each value comes from: measured, partial, model or missing. It also identifies the claims that rest on the weakest knowledge, together with what would settle them."
+    },
+    {
+      "id": "F-05",
+      "path": "README.md",
+      "title": "The balance equation's parameter count fell from 3636 to 217, with 6 deciding the origin question",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "docs/BALANCE.md sets out a balance equation intended to join the lab's projects, with three iterations of its parameter count from 3636 to 217. Of those parameters, 6 decide the origin question, and the document lists the measurements each term needs."
+    },
+    {
+      "id": "F-06",
+      "path": "README.md",
+      "title": "The census copies Half-Life 3 classes by relation to life and radiocarbon status",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Spis half-life-3 view presents a census of classes by relation to life and radiocarbon status. The README says it is a copy of Half-Life 3's data/census.csv and is licensed CC-BY-4.0."
+    },
+    {
+      "id": "F-07",
+      "path": "README.md",
+      "title": "The project states that it is a map of reasoning, not evidence",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that the page is a map of reasoning, not evidence, and that nothing in it is a detection of life or of its origin. It also states that the work is unpublished and not peer reviewed."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "The measurement scripts were adapted from a scratch directory and not re-run from the repository",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The seven analysis scripts that produced the measurements (hz.py, flares.py, inject.py, inject2.py, galex_nuv.py, muscles_nuv.py and hip11915.py) were written in a scratch directory and adapted to repository paths. The README says they have not been re-run from here, that they need lightkurve, and that the MUSCLES FITS files are not kept in the repository."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Do we have more signatures of the origin of life than we thought, especially around the stars within about 500 light-years?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Which claims rest on the weakest knowledge, and what would settle them?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What can the flare detector see and what can it not see?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Where does each per-planet value come from: measured, partial, model or missing?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Which six balance-equation parameters decide the origin question, and what measurements does each term need?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "96fdb201ec1fe5c9df23bcfb1f9b96f5c4aca499",
+    "generator": 2,
+    "name": "reasoning-trail",
+    "url": "https://github.com/clickbytes/reasoning-trail",
+    "description": "An interactive map of the reasoning behind a 500 light-year survey of origin-of-life signatures: graph of steps, measurements, gaps and a ledger of corrections.",
+    "pushed": "2026-12-07",
+    "stale": false,
+    "read_sha": "96fdb201ec1fe5c9df23bcfb1f9b96f5c4aca499"
+  }
+}

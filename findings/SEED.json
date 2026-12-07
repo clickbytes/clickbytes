@@ -1,0 +1,175 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "SEED: what physical formulas have in common, measured",
+  "repository": "https://github.com/clickbytes/SEED",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "The project asks whether the laws of physics share a hidden mathematical structure beyond what is already in textbooks. It treats measured constants as outputs and asks whether a short decoder F and one initialising parameter λ reproduce them, tested out of sample against random controls; the repository states it has found no seed that passes such a test.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "F005",
+      "path": "findings/F005-laws-are-compressible-by-shared-pieces.md",
+      "title": "Laws in one independent corpus are compressible by a small dictionary of shared pieces.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Written as expression trees, the 100 Feynman formulas repeat sub-expressions beyond what tree shapes and quantity popularity give (non-leaf-node compression 0.263 against null mean 0.115). A greedy dictionary of 11 pieces of at least 4 nodes shortens the corpus by 826 bits, 9.3% of 8,841 bits; relabelled corpora give 4 bits (95% interval 1-18), and after duplicate templates are removed 74 formulas still compress by 355 bits (5.2%) against 8 (6-16) for the null. The finding is narrowed to within the Feynman-Lectures set; the repository says the dictionary does not carry over by name to other b…"
+    },
+    {
+      "id": "F008",
+      "path": "findings/F008-pi-is-geometry-cycle-or-normalisation.md",
+      "title": "π in formulas is a sphere or circle, a cycle, or a Gaussian normalisation.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the 120 Feynman and bonus formulas and the 166 own equations, the 69 product nodes containing π are explained by rules written before the run in 51% of cases (20 geometric with a length, 8 cycles, 7 Gaussian normalisations). The π coefficient is tied to its companion: 4 goes with a squared length 11 times and never with 2; 2 goes with time-like quantities 8 times (χ² = 29.6, permutation p < 0.0001), and writing h = 2πħ removes every π from 11 of 14 formulas containing Planck's constant. The README glance table gives 56% with permutation p = 0.0019 (0.0012 over 100,000 permutations) and not…"
+    },
+    {
+      "id": "F007",
+      "path": "findings/F007-simple-structural-symmetries.md",
+      "title": "Formulas show exchange symmetry and power-law scaling above a shuffled baseline, modestly.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the 120 Feynman and bonus formulas, 21 of the 66 formulas with two same-dimension variables are invariant under swapping a pair, against a null mean of about 9 (95% interval 5-14); 92 of 120 are a pure power of at least one variable (223 variable-pairs), against a null of 84.8 (81-90), and 95% of exponents lie in {1, -1, 2, -2}. Iteration 79 reports 40 of 118 formulas with at least one scaling symmetry beyond unit rescalings against a null of 31.2 [27, 35], and replication on the own 166-equation corpus gives exchange symmetry 7 of 30 against null 3.0 [0, 5] and a power law in one variable…"
+    },
+    {
+      "id": "F006",
+      "path": "findings/F006-limit-relations-between-laws.md",
+      "title": "Exact limit relations between laws exist in one independent corpus and are sparse.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Among the 120 formulas of the Feynman and bonus sets, taking one variable to zero or infinity gives exactly another formula in 4 cases (3 distinct relations), while 15 relabelled copies give 0 links; the finder recovers 20 of 21 planted limit relations. The repository reports the result is not reproduced on 153 QUDT definitions (0 links where 5.1 were expected) and is replicated weakly on a third source with 2 links, both a law and its generalisation, so it describes one corpus of laws."
+    },
+    {
+      "id": "F003",
+      "path": "findings/F003-no-short-formula-for-codata-ratios.md",
+      "title": "No short formula reproduces the precise CODATA mass ratios.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "No formula of up to 4 leaves from {1..9, π, e} with +, -, *, /, ^ matches any of 22 precise dimensionless CODATA nucleon and lepton ratios, or 28 pairwise products and quotients of six of them, within 3σ. Planted 4-leaf formulas are recovered 95% of the time when the target is known to 1e-8 or better, with recall 70% at 1e-5 and 5% at 1e-3; a CUDA enumeration to six leaves found no formula of up to 5 leaves within 3σ for the 22 ratios known to 1e-9 or better (chance expectation 0.09)."
+    },
+    {
+      "id": "F004",
+      "path": "findings/F004-shared-forms-are-domain-specific.md",
+      "title": "Shared functional forms are domain-specific, not cross-domain.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The number of analogy classes spanning two or more domains (25 at 166 equations) equals its null with shuffled domain labels (25.0 ± 0.9). Classes are more concentrated in single domains than chance (mean distinct domains per member 0.746 against 0.829 ± 0.029), and this persists with domains balanced at 4 laws per domain (lower than shuffled in 96% of 200 subsamples). This withdraws the first-pass reading of 25 cross-domain classes as evidence for shared forms across physics."
+    },
+    {
+      "id": "F001",
+      "path": "findings/F001-units-fix-most-physics-laws.md",
+      "title": "Units alone do not fix most physics laws; the 61% claim is withdrawn.",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On the project's own 166-equation corpus, 102 laws (61%) had exactly one dimensionless group (Buckingham k = 1), against 6 of 31 (19%) in the chemistry, biology and economics corpus (one-sided hypergeometric p = 1.4e-05). On the independent 100 Feynman equations the unit-fixed share is 26%, below a vocabulary null of 40% (95% interval 31-50%), below it at every number of quantities where the null is nonzero, and below random sets of the same quantities (47.6% with the authors' units). The 61% was a property of short curated laws, not of physics, and the finding is withdrawn as stated."
+    },
+    {
+      "id": "E1",
+      "path": "handoff.md",
+      "title": "λ = 0 at the Planck scale predicts a top pole mass of 170.97 ± 0.48 GeV, a lead at about 2σ.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The handoff records the condition λ = 0 at the Planck scale as the one condition on λ living at about 2σ, predicting the top pole mass as 170.97 ± 0.48 GeV (row E1). The README near-criticality account has measured λ(M_Pl) = −0.0106, needing a top pole mass of 170.8 GeV against 172.57 ± 0.29; of 20,000 random (M_t, M_h), 23 uniform and 4 log-uniform are as close, p = 0.0012 and 0.00025. It calls this a lead worth about 10 to 12 bits, not a finding, and not a blind test."
+    },
+    {
+      "id": "F-09",
+      "path": "README.md",
+      "title": "The electromagnetic, weak and strong couplings do not meet at a common point.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Run up in energy, the Standard Model couplings miss a common point by 77 standard deviations. They would meet if supersymmetric partners existed at 1-3 TeV, which have not been found."
+    },
+    {
+      "id": "F-10",
+      "path": "README.md",
+      "title": "The fine-structure constant at 91 GeV follows from its rest value and charged-particle masses.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that the fine-structure constant at 91 GeV, 1/127.93, follows from its value at rest, 1/137.036, and the masses of the charged particles, computed as 127.931 against 127.930 ± 0.008."
+    },
+    {
+      "id": "F-11",
+      "path": "README.md",
+      "title": "Anomaly cancellation plus Higgs couplings fixes three charges but not the neutron charge with a right-handed neutrino.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Of 45 ways two fermions could form a mass term, gauge symmetry allows 3, and those three exist; baryon and lepton number come out conserved without being assumed. The repository states that a right-handed neutrino leaves a free B − L direction, every odd number of colours remains for one generation, the number of generations is not fixed, and the 20 numbers multiplying the mass terms are unconstrained; the data hold 263 bits in all, so 24 of 30 measured inputs could confirm at most a one-symbol formula."
+    }
+  ],
+  "overturned": [
+    "F001"
+  ],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Can any candidate meet the three conditions of docs/seed-framework.md: net gain above 10 bits, a sealed prediction that came true, and robustness?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Does λ generate the other numbers, or is λ = 0 at the Planck scale only a lead at about 2σ?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Would the sealed rows (top mass, r, δ) earn enough bits, given the handoff's best case of +9.6 bits net, below the bar?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Is F006's exact-limit structure general, given 0 links on QUDT and only 2 weak links on the Wikipedia list?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Will project DESERT's packages P1-P8 test the desert assumption, since nothing of it has been run here?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "95e242640f50af8d0573c8c22ec9e717e33ae705",
+    "generator": 2,
+    "name": "SEED",
+    "url": "https://github.com/clickbytes/SEED",
+    "description": "",
+    "pushed": "2026-12-07",
+    "stale": false,
+    "read_sha": "95e242640f50af8d0573c8c22ec9e717e33ae705"
+  }
+}

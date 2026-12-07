@@ -1,0 +1,988 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "GERG: the Galactic Fingerprint",
+  "repository": "https://github.com/clickbytes/GERG",
+  "version": "0.30.0",
+  "state": "released",
+  "released": {
+    "version": "0.30.0",
+    "date": "2026-12-07"
+  },
+  "hypothesis": "GERG (Galactic Environment Reconstruction Gauge) asks how much of the spatial, chemical, dynamical and temporal state of matter in another galaxy can be recovered from the light that reaches us, and by which methods. It proposes no answer in advance. The first galaxy is M31; the first yardstick is the neighbourhood of the Sun of radius 500 light-years (SOL-500), with the radius as a parameter. The programme follows five lines of inquiry. Each is a question, not a prediction; each may be taken up, narrowed or dropped without changing the aim. - **H1.** Does combining kinematics, photometry, spectra and extinction recover more than the Doppler shift alone, and for which observables? - **H2.** Can the statistical similarity of an M31 region to SOL-R be recovered through the selection function of real instruments, without resolving every star? - **H3.** Does reconstructing on the observed light cone, then propagating to a common epoch, change anything that matters, and for which kinds of object? - **H4.** Can choosing among models adaptively lower the cost of computation at the same error? - **H5.** What, if anything, do the features of an environment say about conditions for chemical…",
+  "counts": {
+    "claims": {
+      "assumed": 5,
+      "reported": 25,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 46,
+      "derived": 2,
+      "open": 0,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 10,
+    "questions": 37,
+    "decisions_in_force": 15,
+    "iterations_closed": 30,
+    "sources": 33,
+    "changes": {
+      "for": 0,
+      "against": 0,
+      "neutral": 48
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "Standard physics is the baseline of every model here; an alternative enters only as a competing model with a test that tells them apart",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Every model of this programme (the observation operator, the reconstruction models M0 to M8, the evolution of a state) is built on standard physics: special and general relativity in the regime each model states, the standard cosmological account for anything outside the Local Group, standard radiative transfer and standard stellar and interstellar physics. No new physics is assumed. A model from…"
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Working M31 geometry: distance 2.54 million light-years, disc inclination 77 degrees, heliocentric systemic velocity -300 km/s",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "Until T-0005 replaces them with sourced values, the designs and the numbers of this repository use, for M31: a distance of 2.54 million light-years (about 779 kpc), an inclination of the disc of 77 degrees to the sky plane, and a heliocentric systemic velocity of -300 km/s. These are working values taken from the founding conversation, not measurements made or read here; the frame of the velocity…"
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "At the working M31 distance a sphere of radius 500 light-years subtends about 81 arcseconds in diameter",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "On 2026-12-06, with the distance of C-0002 (2.54 million light-years), the full angle subtended by a sphere of radius 500 light-years (the SOL-500 template, 153.3 pc) is 81.21 arcseconds, before any deprojection by the inclination of the disc. This is the size on the sky of the region that a SOL-500 analogue in M31 would occupy; it says nothing about its depth along the line of sight."
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "Across an M31 disc of radius 20 kpc at inclination 77 degrees, light from the near and far ends of the minor axis left about 127 thousand years apart",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "On 2026-12-06, for a thin disc of radius 20 kpc inclined at 77 degrees (C-0002), the light that reaches us at one moment left the near and the far end of the minor axis 127 119 years apart (path difference 2 R sin i). An image of the disc is therefore not a picture of one epoch."
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "In the toy line of sight with no dust, no model reports information on depth: the posterior over the eight depth cells equals the uniform prior in every one of 200 noise realisations",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "On 2026-12-06, in the toy of I-0001 (one line of sight, eight depth cells, one Gaussian H-alpha line, emissivity prior log-uniform over a factor of 10), with no dust, gas in cell 2 and gas in cell 6 give the same spectrum up to noise, and the posterior over the depth cell of every model tried (M2-Halpha, M3-Halpha, M3-ratio) differs from the uniform prior by at most 1.6e-15 nats in 200 realisatio…"
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "In the toy line of sight with a known dust screen of optical depth 1, the H-alpha line alone does not tell gas in front of the screen from gas behind it, at peak signal to noise 20",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "On 2026-12-06, in the toy of I-0001 with a known screen in cell 4 of optical depth 1 in H-alpha, a depth posterior from the H-alpha line alone has a Bayes factor between the cells in front and those behind inside [1/3, 3] in all 200 realisations (seeds 0 to 199), for gas in front and for gas behind, with a prior on the emissivity log-uniform over a factor of 10 centred on the true value."
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "In the toy line of sight with a known screen of optical depth 1 in H-alpha, adding H-beta separates gas in front of the screen in 99.5 percent of 200 realisations but gas behind it in 25.5 percent, at peak signal to noise 20",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "On 2026-12-06, in the toy of I-0001 with a screen in cell 4 of optical depth 1 in H-alpha and 1.4 in H-beta, an intrinsic H-alpha to H-beta ratio of 2.86 taken as known, and the same Gaussian noise per channel in both lines (peak signal to noise 20 in unattenuated H-alpha), the posterior with both lines gives a Bayes factor above 100 toward the true side in 99.5 percent of 200 realisations when t…"
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "In the toy line of sight with a known screen, gas behind the screen is separated by the H-alpha to H-beta ratio in at least 95 percent of 200 realisations at five of the sixteen combinations of optical depth and signal to noise tried",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "On 2026-12-06, in the toy of I-0001, over optical depth in H-alpha in {0.25, 0.5, 1, 2} and peak signal to noise in {5, 10, 20, 50}, the fraction of 200 realisations in which the posterior with both lines gives a Bayes factor above 100 toward the true side for gas behind the screen is at least 0.95 at (0.5, 50), (1, 50), (2, 10), (2, 20) and (2, 50), and below 0.95 at the other eleven."
+    },
+    {
+      "id": "C-0009",
+      "path": "claims/C-0009.md",
+      "title": "Dalcanton et al. report that the asymmetry of the fraction of reddened red giant stars across the disc of M31 gives a stellar scale height of about 770 pc",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "Dalcanton et al. (2023, PHAT XX) report a stellar scale height of about 770 +/- 80 pc for the disc of M31, measured from the fraction of reddened red giant branch stars, which departs from 50 percent on one side of the major axis when the disc is thick and the dust lies in a thin midplane."
+    },
+    {
+      "id": "C-0010",
+      "path": "claims/C-0010.md",
+      "title": "Kamphuis et al. report that FAT fits tilted rings to HI cubes without priors on inclination for galaxies about eight beams across the major axis, and cannot fix inclination from a velocity field alone for marginally resolved ones",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "Kamphuis et al. (2015) present FAT, an automated 3D tilted-ring fitter of HI cubes, and report that for galaxies about eight beams across the major axis and at inclinations of 20 to 90 degrees it models them without priors on the inclination, and that velocity fields alone cannot constrain the inclination of marginally resolved galaxies."
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "Over all azimuths, the posterior of the height of a cloud in the toy disc is calibrated: the 90 percent intervals contain the truth in 90.3 to 90.8 percent of 1000 clouds at inclinations 10, 45 and 77 degrees",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), the 90 percent credible interval of the height contains the true height in 0.908, 0.907 and 0.903 of 1000 clouds at inclinations 10, 45 and 77 degrees, a…"
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "In the toy disc, inclination decides whether rotation narrows the height of a cloud: the median posterior width is 1.00 of the prior at 10 degrees, 0.78 at 45 degrees and 0.37 at 77 degrees, over all azimuths",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), the median ratio of the posterior standard deviation to the prior standard deviation of the height is 0.9995 at an inclination of 10 degrees, 0.784 at 45…"
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "At 77 degrees in the toy disc, the narrowing of the height of a cloud does not vanish near the major axis (median ratio 0.45) or near the minor axis (0.44), against the expectation of none",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), at an inclination of 77 degrees the median posterior-to-prior width ratio is 0.452 for clouds within 10 degrees of the major axis and 0.437 for clouds 80…"
+    },
+    {
+      "id": "C-0014",
+      "path": "claims/C-0014.md",
+      "title": "In the toy disc at 77 degrees, the narrowing near the major axis depends on the thickness: the median width ratio is 0.98 for a scale height of 0.1 kpc, 0.78 for 0.3 kpc and 0.44 for 0.77 kpc",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, in the toy of I-0003 with true and prior scale heights set equal to 0.1, 0.3 and 0.77 kpc, at an inclination of 77 degrees, the median ratio for clouds within 10 degrees of the major axis is 0.982, 0.776 and 0.439 (200 clouds each); at 30 to 60 degrees 0.819, 0.429 and 0.209; 80 to 90 degrees 0.980, 0.764 and 0.440."
+    },
+    {
+      "id": "C-0015",
+      "path": "claims/C-0015.md",
+      "title": "In the toy disc at 77 degrees, a wrong prior scale height of 0.2 kpc against a true 0.77 kpc lowers the 90 percent coverage of the height from 0.90 to 0.47 over all azimuths",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), using a prior scale height of 0.2 kpc in the posterior while the clouds are drawn with 0.77 kpc, the 90 percent coverage over all azimuths at 77 degrees…"
+    },
+    {
+      "id": "C-0016",
+      "path": "claims/C-0016.md",
+      "title": "In the toy disc at 77 degrees, an uncertainty of 5 km/s in the rotation speed and 2 degrees in the inclination widens the median posterior of the height by a factor of 1.47 at 30 to 60 degrees and 1.11 over all azimuths",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, In the toy of I-0003 (a compact cloud in a flat-rotation disc of 250 km/s, radii 6 to 12 kpc with density proportional to 1/R, a true and prior scale height of 0.77 kpc, a random cloud velocity of 8 km/s, peak signal to noise 20), with Gaussian priors of 5 km/s on the rotation speed and 2 degrees on the inclination marginalised over a 5 by 5 grid, the median width ratio at 77 degre…"
+    },
+    {
+      "id": "C-0017",
+      "path": "claims/C-0017.md",
+      "title": "In the toy of the extinction of resolved stars, the 90 percent intervals of the dust height from stars, from rotation, from both, and from stars with an uncertain stellar height hold the truth in 85.7 to 92.7 percent of 300 trials in every condition",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 kpc), with the truth drawn from the prior the model uses, the 90 percent credible interval of the dust height holds the truth in 0.857 to 0.9…"
+    },
+    {
+      "id": "C-0018",
+      "path": "claims/C-0018.md",
+      "title": "In the toy of the extinction of resolved stars, the median width of the dust-height posterior, over its prior width, is 0.26, 0.14, 0.084 and 0.047 for 30, 100, 300 and 1000 stars, about 1.45 over the square root of the number of stars",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 kpc), at an inclination of 77 degrees the median ratio of the posterior standard deviation to the prior standard deviation of the dust height…"
+    },
+    {
+      "id": "C-0019",
+      "path": "claims/C-0019.md",
+      "title": "In the toy of the extinction of resolved stars, the width of the dust-height posterior from stars is the same at 10 and 77 degrees to within 0.003, while rotation gives 1.00 at 10 degrees and 0.35 to 0.37 at 77 degrees",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 kpc), the median ratio of M3 differs between the inclinations 10 and 77 degrees by 0.0024, 0.0011, 0.0014 and 0.0008 for 30, 100, 300 and 100…"
+    },
+    {
+      "id": "C-0020",
+      "path": "claims/C-0020.md",
+      "title": "In the toy of the extinction of resolved stars, combining the rotation and the star posteriors as independent evidence gives a width within 0.85 to 1.03 of the quadrature of the two",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 kpc), the median ratio of the product of the rotation and the star posteriors, over 1 / sqrt(1/r2^2 + 1/r3^2) of the two medians, is 0.845, 0…"
+    },
+    {
+      "id": "C-0021",
+      "path": "claims/C-0021.md",
+      "title": "In the toy of the extinction of resolved stars, an uncertain stellar scale height (0.77 +/- 0.08 kpc) sets a floor of about 0.07 of the prior width on the dust height, so that beyond 300 stars more stars narrow it little",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 kpc), when the stellar scale height of the truth is drawn from 0.77 +/- 0.08 kpc and the model marginalises over it, the median width ratio i…"
+    },
+    {
+      "id": "C-0022",
+      "path": "claims/C-0022.md",
+      "title": "In the toy of the extinction of resolved stars, three negative controls break the calibration: stars of another cloud, dust offset by 0.3 kpc from the gas, and stars thicker than assumed give 90 percent coverage of 0.03 to 0.09, 0.01 to 0.08 and 0.24 to 0.54",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, In the toy of I-0004 (a dust sheet tied to a gas cloud, resolved stars of Gaussian height with scale height 0.77 kpc, a colour shift of 0.4 mag behind the dust against a scatter of 0.11 mag, the dust height drawn from a Gaussian prior of 0.77 kpc), with 300 and 1000 stars and at 10 and 77 degrees, the 90 percent coverage of the gas height is 0.033 to 0.087 when the stars belong to…"
+    },
+    {
+      "id": "C-0023",
+      "path": "claims/C-0023.md",
+      "title": "Working assumption of the extinction models: the dust sheet that reddens stars lies at the height of the gas cloud it is tied to",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "In the models of the extinction of resolved stars (I-0004), the height of the dust that reddens the stars is taken to be the height of the gas cloud whose depth is wanted: gas and dust are one sheet. It is an input, not a result. The offset control of C-0022 shows what a violation costs: with an offset of 0.3 kpc the 90 percent coverage of the gas height falls to 0.01 to 0.08."
+    },
+    {
+      "id": "C-0024",
+      "path": "claims/C-0024.md",
+      "title": "Without attenuation and for a static state, the position-position-velocity image is the same for every depth of the emitters along the line of sight",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "For emitters with fixed sky positions, velocities and amplitudes, observed without attenuation and with a state that does not change with the time of emission, the PPV image, after convolution with point and line spread functions that act on position and velocity, does not depend on the coordinates of the emitters along the line of sight. The posterior of the depth of an emitter given the image a…"
+    },
+    {
+      "id": "C-0025",
+      "path": "claims/C-0025.md",
+      "title": "A quantity whose logarithm changes at most at the rate 1 over tau changes by at most exp(Delta t over tau) minus 1, in relative terms, between epochs Delta t apart",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "If Q(t) is positive and |d ln Q / dt| is at most 1/tau, then |Q(t + Delta t) / Q(t) - 1| is at most exp(Delta t / tau) - 1, which is Delta t / tau to first order for small ratios."
+    },
+    {
+      "id": "C-0026",
+      "path": "claims/C-0026.md",
+      "title": "Working characteristic times of the observables of the models: old stars 1e9 years, dust 1e8, molecular clouds 3e7, young massive stars 1e7, HII regions 5e6, visible supernova remnants 5e4, the HI kinematic pattern 2.46e8",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "For the question of the light cone (Q-0006, I-0005), the characteristic time tau of change of the observables of the models is taken as: old stars (colours and magnitudes of the red giant branch) 1e9 years; the dust column 1e8; molecular clouds seen in CO 3e7; young massive stars 1e7; HII regions (H-alpha and [O III]) 5e6; supernova remnants in their visible phase 5e4; the kinematic pattern of th…"
+    },
+    {
+      "id": "C-0027",
+      "path": "claims/C-0027.md",
+      "title": "Across the disc of M31 the spread of emission epochs is below 1 percent of the characteristic time of old stars, dust, molecular clouds and the HI pattern, 1 to 3 percent for young massive stars and HII regions, and 254 percent for visible supernova remnants; across a SOL-500 sphere it is below 2 p…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "On 2026-12-06, with the spread of emission epochs 2 R sin i / c of C-0004 (127 118 years for a radius of 20 kpc at 77 degrees, 974 years for 500 light-years) and the characteristic times of C-0026, the ratio epsilon is 0.00013 for old stars, 0.00127 for dust, 0.00424 for molecular clouds, 0.00052 for the HI pattern, 0.0127 for young massive stars, 0.0254 for HII regions and 2.54 for supernova rem…"
+    },
+    {
+      "id": "C-0028",
+      "path": "claims/C-0028.md",
+      "title": "Li et al. report a Cepheid distance to M31 of 761 +/- 11 kpc",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.6.0",
+      "statement": "Li et al. (2021) report a distance modulus to M31 of 24.407 +/- 0.032, corresponding to 761 +/- 11 kpc, from HST period-luminosity relations of 55 Cepheids, with a total uncertainty of 1.49 percent."
+    },
+    {
+      "id": "C-0029",
+      "path": "claims/C-0029.md",
+      "title": "Chemin et al. adopt for M31 a systemic velocity of -300 +/- 4 km/s, an inclination of 77 degrees, a position angle of 35 degrees and a distance of 785 +/- 25 kpc, each from the literature",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.6.0",
+      "statement": "Table 1 of Chemin, Carignan and Foster (2009) lists for M31 a systemic velocity of -300 +/- 4 km/s (cited to de Vaucouleurs et al. 1991), an inclination of 77 degrees and a position angle of 35 degrees (cited to Walterbos and Kennicutt 1987) and a distance of 785 +/- 25 kpc (attributed to McConnachie et al. 2005). They are adopted values from the literature, not fits of that paper."
+    },
+    {
+      "id": "C-0030",
+      "path": "claims/C-0030.md",
+      "title": "Chemin et al. report a rotation curve of M31 with two flat parts at 264 and 230 km/s, a rise to 275 km/s in the outermost regions and an average disc inclination of 74 degrees",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.6.0",
+      "statement": "Chemin, Carignan and Foster (2009) report from DRAO HI data a rotation curve with \"two distinct flat parts at 264 km s−1 and 230 km s−1\", an increase to 275 km/s in the outermost regions, and \"the average disk inclination of 74°\"."
+    },
+    {
+      "id": "C-0031",
+      "path": "claims/C-0031.md",
+      "title": "At 761 kpc and 785 kpc the sphere of 500 light-years subtends 83.1 and 80.6 arcseconds, against 81.2 at the working distance",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 2026-12-06 the angular diameter of the SOL-500 sphere (C-0003) is 83.10 arcseconds at the Cepheid distance of C-0028 (761 kpc), 80.56 at 785 kpc (C-0029) and 81.18 at 779 kpc, so the sourced distances move the working value of 81.2 arcseconds by about -0.6 to +1.9, a few percent."
+    },
+    {
+      "id": "C-0032",
+      "path": "claims/C-0032.md",
+      "title": "From the layers audited at the level of documentation, the rings at 5 and 10 kpc and the region between them are comparable with SOL-R on both sides of the disc, the ring at 15 kpc only on the northeast side, and NGC 206 is unknown",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 2026-12-06, applying the rule of analysis/q0004/manifest.json (a stellar layer, and two confirmed gas, dust or ultraviolet layers with at least 2 resolution elements across the 81 arcseconds of a SOL-500 region), the rings at 5 and 10 kpc and the region between them are comparable on the northeast side (PHAT) and the southwest side (PHAST), the ring at 15 kpc is comparable on the northeast sid…"
+    },
+    {
+      "id": "C-0033",
+      "path": "claims/C-0033.md",
+      "title": "From Gaia DR3 the 500 light-year sphere around the Sun holds 217,965 stars with M_G below 8 and parallax over error above 10, a density of 0.01444 per cubic parsec, with velocity dispersions of 36.2, 26.8 and 19.1 km/s",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 2026-12-06 a query of Gaia DR3 (gaiadr3.gaia_source, ESA TAP, cuts in analysis/q0005/manifest.json) returned 217,965 stars inside 153.3 pc with absolute magnitude M_G below 8 (no extinction correction) and parallax over error above 10, a density of 0.014443 +/- 0.000031 per cubic parsec (Poisson), which is a lower limit; the 203,829 of them with a Gaia radial velocity give heliocentric dispers…"
+    },
+    {
+      "id": "C-0034",
+      "path": "claims/C-0034.md",
+      "title": "A second sphere of 500 light-years centred 350 pc toward the Galactic anticentre has a density 0.77, luminosity function bins 0.62 to 0.81 and dispersions 0.93 to 0.98 of the Sun's sphere, and a median extinction 4.3 times higher",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 2026-12-06, with the same query and cuts, the holdout sphere (centre (-350, 0, 0) pc Galactic, radius 153.3 pc, fixed in the manifest before it was looked at) holds 167,065 stars with M_G below 8, a density of 0.011070 per cubic parsec, 0.77 of the reference; each luminosity function bin from -2 to 8 is 0.62 to 0.81 of the reference bin (thresholds fixed before: within 50 percent); the helioce…"
+    },
+    {
+      "id": "C-0035",
+      "path": "claims/C-0035.md",
+      "title": "From Gaia DR3 alone four of the eight layers of SOL-R can be filled for a sphere of 500 light-years, two as measured and two as inferred, and four stay unknown",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "The vector of analysis/results/q0005.csv has, for each sphere, the stars and kinematics layers with status measured (with the selection of C-0033), the dust (GSP-Phot A_G) and chemistry (GSP-Phot [M/H]) layers with status inferred, model dependent, and the history, gas, fields and structure layers with status unknown and no value. The 3D dust map of S-0001, spectra, radio and ultraviolet data wer…"
+    },
+    {
+      "id": "C-0036",
+      "path": "claims/C-0036.md",
+      "title": "The experiment of I-0008 assumes that the disc has the stars and the dust of the Sun's neighbourhood, that Gaia G stands for F475W, and that completeness is a logistic curve in the magnitude whose midpoint is the 50 percent limit of PHAST",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "Inputs of the Synthetic Observer of I-0008, taken as given and not tested: (1) the stars of the whole disc have the luminosity function of C-0033 scaled only by the radial and vertical profile; (2) the dust density is that of C-0033's median extinction over the median distance of a uniform sphere (about 5.9e-4 mag per parsec) times a ratio; (3) the magnitude of the HST band is the Gaia G magnitud…"
+    },
+    {
+      "id": "C-0037",
+      "path": "claims/C-0037.md",
+      "title": "With the dust density known, the four bright luminosity bins (M_G -2 to 2) of the Sun's sphere are recovered from resolved stars at 779 kpc with a posterior sd of 0.04 to 0.15 dex, no bias, and 90 percent intervals that cover the truth 0.78 to 0.87 of the time",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "In the matched world of I-0008 (nuisance drawn from the solver's priors) with the dust density known, over inclinations 30, 60 and 77 degrees, three dust densities and two completeness limits (180 realisations per cell), the bins M_G -2 to -1, -1 to 0, 0 to 1 and 1 to 2 are recovered with a median posterior sd of log10 density of 0.041 to 0.151, a median bias of at most 0.015 dex, and a coverage…"
+    },
+    {
+      "id": "C-0038",
+      "path": "claims/C-0038.md",
+      "title": "With the dust density unknown over two decades, the posterior sd of the bright bins rises to 0.16 to 0.59 dex and at 77 degrees none of the ten luminosity bins is identifiable",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "In the same experiment with a log-uniform prior on the dust density from 0.1 to 10 times that of the template (seven points), the median posterior sd of log10 density is 0.158, 0.206, 0.277 and 0.395 dex for the bins M_G -2 to 2 at 30 degrees, 0.248 to 0.485 at 60 degrees and 0.377 to 0.586 at 77 degrees; by the rule of the manifest (sd at most 0.3 dex) the bright bins are identifiable at 30 degr…"
+    },
+    {
+      "id": "C-0039",
+      "path": "claims/C-0039.md",
+      "title": "A solver that took the bin centre and one completeness width was sharp and wrong: sd 0.02 dex, bias 0.26 to 0.89 dex and coverage 0 to 0.33 for the bins near the completeness limit",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "In the first run of I-0008 (analysis/results/q0009_first_run.csv), with the dust density known and a world that matched the solver's geometry, the bins M_G 2 to 5 had a posterior sd of 0.014 to 0.027 dex, a median bias of 0.255 to 0.885 dex at 30 degrees (0.285 to 0.945 at 77 degrees) and a coverage of the 90 percent interval of 0.000 to 0.333. The solver differed from the generator only in the i…"
+    },
+    {
+      "id": "C-0040",
+      "path": "claims/C-0040.md",
+      "title": "The faint luminosity bins (M_G 3 to 8) are not identifiable at any inclination, with the dust density known or unknown: the posterior sd is 0.46 to 1.50 dex",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "In the matched world of the third run the bins M_G 3 to 4 up to 7 to 8 have a median posterior sd of log10 density of 0.46 to 1.50 dex with the dust density known and 0.65 to 1.47 dex unknown at 30 degrees (all above 0.3 dex at every inclination), by the rule of the manifest not identifiable. Stars fainter than M_G of about 3 lie at or below the 50 percent limit of the HST surveys at 779 kpc (27.…"
+    },
+    {
+      "id": "C-0041",
+      "path": "claims/C-0041.md",
+      "title": "A scale height of 0.95 kpc against a prior of 0.77 +/- 0.08, a dust layer half as thick as the stars and a radial gradient bias the bright bins by 0.09 to 0.36 dex, growing with inclination, with the intervals missing the truth",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "In the mismatched world of I-0008 (scale height 0.95 kpc, dust layer 0.5 times the height of the stars, radial scale length 5.5 kpc along a line of sight at 45 degrees to the radius), the solver with the dust density known has for the bins M_G -2 to 2 a median bias of 0.090 to 0.120 dex at 30 degrees, 0.105 to 0.210 at 60 degrees and 0.195 to 0.360 at 77 degrees, and a coverage of the 90 percent…"
+    },
+    {
+      "id": "C-0042",
+      "path": "claims/C-0042.md",
+      "title": "On the second sphere, run once with the pipeline unchanged, the pattern of C-0037, C-0038, C-0040 and C-0041 repeats: sd 0.04 to 0.15 dex and coverage 0.81 to 0.89 with the dust known, no bright bin identifiable at 77 degrees with it unknown, faint bins not identifiable, bias 0.09 to 0.36 dex in th…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "With the luminosity function of the holdout sphere of C-0034 as the truth and everything else as in the third run, run once: matched world with the dust known, bright bins sd 0.041 to 0.148 dex, bias at most 0.015 dex, coverage 0.811 to 0.894; with the dust unknown, sd 0.158 to 0.587 dex, coverage 0.90 to 0.99, and at 77 degrees the sd of all ten bins is 0.38 to 1.48 dex (none identifiable); fain…"
+    },
+    {
+      "id": "C-0043",
+      "path": "claims/C-0043.md",
+      "title": "Of 19 numbers typed in C-0033, C-0034 and C-0037 to C-0041, three differed from their tables and were corrected: 0.308 for 0.307, a range of 0.64 to 0.76 for 0.62 to 0.81, and 0.53 for 0.46",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 2026-12-07 a script (analysis/q0010/check.py) recomputed 19 numbers typed in the statements of claims from the saved tables of I-0007 and I-0008; 16 were the same and 3 differed: the median extinction of the holdout (0.3075 rounded up), the range of the ratios of the luminosity function bins of the holdout to the reference (taken from six of the ten bins), and the lower end of the sd of the fa…"
+    },
+    {
+      "id": "C-0044",
+      "path": "claims/C-0044.md",
+      "title": "In an aperture of 81 arcseconds at the centre of PHAT brick 15 (about 10.6 kpc deprojected) the version 2 star catalogue holds 105,732 stars, 20.4 per square arcsecond, and 0.465 of the stars the frame of I-0008 predicts between F475W 22 and 27, with every magnitude bin between 0.21 and 0.50",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 2026-12-07 the star catalogue of PHAT brick 15 (hlsp_phat_hst_wfc3-uvis-acs-wfc-wfc3-ir_12056-m31-b15_..._v2_st.fits, 5,505,771 stars, SHA-256 in data/inputs.tsv) holds 105,732 stars within 40.6 arcseconds of the median position of the brick (RA 11.23811, Dec 41.88199), a density of 20.4 per square arcsecond; 50,141 of them are between 22 and 27 mag in F475W (Vega), against 107,927 predicted b…"
+    },
+    {
+      "id": "C-0045",
+      "path": "claims/C-0045.md",
+      "title": "The observed F475W counts in that aperture rise to a peak between 27.0 and 27.5 mag and fall by half by 28.5, so the catalogue's completeness turns over about 0.5 mag fainter than the outer-disc limit of 27.7 minus its width and well fainter than the crowded limit of 26.0",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "In the aperture of C-0044 the counts per half magnitude in F475W (Vega) are 4,688 at 25.0, 9,448 at 25.5, 14,792 at 26.0, 17,584 at 26.5, 17,976 at 27.0, 14,646 at 27.5, 8,569 at 28.0 and 4,640 at 28.5: the differential counts peak at 27.0 to 27.5 and have fallen to half the peak by 28.0 to 28.5. The turnover is the product of the rising luminosity function and the falling completeness, so it is…"
+    },
+    {
+      "id": "C-0046",
+      "path": "claims/C-0046.md",
+      "title": "In pre-registered grids of nine apertures in PHAT bricks 15 and 13 the ratio of catalogued stars (F475W 22 to 27) to the frame of I-0008 has a median of 0.285 and 0.399 and ranges from 0.11 to 0.47: the deficit repeats at about 0.4 and is lower at the edges of the footprint",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 2026-12-07, in a 3 by 3 grid of apertures of 81 arcseconds per brick fixed before brick 13 was fetched, all 18 apertures held at least 3000 stars; the ratio of the stars between F475W 22 and 27 to the frame's 107,927 was in brick 15 from 0.113 to 0.465 (median 0.285, 8 of 9 inside 0.15 to 0.6) and in brick 13 from 0.284 to 0.467 (median 0.399, 9 of 9 inside); the two medians differ by a factor…"
+    },
+    {
+      "id": "C-0047",
+      "path": "claims/C-0047.md",
+      "title": "Murray et al. place velocity components of the HI of the Small Magellanic Cloud in front of and behind one another by comparing the extinction of young stars at different radial velocities",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.12.0",
+      "statement": "Murray et al. (arXiv 2312.07750) match young red supergiants with Gaia and APOGEE radial velocities to GASKAP-HI structures and compare the extinction towards stars of different radial velocity, under the stated assumption that the gas, the dust and the young stars coexist spatially and share bulk kinematics; from a summary of the part not read verbatim, they find two superimposed systems about 5…"
+    },
+    {
+      "id": "C-0048",
+      "path": "claims/C-0048.md",
+      "title": "No work was found that locates the HI velocity components of M31 in depth relative to its stars by stellar extinction, or that states where such a location is not identifiable",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not found",
+      "introduced": "0.12.0",
+      "statement": "In five recorded searches of 2026-12-07 (sources/searches/2026-12-07-*.md, a general web search with about ten hits each, and extended mode) and in the abstracts and parts read of S-0015, S-0024, S-0025, S-0026, S-0027 and S-0028, no work was found that assigns the HI velocity components of M31 to the near or far side of its stellar disc with the extinction of resolved stars, nor one that states…"
+    },
+    {
+      "id": "C-0049",
+      "path": "claims/C-0049.md",
+      "title": "The reddened fraction f_red of Dalcanton et al. is the fraction of RGB stars behind the dust layer, runs from 20 to 80 percent across M31, and gives h_z/h_r = 0.14 and h_z = 770 pc under the assumption that each star is in front of or behind the dust",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.12.0",
+      "statement": "Dalcanton et al. 2023 (PHAT XX) define f_red = Sigma_behind / (Sigma_in front + Sigma_behind), the fraction of red giant branch stars that lie behind the dust layer of M31, measured per pixel of about 25 pc from the F110W-F160W colour-magnitude diagram; it varies systematically from 20 to 80 percent, which gives an exponential scale height 0.14 times the scale length, 770 +/- 80 pc, under the ass…"
+    },
+    {
+      "id": "C-0050",
+      "path": "claims/C-0050.md",
+      "title": "In brick 15 a two-component fit of the colour of red giant stars gives a reddened fraction that agrees with the geometry of a thick disc of h_z = 770 pc at 77 degrees to within 0.12 in all 36 cells with a median reddening of 0.2 mag or more, with a mean difference of -0.001, but the test has little…",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.13.0",
+      "statement": "On 2026-12-07 the fit of analysis/q0014/fred.py to the F110W-F160W colour of red giants (F160W 19.5 to 21.5) in 147 cells of 30 arcsec of PHAT brick 15 gave f_red between 0.26 and 0.68 (median 0.51); the model of C-0049 (h_r 5.5 kpc, h_z 0.77 kpc, 77 degrees, thin dust midplane) gave 0.44 to 0.64. In the 36 cells with a median reddening of at least 0.2 mag (0.20 to 0.37) the difference f_red - f_…"
+    },
+    {
+      "id": "C-0051",
+      "path": "claims/C-0051.md",
+      "title": "On a synthetic inclined disc the posterior of the vertical offset of the gas layer is calibrated in all 42 cells for the velocity alone, the stars alone and both, with a generator that does not share code with the solver",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.14.0",
+      "statement": "On 2026-12-07, with 300 truths per cell drawn from the priors (z_g, thickness, rotation amplitude) in 42 cells of a disc at 77 degrees (radius 4 to 14 kpc, azimuth 0 to 90 degrees), the 90 percent interval of the posterior of z_g held the truth in 0.80 to 0.95 of the draws for the velocity alone (mean 0.893), 0.87 to 0.94 for the stars alone (mean 0.900) and 0.86 to 0.94 for both (mean 0.900). Th…"
+    },
+    {
+      "id": "C-0052",
+      "path": "claims/C-0052.md",
+      "title": "In the synthetic disc at 77 degrees the Doppler shift alone narrows the vertical offset of the gas to 0.34 to 0.82 of its prior at azimuths of 30 to 75 degrees, and not at all on the minor axis, while the extinction of 700 stars narrows it to 0.11 to 0.19 everywhere, and both add at most 5 percent…",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.14.0",
+      "statement": "On 2026-12-07 in 42 cells (analysis/results/q0015.csv), with a prior of 0.3 kpc and the width as the median posterior sd over 300 draws: the velocity alone gave 0.999 of the prior on the minor axis (azimuth 90, where the velocity is zero whatever the height), 0.66 to 0.99 on the major axis (rising with radius) and 0.34 to 0.82 between 30 and 75 degrees (smallest at 45 to 60 degrees and small radi…"
+    },
+    {
+      "id": "C-0053",
+      "path": "claims/C-0053.md",
+      "title": "When the dust is decoupled from the gas by 0.15 kpc the stellar posterior of the gas offset is wrong (coverage 0.36) while the velocity posterior is not (0.89); with no data the posterior returns the prior",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.14.0",
+      "statement": "On 2026-12-07, in the same 42 cells with the dust screen placed at z_g plus a random offset of standard deviation 0.15 kpc (control N1, seed 1), the mean coverage of the 90 percent interval was 0.362 for the stars alone, 0.367 for both and 0.888 for the velocity alone; with no stars and an infinite velocity noise (control N2) the posterior width was 0.9995 of the prior. The velocity does not use…"
+    },
+    {
+      "id": "C-0054",
+      "path": "claims/C-0054.md",
+      "title": "In the footprint of PHAT the Doppler shift narrows the vertical offset of the gas below 0.7 of its prior at 6 of the 23 bricks and at best to 0.64, and bricks 13 and 15 have 0.90 and 0.81: the footprint lies mostly where the velocity has little leverage",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.15.0",
+      "statement": "On 2026-12-07 the solver of I-0014 (300 truths per brick, seed 0) gave, at the sky position of each of the 23 PHAT bricks (centres from the median of rows of the star catalogues; deprojected with a position angle of 37.7 degrees, 77 degrees and 776 kpc), a width of the posterior of z_g from the velocity alone below 0.7 of the prior at bricks 03, 05, 10, 12, 14 and 16, with the lowest value 0.639…"
+    },
+    {
+      "id": "C-0055",
+      "path": "claims/C-0055.md",
+      "title": "In brick 14, off the major axis on the far side, only 9 of 93 cells have a median reddening of 0.2 mag or more, so the reddened fraction cannot be tested there by the rule fixed in advance; the 9 agree with the model (mean difference 0.014) and over all cells the correlation with the model is negat…",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.16.0",
+      "statement": "On 2026-12-07 the method of iteration 0.13, unchanged, applied to 93 cells of 30 arcsec of PHAT brick 14 (azimuth -43 degrees, 13.5 kpc) gave a median reddening of 0.08 to 0.24 mag (median 0.13), with 9 cells at 0.2 mag or more: fewer than the 10 the rule required, outcome 3 of I-0016. The model fraction of the geometry (C-0049) was 0.33 to 0.44 in the cells. The 9 eligible cells had f_red 0.31 t…"
+    },
+    {
+      "id": "C-0056",
+      "path": "claims/C-0056.md",
+      "title": "With the rotation amplitude fitted from the cells of a ring, the velocity leverage on the vertical offset of the gas in the synthetic disc is not lost, with independent or with coherent non-circular motion of the same rms, and the posterior stays calibrated",
+      "type": "observation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.17.0",
+      "statement": "On 2026-12-07, with the 7 cells of azimuth 0 to 90 degrees of each of the 6 radii sharing one rotation amplitude fitted from the cells (300 draws of whole rings per radius), the median width of the velocity posterior in the 21 cells that had leverage in I-0014 was 0.94 of the I-0014 width with independent non-circular motion (condition A; at most 1.03) and 0.95 with a coherent pattern 8 sqrt(2) c…"
+    },
+    {
+      "id": "C-0057",
+      "path": "claims/C-0057.md",
+      "title": "A clean clone of the branch version/0.17 regenerated the synthetic tables of the depth line byte for byte with Python and numpy only, in 14 and 18 seconds, on the machine where they were made",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.18.0",
+      "statement": "On 2026-12-07 a clone of clickbytes/GERG (branch version/0.17) in an empty directory, with Python 3.14.7 and numpy 2.5.4 and without scipy, ran analysis/q0015/run.py --write (13.7 seconds) and analysis/q0018/run.py --write (17.9 seconds): the five tables q0015.csv, q0015_n1.csv, q0015_n2.csv, q0018_a.csv and q0018_b.csv were identical byte for byte to those in git (git reported no change) and to…"
+    },
+    {
+      "id": "C-0058",
+      "path": "claims/C-0058.md",
+      "title": "On the four runners of the CI (Ubuntu and Windows, Python 3.10 with numpy 2.2.6 and Python 3.13 with numpy 2.5.5) the five synthetic tables of the depth line regenerated byte for byte equal to those in git",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.19.0",
+      "statement": "On 2026-12-07, in the run of the CI on the branch version/0.19 (run 47737613182 of clickbytes/GERG), the step that runs analysis/q0015/run.py --write and analysis/q0018/run.py --write and then `git diff --exit-code -- analysis/results` succeeded on all four runners: ubuntu-latest and windows-latest, each with Python 3.10 and Python 3.13. The runners installed numpy 2.2.6 (for one of the Pythons)…"
+    },
+    {
+      "id": "C-0059",
+      "path": "claims/C-0059.md",
+      "title": "PHAT XX proposes in one sentence, without a calculation, a 3-D tomography of M31 from the reddened fraction combined with a Braun-style analysis of HI data, and names the SMC study of Yanchulova Merica-Jones et al. 2021 as already inferring the offset between gas and stellar midplane",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.20.0",
+      "statement": "Section 5.3 of Dalcanton et al. 2023 (arXiv 2304.08613, read in full on 2026-12-07 from the PDF text): 'In the future, it should be possible to create a full 3-D tomographic model of M31 by combining the detailed structure of the reddening map with a Braun (1991)-style analysis of modern high-resolution HI data.' The same section says that Yanchulova Merica-Jones et al. (2021) in the SMC 'modeled…"
+    },
+    {
+      "id": "C-0060",
+      "path": "claims/C-0060.md",
+      "title": "Yanchulova Merica-Jones et al. 2021 measured the offset of the dust layer from the stars in one SMC field from a colour-magnitude diagram, and show that the offset and the depth of the stellar distribution are degenerate at a fixed reddened fraction, without using gas kinematics",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "0.21.0",
+      "statement": "Abstract of arXiv 2010.11181: the dust lies on the near side of the stars by 3.22 (+1.69, -1.44) kpc, with a reddened fraction of 73 percent and a stellar FWHM of about 11.3 kpc. Section 4: 'lines of constant fRED indicate that the closer the dust layer is to the centroid of the stellar distribution, the smaller the line-of-sight depth required to preserve the same reddened fraction'; the 68 perc…"
+    },
+    {
+      "id": "C-0061",
+      "path": "claims/C-0061.md",
+      "title": "A thin disc with the rotation model of the solver fits the real HI first-moment map of M31 at 8 to 14 kpc with a systemic velocity of -310.5 km/s, a signed amplitude of +0.963 and a robust model error of 13.8 km/s in 5359 cells",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.22.0",
+      "statement": "On 2026-12-07 the first run of analysis/q0023/run.py on the strict first-moment map of LGLBS v1.0 (native beam 24.1 arcsec, LSRK) fitted v = v_sys + c V(R) (x0/R) sin 77 degrees with V(R) = 250 (1 - exp(-R/1.5)) km/s and z_g = 0 in 5359 cells of 30 arcsec with a deprojected radius of 8 to 14 kpc (centre 10.6847, 41.2687; position angle 37.7; 776 kpc), at least 600 arcsec from the 45 cells of PHAT…"
+    },
+    {
+      "id": "C-0062",
+      "path": "claims/C-0062.md",
+      "title": "In the 45 cells of PHAT bricks 15 and 14 that carry reddening, the real HI velocity narrows the posterior of the gas-layer offset to a median 0.887 (brick 15) and 0.770 (brick 14) of the 0.3 kpc prior, always consistent with the offset from the reddened fraction, which gives 0.31 to 0.33; both toge…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.22.0",
+      "statement": "On 2026-12-07, first run of analysis/q0023/run.py with the calibration of C-0061 (sigma_v 13.8 km/s in quadrature with the error of the first moment) and a Gaussian likelihood of f_red with sd 0.06 around the model fraction: all 45 cells were usable (coverage 1.00). The sd of the posterior of z_g over the prior sd of 0.3 kpc was, from the velocity alone, 0.763 to 0.91 (median 0.887) in the 36 cel…"
+    },
+    {
+      "id": "C-0063",
+      "path": "claims/C-0063.md",
+      "title": "A tilted-ring fit of six rings of 1 kpc at 8 to 14 kpc to the real HI first-moment map of M31 lowers the model error from 13.8 to 10.9 km/s, with a position angle of 36 to 38 degrees and an inclination of 79 to 80 degrees in every ring",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.23.0",
+      "statement": "On 2026-12-07, first run of analysis/q0024/run.py on the cells of the calibration set of C-0061 (5359 cells of 30 arcsec outside the footprint, the systemic velocity fixed at -310.45 km/s): a grid search of the position angle (20 to 60 degrees) and the inclination (60 to 90 degrees) with the rotation solved by least squares gave, for the rings 8-9, 9-10, 10-11, 11-12, 12-13 and 13-14 kpc, positio…"
+    },
+    {
+      "id": "C-0064",
+      "path": "claims/C-0064.md",
+      "title": "With the tilted-ring model of C-0063 the real HI velocity interval misses the stars-alone offset in 6 of the 45 footprint cells, 5 of them in brick 15 at 10 to 11 kpc with a stars offset of -0.12 to -0.20 kpc, and the velocity leverage becomes 0.957 in brick 15 and 0.624 in brick 14",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.23.0",
+      "statement": "On 2026-12-07, first run of analysis/q0024/run.py (the model error 10.93 km/s; the rotation of each cell flat at its ring's value; the f_red likelihood Gaussian with sd 0.06): in the 45 usable cells the share whose 90 percent velocity interval contains the stars-alone mean was 0.867 (39 of 45; 1.00 with the fixed-geometry model of C-0062). The 6 that miss are 5 cells of brick 15 in the ring 10-11…"
+    },
+    {
+      "id": "C-0065",
+      "path": "claims/C-0065.md",
+      "title": "On NASA ADS, read by title on 2026-12-07, none of the 25 papers citing PHAT XX, the 44 citing Murray et al. 2024 or the 20 citing Yanchulova Merica-Jones et al. 2021 is about placing the HI gas of M31 or another inclined disc in depth from stellar extinction and the Doppler shift",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not found",
+      "introduced": "0.24.0",
+      "statement": "The ADS API (search/query, with `citations(bibcode:...)`) returned 25 citing papers for 2023AJ....166...80D (PHAT XX), 44 for 2024ApJ...962..120M (Murray et al., the SMC) and 20 for 2021ApJ...907...50Y (Yanchulova Merica-Jones et al.); their titles are about thick and thin discs and abundances, the SMC and LMC, dust extinction curves and maps (Scylla IV and VI), GASKAP-HI, Cepheids and white pape…"
+    },
+    {
+      "id": "C-0066",
+      "path": "claims/C-0066.md",
+      "title": "In the aperture-mean spectra of the LGLBS cube all 5 cells of the patch of brick 15 at 10 to 11 kpc show a second component by the manifest definition, against 13 of the other 40 footprint cells (4 of 31 in brick 15, 9 of 9 in brick 14), and the shift of the peak from the cube mean is 9.9 km/s in t…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.25.0",
+      "statement": "On 2026-12-07, first run of analysis/q0026/run.py on the cube m31_C+D+tp_hilores.fits (170 channels of 4.1238 km/s, float64, K; checksum in data/inputs.tsv): the mean spectrum within 15 arcsec of each of the 45 cells of analysis/results/q0024.csv, the noise from the channels above +10 km/s (0.3 to 0.8 K), the peak velocity, the intensity-weighted mean of the channels above 3 sigma, and a second c…"
+    },
+    {
+      "id": "C-0067",
+      "path": "claims/C-0067.md",
+      "title": "The second components of the footprint cells lie at -2 km/s, the Galactic foreground, in 9 cells of brick 15 including all 5 of the patch, and at -139 to -147 km/s, 40 to 50 km/s below the main peak, in all 9 cells of brick 14",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.25.0",
+      "statement": "On 2026-12-07, post hoc, after the first run of I-0025 had been kept and with the same detector (analysis/q0026/run.py, second_component_at; analysis/results/q0026_components.csv): of the 45 cells 18 have a second component; 9 of them, all in brick 15 and including the 5 cells of the patch, have it at -2 km/s (LSRK) with a height of 0.25 to 0.35 of the peak, the peaks lying at -77 to -97 km/s; th…"
+    },
+    {
+      "id": "C-0068",
+      "path": "claims/C-0068.md",
+      "title": "With a two-Gaussian decomposition of the aperture spectra, the component nearer to the tilted-ring model taken as the disc makes 43 of the 45 footprint cells consistent with the stars, including 3 of the 5 patch cells and all 9 of brick 14, but the BIC chose two components in all 45 cells and the r…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.26.0",
+      "statement": "On 2026-12-07, first run of analysis/q0027/run.py (the aperture spectra of C-0066; one or two Gaussians by least squares and Nelder-Mead; two chosen if BIC_B < BIC_A - 10; the disc component the one whose centre is nearer to the tilted-ring model velocity of its ring; the model error 10.93 km/s with 2 km/s for the centre; the tilted-ring posterior of I-0023): the BIC chose two components in 45 of…"
+    },
+    {
+      "id": "C-0069",
+      "path": "claims/C-0069.md",
+      "title": "With the strongest component taken as the disc, instead of the one nearer to the model, only 34 of the 45 footprint cells are consistent with the stars and none of the 9 of brick 14, whose strongest component lies a median 42 km/s from the tilted-ring model velocity while its weaker component lies…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.26.0",
+      "statement": "On 2026-12-07, post hoc, with the same decomposition as C-0068 (analysis/q0027/run.py --rule strongest, analysis/results/q0027_strongest.csv): the share of cells consistent with the stars was 0.756 (34 of 45); the patch still had 3 of 5 consistent; the other cells of brick 15 were all 31 of 31 consistent; brick 14 had 0 of 9, the median absolute difference of the disc centre and the model velocit…"
+    },
+    {
+      "id": "C-0070",
+      "path": "claims/C-0070.md",
+      "title": "The abstracts of the five works nearest to the programme (Scylla IV and VI, the SMIDGE catalogue of 2025, Rathore et al. 2026, an AAS abstract of 2023) do not describe placing HI gas in depth from stellar extinction with HI velocities; the AAS abstract announces BEAST work on M31 and its 3-D struct…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.27.0",
+      "statement": "On 2026-12-07 the abstracts of 2025ApJ...982...33L, 2026ApJ..1004...17L, 2025ApJ...978..144Y, 2026ApJ..1000...50R and 2023AAS...24126908Y were fetched from NASA ADS and read: Scylla IV and the SMIDGE catalogue compare extinction with the HI column density without velocity or depth; Scylla VI accounts for line-of-sight depth in the dust column; Rathore et al. explain by simulation a large line-of-…"
+    },
+    {
+      "id": "C-0071",
+      "path": "claims/C-0071.md",
+      "title": "In the abstracts of the ten most cited works of 27 ADS queries, the branches of the Window that are cross-checks in cosmology and astrobiology (cosmic shear, foreground separation, crowding in the distance ladder, Earth as an exoplanet, haze degeneracies) are covered by existing work, while no work…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.28.0",
+      "statement": "On 2026-12-07, with the manifests analysis/q0028/manifest.json (14 queries, first pass) and manifest2.json (13 broader queries, second pass, written after the first returned 0 to 2 works for most branches), the ten most cited works per query were read as abstracts (39 and 115 rows). Classification by the agent: cosmic shear covered (metacalibration, image-simulation tests of blending and shear bi…"
+    },
+    {
+      "id": "C-0072",
+      "path": "claims/C-0072.md",
+      "title": "The galactic habitable zone has been applied to M31 by chemical evolution models (Spitoni et al. 2014), and to the Milky Way and M33 by simulations (Forgan 2017), but no work of the ten most cited for eight queries compares regions of M31 with the neighbourhood of the Sun by a measure that accounts…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.29.0",
+      "statement": "On 2026-12-07, with analysis/t0032/manifest.json (eight queries, ten most cited each, 60 rows; prediction written before the query: covered 10 percent, partly 60, none 30; outcome partly). Spitoni, Matteucci et al. 2014 (2014MNRAS.440.2588S): 'the galactic habitable zone of the Milky Way and M31 from chemical evolution models with gas radial flows' (43 citations), an application to M31 that uses…"
+    },
+    {
+      "id": "C-0073",
+      "path": "claims/C-0073.md",
+      "title": "Spitoni, Matteucci and Sozzetti (2014) compute the galactic habitable zone of M31 as a probability per galactocentric ring from chemical evolution models fitted to the stellar surface density and the oxygen gradient, with its maximum at 16 kpc, and no inclination, extinction, resolution or blending…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found",
+      "introduced": "0.29.0",
+      "statement": "On 2026-12-07 the full text of arXiv:1403.2268 (12 pages) was read. The probability P_GHZ(R,t) of a star hosting an Earth-like planet that survives nearby supernovae is computed for rings 2 kpc wide, from models of the chemical evolution of the Milky Way (S2IT, RD) and of M31 (M31B without and M31R with radial gas flows) whose parameters are fitted to the observed stellar surface density profile…"
+    },
+    {
+      "id": "C-0074",
+      "path": "claims/C-0074.md",
+      "title": "Of the features of the Gaia vector of the neighbourhood of the Sun, only three groups (the bright part of the luminosity function, the median metallicity and the dust as a column) can be measured in a region of M31 with the PHAT and LGLBS data in hand, and only 7.9 percent by number of the Sun's st…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.29.0",
+      "statement": "On 2026-12-07, with analysis/t0036/manifest.json (rules and prediction frozen before the script) and analysis/t0036/run.py, applied to the reference sphere of analysis/results/q0005.csv (Gaia DR3, 500 light-years, I-0007): the distance modulus of M31 at 776 kpc is 24.45 and the F475W completeness limit of 27.7 is M = 3.25 at that distance, ignoring the extinction of M31. The luminosity-function b…"
+    },
+    {
+      "id": "C-0075",
+      "path": "claims/C-0075.md",
+      "title": "A survival measure written independently of the depth solver, the posterior sd over the prior sd on a grid, reproduces the 135 widths of the 45 M31 cells of C-0062 to within 0.0005, and five named linear distortions (blur, blend, extinction, line of sight, distance error) pass the dot-product test…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.29.0",
+      "statement": "On 2026-12-07, in iteration 0.29 with the manifest and prediction of analysis/q0030/manifest.json committed before the library: the package src/gerg/window holds the operators Blur, Blend, Extinction, LineOfSight and DistanceError with forward and adjoint, and the functions survival_width, survival_error and rank_correlation. The dot-product defect over 20 random pairs is below 1e-15 for each ope…"
+    },
+    {
+      "id": "C-0076",
+      "path": "claims/C-0076.md",
+      "title": "On the geometry of the 45 M31 cells with noise-free observations at a truth of zero, displacing the dust screen by 0.15 kpc from the gas raises the median survival error of the stars channel from 0.305 to 0.599, while a second HI component of 30 percent weight 45 km/s from the disc raises that of t…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.29.0",
+      "statement": "On 2026-12-07, in iteration 0.29, with gerg.window.survival_error (the root of sd squared plus bias squared over the prior sd of 0.3 kpc) on the cells of analysis/results/q0023.csv: stars channel 0.305 without distortion and 0.599 with the dust displaced by 0.15 kpc (D1, the observed reddened fraction is that of the displaced layer); velocity channel 0.915 without distortion and 0.982 with a blen…"
+    },
+    {
+      "id": "C-0077",
+      "path": "claims/C-0077.md",
+      "title": "On a synthetic galaxy of four features with the Sun's place as reference, an observer who knows the inclination keeps the rank correlation of true and observed similarity of regions at 1.000 under inclination alone and at 0.916 or more up to 60 degrees with a beam of 3 kpc, breaks it (mean 0.638) o…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.30.0",
+      "statement": "On 2026-12-07, in iteration 0.30 with the manifest and prediction of analysis/q0031/manifest.json committed before the run: 200 draws of a 64 by 64 galaxy (0.5 kpc pixels; gas, metallicity, dust, stellar age), 64 regions of 4 kpc, reference at 8 kpc on the +x axis; similarity as minus the distance of standardised feature vectors; Spearman rank correlation over the 63 other regions with gerg.windo…"
+    },
+    {
+      "id": "C-0078",
+      "path": "claims/C-0078.md",
+      "title": "On a 7 by 7 grid of aperture spectra (45 arcsec radius, 60 arcsec spacing) of the LGLBS cube around PHAT brick 14, neither HI component qualifies as the disc line of the tilted-ring model: the one near -95 km/s is present in 44 of 47 apertures as a smooth line 33 km/s above the model, and the one n…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.31.0",
+      "statement": "On 2026-12-07, with the manifest and prediction of analysis/t0030/manifest.json committed before the run: 49 apertures centred on (11.3615, 41.7380), 47 inside the rings of analysis/results/q0024_rings.csv, each fitted with one or two Gaussians (BIC margin 10, components below 5 noise sigma dropped, as in analysis/q0027). The component near -95 (fitted velocity from -120 to -60 km/s) is present i…"
+    }
+  ],
+  "overturned": [],
+  "last_iteration": {
+    "id": "I-0030",
+    "path": "iterations/I-0030.md",
+    "title": "A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)?",
+    "question": "Q-0029",
+    "closed": "2026-12-07",
+    "decision": "1.",
+    "direction": "neutral"
+  },
+  "open_questions": [
+    {
+      "id": "Q-0011",
+      "title": "Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height measured instead of assumed?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0012",
+      "title": "Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-0008 survive it?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0029",
+      "title": "A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look different (M31 first)?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0031",
+      "title": "C: can resolved protoplanetary discs serve as the proving ground of the translation, by simulating them and moving them to the distance and inclination of a galaxy?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0032",
+      "title": "D: how much does an observation limit the detectability of any signature of an environment, biosignatures included, and which known false positives set the benchmark?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0033",
+      "title": "E: can the method of the Window, a known truth passed through named distortions, be shown on cosmic shear, where the distortion is gravitational lensing and the calibration of the shear is the survival question?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0034",
+      "title": "F: can the degeneracy of dust and signal in foreground separation (the microwave background, 21 cm) be put on the same scale of survival as the dust and depth of M31?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0035",
+      "title": "G: how much do crowding and extinction in the calibrators of the distance ladder change what survives of a distance, with M31 as a test bed?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0036",
+      "title": "H: what survives when a resolved Earth, or a model of it, is reduced to one pixel at a given phase and inclination (Earth as an exoplanet, the translation from the resolved to the unresolved)?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0037",
+      "title": "I: do the haze and cloud degeneracies of exoplanet transmission spectra fit as one more operator of the Window, with the published cases as benchmark?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "project",
+  "_index": {
+    "sha": "60e0df0f32ebc834c2f6a71b1b9a79799a2a174c",
+    "generator": 2,
+    "name": "GERG",
+    "url": "https://github.com/clickbytes/GERG",
+    "description": "",
+    "pushed": "2026-12-07",
+    "stale": false,
+    "read_sha": "60e0df0f32ebc834c2f6a71b1b9a79799a2a174c"
+  }
+}

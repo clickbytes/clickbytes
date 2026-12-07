@@ -2,34 +2,34 @@
   "schema": "clickbytes-findings/1",
   "title": "MATTER",
   "repository": "https://github.com/clickbytes/MATTER",
-  "version": "0.2.0",
+  "version": "0.27.0",
   "state": "released",
   "released": {
-    "version": "0.2.0",
-    "date": "2026-12-06"
+    "version": "0.27.0",
+    "date": "2026-12-07"
   },
   "hypothesis": "The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core.** Such descriptions can be stored and transformed by one small, fixed relational core that has no operation made for a particular domain, with every piece of work done outside the core shown and counted. 3. **Across scales.** Descriptions of matter at different scales can be connected in that form by reductions that say which observables they keep and which they lose. It does not say that any of this is new, that it is better or cheaper than existing tools, that it is universal, or that it is a physical theory. Which precise version of parts 1 to 3 is true, false or empty is what the first iterations are to find out.",
   "counts": {
     "claims": {
       "assumed": 2,
-      "reported": 0,
-      "checked": 0,
+      "reported": 14,
+      "checked": 45,
       "reproduced": 0,
       "computed": 0,
-      "derived": 0,
+      "derived": 6,
       "open": 0,
-      "refuted": 0,
-      "withdrawn": 0
+      "refuted": 1,
+      "withdrawn": 1
     },
-    "questions_open": 10,
-    "questions": 11,
-    "decisions_in_force": 2,
-    "iterations_closed": 2,
-    "sources": 0,
+    "questions_open": 5,
+    "questions": 25,
+    "decisions_in_force": 6,
+    "iterations_closed": 27,
+    "sources": 30,
     "changes": {
-      "for": 0,
-      "against": 0,
-      "neutral": 4
+      "for": 4,
+      "against": 9,
+      "neutral": 18
     }
   },
   "claims": [
@@ -54,64 +54,762 @@
       "statement_check": "not compared",
       "introduced": "0.2.0",
       "statement": "MATTER assumes, and does not test, that every case it scores is finite, is fixed before the candidate is run, and is decided by a reference that shares no encoder and no solver with the candidate."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "Each of the 31 ordered tuples of arity 0 to 4 over two identities, written to the pinned core, is read back unchanged and the 31 encodings are distinct",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, for each of the 31 ordered tuples of arity 0 to 4 over the two identities A and B, a program written by the direct encoding (a tuple is one entity; argument i is the identity at relation label i) was run on the pinned core in a fresh state. All 31 runs halted without error, the final relation table of each equalled the table the reference computes, each tuple decoded from the final…"
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "Holding two identities and all 31 tuples in the pinned core at once fails with out-of-memory at the 31st tuple, because 33 entities are needed and the limit is 32",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, a single program that allocates A and B and then one tuple entity for each of the 31 tuples in turn, writing its arguments, failed on the pinned core with status FAILED and error out-of-memory at the allocation of the 31st tuple, the tuple (B, B, B, B). The entity count at the failure was 32, the limit of the core, and the 30 tuples before it were completely written. Holding all 31…"
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "The pinned core's loader refuses a write to relation label 4, so a tuple of arity 5 cannot be written by the direct encoding",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On 2026-12-06, a program that writes relation label 4 of a tuple entity, as a tuple of arity 5 would need under the direct encoding, was refused by the pinned core's own loader before any run started, with the field `b` and the reason `relation label out of range`. The core has four labels per entity, so the direct encoding stops at arity 4."
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "The direct encoding cannot keep an explicit null argument apart from a shorter tuple: 121 tuples over A, B and null give 81 label vectors",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "The direct encoding writes an argument to the relation label of its position, and an unset label reads as null. Of the 121 tuples of arity 0 to 4 over A, B and an explicit null, the encoding produces 81 different label vectors; 67 tuples share a vector with another tuple, in 27 groups. The smallest collision is the empty tuple and the tuple of one null. So under this encoding a trailing null argu…"
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "A marker entity keeps an explicit null apart from a missing argument in all 121 tuples of arity 0 to 4 over A, B and null, at the price of one tuple held at once",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, with A, B and a marker entity for an explicit null as the first three entities and one further entity per tuple, each of the 121 tuples of arity 0 to 4 over A, B and null, run alone on the pinned core, halted, equalled the reference table and read back as itself; the 121 encodings are pairwise different, so null and a missing argument are kept apart; the two executors agreed. In al…"
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "A tree in which a tuple is a node holds all 31 tuples over two identities in 31 entities, and a lookup run on the core finds each",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, a tree in which no identity is an entity and each tuple is a node, reached by following relation labels from a root (the child for appending A at label 0, for B at label 1), held all 31 tuples of arity 0 to 4 over A and B in 31 entities, written by 62 instructions (31 allocations, 30 relation writes, 30 searches). The final relation table equalled the reference, the tuples read bac…"
+    },
+    {
+      "id": "C-0009",
+      "path": "claims/C-0009.md",
+      "title": "The tree keeps null apart for the 13 tuples of arity up to 2 over A, B and null and costs one entity per prefix, so the 121 tuples do not fit",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On 2026-12-06, the same tree with null as the third child (label 2) held the 13 tuples of arity 0 to 2 over A, B and null in 13 entities, as 13 different nodes, so the empty tuple and the tuple of one null, and (A) and (A, null), are kept apart, and all 13 were found by lookups run on the core. A tree of all 121 tuples of arity 0 to 4 failed with out-of-memory at the 33rd allocation, the tuple (A…"
+    },
+    {
+      "id": "C-0010",
+      "path": "claims/C-0010.md",
+      "title": "On the 18 worlds of CTX-C, after each of four observations held as cuts in a tree on the pinned core, the worlds that remain are the enumerated ones for every subset and every order, and the 24 orders end in one table",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "On 2026-12-06, with the 18 worlds held as a tree of 18 entities on the pinned core and each of four observations (speed is 2, energy is 4, charge is 0, mass is 1) applied as cuts of links by the core, 18, 6, 3, 1 and 0 worlds remained after 0 to 4 observations in the canonical order; the remaining worlds equalled the enumeration for all 16 subsets; and for all 24 orders, at every prefix (120 stat…"
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "A charge that is not given is classified unknown and not zero, and a state with no world remaining is a contradiction, on the same encoding",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "On the same world, run and classification as C-0010, a charge not given was classified UNKNOWN over -1, 0 and +1 after the observations speed is 2 and energy is 4, and not EXACT 0; a state in which no world remained was classified CONTRADICTION in every query; a field that no observation mentions and that has a marker in the world model (pressure) was classified INAPPLICABLE, and a field with no…"
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "Holding the 18 worlds and four observations, with the decision of one observation made by the core, costs 18 entities and 86 instructions, of which 55 are relation writes",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.5.0",
+      "statement": "On 2026-12-06 the whole case, building the 18 worlds and applying the four observations in the canonical order, took 18 entities (of 32), 86 executed instructions (the program writes 87 with the one skipped), 18 allocations, 55 relation writes and 61 searches. The observation of energy 4 was decided by the core, six reads and six jumps and a conditional write, and the host read only the final tab…"
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "Natural numbers carried as chains of entities are added, multiplied, tested for equality and ordered by loops of the core's own instructions, exactly, for every pair in 0..12 whose entities fit in 32, and every other pair fails with out-of-memory and never with a wrong value",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On 2026-12-06, with a natural number n held as a chain of n entities (label 0 to the next, zero as null), loops of the core's own instructions added, multiplied, tested for equality and ordered every pair x, y in 0..12: of 169 pairs, addition fitted and was exact in 163 and equality and order in all 169, multiplication fitted and was exact in 77; every other run failed with out-of-memory at entit…"
+    },
+    {
+      "id": "C-0014",
+      "path": "claims/C-0014.md",
+      "title": "Integers as differences of naturals and positive rationals as pairs of naturals are added, multiplied and compared exactly by the core, unreduced, in every case of a small domain whose entities fit, at the cost of the closed forms of the routines",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On the same runs, with an integer held as a pair of naturals (p, n) meaning p - n and a positive rational as a pair (numerator, denominator), neither reduced, the core added, multiplied and compared them by loops of its own instructions: integers with a, b, c, d in 0..3, addition and equality exact in all 256 cases and multiplication in the 204 that fit; rationals with p in 0..3, q in 1..4, r in…"
+    },
+    {
+      "id": "C-0015",
+      "path": "claims/C-0015.md",
+      "title": "The numbers that fit on the core are classroom-sized: a product needs x + y + xy entities and fits in 77 of 169 pairs below 13, 1/2 + 1/3 fits and 1/3 + 2/3 does not",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "On the same runs the numbers that fit on the core are of classroom size. A product of x and y needs x + y + xy entities, so of the 169 products below 13 only 77 fit, and the first that does not, by demand, is 4 times 6 (34 entities); a sum of x and y needs 2x + y; the rational sum 1/2 + 1/3 fits and 1/3 + 2/3 does not (33 entities, one more than the core has); of the 256 sums of rationals with nu…"
+    },
+    {
+      "id": "C-0016",
+      "path": "claims/C-0016.md",
+      "title": "On the four-world balanced-friction system, the same observations in another order gave the same description in all 66 adjacent swaps of two observations, and a step commuted with the speed observation in all 22 swaps and did not commute with an observation of the position in 14 of 22 swaps each",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.7.0",
+      "statement": "On 2026-12-06, on a particle on a line with four worlds for the state at time 0 (position 0 or 1, speed 1 or 2), mass 1 and net force 0, in each of the 65 ordered selections of the step S and the observations A (speed is 2), B (position now is 6) and D (position now is 0), run on the pinned core, swapping two adjacent observations gave the same worlds, readings and clock in all 66 cases; swapping…"
+    },
+    {
+      "id": "C-0017",
+      "path": "claims/C-0017.md",
+      "title": "A step and an observation are kept apart in one description: the step is computed by the core and recorded as a clock on the root and leaves the prior position readable, an observation only excludes worlds, and a contradiction is not removed by a later step",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.7.0",
+      "statement": "On the same runs, the description kept a step and an observation apart: a step, computed for each world by the core with the arithmetic of 0.6.0, set a clock on the root and left the position at time 0 readable (x0 unknown 0 or 1 after a step that made x unknown 3, 4, 6 or 7); the regression case, position 0 and speed 2, gave 6 after S then B, with the prior position 0 still readable; an observat…"
+    },
+    {
+      "id": "C-0018",
+      "path": "claims/C-0018.md",
+      "title": "An encoding in which an observation cuts a world from the tree that a later step walks fails, with an execution error of the core, in all 33 sequences that have a step after an observation, and an encoding that marks the world excluded does not",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.7.0",
+      "statement": "On the same sequences, the first encoding, in which an observation cut a world's link from its speed node, did not halt in the 33 sequences that have a step after an observation, with the execution error that SET has a null base (NULL_SOURCE), because the step reaches a world through the node from which it was cut; the sequences that halted equalled the manifest. The second encoding, in which an…"
+    },
+    {
+      "id": "C-0019",
+      "path": "claims/C-0019.md",
+      "title": "Established formalisms already keep each of three of the four states apart from the others: contradiction from unknown by Belnap's four values, an inapplicable from an applicable missing value by Codd's two kinds, and unknown from absent by the open and closed world assumptions",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.8.0",
+      "statement": "As reported by the summaries of S-0001, S-0003 and S-0004, and not read in the works: Belnap's four-valued logic has the values true, false, both and neither, so that a conflict between sources (both) is kept apart from no report (neither); Codd's 1986 paper names two kinds of missing information, applicable and inapplicable, so that a value that is missing but could exist is kept apart from one…"
+    },
+    {
+      "id": "C-0020",
+      "path": "claims/C-0020.md",
+      "title": "Established work also covers conditions on incomplete tuples, the provenance of derived facts, the refusal of dimension errors by types, the reduction of a description to an abstraction that keeps chosen properties, and acausal connection of equation-based components",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.8.0",
+      "statement": "As reported by the summaries of S-0005, S-0006, S-0007, S-0009 and S-0010, and not read in the works: conditional tables attach a condition to each row of an incomplete table (Imielinski and Lipski 1984); semirings of polynomials represent the provenance of derived facts and extend to datalog (Green, Karvounarakis and Tannen 2007); dimension types in a type system with inference reject expression…"
+    },
+    {
+      "id": "C-0021",
+      "path": "claims/C-0021.md",
+      "title": "No work among those found was described, in the summaries that were reached, as keeping unknown, absent, inapplicable and contradictory apart in one structure with one rule, or as running on a fixed core of six instructions",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.8.0",
+      "statement": "Among the ten works found (S-0001 to S-0010), none was described, in the summaries that were reached, as keeping unknown, absent, inapplicable and contradictory apart in one structure with one rule, and none as running on a fixed core of six instructions with 32 entities. This is a statement about what the searches returned, not about the literature: the works were chosen from the list of Q-0003,…"
+    },
+    {
+      "id": "C-0022",
+      "path": "claims/C-0022.md",
+      "title": "Established methods keep an observable exactly by a reduction of the state that is stable under the dynamics: partition refinement for automata and for bisimulation, lumpability for Markov chains, and sufficiency for statistics",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.9.0",
+      "statement": "As reported by the summaries of S-0011 to S-0015 and S-0018, and not read in the works: the relational coarsest partition algorithm of Paige and Tarjan, which applies to bisimulation, and Hopcroft's partition refinement for automata group states that cannot be told apart by behaviour; ordinary and exact lumpability of Markov chains give an aggregated chain from which several results of the origin…"
+    },
+    {
+      "id": "C-0023",
+      "path": "claims/C-0023.md",
+      "title": "Established work also states what is lost when an observable cannot be kept exactly, as a degree or a bound: near lumpability for Markov chains, an a priori error bound for balanced truncation, goal-oriented error estimates, and formal error bounds for the reduction of Markov chains",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.9.0",
+      "statement": "As reported by the summaries of S-0012, S-0016, S-0017 and S-0019, and not read in the works: Buchholz extends lumpability to near lumpability, yielding an approximate aggregation; balanced truncation has an a priori computable error bound in terms of the Hankel singular values, at most twice the sum of the truncated ones in the H-infinity norm (from secondary papers that cite Antoulas); the dual…"
+    },
+    {
+      "id": "C-0024",
+      "path": "claims/C-0024.md",
+      "title": "No work among those found was described, in the summaries that were reached, as keeping an observable, stating the loss and holding both in one description on a fixed core of six instructions",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.9.0",
+      "statement": "Among the nine works found for part 3 (S-0011 to S-0019), none was described, in the summaries that were reached, as keeping an observable, stating the loss and holding both in one description, or as running on a fixed core of six instructions with 32 entities. This is a statement about what the searches returned, not about the literature: the works were chosen from the list in Q-0013, which is f…"
+    },
+    {
+      "id": "C-0025",
+      "path": "claims/C-0025.md",
+      "title": "On the pinned core, 21 quantity cases (dimension, unit, frame) give the outcome of the frozen manifest: every dimension error, kind error, frame error, missing frame and zero divisor is refused and nothing is computed across a refusal",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.10.0",
+      "statement": "Of 21 cases (11 sums, 6 comparisons, 4 divisions) frozen in analysis/q0006/manifest.json before the run, all 21 halt and each gives the manifest's outcome on the core at 5e6eeb9, in both executors. The refusals are 10: 4 dimension, 1 kind (two absolute temperatures), 1 frame, 3 missing frame, 1 zero divisor. No refused case was computed and no computed case was refused."
+    },
+    {
+      "id": "C-0026",
+      "path": "claims/C-0026.md",
+      "title": "On the pinned core, a conversion by a whole factor is exact: 2 yd + 3 ft and 3 ft + 2 yd both give 9 ft and 2 yd = 6 ft is true, 2 yd = 5 ft false",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.10.0",
+      "statement": "On the same 21 cases, a sum or comparison across yards and feet is converted by the core by the factor 3 held as a chain: 2 yd + 3 ft and 3 ft + 2 yd give 9 ft, 2 yd = 6 ft and 6 ft = 2 yd are true, 2 yd = 5 ft is false."
+    },
+    {
+      "id": "C-0027",
+      "path": "claims/C-0027.md",
+      "title": "The checks of Q-0006 can fail: a program with no dimension check computes cases that are refused, and one that defaults a missing frame differs from the manifest",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.10.0",
+      "statement": "The checks of the Q-0006 run fail when the core's behaviour is wrong: a program that skips the dimension check computes cases that the manifest refuses, and a program that defaults a missing frame gives outcomes that differ from the manifest."
+    },
+    {
+      "id": "C-0028",
+      "path": "claims/C-0028.md",
+      "title": "On the pinned core, the singlet and the m=0 triplet of two spins have equal one-spin states, and the reduction refuses a single energy for both and reports the loss bound J/2, the half of the gap of their energies, in both orders",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.11.0",
+      "statement": "Pairs S-T and T-S of the manifest (singlet (0,1,-1,0), triplet (0,1,1,0), H = J/4 (XX+YY+ZZ), J = 1): the core finds the one-spin states equal, both blocks symmetric, refuses a single value and reports the bound 4 in units of 1/8 of J, that is J/2. The reference, built with fractions, gives the energies -3/4 and 1/4 and the same bound."
+    },
+    {
+      "id": "C-0029",
+      "path": "claims/C-0029.md",
+      "title": "On the pinned core, the reduction makes no claim of a bound when the one-spin states differ (|01> against the singlet, |01> against |10>), and reports no loss for a state against itself",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.11.0",
+      "statement": "Pairs S-U (|01> against the singlet) and U-V (|01> against |10>): the core finds the one-spin states different and reports no bound; pairs S-S and T-T: equal one-spin states with no gap, so no loss is reported and no single value is refused."
+    },
+    {
+      "id": "C-0030",
+      "path": "claims/C-0030.md",
+      "title": "The checks of Q-0008 can fail: a reduction that never reports the loss misses the bound for the singlet and the triplet, and a comparison that always says equal claims equal one-spin states for states that differ",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.11.0",
+      "statement": "The checks of the Q-0008 run fail when the reduction is wrong: with the reporting of the loss removed the pair S-T differs from the manifest, and with the comparison of one-spin states always equal the pair S-U differs."
+    },
+    {
+      "id": "C-0031",
+      "path": "claims/C-0031.md",
+      "title": "The routines of 0.6.0 need x + y + xy entities for a product of x and y and 2x + y for a sum, so a product fits in the 32 entities of the core exactly when (x + 1)(y + 1) is at most 33, and 77 of the 169 products with x and y from 0 to 12 fit",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.12.0",
+      "statement": "With the routines of 0.6.0 a product of x and y needs x + y + xy entities and a sum 2x + y; a product fits in the 32 entities of the core exactly when (x + 1)(y + 1) <= 33; of the 169 pairs with x and y from 0 to 12, 77 fit."
+    },
+    {
+      "id": "C-0032",
+      "path": "claims/C-0032.md",
+      "title": "The 31 ordered tuples of arity 0 to 4 over two identities, with the two identities, need 33 entities, one more than the 32 of the core, so no encoding that spends one entity on each tuple and one on each identity holds them all",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.12.0",
+      "statement": "The 31 ordered tuples of arity 0 to 4 over two identities, with the two identities, need 33 entities when each tuple and each identity takes one, which is one more than the core has."
+    },
+    {
+      "id": "C-0033",
+      "path": "claims/C-0033.md",
+      "title": "For H = J sigma1.sigma2 / 4 the singlet and the m=0 triplet have energies -3J/4 and J/4 and the same one-spin state I/2, and any single value is at least J/2 from the energy of one of them",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.12.0",
+      "statement": "For H = J sigma1.sigma2 / 4 the singlet and the m=0 triplet have energies -3J/4 and J/4 and the same one-spin state I/2, and any single value is at least |J|/2 from the energy of one of them."
+    },
+    {
+      "id": "C-0034",
+      "path": "claims/C-0034.md",
+      "title": "Approximate bisimulation and behavioural metrics attach a quantity to the equivalence itself: a precision bound for the distance between the observations of two systems, and a distance between processes that is zero exactly for bisimilar ones",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.13.0",
+      "statement": "As reported by the summaries of S-0020 to S-0022, and not read in the works: approximate bisimulation lets the observations of two systems differ by a bounded distance, a precision parameter, with relations given as level sets of a bisimulation function; and the behavioural pseudometrics of Desharnais et al. and of van Breugel and Worrell give a distance between processes, zero exactly when they…"
+    },
+    {
+      "id": "C-0035",
+      "path": "claims/C-0035.md",
+      "title": "Quantitative measures of the precision lost by an abstraction in abstract interpretation have been proposed: a distance on posets, the norm of a linear operator encoding incompleteness, and volumes of abstract values",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.13.0",
+      "statement": "As reported by the summaries of S-0023 and S-0024, and not read in the works: for abstract interpretation, which proves soundness and does not state a loss, quantitative estimates of the precision lost by an abstraction have been proposed, with a distance on posets (an extended abstract of Microsoft Research), the norm of a linear operator that encodes incompleteness (Di Pierro and Wiklicky 2001)…"
+    },
+    {
+      "id": "C-0036",
+      "path": "claims/C-0036.md",
+      "title": "After the second pass, no work among the 14 found for part 3 was described, in the summaries reached, as keeping an observable, stating the loss in the structure of the reduction and holding both on a fixed core of six instructions; the loss stated in the structure of a reduction is itself establis…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.13.0",
+      "statement": "After the second pass, no work among the 14 found for part 3 (S-0011 to S-0019 and S-0020 to S-0024) was described, in the summaries reached, as keeping an observable, stating the loss in the structure of the reduction and holding both on a fixed core of six instructions. A loss stated in the structure of a reduction, as a distance or a precision, is itself established work (C-0034, C-0035), so w…"
+    },
+    {
+      "id": "C-0037",
+      "path": "claims/C-0037.md",
+      "title": "On the pinned core, a candidate partition of a six-state automaton is reported lossless exactly when it keeps the language: the identity and the minimal partition are reported lossless, and the three that merge states of different behaviour are not",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.14.0",
+      "statement": "Of five candidate partitions of the six-state automaton of the manifest, the core reports lossless the identity (6 blocks) and the minimal partition (4 blocks), and reports a violation for the three that merge states of different behaviour; the reference, by a search over pairs of states, says that exactly the first two keep the language."
+    },
+    {
+      "id": "C-0038",
+      "path": "claims/C-0038.md",
+      "title": "On the pinned core, a reduction that merges states of different behaviour states its loss as a witness in the same description, the first pair of one block whose acceptance or whose successor block differs: the pair (0, 1) at letter a, (3, 5) at acceptance and (1, 5) at letter a",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.14.0",
+      "statement": "For the three lossy candidates the core reports a witness of the first violation of its scan: the pair (0, 1) breaks at letter a, (3, 5) at acceptance, (1, 5) at letter a, as the reference predicts. The loss is stated in the same description as what is kept. It is a witness, not the shortest word that tells the states apart: the shortest words (a, the empty word, a) are computed by the reference…"
+    },
+    {
+      "id": "C-0039",
+      "path": "claims/C-0039.md",
+      "title": "The checks of Q-0015 can fail: a scan without the acceptance comparison reports the merge of an accepting state with the sink lossless, and a scan that never follows the letter a misses the other two merges; no candidate violates at the letter b, so that path of the scan is not exercised",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.14.0",
+      "statement": "The checks of Q-0015 fail when the scan is wrong: without the acceptance comparison the merge of the accepting states with the sink is reported lossless, and a scan that never follows the letter a differs for the other two merges. No candidate violates at the letter b, so the path of the scan for the letter b was not made to fail. The prediction named a control that skips the letter b; it could n…"
+    },
+    {
+      "id": "C-0040",
+      "path": "claims/C-0040.md",
+      "title": "The Mori-Zwanzig projection states what a reduction leaves out in the same equation as what it keeps: the generalised Langevin equation for the resolved variables carries a memory kernel and a random force that stand for the unresolved ones and are linked by a fluctuation-dissipation relation",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.15.0",
+      "statement": "As reported by the summaries of S-0025 and not read in the works: the Mori-Zwanzig formalism uses a projection operator to separate resolved from unresolved variables; the generalised Langevin equation that results for the resolved ones is an exact consequence of dynamics that preserve the equilibrium distribution and carries a memory kernel and a random force that stand for the unresolved part,…"
+    },
+    {
+      "id": "C-0041",
+      "path": "claims/C-0041.md",
+      "title": "Renormalisation and the information bottleneck state a loss in their own terms: renormalisation drops the coefficients of irrelevant operators, whose information is erased as the flow proceeds, and the information bottleneck weighs what a compressed variable keeps about a target against how much it…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.15.0",
+      "statement": "As reported by the summaries of S-0026 and S-0027 and not read in the works: in Wilsonian renormalisation the high-momentum modes are integrated out and the low-energy theory depends on relevant, marginal and sometimes irrelevant operators, whose coefficients shrink as the flow proceeds and whose information is erased (one paper holds that information is lost only in the added step of discarding…"
+    },
+    {
+      "id": "C-0042",
+      "path": "claims/C-0042.md",
+      "title": "After the third pass, no work among the 17 found for part 3 was described, in the summaries reached, as keeping an observable, stating the loss and holding both in one exact description on a fixed core of six instructions; the Mori-Zwanzig projection comes nearest, with the loss in the same equatio…",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.15.0",
+      "statement": "After the third pass, no work among the 17 found for part 3 (S-0011 to S-0027) was described, in the summaries reached, as keeping an observable, stating the loss and holding both in one exact description on a fixed core of six instructions. The Mori-Zwanzig projection comes nearest, with the loss in the same equation as what is kept, for a chosen set of observables (C-0040); it is not exact fini…"
+    },
+    {
+      "id": "C-0043",
+      "path": "claims/C-0043.md",
+      "title": "A partition of the states of a deterministic automaton whose blocks agree on acceptance and send each letter into one block keeps the language, so a candidate that the scan of 0.14.0 reports lossless keeps it; the condition is sufficient and not necessary",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.16.0",
+      "statement": "A partition of the states of a deterministic automaton whose blocks agree on acceptance and send each letter into one block keeps the language, so a candidate that the scan of 0.14.0 reports lossless keeps it. The condition is sufficient and not necessary."
+    },
+    {
+      "id": "C-0044",
+      "path": "claims/C-0044.md",
+      "title": "On the pinned core, three lines of hydrogen and the orbital counts of the levels 1 to 3 check exactly against E_n = -1/n^2 in whole units of one common unit, and a wrong line is refused; the law and the unit are the host's",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.18.0",
+      "statement": "The lines 1-2 (1 + 3 = 4 in Ry/4), 1-3 (1 + 8 = 9 in Ry/9) and 2-3 (4 + 5 = 9 in Ry/36) check on the core as sums of chains, a line of 2 units against 4 is refused, and the orbitals of levels 1, 2 and 3 counted as 1 + 3 + ... + (2n - 1) equal n*n (1, 4, 9) with 2n^2 states (2, 8, 18) once doubled for spin. Every run halted with the instruction count and the allocations of the hand-derived closed…"
+    },
+    {
+      "id": "C-0045",
+      "path": "claims/C-0045.md",
+      "title": "On the pinned core, the table of the three lowest levels in one common unit (36, 9, 4) and the orbitals of level 4, with or without spin, do not fit in 32 entities: each ends in out of memory at entity 32, where each line and each count to level 3 halts",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.18.0",
+      "statement": "The three levels n = 1, 2, 3 in the one unit 36 (chains of 36, 9 and 4: 49 entities), the orbitals of level 4 counted as in C-0044 (52 entities) and the same with spin (47) each end in out of memory at entity 32 on the core, as the demand formulas predicted; each line of C-0044 and each count up to level 3 halts. The table of a spectrum, which needs one unit for all its levels, does not fit, thou…"
+    },
+    {
+      "id": "C-0046",
+      "path": "claims/C-0046.md",
+      "title": "The description of hydrogen carried in this pass is a law, a unit and a count, with five omissions stated in the manifest: the splitting of levels of equal n, hyperfine structure, the finite nuclear mass, the continuum with the radial probability, and the complex amplitudes; it carries no state vec…",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.18.0",
+      "statement": "This pass carries the discrete levels of hydrogen as a law, a unit and a count, and the manifest states five things the description leaves out: the splitting of levels of equal n (the model gives 2s and 2p one energy), hyperfine structure, the finite mass of the nucleus, the continuum with the radial probability, and the complex amplitudes of the wave functions. It carries no state vector, so the…"
+    },
+    {
+      "id": "C-0047",
+      "path": "claims/C-0047.md",
+      "title": "On the pinned core, a number stored as a chain of its bits holds the three lowest hydrogen levels in one unit (36, 9, 4) in 14 entities, where the unary chains needed 49, and with the line 2-3 checked 21 entities; the lines 1-2 and 1-3 check in the unit 36 in 22 entities each",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.19.0",
+      "statement": "Held as chains of bits, least significant first, the levels 36, 9 and 4 take 14 entities with the token (unary: 49, out of memory), 21 with the line 2-3 checked (4 + 5 = 9), and the lines 1-2 (9 + 27 = 36) and 1-3 (4 + 32 = 36) check in 22 entities each; the C and the assembly executor agree and the demand is the hand-derived one."
+    },
+    {
+      "id": "C-0048",
+      "path": "claims/C-0048.md",
+      "title": "On the pinned core, with the bit-chain encoding the table with all three lines checked (44 entities) and the orbital counts of level 5 (36) and 6 (47), with or without spin, still end in out of memory at entity 32; the counts by successive sums reach level 4 (27 entities, 28 with spin) where the un…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.19.0",
+      "statement": "With the bit-chain encoding the table with all three lines checked (44 entities), the orbital counts of level 5 (36) and level 6 (47), and the same with spin (37, 48) each end in out of memory at entity 32. The counts by successive sums halt up to level 4 (27 entities, 28 with spin); the unary counts of C-0044 reached level 3 only."
+    },
+    {
+      "id": "C-0049",
+      "path": "claims/C-0049.md",
+      "title": "The capacity that limits the hydrogen runs on the core is the absence of deallocation as much as the encoding of a number: changing the encoding of a number from unary to bits moved the table of three levels into reach and moved the counts by one level, because each sum allocates a new chain and no…",
+      "type": "observation",
+      "status": "refuted",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.19.0",
+      "statement": "Changing the encoding of a number from unary to bits moved the table of three levels from out of memory (49 entities) to 14 and so within reach, but moved the successive-sum counts by one level (3 to 4), because every sum allocates a new chain and none is freed: the entities used grow with the number of operations, not with the size of the numbers alone. So both the encoding and the absence of de…"
+    },
+    {
+      "id": "C-0050",
+      "path": "claims/C-0050.md",
+      "title": "On a core of 32 entities that frees none, the count of the orbitals of level n by successive sums needs more than 32 entities for every n >= 4 with a number stored as a chain of n entities (3n^2 + n entities, 3n^2 - 1 for the states with spin), given the allocation counts of the routines",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.20.0",
+      "statement": "Given the allocation counts of the routines of Q-0004 (a chain of k allocates k, a sum allocates the length of the chain it walks, a product the product of the two lengths, nothing is freed), counting the orbitals of level n by successive sums with unary numbers needs 3n^2 + n entities, and 3n^2 - 1 for the states with spin; both exceed 32 for every n >= 4 and are 30 and 26 at n = 3."
+    },
+    {
+      "id": "C-0051",
+      "path": "claims/C-0051.md",
+      "title": "On a core of 32 entities that frees none, the count of the orbitals of level n by successive sums needs more than 32 entities for every n >= 5 with a number stored as a chain of its bits (36 entities at n = 5, 37 for the states with spin, increasing in n), given the allocation counts of the routines",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.20.0",
+      "statement": "Given the allocation counts of the bit-chain routines of Q-0018 (the bits of m allocate its bit length, a sum one entity per bit of its result, nothing is freed, one token), counting the orbitals of level n by successive sums needs D(n) entities, increasing in n, with D(4) = 27 and D(5) = 36, and S(n) with spin, S(4) = 28 and S(5) = 37; both exceed 32 for every n >= 5."
+    },
+    {
+      "id": "C-0052",
+      "path": "claims/C-0052.md",
+      "title": "On the pinned core, a sum done in place on bit chains (the accumulator rewritten, an entity appended only to grow it), with each addend built fresh, counts the orbitals up to level 6 in 29 entities and fails at level 7 (33), where the fresh sums of 0.19 reached level 4",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.21.0",
+      "statement": "With the sum done in place (bits rewritten, an entity appended only to grow the accumulator) and each addend built fresh, the orbital count halts for levels 1 to 6 (3, 9, 14, 19, 23, 29 entities, as 1 + 2 b(n^2) + the bit lengths of the addends gives) and fails at level 7 (33): level 6 against level 4 for the fresh sums of Q-0018."
+    },
+    {
+      "id": "C-0053",
+      "path": "claims/C-0053.md",
+      "title": "On the pinned core, rewriting the one addend chain as well as the accumulator counts the orbitals through level 24 in 27 entities, as the formula 1 + 2 b(n^2) + b(2n - 1) gives (b the bit length); the limit that formula puts at level 64 was not reached because the core refuses programs of about 2,0…",
+      "type": "computation",
+      "status": "withdrawn",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.21.0",
+      "statement": "With the one addend chain rewritten as well, the count halts for every level run from 1 to 24 (3, 9, 12, 14, 15, 17, 17, 19 entities at levels 1 to 8, 24 at level 16, 27 at level 24), equal to 1 + 2 b(n^2) + b(2n - 1). The formula puts the limit at level 64 (34 entities, 32 at level 63); that was not tested, because the core refuses a program of about 2,000 instructions and the unrolled program f…"
+    },
+    {
+      "id": "C-0054",
+      "path": "claims/C-0054.md",
+      "title": "On the pinned core, a looped count (the addend and the accumulator rewritten in place, the end tested against a stored target) halts at levels 8 and 16 in 25 and 31 entities and fails at 17 (33): the loop costs two chains, the target and the constant 2, so the looped limit is level 16 where the unr…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.21.0",
+      "statement": "A looped count, which tests its end against a stored target and so needs two more chains (the target and the constant 2), halts at levels 8 and 16 (25 and 31 entities) and fails at 17 (33), as the formula 1 + 2 b(n^2) + 2 b(2n - 1) + 2 gives. Control flow held in the core costs entities: the looped limit (level 16) is below the unrolled one (above 24), which is held in the host's program text. Th…"
+    },
+    {
+      "id": "C-0055",
+      "path": "claims/C-0055.md",
+      "title": "The refusal of programs above about 2,000 instructions in 0.21 came from the 64 KiB line buffer of the test driver of this repository (line 44 of analysis/q0002/tuple_driver.c, 2,046 instructions of 16 bytes as hex), not from the core; with the buffer at 1 MiB the program of 2,182 instructions load…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.22.0",
+      "statement": "The refusal 'file length does not match instruction count' of the programs for levels 63 and 64 in 0.21 came from `static char line[1 << 16]` in `analysis/q0002/tuple_driver.c`, the line buffer of the test driver of this repository: a program line is a name, a space and the hex of a 20-byte header and 16 bytes per instruction, so it holds at most about 2,046 instructions (1,612 loaded and 2,182 d…"
+    },
+    {
+      "id": "C-0056",
+      "path": "claims/C-0056.md",
+      "title": "On the pinned core the in-place count with a rewritten addend halts at level 63 in 32 entities and fails out of memory at level 64 (34 demanded), as the frozen prediction of Q-0020 said, with the demand 1 + 2 b(n^2) + b(2n - 1) for every level run from 1 to 63; the fresh in-place sums fail at both",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.22.0",
+      "statement": "The count with the rewritten addend (IP2) halts at level 63 in 32 entities and fails out of memory at entity 32 at level 64 (34 demanded), the limit that the frozen prediction of Q-0020 put there; every level run from 1 to 63 has the demand 1 + 2 b(n^2) + b(2n - 1), b the bit length; the fresh in-place sums (IP1) fail at levels 63 and 64. C-0053 is its predecessor, withdrawn because it blamed the…"
+    },
+    {
+      "id": "C-0057",
+      "path": "claims/C-0057.md",
+      "title": "On the pinned core a count by a loop that stores no target and ends when the accumulator equals the answer halts for levels 1 to 45 (32 entities at 45, 1 + 2 b(n^2) + b(2n - 1) + 2) and fails at 46 (34): the loop costs two entities, the constant 2, where the loop with a stored target (C-0054) stopp…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.22.0",
+      "statement": "A count by a loop that stores no target and ends when the accumulator equals the answer the host holds anyway halts for every level run from 1 to 45 (32 entities at 45) and fails out of memory at 46 and 47 (34), with the demand 1 + 2 b(n^2) + b(2n - 1) + 2: the loop costs the constant 2, two entities, where the loop with a stored target (C-0054) stopped at level 16."
+    },
+    {
+      "id": "C-0058",
+      "path": "claims/C-0058.md",
+      "title": "On the pinned core a shift-and-add product on bit chains (the destination one entity without a bit, the chain of y shared and shifted by one new entity per bit of x, the in-place sum accumulating) gives the right value for five pairs up to 45 times 45 = 2,025, in b(xy) + b(x) - 1 entities beyond th…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.23.0",
+      "statement": "A product on bit chains, with the destination one entity without a bit, the chain of y shared and shifted by one new entity per bit of x and the in-place sum accumulating, gives the right value for 1x1, 3x5, 7x9, 12x13 and 45x45 = 2,025, in 4, 11, 16, 20 and 29 entities counting the inputs and the token, as the ledger predicted (b(xy) + b(x) - 1 beyond the inputs)."
+    },
+    {
+      "id": "C-0059",
+      "path": "claims/C-0059.md",
+      "title": "On the pinned core, with the formulas A = 2<r> = 3n^2 - l(l+1) and S = 2<r^2> = n^2 (5n^2 + 1 - 3 l(l+1)) written from memory and not compared with a source, the identities A + q = 3p (K1) and p s = S (K2a) check, each in its own run, for the six states of levels 1 to 3, in 7 to 19 and 11 to 32 ent…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.23.0",
+      "statement": "With A = 2<r> = 3n^2 - l(l+1) and S = 2<r^2> = n^2 (5n^2 + 1 - 3 l(l+1)), written from memory, the identities A + q = 3p and p s = S (s = 5p + 1 - 3q, p = n^2, q = l(l+1)) check on the core, each in its own run, for the six states of levels 1 to 3, in 7 to 19 entities (the first) and 11 to 32 (the second); an expectation that is wrong by one is refused."
+    },
+    {
+      "id": "C-0060",
+      "path": "claims/C-0060.md",
+      "title": "On the pinned core the Kramers identity of order 2, 3s + 4q = 5A + 3 (K2b), which needs two products, shifts and sums, holds for the state 1s in 30 entities and does not fit in 32 entities for any of the five other states of levels 2 and 3 (44 to 56 predicted); the prediction that it did not fit fo…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.23.0",
+      "statement": "The identity of order 2, 3s + 4q = 5A + 3, which needs two products, shifts and sums in one run, holds on the core for the state 1s in 30 entities and does not fit in 32 for any of the five states of levels 2 and 3 (out of memory at entity 32; 44 to 56 predicted). The prediction said 35 and no fit for 1s too: the ledger counted a fresh sum that the program omits when q is zero."
+    },
+    {
+      "id": "C-0061",
+      "path": "claims/C-0061.md",
+      "title": "Of the 60 claims of 0.23.0, 13 are tested sharpenings of the formulation by the rule fixed in I-0024 (8 on part 1, 5 on part 3), so the first branch of criterion 4 does not judge the direction empty",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.24.0",
+      "statement": "On 2026-12-07, of the 60 claim records of 0.23.0, 13 are tested sharpenings of the formulation by the rule written in I-0024 before the sorting: C-0006, C-0007, C-0010, C-0011, C-0016, C-0017, C-0018, C-0025 (part 1) and C-0028, C-0029, C-0037, C-0038, C-0046 (part 3). Seven of the 13 have novelty `unknown`, six `known`, none `new`. The first branch of criterion 4 therefore does not judge the dir…"
+    },
+    {
+      "id": "C-0062",
+      "path": "claims/C-0062.md",
+      "title": "No tested claim of 0.23.0 bears on part 2 as part 2 states it: the work done outside the core is shown and counted nowhere, and the cost records count the core's entities and instructions only",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.24.0",
+      "statement": "On 2026-12-07, none of the 13 tested sharpenings of 0.23.0 (C-0061) is on part 2 as `HYPOTHESIS.md` states it, that everything done outside the core is shown and counted. The cost records (C-0004, C-0012, C-0031, C-0032) count the entities and the instructions of the core; the work of the host (the law, the unit, the factor, the arithmetic of the formulas, the decoding of a result) is described i…"
+    },
+    {
+      "id": "C-0063",
+      "path": "claims/C-0063.md",
+      "title": "Codd 1986 keeps missing-and-applicable and missing-and-inapplicable apart as two marks but gives a comparison with either the truth value MAYBE, and does not adopt a four-valued logic",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.25.0",
+      "statement": "In Codd's 1986 article in SIGMOD Record, a missing value is marked A (missing but applicable) or I (missing and inapplicable), so the two kinds are kept apart as marks; but whenever an I-mark is equated to a value or to a mark, the truth value of the condition is MAYBE, the same as for an unknown, and the article says that a four-valued logic, proposed by Vassiliou, is 'not urgent' and is not int…"
+    },
+    {
+      "id": "C-0064",
+      "path": "claims/C-0064.md",
+      "title": "In Reiter's report TR 77-16 the closed world assumption can turn a consistent database into an inconsistent one: absence taken as falsity contradicts a stored disjunction",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.25.0",
+      "statement": "In Reiter's report TR 77-16 (October 1977), under the closed world assumption a positive ground literal with no proof is taken as false, and the report's example 5.1 shows that this can turn a consistent database into an inconsistent one: for the database 'Pa or Pb' neither literal is provable, both negations are added, and the union is inconsistent; Horn databases remain consistent. So absence t…"
+    },
+    {
+      "id": "C-0065",
+      "path": "claims/C-0065.md",
+      "title": "The identities A + q = 3p, p s = S and 3s + 4q = 5A + 3 of C-0059 and C-0060 are the Kramers relation of the source at s = 0 and s = 1, exactly, in each of the 78 states of levels 1 to 12",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.26.0",
+      "statement": "On 2026-12-07, over the rationals and for each of the 78 states (n, l) of levels 1 to 12, solving the Kramers relation of S-0029 (page 13, with a = Z = 1, <r^0> = 1 and <r^-1> = 1/n^2) at s = 0 and s = 1 gives <r> = (3n^2 - l(l+1))/2 and <r^2> = n^2 (5n^2 + 1 - 3 l(l+1))/2, that is A/2 and S/2 of C-0059, and the three identities K1 (A + q = 3p), K2a (p s = S) and K2b (3s + 4q = 5A + 3, with s = S…"
+    },
+    {
+      "id": "C-0066",
+      "path": "claims/C-0066.md",
+      "title": "On the states of knowledge of CTX-C, an SQL record with NULLs and a Python dict with None give equal native outputs for the unknown, the contradiction and the inapplicable (3 of 10 pairs of situations collapsed), and a table or a list of the 18 worlds collapses none",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.27.0",
+      "statement": "On 2026-12-07, for five situations of CTX-C (the unknown charge, the charge after q = 0, the charge after v = 2, E = 4 and m = 1, the inapplicable pressure, the absent field r), an SQL record with NULLs (sqlite3) and a Python dict with None give equal native outputs for the unknown, the contradiction and the inapplicable: **3 of the 10 pairs collapsed in each**; a table of the 18 worlds (sqlite3)…"
+    },
+    {
+      "id": "C-0067",
+      "path": "claims/C-0067.md",
+      "title": "A minimal units layer, with dimension and unit and no frame and no kind, gives the outcome of the manifest of Q-0006 in 14 of the 21 cases, and the seven it misses are the frame, the kind of a temperature and two divisions",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.27.0",
+      "statement": "On 2026-12-07, a minimal units layer written for this case (a value as a fraction, a dimension, a unit, one yard as three feet; a sum or an equality of different dimensions refused; any division allowed; no frames; one dimension for an absolute temperature and a difference) gives the outcome of the manifest of Q-0006 in 14 of the 21 cases. It differs in seven: absolute plus absolute (KIND), the o…"
+    },
+    {
+      "id": "C-0068",
+      "path": "claims/C-0068.md",
+      "title": "A standard check of a partition of an automaton, with the shortest distinguishing word, gives the five verdicts and the first bad pair of Q-0015 and a witness that carries the reason the core reported, which the core did not compute as a word",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.27.0",
+      "statement": "On 2026-12-07, the standard check of a partition of a deterministic automaton (acceptance and the successors, with the first pair of a block whose states differ and the shortest word that separates them, by breadth-first search over pairs) gives, for the five candidate partitions of the six-state automaton of Q-0015, the verdict and the first bad pair that the core reported, and for the three los…"
+    },
+    {
+      "id": "C-0069",
+      "path": "claims/C-0069.md",
+      "title": "By the rule fixed in I-0027, nothing is gained over the best baseline on the three cases baselined (the states of knowledge, the quantities, the automaton), so the second branch of criterion 4 is met for those three cases and says nothing of the others",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.27.0",
+      "statement": "By the rule written in I-0027 before the run, nothing is gained over the best baseline on each of the three cases baselined: on the states of knowledge, a table of worlds collapses no pair (C-0066); on the quantities, the layer reaches the 21 with the three rules the core's program also needed (C-0067); on the automaton, the standard check gives the verdicts and a witness of the same information…"
     }
   ],
-  "overturned": [],
+  "overturned": [
+    "C-0049",
+    "C-0053"
+  ],
   "last_iteration": {
-    "id": "I-0002",
-    "path": "iterations/I-0002.md",
-    "title": "What is the hypothesis, stated so that an observation could refute it?",
-    "question": "Q-0001",
-    "closed": "2026-12-06",
-    "decision": "D-0002: the formulation is adopted as a direction, with `formulation: changed`.",
-    "direction": "neutral"
+    "id": "I-0027",
+    "path": "iterations/I-0027.md",
+    "title": "Does any method that already exists do the cases done on the core as well, with nothing gained in what is made explicit: SQL with NULL, plain Python with units, sets of worlds (criterion 4, second branch)?",
+    "question": "Q-0024",
+    "closed": "2026-12-07",
+    "decision": "**A result against the direction as formulated, on three cases, and the author's to weigh.** Criterion 4 says that when every tested case is done as well by an existing method with nothing gained in what is made explicit, the direction is…",
+    "direction": "against"
   },
   "open_questions": [
     {
-      "id": "Q-0002",
-      "title": "Can ordered tuples of arity 0 to 4 be written to the pinned core and read back with no work hidden outside it?",
-      "needs": [
-        "data"
-      ]
-    },
-    {
       "id": "Q-0003",
       "title": "Which existing formalisms already keep unknown, absent, inapplicable and contradictory apart, and what is left that they do not do?",
-      "needs": [
-        "data"
-      ]
-    },
-    {
-      "id": "Q-0004",
-      "title": "Can exact integers and rationals be carried on the pinned core, and how much of its capacity do they take?",
-      "needs": [
-        "data"
-      ]
-    },
-    {
-      "id": "Q-0005",
-      "title": "Does the form keep unknown, absent, inapplicable and contradictory apart on a finite world of 18 states?",
-      "needs": [
-        "data"
-      ]
-    },
-    {
-      "id": "Q-0006",
-      "title": "Can quantities with units and a frame be carried so that a dimension error is refused and not computed?",
-      "needs": [
-        "data"
-      ]
-    },
-    {
-      "id": "Q-0007",
-      "title": "Can a change of a system and a change of what is known about it be kept apart in one description?",
-      "needs": [
-        "data"
-      ]
-    },
-    {
-      "id": "Q-0008",
-      "title": "Can a reduction state its own loss on the two-spin control?",
       "needs": [
         "data"
       ]
@@ -136,17 +834,24 @@
       "needs": [
         "author"
       ]
+    },
+    {
+      "id": "Q-0013",
+      "title": "Which established methods already give reductions that keep chosen observables, and what do they leave for part 3 to add?",
+      "needs": [
+        "data"
+      ]
     }
   ],
   "source": "project",
   "_index": {
-    "sha": "545efdc85a494ea906490592ff5a42fe5c336fd2",
+    "sha": "8b22b6a5e896e6739a29260cfc3c59dd2c543721",
     "generator": 2,
     "name": "MATTER",
     "url": "https://github.com/clickbytes/MATTER",
     "description": "",
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-07",
     "stale": false,
-    "read_sha": "545efdc85a494ea906490592ff5a42fe5c336fd2"
+    "read_sha": "8b22b6a5e896e6739a29260cfc3c59dd2c543721"
   }
 }
