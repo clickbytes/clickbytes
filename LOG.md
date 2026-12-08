@@ -84,6 +84,13 @@ Moves, by old folder → new place. Each project's Claude Code memory was copied
 
 **Broken by the cleanup:** recurrent-abiogenesis `analysis/obelisk_first_detection_sites.py` reads from the removed worktree `external/integration-worktree`. The data are on branch `integration/unify-research`. Fix pending the owner's choice: restore the worktree, or point the script at the branch.
 
+### THEORY-OF-OBJECTIVITY contributors completed
+
+At the owner's request, `CONTRIBUTORS.md` ([THEORY-OF-OBJECTIVITY#2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/2)) now lists every author the docs and proofs cite.
+- **Alexander Friedmann** (with Lemaître, Robertson, Walker) had appeared only in the naming note, though his equations carry T5, E1, B3, L16 and H1–H10. He now has his own row.
+- Thirteen more rows of cited authors were added.
+- Michael Friedman (1983) and Brukner (2014) went to the reading list.
+
 ### Findings about the repositories
 
 - **Submodule cycle:** THEORY-OF-OBJECTIVITY holds time-matters, which holds THEORY-OF-OBJECTIVITY. The READMEs of THEORY-OF-OBJECTIVITY and time-will-tell still recommend `--recurse-submodules`; a recursive clone of time-will-tell checks out 28 repositories.
