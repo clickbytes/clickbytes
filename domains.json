@@ -74,7 +74,8 @@
         {"name": "md2-commonmark-spec", "path": "tooling/md2-commonmark-spec", "role": "executable MD2 spec and conformance tests"},
         {"name": "md2-llms-txt", "path": "tooling/md2-llms-txt", "role": "llms.txt as an MD2 view"},
         {"name": "md2-markdown-rs", "path": "tooling/md2-markdown-rs", "role": "parser with MD2 annotations"},
-        {"name": "md2-repomix", "path": "tooling/md2-repomix", "role": "repository to AI-context chunks in MD2"}
+        {"name": "md2-repomix", "path": "tooling/md2-repomix", "role": "repository to AI-context chunks in MD2"},
+        {"name": "tare", "path": "tooling/tare", "role": "a small language for the state of a lab: invariance as a type, provenance and dependencies, for people and AI agents"}
       ]
     },
     {

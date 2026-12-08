@@ -138,3 +138,6 @@
 	path = lab/research-boilerplate
 	url = https://github.com/clickbytes/research-boilerplate.git
 	ignore = dirty
+[submodule "tooling/tare"]
+	path = tooling/tare
+	url = https://github.com/clickbytes/tare.git

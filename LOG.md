@@ -133,3 +133,8 @@ Five pull requests by others, and one of mine, were examined before merging. Rul
 - **Submodule cycle:** THEORY-OF-OBJECTIVITY holds time-matters, which holds THEORY-OF-OBJECTIVITY. The READMEs of THEORY-OF-OBJECTIVITY and time-will-tell still recommend `--recurse-submodules`; a recursive clone of time-will-tell checks out 28 repositories.
 - **Pins drift:** dessert is pinned at five different commits across the lab.
 - **Repository rename:** `clickbytes/seed` is now `clickbytes/SEED`.
+
+## 2026-12-09: Tare
+
+- New repository **clickbytes/tare** (domain tooling, submodule `tooling/tare`), created at the owner's request. It specifies a small language for the state of a lab: invariance as a type, provenance with reading levels, dependencies, kills and seals, served to AI agents through MCP. Design stage only: vision, language draft, stack (.NET 10, F# core, C# CLI and MCP), related work, nine use cases from the work of 2026-12-08, benchmark plan B1 to B6 (draft, to be frozen before code).
+- Overlap noted: MATTER (relations in context), whose I-0027 found existing methods as good on its cases; Tare's benchmark has the same baseline (B6). md-squared may carry Tare records; to decide before v0.2.
