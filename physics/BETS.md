@@ -20,7 +20,7 @@ Coordination note of the physics domain, 2026-12-08. It holds no result of its o
 - **Curvature.** DESI DR2 + CMB with a cosmological constant gives Ω_K = (2.3 ± 1.1) × 10⁻³, 2.1σ toward open space. This is corrected: with w₀, w_a free, as the global form requires, 10³Ω_K = 0.6 to 1.1 ± 1.3, within 1σ of flat. DESI DR2 does not refute the global form. H8 stays at 0.4 %.
 - **Transient.** w₀ > −1 at 2.8 to 4.2σ leans toward it. A negative constant plus fields with w ≥ −1 never crosses −1 (H13, proved; the idea is known).
 - **Can the transient be a held vacuum that steps down (discharge)?** A full step needs B ≈ 555 and a membrane tension of about (2.5 meV)³, the scale of ρ_Λ^(1/4); bubbles nucleate 0.4 mm wide. But one large step makes the transition redshift direction-dependent by a factor of about 3 (estimate), and many small steps are a smooth w ≥ −1 fluid. So discharge adds a mechanism, not an observable. Whether nucleation changes the sequestering constant ΔΛ is open.
-- Not run: a fit to DESI distances (the surviving model equals the CPL fits already published).
+- Data (BAO only, flat, h·r_d free; table transcribed from a summary and checked against the published ΛCDM point): CPL Δχ² = 4.7 and a step-down Δχ² = 2.9 over ΛCDM, not distinguishable. CMB and supernovae were not included.
 
 ## 2. Each open field as a bet: which invariance would fix it, and what would it require
 
