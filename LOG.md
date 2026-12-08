@@ -130,7 +130,7 @@ Five pull requests by others, and one of mine, were examined before merging. Rul
 
 ### The objectivist and the relativistic model, and a model in the middle
 
-At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`scripts/models_abc.py`](scripts/models_abc.py) and a figure. One family, m_A(U) = m_A(0) exp[−(κ + ε q_A)U]: B (relativistic) is κ = ε = 0, A (objectivist) has the composition-dependent ε of O6, and C (the middle, the note's own construction) has a universal κ and ε = 0, which is general relativity with G_eff = (1 + κ)G. The equations (clock ratio exp[−ε(q_A − q_B)U], free fall, η) are checked symbolically; the numbers reproduce ToO N1 and N2 (q_Ti − q_Pt = −2.83 × 10⁻³, ε < 2.5 × 10⁻¹²). Result: along ε the middle has no room of its own, since A is squeezed against B by MICROSCOPE; what separates C from B is the ontology, not an observable.
+At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`scripts/models_abc.py`](scripts/models_abc.py) and a figure. One family, m_A(U) = m_A(0) exp[−(κ + ε q_A)U]: B (relativistic) is κ = ε = 0, A (objectivist) has the composition-dependent ε of O6, and C (the carrier of time, the note's own construction) has a universal κ and ε = 0, which is general relativity with G_eff = (1 + κ)G. The equations (clock ratio exp[−ε(q_A − q_B)U], free fall, η) are checked symbolically; the numbers reproduce ToO N1 and N2 (q_Ti − q_Pt = −2.83 × 10⁻³, ε < 2.5 × 10⁻¹²). Result: along ε the middle has no room of its own, since A is squeezed against B by MICROSCOPE; what separates C from B is the ontology, not an observable.
 
 ### Findings about the repositories
 

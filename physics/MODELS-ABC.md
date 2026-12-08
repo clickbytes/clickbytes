@@ -1,6 +1,6 @@
 # The objectivist model against the relativistic one, and a model in the middle
 
-Coordination note of the physics domain, 2026-12-08. The two ends are the repositories' own: **B** is general relativity (the sector of objectivity with changes 2 to 5 frozen, THEORY-OF-OBJECTIVITY E7), **A** is objectivity with its one observable, O6. **C**, the model in the middle, is **this note's construction** and is marked [inference]. Every number is cited or recomputed by [`scripts/models_abc.py`](../scripts/models_abc.py), which also checks the equations symbolically.
+Coordination note of the physics domain, 2026-12-08. The two ends are the repositories' own: **B** is general relativity (the sector of objectivity with changes 2 to 5 frozen, THEORY-OF-OBJECTIVITY E7), **A** is objectivity with its one observable, O6. **C**, the carrier (*nośnik*) of time between space and matter, is **this note's construction** and is marked [inference]. Every number is cited or recomputed by [`scripts/models_abc.py`](../scripts/models_abc.py), which also checks the equations symbolically.
 
 ![Three models of time and mass](figures/models-abc.svg)
 
@@ -13,11 +13,11 @@ In a weak static potential U = GM/(rc²), every kind of matter A has a rest mass
 - **κ**: a coupling the same for every body. A common change of units (Dicke 1962; ToO E2: a mass varying alike for all matter is a metric Ω²g, invisible to every comparison between bodies).
 - **ε = −d ln(v/Λ)/dU**: the coupling that depends on composition through q_A, the Higgs-made part of the mass (ToO S2, N1; Damour and Donoghue 2010, eqs. 73 to 75). This is O6. Only differences of q are physical; what the kinds share is absorbed in κ, so q is measured from a reference kind (Pt in the figure).
 
-| | B: relativistic | C: the middle [inference] | A: objectivist |
+| | B: relativistic | C: the carrier [inference] | A: objectivist |
 |---|:-:|:-:|:-:|
 | κ | 0 | ≠ 0 | ≠ 0 (a gauge) |
 | ε | 0 | 0 | ≠ 0 |
-| what carries time | the metric: dτ² = −g_μν dx^μ dx^ν / c² | matter: ν = m c²/ħ, with m varying alike for every kind | matter, kind by kind: ∫(−T) d⁴x = Σ mᵢτᵢ (P1, P2) |
+| what carries time | the metric: dτ² = −g_μν dx^μ dx^ν / c² | the scale field (the vacuum's broken scale), read alike by every kind: ν = m c²/ħ, with m varying alike | matter, kind by kind: ∫(−T) d⁴x = Σ mᵢτᵢ (P1, P2) |
 | masses | constants | vary in space with U, alike for all | vary with U, differently for each kind |
 | units | fixed | a matter of description (E1) | a matter of description (E1) |
 | the kinds share one time | always | always | only if q is equal or ε = 0 (S4) |
@@ -66,7 +66,7 @@ The repository's own split (ToO O1 to O3) already gives three places, not two:
 | **the vacuum scale**: the conformal factor Ω, the Higgs value v, the strong scale Λ_QCD, and the curvature Λ | the **rate** | O3: scale is broken by v and Λ_QCD (classically) and by running (quantum). C3 and O5: Λ counts the Compton phase of all matter per 4-volume |
 | **matter**: m_A = a_A Λ_QCD + b_A v | the **count** of ticks N = m_A c² τ / ħ (L5) | P1, P2: ∫(−T) d⁴x = Σ mᵢτᵢ |
 
-So the middle between space and matter is **the vacuum's broken scale**, the field on which both depend: a field that lives everywhere (it is of space), that gives matter its mass (it is of matter), and that matter sources in turn (φ ∝ U, L8). Time is the scale-breaking accumulated along a history (O2), read by matter and written into the vacuum.
+So what lies between space and matter, the **carrier (C)**, is **the vacuum's broken scale**, the field on which both depend: a field that lives everywhere (it is of space), that gives matter its mass (it is of matter), and that matter sources in turn (φ ∝ U, L8). Time is the scale-breaking accumulated along a history (O2), read by matter and written into the vacuum.
 
 In the notation of this note, B puts the whole rate into the metric (Ω is part of g, so every kind reads the same Ω), C puts a universal part in the scale field (κ), and A also lets kinds read the scale field differently (ε q_A). The share of a clock's rate change that is composition-specific is ε(q_A − q_B)/(1 + κ), which is the Eötvös parameter to first order: **at most 7 × 10⁻¹⁵** for Ti against Pt. To fourteen digits, time sits in the universal scale; what is left for the part that only matter reads is below that.
 

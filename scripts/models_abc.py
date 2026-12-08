@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Three models of time and mass, side by side: B (relativistic), C (the middle) and A (objectivist).
+"""Three models of time and mass, side by side: B (relativistic), C (the carrier) and A (objectivist).
 
     python scripts/models_abc.py            check the equations, print the numbers, draw physics/figures/models-abc.{svg,png}
 
@@ -14,10 +14,10 @@ eps  : a coupling that depends on composition through q_A, the Higgs-made part o
        from a reference kind (Pt).
 
     B  relativistic   kappa = 0,  eps = 0   masses are constants; time is the metric's proper time
-    C  the middle     kappa != 0, eps = 0   matter carries its clock (m varies) but every kind alike
+    C  the carrier    kappa != 0, eps = 0   the scale field carries the clock (m varies); every kind reads it alike
     A  objectivist    kappa != 0, eps != 0  kinds do not share one time unless composition or v/Lambda is constant
 
-Model C is this repository's construction (an inference, not a result of ToO): the point of the family where the
+Model C, the carrier, is this repository's construction (an inference, not a result of ToO): the point of the family where the
 objectivist reading (time carried by mass, units a matter of description) leaves every relativistic observable
 unchanged except Newton's constant.
 
@@ -107,7 +107,7 @@ def draw():
 
     spec = [("B", "relativistic", 0.0, 0.0, "masses constant\ntime = proper time of the metric",
              r"$\nu_A(U)=\nu_A(0)\,(1-U)$"),
-            ("C", "the middle", kappa, 0.0, "matter carries its clock; every kind alike\n(a common change of units)",
+            ("C", "the carrier", kappa, 0.0, "the scale field carries the clock; every kind reads it alike\n(a common change of units)",
              r"$\nu_A(U)=\nu_A(0)\,(1-U)\,e^{-\kappa U}$"),
             ("A", "objectivist", kappa, eps_ill, "kinds of matter carry their own clocks",
              r"$\nu_A(U)=\nu_A(0)\,(1-U)\,e^{-(\kappa+\varepsilon q_A)U}$")]
@@ -125,7 +125,7 @@ def draw():
             ax.set_ylabel("ln(clock rate / rate at U = 0)")
             ax.legend(frameon=False, loc="upper right", title="kind of matter", title_fontsize=8.5)
     fig.text(0.5, 0.985, "Three models of time and mass", ha="center", fontsize=14, fontweight="bold")
-    fig.text(0.5, 0.955, "Top row and the middle panel: illustration only. κ = 0.3 and ε = %d, which is about 10^%d times the bound, so that the fan in A can be seen. "
+    fig.text(0.5, 0.955, "Top row and the free-fall panel: illustration only. κ = 0.3 and ε = %d, which is about 10^%d times the bound, so that the fan in A can be seen. "
              "Bottom left and right: the real bound." % (eps_ill, round(math.log10(eps_ill / EPS_BOUND))), ha="center", fontsize=9, color="#b04a2a")
 
     # bottom left: the observable at the real bound
