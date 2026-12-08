@@ -119,6 +119,15 @@ At the owner's request, `CONTRIBUTORS.md` ([THEORY-OF-OBJECTIVITY#2](https://git
 
 All pull requests listed above are merged into their default branches (the version branch where the project works on one): clickbytes#2, #3, #4; SEED#188, #190; dessert#3, #5; THEORY-OF-OBJECTIVITY#2; time-will-tell#1, #3; GERG#1; AVED#2; time-matters#41; time-matters-paradox-studies#32; mass-confusion#2; NICEIL#1. Their checks passed, and none was merged over a failing check. Four pull requests by others stay open and were not touched: time-matters#31, time-matters-paradox-studies#29 and #31, mass-confusion#1. The five issues of the desert note (dessert#4, SEED#189, ToO#3, AVED#1, time-will-tell#2) stay open: they are the work, not a change.
 
+### Merged after review (2026-12-08, evening)
+
+Five pull requests by others, and one of mine, were examined before merging. Rule: merge only what does not change existing content and passes the project's own gate, compared before and after the change.
+- **Merged:** clickbytes#6 (the compile workflow staged a removed `status/` folder; main was red), the relations blocks of mass-confusion#1, time-matters-paradox-studies#31, MATTER#36, NOVA#1, NOVA-X#31, quasars#7, and time-matters#42 (new; the only project with a declared edge and no block). Each adds 8 to 28 lines, removes none, and equals what `scripts/relations.py render` prints for the project.
+- **time-matters-paradox-studies#29 (release 0.3.0)** merged too: the trial merge with #31 was clean and the project's gate passed. `release.yml` published tag and release `v0.3.0`.
+- **mass-confusion#1:** the project's gate fails one test (`analysis/results/scales.csv` differs from a fresh computation) both before and after the block, so the block is not the cause. The block adds one validator warning (`Q-0008` typed into the template). That repository's `main` receives only releases, so the block is on `version/0.1` and reaches `main` with the next release; until then the registry check lists it.
+- **NOVA-X#31:** `repro (macos-latest)` had been cancelled, not failed; a rerun passed.
+- **Not merged:** time-matters#31 (P15, the grandfather paradox): four days old, conflicts with main in `CHANGELOG.md`, `README.md`, `claims/README.md` and `registry/d1.toml`, and its `pytest` and `render` checks failed. It needs rebuilding on main by its author.
+
 ### Findings about the repositories
 
 - **Submodule cycle:** THEORY-OF-OBJECTIVITY holds time-matters, which holds THEORY-OF-OBJECTIVITY. The READMEs of THEORY-OF-OBJECTIVITY and time-will-tell still recommend `--recurse-submodules`; a recursive clone of time-will-tell checks out 28 repositories.
