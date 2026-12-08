@@ -1,0 +1,263 @@
+# How the physics and mathematics projects of the lab relate to each other.
+#
+# The one source of truth. `python scripts/relations.py check` verifies it, `python scripts/relations.py render NAME`
+# prints the block that belongs in a project's README, and RELATIONS.md is generated from it.
+#
+# A project: repository name (as GitHub spells it), a title, one line, and the field it belongs to.
+# An edge: `from` --kind--> `to`, said once; the reverse wording is printed for `to`. `evidence` names where the
+# relation is stated (a file of one of the two repositories). Only `status = "declared"` edges are printed in READMEs;
+# a `proposed` edge is a suggestion for the author, with the reason.
+#
+# Kinds and their reverse wording (symmetric kinds are stored once and read the same from both sides):
+#   continues      <-> continued by      a successor that keeps the question
+#   spin-off-of    <-> spun off as       a separate repository that grew out of the other
+#   imports        <-> imported by       takes settled results from the other and does not repeat them
+#   applies        <-> applied by        uses the other's method on a concrete case
+#   depends-on     <-> dependency of     a pinned technical dependency
+#   part-of        <-> has part          a component of a larger proposal
+#   sibling-of     (symmetric)           shares questions or a parent; no results flow either way
+
+[kinds]
+continues = "continued by"
+spin-off-of = "spun off as"
+imports = "imported by"
+applies = "applied by"
+depends-on = "dependency of"
+part-of = "has part"
+sibling-of = "sibling of"
+
+# ---------------------------------------------------------------------------------------------------------------- projects
+
+[project.SEED]
+title = "SEED"
+line = "What the constants and formulas of physics have in common, measured against chance; the FOUNDATION as the one candidate relation, with sealed predictions."
+field = "physics and mathematics"
+
+[project.dessert]
+title = "DESSERT"
+line = "Tests the one hidden assumption behind the FOUNDATION rows: that the desert between the top quark and the Planck scale is empty."
+field = "physics"
+
+[project.THEORY-OF-OBJECTIVITY]
+title = "THEORY-OF-OBJECTIVITY"
+line = "The proposal that a statement is objective when it survives every admissible change of description; holds the sibling projects as submodules."
+field = "physics and mathematics"
+
+[project.time-matters]
+title = "HRCM (time-matters)"
+line = "The relational time of matter: clock rates can be assigned to matter, the causal structure cannot."
+field = "physics"
+
+[project.time-matters-paradox-studies]
+title = "Time Matters Paradox Studies"
+line = "Timing paradoxes (OPERA, MINOS) checked with the relational model of time."
+field = "physics"
+
+[project.mass-confusion]
+title = "Mass Confusion"
+line = "Four paradoxes read as differences of scale between kinds of matter."
+field = "physics"
+
+[project.quasars]
+title = "Quasars"
+line = "Are quasars the final stage of a black hole's life? An atlas, a registered hypothesis and a cosmic timeline."
+field = "astrophysics"
+
+[project.NOVA]
+title = "REL (NOVA)"
+line = "A relational emergence language with a small fixed core and independent executors."
+field = "mathematics and computation"
+
+[project.NOVA-X]
+title = "NOVA-X"
+line = "Observable-directed relational computation: compute only what matters."
+field = "mathematics and computation"
+
+[project.MATTER]
+title = "MATTER"
+line = "Relations in context as a core for descriptions of matter across scales."
+field = "physics and computation"
+
+[project.BABE]
+title = "BABE"
+line = "Whether local, conservation-constrained transformations of weighted matter describe its evolution; a primordial-field idea tested against early black holes."
+field = "physics and astrophysics"
+
+[project.GERG]
+title = "GERG"
+line = "How much of the state of matter in a galaxy can be reconstructed from observations (M31 first)."
+field = "astrophysics"
+
+[project.NICEIL]
+title = "NICEIL"
+line = "A landscape of nuclear interactions and configurations, with two mass models compared."
+field = "nuclear physics"
+
+[project.FORMULA-OF-LIFE]
+title = "FORMULA-OF-LIFE"
+line = "One balance equation for organised matter and the threshold at which it keeps itself."
+field = "mathematics of organised matter"
+
+# ----------------------------------------------------------------------------------------------------------------- edges
+
+[[edge]]
+from = "dessert"
+to = "SEED"
+kind = "continues"
+status = "declared"
+note = "A fork by shared history from SEED commit b99c7de, with SEED as a read-only submodule. SEED states the condition; DESSERT studies what it assumes."
+evidence = "dessert:PROVENANCE.md"
+
+[[edge]]
+from = "quasars"
+to = "SEED"
+kind = "spin-off-of"
+status = "declared"
+note = "Started from the owner's question inside SEED and moved to its own repository."
+evidence = "quasars:README.md"
+
+[[edge]]
+from = "THEORY-OF-OBJECTIVITY"
+to = "SEED"
+kind = "imports"
+status = "declared"
+note = "Takes SEED's row E1 and the running of the Higgs self-coupling (change 5, the renormalisation scale); its proposition D3 reproduces E1."
+evidence = "THEORY-OF-OBJECTIVITY:docs/bridges.md"
+
+[[edge]]
+from = "THEORY-OF-OBJECTIVITY"
+to = "dessert"
+kind = "imports"
+status = "declared"
+note = "Its D4 shows that the FOUNDATION conditions F1 and F2 select couplings with one scalar and one heavy neutrino and predict no observable; DESSERT studies which third condition could."
+evidence = "THEORY-OF-OBJECTIVITY:proofs/desert.py"
+
+[[edge]]
+from = "time-matters"
+to = "THEORY-OF-OBJECTIVITY"
+kind = "part-of"
+status = "declared"
+note = "The parent proposal holds this repository as a submodule and takes its results on time, units and clocks (changes 2 to 4); the two hold each other, so a clone is never recursive."
+evidence = "time-matters:WORKFLOW.md"
+
+[[edge]]
+from = "mass-confusion"
+to = "THEORY-OF-OBJECTIVITY"
+kind = "sibling-of"
+status = "declared"
+note = "Held as a submodule of the proposal; its translation is named correspondence there (Q-0006)."
+evidence = "THEORY-OF-OBJECTIVITY:.gitmodules"
+
+[[edge]]
+from = "quasars"
+to = "THEORY-OF-OBJECTIVITY"
+kind = "sibling-of"
+status = "declared"
+note = "Held as a submodule of the proposal; no results flow either way yet."
+evidence = "THEORY-OF-OBJECTIVITY:.gitmodules"
+
+[[edge]]
+from = "mass-confusion"
+to = "time-matters"
+kind = "imports"
+status = "declared"
+note = "Takes its C-0001 (clock rates belong to matter; a convention while every kind of matter shares one scale) from time-matters D3-001."
+evidence = "mass-confusion:README.md"
+
+[[edge]]
+from = "mass-confusion"
+to = "SEED"
+kind = "imports"
+status = "declared"
+note = "Reads SEED's rows E1, E12 and E14 as secondary sources (S-0015) and the owner's lambda as the working core of its context."
+evidence = "mass-confusion:sources/S-0015.md"
+
+[[edge]]
+from = "mass-confusion"
+to = "dessert"
+kind = "imports"
+status = "declared"
+note = "Q-0008 waits for the closing reports of DESSERT's studies on dark matter (P4), neutrinos (P5) and one resident (P9)."
+evidence = "mass-confusion:questions/Q-0008.md"
+
+[[edge]]
+from = "time-matters"
+to = "SEED"
+kind = "imports"
+status = "declared"
+note = "Relies on SEED for the change of renormalisation scale (issue 36)."
+evidence = "time-matters:WORKFLOW.md"
+
+[[edge]]
+from = "time-matters"
+to = "dessert"
+kind = "sibling-of"
+status = "declared"
+note = "Siblings through SEED; no direct link between the two programmes."
+evidence = "time-matters:WORKFLOW.md"
+
+[[edge]]
+from = "time-matters"
+to = "quasars"
+kind = "sibling-of"
+status = "declared"
+note = "Siblings through SEED; no direct link between the two programmes."
+evidence = "time-matters:WORKFLOW.md"
+
+[[edge]]
+from = "time-matters-paradox-studies"
+to = "time-matters"
+kind = "applies"
+status = "declared"
+note = "Checks timing paradoxes (OPERA against LVD, MINOS) with the relational model of time."
+evidence = "time-matters:WORKFLOW.md"
+
+[[edge]]
+from = "NOVA-X"
+to = "NOVA"
+kind = "continues"
+status = "declared"
+note = "The independent experimental continuation of NOVA; NOVA keeps the stable semantics."
+evidence = "NOVA-X:README.md"
+
+[[edge]]
+from = "NOVA-X"
+to = "MATTER"
+kind = "sibling-of"
+status = "declared"
+note = "A division of responsibility: MATTER holds contextual physical representations, NOVA-X the cheaper execution."
+evidence = "NOVA-X:README.md"
+
+[[edge]]
+from = "MATTER"
+to = "NOVA"
+kind = "depends-on"
+status = "declared"
+note = "Uses NOVA's bounded relational machine as a pinned submodule (vendor/NOVA) and does not test it."
+evidence = "MATTER:README.md"
+
+# --------------------------------------------------------------------------------------------- proposed, for the author
+
+[[edge]]
+from = "BABE"
+to = "quasars"
+kind = "sibling-of"
+status = "proposed"
+note = "Both ask how the earliest massive black holes formed (BABE's C-0017 against the earliest observed quasars)."
+evidence = "BABE:README.md"
+
+[[edge]]
+from = "mass-confusion"
+to = "quasars"
+kind = "sibling-of"
+status = "proposed"
+note = "Its fourth paradox is matter that has collapsed into black holes; its T-0004 asks whether the quasars repository is the home of that work."
+evidence = "mass-confusion:tasks/T-0004.md"
+
+[[edge]]
+from = "GERG"
+to = "BABE"
+kind = "sibling-of"
+status = "proposed"
+note = "Both reconstruct the state of matter on galactic scales from observations; GERG names BABE only as a language precedent today."
+evidence = "GERG:README.md"

@@ -322,6 +322,14 @@ Research programmes, each in its own repository. Not peer reviewed. The section 
 
 <!-- findings:end -->
 
+## How the physics and mathematics projects relate
+
+Fourteen of the projects above work on physics, mathematics or the computation behind them, and most of them were written to be read together: SEED measures what the constants and formulas have in common and holds the FOUNDATION (the Higgs self-coupling and its beta function vanish at the Planck scale) as its one candidate relation; DESSERT tests the assumption that the desert beneath that condition is empty; THEORY-OF-OBJECTIVITY states the principle that ties them; time-matters, mass-confusion and the others import what their siblings settled.
+
+- [RELATIONS.md](RELATIONS.md): the map, every declared relation with the file that states it, and the proposals waiting for the author. Source: [`relations.toml`](relations.toml). Each project's README carries the block generated for it (`python scripts/relations.py render NAME`), and a workflow reports a README that does not.
+- [GLOSSARY.md](GLOSSARY.md): one meaning per term and per identifier namespace (E1 in SEED is not E1 in THEORY-OF-OBJECTIVITY), the three top masses, the reading levels side by side.
+- [CONSISTENCY.md](CONSISTENCY.md): where the projects differ, the evidence, and how each difference is settled or left to the author.
+
 ## How this page is made
 
 `.github/workflows/compile.yml` runs `scripts/compile.py` every day and whenever a project signals a change. For each repository of the account it runs the project's `tools/findings.py`, which prints the project's claims, their status and novelty, as computed from its records. A repository without records is summarised by opencode instead, and its entry says so. Findings are ranked by status and novelty; only the part between the markers is rewritten.
