@@ -106,6 +106,15 @@ At the owner's request, `CONTRIBUTORS.md` ([THEORY-OF-OBJECTIVITY#2](https://git
 - Thirteen more rows of cited authors were added.
 - Michael Friedman (1983) and Brukner (2014) went to the reading list.
 
+### Contributors per project (physics)
+
+`scripts/contributors.py` builds [`physics/contributors/<project>.md`](physics/contributors/README.md) for the nine physics projects, at the head of each one's default branch (or its newest `version/*` branch when that is ahead). It reads the project's source records (`references.bib`, `sources/`, dessert's `literature/`), every arXiv identifier and DOI in its text, resolved to authors through arXiv and Crossref, and author-year citations in prose. Lookups are cached in `contributors.cache.json`. Each list has people, works with the project's own reading level, prose-only citations and unresolved identifiers.
+- People: SEED 400, time-matters 1159, NICEIL 210, mass-confusion 153, ToO 110, AVED 71, dessert 66, time-will-tell 66, paradox-studies 48.
+- Known noise: some prose-only rows are not people (KP, KPSZ, LZ, QM, MICROSCOPE). The ToO hand-written list stays authoritative for that project.
+- Unresolved: 22 identifiers, mostly dataset DOIs of other registries (Zenodo, NIST, ScienceDB).
+- **`CONTRIBUTORS.md` in every physics project** (the owner's request: every project of the list has one). The generated list is a PR in each repository, on the branch the list was built from: [SEED#190](https://github.com/clickbytes/SEED/pull/190), [dessert#5](https://github.com/clickbytes/dessert/pull/5), [AVED#2](https://github.com/clickbytes/AVED/pull/2), [time-matters#41](https://github.com/clickbytes/time-matters/pull/41), [time-matters-paradox-studies#32](https://github.com/clickbytes/time-matters-paradox-studies/pull/32), [time-will-tell#3](https://github.com/clickbytes/time-will-tell/pull/3), [mass-confusion#2](https://github.com/clickbytes/mass-confusion/pull/2), [NICEIL#1](https://github.com/clickbytes/NICEIL/pull/1). ToO keeps its hand-written list ([#2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/2)). The name is `CONTRIBUTORS.md`; the other domains have none yet.
+- ToO's own `CONTRIBUTORS.md` also gained the naming note on Krutkov and Lemaître ([THEORY-OF-OBJECTIVITY#2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/2)).
+
 ### Findings about the repositories
 
 - **Submodule cycle:** THEORY-OF-OBJECTIVITY holds time-matters, which holds THEORY-OF-OBJECTIVITY. The READMEs of THEORY-OF-OBJECTIVITY and time-will-tell still recommend `--recurse-submodules`; a recursive clone of time-will-tell checks out 28 repositories.
