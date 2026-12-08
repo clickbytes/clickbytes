@@ -139,3 +139,9 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - **Repository rename:** `clickbytes/seed` is now `clickbytes/SEED`.
 
 **2026-12-09.** Converged MCMC for CPL with the unbinned CamSpec NPIPE joint likelihood (four chains, R̂ 1.005, 1.008, 1.05): w = −0.86 ± 0.05, w_a = −0.47 ± 0.19. This corrects an earlier note that the posterior was centred on ΛCDM, which was the burn-in of one chain. The step-down chains did not converge. Still not done: the official `clik` (Planck archive HTTP 503), the algebra of KMP V.B to VI.
+
+## 2026-12-08, late evening: where the desert, objectivity and relativity meet
+
+- `physics/JUNCTION.md`: reads DESERT.md, MODELS-ABC.md, BETS.md and the unlanded dessert P14/P15 patches (`physics/foundation/dessert-P14-P15.zip`) together.
+- Exploratory (no frozen plan, SEED three-loop engine): F1 at the end scale moves the top mass by only 0.03 GeV across M_Pl, M_Pl/√2 and M_Pl/√(8π); F2 at the end scale changes by a factor 1.9 (+1.33e-4 → +7.0e-5). Tangency (P14) gives M_t = 170.776 GeV, touching at 4.8e17 GeV, where β_λ = 0 automatically and the end scale does not enter.
+- Consequence proposed: the objective form of FOUNDATION is tangency; ToO L11's M_N inherits the end-scale ambiguity (~40 %); the two-resident requirement and desert fork (a) become conditional. Plan for the next hour in JUNCTION.md §5 (land P14/P15, renumber dessert#4 to P16, freeze and run P16).
