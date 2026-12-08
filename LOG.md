@@ -2,6 +2,12 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-08 (later): the open inputs as bets; vacuum energy first
+
+- `physics/BETS.md`: the owner's working rule (first a small problem with a number, then the unknown), the four places where objectivity says it more simply, and each open field as a bet with its record.
+- THEORY-OF-OBJECTIVITY [PR #4](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/4): DESI DR2 read against O5's global bets. Ω_K = (2.3 ± 1.1) × 10⁻³ leaves closed space 2.1σ out; w₀ > −1 leans toward the transient. Proofs unchanged (107 pass); the fork stays the author's.
+- Slip, corrected: the branch was first pushed to the old `clickbytes/objectivity` repository, a separate repository and not a redirect. The local checkout still has it as remote `old-objectivity`. The branch was deleted there.
+
 ## 2026-12-08: the physics domain gets a manager; the workspace is built
 
 Done by Claude (Opus 5.5) at the owner's request, as manager of the physics and mathematics projects.
