@@ -1,0 +1,173 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Objectivity: the General Theory of Objectivity",
+  "repository": "https://github.com/clickbytes/THEORY-OF-OBJECTIVITY",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "The repository presents the project as a proposal, not a confirmed theory, and proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once, applied to five changes: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. It proposes that an objective theory contains no absolute structure except the causal class, with general relativity as the sector in which changes 2 to 5 are frozen. It departs from general relativity in one observable, a composition-dependent drift of v/Λ_QCD (\"O6\"), and leaves the form of the closure for Λ open (O5).",
+  "counts": null,
+  "claims": [
+    {
+      "id": "E7",
+      "path": "README.md",
+      "title": "General relativity is the frozen sector of objectivity",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that general relativity is the sector of objectivity in which changes 2 to 5 are frozen, and that the relation is a correspondence rather than an identity. The ratios v/M_Pl and Λ_QCD/M_Pl are frozen in general relativity; outside that sector the two theories differ or are both silent."
+    },
+    {
+      "id": "E1, E1b, E1c",
+      "path": "README.md",
+      "title": "Only dimensionless ratios are objective under a common change of units",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that only dimensionless ratios are objective, while a common change of units maps solutions to solutions. This is marked exact in the correspondence table."
+    },
+    {
+      "id": "S3, E2",
+      "path": "README.md",
+      "title": "Free fall follows a = −c²∇ln m, with a universal mass field acting as a metric change",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that free fall follows a = −c²∇ln m, and that a universal m(x) is a change of metric in the Dicke sense. This is marked exact."
+    },
+    {
+      "id": "P1, P2, E3",
+      "path": "README.md",
+      "title": "Proper time is accumulated scale breaking",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that proper time is accumulated scale breaking, with ∫(−T)d⁴x = Σmτ = ħΦ. This is marked exact for classical point matter."
+    },
+    {
+      "id": "E6, E6b, E6c, E6d",
+      "path": "README.md",
+      "title": "A bound clock reads its whole mass, binding included",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that a bound clock reads its whole mass, binding included, exactly for stationary, isolated systems in the Dirac–Coulomb treatment. E6d covers the Dirac ground state with an external nucleus, without radiative corrections."
+    },
+    {
+      "id": "E5, E5b, E5c",
+      "path": "README.md",
+      "title": "The Hawking lifetime is a pure number of the hole's own ticks",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that the Hawking lifetime is proportional to M³ and is a pure number of the hole's own ticks, S²/(64π²g), exact given the imported loss law."
+    },
+    {
+      "id": "L3, L4",
+      "path": "README.md",
+      "title": "The dependency models select a gravity-sourced variation of the new axis",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "An independent variation per unit length is inconsistent: as c → ∞ it gives an infinite force. The same variation per unit c⁻² is consistent and all sixteen corners are distinct; a variation sourced through gravity is consistent and is the form the bounds use (Model B), in which the corners without gravity fold onto ε = 0."
+    },
+    {
+      "id": "L9",
+      "path": "README.md",
+      "title": "Free fall gives a tighter bound than clock comparison in the Newtonian corner",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the Newtonian corner of Model B, free fall is 4·10⁵ times tighter than the best clock comparison and leaves at most 1.7·10⁻²¹ at the Earth's surface."
+    },
+    {
+      "id": "L7, L10, L11",
+      "path": "README.md",
+      "title": "Desert conditions constrain a singlet and a neutrino resident",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On the desert edge, λ(M_Pl) = 0 needs about +0.011 from the desert, which only bosons can supply; a singlet with a vacuum value (any mass from 1 TeV) or SMASH's threshold (10⁸ to 4·10¹⁰ GeV) supplies it. β_λ(M_Pl) = 0 is met by none of them: it stays at +7·10⁻⁵ whatever the mass, so it fixes no mass; the Higgs-portal dark-matter scalar is excluded, heavy neutrinos alone make things worse, and no self-coupling of the singlet changes this (L10). A singlet with a vacuum value plus one seesaw neutrino meets both conditions at y_N = 0.27 ± 0.01 (L11), a conditional number, not a prediction."
+    },
+    {
+      "id": "O6",
+      "path": "README.md",
+      "title": "One composition-dependent drift is the proposed departure from general relativity",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Objectivity departs from general relativity in one observable, a composition-dependent drift of v/Λ_QCD (\"O6\"); current experiments bound it and a ²²⁹Th nuclear clock will test it."
+    },
+    {
+      "id": "O5",
+      "path": "README.md",
+      "title": "The form of the closure for Λ is an open choice",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that Λ = κ⟨T⟩/4 + ΔΛ, that general relativity is the local form, and that the global form adds ΔΛ = 0. The choice between the forms is open (O5)."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Which form of the closure for Λ is correct, the global form with ΔΛ = 0 or the local form (O5)?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Does ⟨T⟩ count ticks for quantum fields in a general state, and does frame equivalence (E2) hold quantum mechanically?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Can the Dirac–Coulomb treatment be extended to relativistic bound states beyond it and to non-stationary systems?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What fixes the hierarchy v/M_Pl, which is an input everywhere?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What is the microscopic origin of black-hole entropy?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "2da73f5f682faca02d4f5496d6d650f313fd1951",
+    "generator": 2,
+    "name": "THEORY-OF-OBJECTIVITY",
+    "url": "https://github.com/clickbytes/THEORY-OF-OBJECTIVITY",
+    "description": "",
+    "pushed": "2026-12-08",
+    "stale": false,
+    "read_sha": "2da73f5f682faca02d4f5496d6d650f313fd1951"
+  }
+}

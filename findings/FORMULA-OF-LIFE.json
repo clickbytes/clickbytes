@@ -2,10 +2,10 @@
   "schema": "clickbytes-findings/1",
   "title": "FORMULA-OF-LIFE",
   "repository": "https://github.com/clickbytes/FORMULA-OF-LIFE",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "state": "released",
   "released": {
-    "version": "0.12.0",
+    "version": "0.13.0",
     "date": "2026-12-07"
   },
   "hypothesis": "Organised material of every kind the lab's projects study, from one-carbon compounds to lineages, obeys one balance: what is present at each organisation rung and age is what was supplied fresh, what arrived already old, and what existing material made, less what was lost (C-0001). The origin of a self-maintaining organisation is the crossing, on some rung and in a setting closed to influx, of the threshold R = r·q·τ above one, where r is the rate at which existing units make new ones, q the fidelity with which they keep their state, and τ their lifetime (C-0002, D-0002). Below the threshold a pattern lasts only as long as it is supplied; above it, it keeps itself. How probably a setting holds self-maintaining material by a time T is P(n(T) > 0) for the birth–death–immigration process of its organised units: founders arriving at a rate F(t), each unit making a heritable unit at rate r q g(n) with saturation g(n), and units lost at 1/τ (D-0011, restated with its sources and scope by D-0012; C-0032). For rare founders far from saturation this is 1 − e^(−Λ), with Λ = ∫ F π dt and π the time-varying survival of one founder, 1 − 1/R when the rates are constant; this holds for first-ord…",
@@ -15,21 +15,21 @@
       "reported": 1,
       "checked": 0,
       "reproduced": 0,
-      "computed": 25,
+      "computed": 27,
       "derived": 0,
       "open": 0,
       "refuted": 0,
       "withdrawn": 6
     },
-    "questions_open": 6,
-    "questions": 18,
-    "decisions_in_force": 10,
-    "iterations_closed": 12,
-    "sources": 7,
+    "questions_open": 8,
+    "questions": 21,
+    "decisions_in_force": 11,
+    "iterations_closed": 13,
+    "sources": 8,
     "changes": {
       "for": 5,
-      "against": 8,
-      "neutral": 10
+      "against": 10,
+      "neutral": 13
     }
   },
   "claims": [
@@ -417,6 +417,28 @@
       "statement_check": "not compared",
       "introduced": "0.12.0",
       "statement": "Five independent runs of 1,000 replicates each, at 5 percent noise, 10 readings and a window of 12 lifetimes, give shares on the correct side of 0.774, 0.780, 0.805, 0.765, 0.737 at R = 0.9 (standard deviation 0.025) and 0.773, 0.814, 0.803, 0.778, 0.804 at R = 1.1 (0.018). One binomial standard error is about 0.013. A share from one run is uncertain by about 0.02, and differences of a few hundre…"
+    },
+    {
+      "id": "C-0036",
+      "path": "claims/C-0036.md",
+      "title": "With exchange and influx, the grid of coupled chains predicts the share of sites keeping a unit within 0.019 in all twenty cases, one-sidedly high",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.13.0",
+      "statement": "On 12,800 independent sites per scenario and configuration (the model of the 3D scene, capacity K = 40, drive cut and closure at 20 lifetimes, end at 30, fresh seeds 9400 to 9599), with exchange between neighbouring sites and with influx switched on, the share of sites that hold a heritable unit at the end, predicted by the grid as coupled site chains in a mean field (`sparkGridChain`, h = 0.25,…"
+    },
+    {
+      "id": "C-0037",
+      "path": "claims/C-0037.md",
+      "title": "The same prediction fails site by site: in every configuration, including influx without exchange, a bin of at least 200 sites is off by more than 0.05, up to 0.087",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.13.0",
+      "statement": "On the same sites and runs as C-0036, grouped into bins of the chain's predicted probability (0 to 0.2, …, 0.8 to 1) and counting only bins holding at least 200 sites, the prediction fails the 0.05 criterion in **every** configuration, including the one with influx and no exchange at all: | Configuration | bins over 0.05 | worst bin | predicted / observed | gap | | --- | --- | --- | --- | --- | |…"
     }
   ],
   "overturned": [
@@ -428,13 +450,13 @@
     "C-0031"
   ],
   "last_iteration": {
-    "id": "I-0012",
-    "path": "iterations/I-0012.md",
-    "title": "Do the fit studies' shares hold when every replicate has an independent random stream?",
-    "question": "Q-0018",
+    "id": "I-0013",
+    "path": "iterations/I-0013.md",
+    "title": "Does the origin term hold with exchange between neighbouring sites and with influx, when founders come from outside the site?",
+    "question": "Q-0017",
     "closed": "2026-12-07",
-    "decision": "By the rules fixed before the run: C-0031 is withdrawn and restated with independent streams as C-0034; the five-seed mean at 5 percent noise does not reach 0.80 at both values, so D-0010 stands; 2 percent noise still qualifies.",
-    "direction": "neutral"
+    "decision": "By the rule fixed before the run, D-0013: the origin term of D-0012 is **not** extended to settings with exchange or with influx, and the mean-field grid of coupled chains is not adopted.",
+    "direction": "against"
   },
   "open_questions": [
     {
@@ -475,8 +497,22 @@
       ]
     },
     {
-      "id": "Q-0017",
-      "title": "Does the origin term hold with exchange between neighbouring sites and with influx, when founders come from outside the site?",
+      "id": "Q-0019",
+      "title": "Which supplies must be cut for a setting to count as self-maintaining: rung by rung, or all at once?",
+      "needs": [
+        "author"
+      ]
+    },
+    {
+      "id": "Q-0020",
+      "title": "Does the generation limit of a fed synthetic cell follow from the dilution of a kind it does not make?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0021",
+      "title": "Does the origin term hold when the setting's capacity grows, as it does for a compartment fed with material that adds volume but not the copied kind?",
       "needs": [
         "data"
       ]
@@ -484,13 +520,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "9987a22b7d552818d798d9f237448ad9d21603dc",
+    "sha": "3fc20073beeb97d860663a259b36b970fadd8914",
     "generator": 2,
     "name": "FORMULA-OF-LIFE",
     "url": "https://github.com/clickbytes/FORMULA-OF-LIFE",
     "description": "One balance equation for organised matter, and the threshold R = r*q*tau at which it keeps itself. A research compendium of the clickbytes lab, with an interactive maquette.",
     "pushed": "2026-12-07",
     "stale": false,
-    "read_sha": "9987a22b7d552818d798d9f237448ad9d21603dc"
+    "read_sha": "3fc20073beeb97d860663a259b36b970fadd8914"
   }
 }

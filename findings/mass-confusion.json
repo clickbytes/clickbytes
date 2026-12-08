@@ -1,25 +1,223 @@
 {
   "schema": "clickbytes-findings/1",
-  "title": "mass-confusion",
+  "title": "Mass Confusion",
   "repository": "https://github.com/clickbytes/mass-confusion",
-  "version": null,
-  "state": null,
+  "version": "0.1.0",
+  "state": "in progress",
   "released": null,
-  "hypothesis": "No repository files or text were included in the message, so the project's name, proposal, findings, and open questions cannot be reported from the supplied material.",
-  "counts": null,
-  "claims": [],
+  "hypothesis": "Within general relativity the rate of clocks can be assigned to matter, and that assignment is a convention for as long as every kind of matter shares one scale (C-0001, taken from the sibling project time-matters). It becomes a physical claim only where two kinds of matter carry different scales. **Mass Confusion asks whether any standing paradox of physics is such a case**, that is, whether the paradox goes away once one kind of matter is allowed a scale of its own relative to another: 1. the electron relative to the proton and to gravity in the epoch of recombination (the Hubble tension); 2. dark matter relative to ordinary matter (the dark-matter problem); 3. a neutron in a beam relative to a neutron at rest in a trap (the neutron-lifetime puzzle); 4. matter that has collapsed into black holes relative to matter that has not, over the whole history of the universe (the arrow of time, black-hole information and the closure of the cosmic timeline). For each paradox the project returns one of three verdicts, the scheme used by time-matters: **new** (a difference of scale says something the literature does not, and it can be tested), **known** (the literature already holds the ans…",
+  "counts": {
+    "claims": {
+      "assumed": 1,
+      "reported": 5,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 5,
+      "derived": 0,
+      "open": 1,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 6,
+    "questions": 6,
+    "decisions_in_force": 2,
+    "iterations_closed": 0,
+    "sources": 14,
+    "changes": {
+      "for": 0,
+      "against": 1,
+      "neutral": 3
+    }
+  },
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "Clock rates can be assigned to matter, causal structure cannot, and the assignment is observable only where kinds of matter differ in scale",
+      "type": "assumption",
+      "status": "assumed",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "Within general relativity, a change of units that multiplies the metric by Ω² and every mass and clock frequency by 1/Ω changes no count of clock cycles, so gravitational time dilation may be read as a property of matter; light cones, the Weyl tensor and gravitational waves cannot be moved into matter in this way; and the two readings predict different observations only if different kinds of matt…"
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Matter in the Hubble volume has ticked about 1.1e121 times since the Big Bang, 84 percent of it dark, against a de Sitter count of 3.3e122",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "With Planck 2018 parameters (H0 = 67.4 km/s/Mpc, Ω_m = 0.315, Ω_Λ = 0.685) and an age of 13.8 Gyr, the matter in a Hubble volume has mass 2.91e52 kg, and its Compton ticks M c² t0/ħ number 1.08e121. Dark matter carries 0.843 of them (ω_c/(ω_c+ω_b) = 0.120/0.1424). The de Sitter entropy 3π/(Λ l_P²) is 3.31e122, and (t0/t_P)² is 6.53e121."
+    },
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "A three-energy model of a cold sphere, with no fitted parameter, peaks at Jupiter's size and collapses near the Chandrasekhar mass",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "A uniform sphere whose energy is electron degeneracy (exact relativistic Fermi-gas mean) minus the Coulomb lattice energy 0.9 α ħc/r_s (charge 1) minus self-gravity 3GM²/(5R), minimised over R at each mass, gives for hydrogen (μ_e = 1) a largest radius of 8.84e7 m at 4.14e27 kg (Jupiter: 6.99e7 m, 1.90e27 kg), and for μ_e = 2 a last stable mass of 1.57 M☉ (observed limit 1.44 M☉), radii 7.17e6 m…"
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "In the radial acceleration relation, ordinary and dark matter contribute equally at (ln 2)² g† = 5.8e-11 m/s², a surface density of about 137 solar masses per square parsec at g†",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "If g_obs = g_bar / (1 − exp(−√(g_bar/g†))) with g† = 1.20e-10 m/s², the baryonic and dark contributions to g_obs are equal at g_bar = (ln 2)² g† = 5.77e-11 m/s². The acceleration g† corresponds to a surface density g†/(2πG) = 137 M☉/pc², and g†/(cH0) = 0.183 for H0 = 67.4 km/s/Mpc."
+    },
+    {
+      "id": "C-0005",
+      "path": "claims/C-0005.md",
+      "title": "Across 153 rotating galaxies the observed acceleration is fixed by the baryons alone through one scale g† = 1.20e-10 m/s²",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.1.0",
+      "statement": "McGaugh, Lelli and Schombert (2016) report 2693 points from 153 SPARC galaxies following g_obs = g_bar/(1 − exp(−√(g_bar/g†))) with g† = 1.20 ± 0.02 (random) ± 0.24 (systematic) × 10⁻¹⁰ m/s² and a residual scatter of about 0.11 dex, and write that the dark-matter contribution is fully specified by that of the baryons."
+    },
+    {
+      "id": "C-0006",
+      "path": "claims/C-0006.md",
+      "title": "Above about 5e10 solar masses, 2.7e11 at most, a black hole can no longer form an accretion disc and cannot shine as a quasar again",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.1.0",
+      "statement": "King (2016) argues that the self-gravity radius of an accretion disc, about 0.01 to 0.1 pc, hardly depends on the black-hole mass while the innermost stable orbit grows with it; above M_max = 5e10 M☉ α_0.1^(7/13) η_0.1^(4/13) (L/L_Edd)^(−4/13) f5^(−27/26) no disc forms. The absolute maximum, at maximal prograde spin, is about 2.7e11 M☉. A heavier hole grows only without shining (mergers, stars sw…"
+    },
+    {
+      "id": "C-0007",
+      "path": "claims/C-0007.md",
+      "title": "Under a pure cosmological constant the CMB cools below a black hole's Hawking temperature after 309 Gyr for one solar mass and 770 Gyr for the heaviest possible quasar hole",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "With T_CMB = 2.725 K falling by a factor e every 1/(H0 √Ω_Λ) = 17.5 Gyr, the Hawking temperature ħc³/(8πGMk_B) exceeds the CMB temperature after 309 Gyr (1 M☉), 575 Gyr (4e6 M☉), 672 Gyr (1e9 M☉) and 770 Gyr (2.7e11 M☉). Their Hawking lifetimes are 2.1e67, 1.3e87, 2.1e94 and 4.1e101 years. Before the crossing a black hole absorbs more than it emits."
+    },
+    {
+      "id": "C-0008",
+      "path": "claims/C-0008.md",
+      "title": "Conjecture: the end state of the cosmic timeline cannot be told from its initial state by any invariant, and black-hole evaporation is the step that decides it",
+      "type": "conjecture",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "At both ends of the cosmic timeline no massive particle exists: before the electroweak transition the Higgs field gives no mass, and after the last black hole has evaporated only radiation remains (if the last electrons can also be removed). By C-0001 a count of ticks is then undefined at both ends, so the ends can differ only in invariants. The conjecture is that they do not, which requires the…"
+    },
+    {
+      "id": "C-0009",
+      "path": "claims/C-0009.md",
+      "title": "The dark-energy scale of 2.24 meV misses v²/M_Pl by a factor 451, or 90 with the reduced Planck mass: no relation between the Higgs scale and Λ by numerology",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "ρ_Λ^(1/4) = 2.24 meV for H0 = 67.4 km/s/Mpc and Ω_Λ = 0.685. With v = 246.22 GeV, v²/M_Pl falls short of it by a factor 451 (full Planck mass) or 90 (reduced). Λ l_P² = 2.85e-122 and v/M_Pl = 2.02e-17."
+    },
+    {
+      "id": "C-0010",
+      "path": "claims/C-0010.md",
+      "title": "In vacuum-energy sequestering the residual cosmological constant is a quarter of the history-averaged trace of matter, and the universe must collapse",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "Kaloper and Padilla (2014) make the dimensional parameters of matter functionals of the four-volume of the universe; vacuum energy, including the electroweak part, then drops out of the gravitational equations, and the residual cosmological constant is Λ = ¼⟨T^μ_μ⟩, the four-volume average of the trace of the matter stress tensor. The average must be finite, so the universe has a finite lifetime…"
+    },
+    {
+      "id": "C-0011",
+      "path": "claims/C-0011.md",
+      "title": "A heavier electron before recombination is among the most-studied resolutions of the Hubble tension in recent analyses",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "Recent analyses treat an electron mass larger by a few percent before recombination as one of the most promising resolutions of the Hubble tension: it shortens the sound horizon and raises the H0 inferred from the CMB. A 2025 review finds the variation not tightly constrained by light-element abundances or by post-recombination observations with quasars and atomic clocks; a 2026 analysis with ACT…"
+    },
+    {
+      "id": "C-0012",
+      "path": "claims/C-0012.md",
+      "title": "Neutrons in beams have lived about nine seconds longer than neutrons in traps, a 4-sigma discrepancy that a 2024 beam result does not repeat",
+      "type": "observation",
+      "status": "reported",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "The PDG value of the free-neutron lifetime, 878.4 ± 0.5 s, comes from eight trap (\"bottle\") measurements and differs from the beam result by 4 standard deviations. UCNτ reported 877.83 s with an uncertainty below 0.3 s in 2025. A beam-method result from J-PARC released at the end of 2024 gives 877.2 ± 1.7 (stat) s, close to the trap values."
+    }
+  ],
   "overturned": [],
   "last_iteration": null,
-  "open_questions": [],
-  "source": "summary",
+  "open_questions": [
+    {
+      "id": "Q-0001",
+      "title": "What is the hypothesis, stated so that an observation could refute it?",
+      "needs": [
+        "author"
+      ]
+    },
+    {
+      "id": "Q-0002",
+      "title": "Is the preference for a heavier electron at recombination a case of two scales, and do existing bounds exclude it?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0003",
+      "title": "What do observations allow for a difference of scale between dark and ordinary matter?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0004",
+      "title": "Can any difference between neutrons in motion and at rest, allowed by existing time-dilation bounds, reach the beam-bottle lifetime gap?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0005",
+      "title": "Can the end of the cosmic timeline be told from its beginning by any invariant, and what must black-hole evaporation achieve for it not to be?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0006",
+      "title": "Does vacuum-energy sequestering give a relation between the Higgs scale and the cosmological constant through the history of matter, and what does it predict?",
+      "needs": [
+        "data"
+      ]
+    }
+  ],
+  "source": "project",
   "_index": {
-    "sha": "",
+    "sha": "dc29c881cd551699fd76fdcde93d6932370442ee",
     "generator": 2,
     "name": "mass-confusion",
     "url": "https://github.com/clickbytes/mass-confusion",
     "description": "",
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-08",
     "stale": false,
-    "read_sha": ""
+    "read_sha": "dc29c881cd551699fd76fdcde93d6932370442ee"
   }
 }

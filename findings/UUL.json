@@ -5,7 +5,7 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "Not stated: no repository files were included in the provided text.",
+  "hypothesis": "No repository files were included in the prompt, so no project proposal can be stated from the repository text.",
   "counts": null,
   "claims": [],
   "overturned": [],
@@ -13,7 +13,7 @@
   "open_questions": [
     {
       "id": "",
-      "title": "No file contents were supplied, so no findings, statuses, or identifiers can be reported from the text alone.",
+      "title": "The prompt states that files are included below, but no file contents were provided.",
       "needs": []
     }
   ],
