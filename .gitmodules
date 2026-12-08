@@ -1,0 +1,140 @@
+[submodule "seed"]
+	path = seed
+	url = https://github.com/clickbytes/SEED.git
+	ignore = dirty
+[submodule "dessert"]
+	path = dessert
+	url = https://github.com/clickbytes/dessert.git
+	ignore = dirty
+[submodule "AVED"]
+	path = AVED
+	url = https://github.com/clickbytes/AVED.git
+	ignore = dirty
+[submodule "objectivity"]
+	path = objectivity
+	url = https://github.com/clickbytes/THEORY-OF-OBJECTIVITY.git
+	ignore = dirty
+[submodule "time-matters"]
+	path = time-matters
+	url = https://github.com/clickbytes/time-matters.git
+	ignore = dirty
+[submodule "time-matters-paradox-studies"]
+	path = time-matters-paradox-studies
+	url = https://github.com/clickbytes/time-matters-paradox-studies.git
+	ignore = dirty
+[submodule "time-will-tell"]
+	path = time-will-tell
+	url = https://github.com/clickbytes/time-will-tell.git
+	ignore = dirty
+[submodule "confusion"]
+	path = confusion
+	url = https://github.com/clickbytes/mass-confusion.git
+	ignore = dirty
+[submodule "NICEIL"]
+	path = NICEIL
+	url = https://github.com/clickbytes/NICEIL.git
+	ignore = dirty
+[submodule "quasars"]
+	path = quasars
+	url = https://github.com/clickbytes/quasars.git
+	ignore = dirty
+[submodule "ANDROMEDA"]
+	path = ANDROMEDA
+	url = https://github.com/clickbytes/GERG.git
+	ignore = dirty
+[submodule "BABE"]
+	path = BABE
+	url = https://github.com/clickbytes/BABE.git
+	ignore = dirty
+[submodule "life"]
+	path = life
+	url = https://github.com/clickbytes/recurrent-abiogenesis.git
+	ignore = dirty
+[submodule "recurrent-abiogenesis-supplement"]
+	path = recurrent-abiogenesis-supplement
+	url = https://github.com/clickbytes/recurrent-abiogenesis-supplement.git
+	ignore = dirty
+[submodule "are-these-lifeforms-wannabies"]
+	path = are-these-lifeforms-wannabies
+	url = https://github.com/clickbytes/lifeform-wannabies.git
+	ignore = dirty
+[submodule "fate-of-carbon"]
+	path = fate-of-carbon
+	url = https://github.com/clickbytes/fate-of-carbon.git
+	ignore = dirty
+[submodule "half-life-3"]
+	path = half-life-3
+	url = https://github.com/clickbytes/half-life-3.git
+	ignore = dirty
+[submodule "half-life-3-demo"]
+	path = half-life-3-demo
+	url = https://github.com/clickbytes/half-life-3-demo.git
+	ignore = dirty
+[submodule "reasoning-trail"]
+	path = reasoning-trail
+	url = https://github.com/clickbytes/reasoning-trail.git
+	ignore = dirty
+[submodule "origins-of-organization"]
+	path = origins-of-organization
+	url = https://github.com/clickbytes/origins-of-organization.git
+	ignore = dirty
+[submodule "FORMULA-OF-LIFE"]
+	path = FORMULA-OF-LIFE
+	url = https://github.com/clickbytes/FORMULA-OF-LIFE.git
+	ignore = dirty
+[submodule "NOVA"]
+	path = NOVA
+	url = https://github.com/clickbytes/NOVA.git
+	ignore = dirty
+[submodule "NOVA-X"]
+	path = NOVA-X
+	url = https://github.com/clickbytes/NOVA-X.git
+	ignore = dirty
+[submodule "matter"]
+	path = matter
+	url = https://github.com/clickbytes/MATTER.git
+	ignore = dirty
+[submodule "MOSAIC"]
+	path = MOSAIC
+	url = https://github.com/clickbytes/MOSAIC.git
+	ignore = dirty
+[submodule "SENSILICA"]
+	path = SENSILICA
+	url = https://github.com/clickbytes/SENSILICA.git
+	ignore = dirty
+[submodule "RELIVE"]
+	path = RELIVE
+	url = https://github.com/clickbytes/RELIVE.git
+	ignore = dirty
+[submodule "powershellx"]
+	path = powershellx
+	url = https://github.com/clickbytes/powershellx.git
+	ignore = dirty
+[submodule "UUL"]
+	path = UUL
+	url = https://github.com/clickbytes/UUL.git
+	ignore = dirty
+[submodule "md-squared"]
+	path = md-squared
+	url = https://github.com/clickbytes/md-squared.git
+	ignore = dirty
+[submodule "md2-commonmark-spec"]
+	path = md2-commonmark-spec
+	url = https://github.com/clickbytes/md2-commonmark-spec.git
+	ignore = dirty
+[submodule "md2-llms-txt"]
+	path = md2-llms-txt
+	url = https://github.com/clickbytes/md2-llms-txt.git
+	ignore = dirty
+[submodule "md2-markdown-rs"]
+	path = md2-markdown-rs
+	url = https://github.com/clickbytes/md2-markdown-rs.git
+	ignore = dirty
+[submodule "md2-repomix"]
+	path = md2-repomix
+	url = https://github.com/clickbytes/md2-repomix.git
+	ignore = dirty
+[submodule "research-boilerplate"]
+	path = research-boilerplate
+	url = https://github.com/clickbytes/research-boilerplate.git
+	ignore = dirty

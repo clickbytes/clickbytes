@@ -1,0 +1,16 @@
+# This repository is the lab's workspace: it is checked out at the root of the folder that holds every project,
+# and each project is a submodule. Only the index and the gitlinks are tracked; everything else in that folder
+# (private repositories, data, scratch, archives) is ignored here and stays where it is.
+/*
+!/.github/
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/STATUS.md
+!/domains.json
+!/index.json
+!/highlights.cache.json
+!/findings/
+!/scripts/
+!/status/
+__pycache__/

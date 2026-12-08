@@ -2,6 +2,34 @@
 
 Research programmes, each in its own repository. Not peer reviewed. The section below is compiled automatically from every project's records.
 
+## Domains
+
+Every project belongs to one domain. Each domain has a status file with its projects, their state, open pull requests and issues, and the notes of whoever runs it. The overview is [STATUS.md](STATUS.md).
+
+| Domain | Projects |
+| --- | --- |
+| [Fundamental physics](status/physics.md) | SEED, dessert, AVED, THEORY-OF-OBJECTIVITY, time-matters, time-matters-paradox-studies, time-will-tell, mass-confusion, NICEIL |
+| [Astrophysics and cosmic structure](status/astrophysics.md) | quasars, GERG, BABE |
+| [Origins of life and organised matter](status/origins.md) | recurrent-abiogenesis, recurrent-abiogenesis-supplement, lifeform-wannabies, fate-of-carbon, half-life-3, half-life-3-demo, reasoning-trail, origins-of-organization, FORMULA-OF-LIFE |
+| [Computation and relational formalisms](status/computation.md) | NOVA, NOVA-X, MATTER |
+| [Hardware and systems](status/systems.md) | MOSAIC, SENSILICA, RELIVE, powershellx, UUL |
+| [Documents and AI tooling](status/tooling.md) | md-squared and the md2 forks |
+| [Lab infrastructure](status/lab.md) | research-boilerplate |
+
+The assignment is [domains.json](domains.json); [scripts/status.py](scripts/status.py) writes the status files from it, from the findings below and from GitHub, and pins every submodule at the head of its project's default branch.
+
+## The workspace
+
+This repository is also the lab's workspace: every project is a submodule, in the folder named in its domain's status file. Fetch only what you need, and never recursively: several projects hold each other as submodules (THEORY-OF-OBJECTIVITY and time-matters hold one another), and a recursive update nests them.
+
+```sh
+git clone https://github.com/clickbytes/clickbytes lab && cd lab
+git submodule update --init seed dessert      # chosen projects
+git submodule update --init                   # or all of them, one level, never --recursive
+```
+
+Everything else in the workspace folder is ignored by `.gitignore`.
+
 <!-- findings:start -->
 
 <!-- Compiled by .github/workflows/compile.yml from every project's findings. Edits between the markers are overwritten. -->

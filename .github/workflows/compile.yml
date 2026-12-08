@@ -28,7 +28,7 @@ on:
     types: [project-updated]
   push:
     branches: [main]
-    paths: ["index.json", "scripts/**", ".github/workflows/compile.yml"]
+    paths: ["index.json", "domains.json", "scripts/**", ".github/workflows/compile.yml"]
   pull_request:
 
 permissions:
@@ -55,6 +55,9 @@ jobs:
       - name: The compiler's own tests
         run: python -m unittest scripts/test_compile.py
 
+      - name: The status script's own tests
+        run: python -m unittest scripts/test_status.py
+
       - uses: actions/setup-node@v4
         if: github.event_name != 'pull_request'
         with:
@@ -75,6 +78,13 @@ jobs:
           FORCE: ${{ inputs.force && '--force' || '' }}
         run: python scripts/compile.py $FORCE
 
+      # The status of every domain, and the submodules pinned at each project's default branch.
+      - name: Status of the domains
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
+        run: python scripts/status.py --pin
+
       - name: Commit what changed
         if: github.event_name != 'pull_request'
         env:
@@ -87,6 +97,7 @@ jobs:
           keep="$RUNNER_TEMP/generated"
           for attempt in 1 2 3; do
             git add -A README.md findings
+            git add -A STATUS.md status .gitmodules
             [ -f highlights.cache.json ] && git add highlights.cache.json
             if git diff --cached --quiet; then
               # GitHub stops a schedule after 60 days without a commit.
@@ -114,6 +125,7 @@ jobs:
             [ -f "$keep/highlights.cache.json" ] && cp "$keep/highlights.cache.json" .
             python -m unittest scripts/test_compile.py
             python scripts/compile.py --no-llm
+            python scripts/status.py --pin
           done
           echo "::error::could not push after three attempts"
           exit 1
