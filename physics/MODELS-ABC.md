@@ -56,7 +56,23 @@ So the objectivist model in the form the repository uses (Model B of its own nam
 - The figure's top row and the free-fall panel use κ = 0.3 and ε = 30, about 10¹³ times the bound. This is the only way to show the fan in A; the lower panels use the real bound.
 - Charges are DD's, for the nuclei of the test masses; clock transitions of atoms (Cs, Yb⁺, ²²⁹Th) have their own sensitivities, not used here.
 
-## 5. For the other repositories
+## 5. Where time would have to sit to lie between space and matter [inference]
+
+The repository's own split (ToO O1 to O3) already gives three places, not two:
+
+| Place | What it carries | Where it is in the record |
+|---|---|---|
+| **space**: the causal class (light cones, the conformal class of the metric) | order, no duration | O1: matter does not carry it; where T = 0 there is order but no duration (O2) |
+| **the vacuum scale**: the conformal factor Ω, the Higgs value v, the strong scale Λ_QCD, and the curvature Λ | the **rate** | O3: scale is broken by v and Λ_QCD (classically) and by running (quantum). C3 and O5: Λ counts the Compton phase of all matter per 4-volume |
+| **matter**: m_A = a_A Λ_QCD + b_A v | the **count** of ticks N = m_A c² τ / ħ (L5) | P1, P2: ∫(−T) d⁴x = Σ mᵢτᵢ |
+
+So the middle between space and matter is **the vacuum's broken scale**, the field on which both depend: a field that lives everywhere (it is of space), that gives matter its mass (it is of matter), and that matter sources in turn (φ ∝ U, L8). Time is the scale-breaking accumulated along a history (O2), read by matter and written into the vacuum.
+
+In the notation of this note, B puts the whole rate into the metric (Ω is part of g, so every kind reads the same Ω), C puts a universal part in the scale field (κ), and A also lets kinds read the scale field differently (ε q_A). The share of a clock's rate change that is composition-specific is ε(q_A − q_B)/(1 + κ), which is the Eötvös parameter to first order: **at most 7 × 10⁻¹⁵** for Ti against Pt. To fourteen digits, time sits in the universal scale; what is left for the part that only matter reads is below that.
+
+What this requires of a model that wants time truly in the middle: a dynamical scale field with its own source, coupled to the trace T (L8), whose coupling is not universal. The price is N2 and N4.
+
+## 6. For the other repositories
 
 | Repository | Use |
 |---|---|
