@@ -5,55 +5,99 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The project proposes a popular-science, interactive view of the clickbytes lab's radiocarbon axis: the ¹⁴C of the carbon in carbon-based structures, how old it is, where it came from, how little has been measured, and where to look next. Every number on the page is to come from a lab table at a pinned tag, and the bomb-pulse curve is a labelled schematic.",
+  "hypothesis": "The project proposes a popular-science, interactive website for the clickbytes lab's radiocarbon axis: the ¹⁴C of carbon inside carbon-based structures found in nature, how old it is, where it came from, how little of it has been measured, and where to look next. It presents the half-life-3 census and sibling research through class cards, lenses, clocks, source pools, a Lost City case file, and a 'what we do not know' section.",
   "counts": null,
   "claims": [
     {
       "id": "F-01",
       "path": "ROADMAP.md",
-      "title": "The lens data are thin",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Of the 12 census classes with two or more lenses, 5 are in the spine, and about 3 keep two independent lenses at reading level A. The roadmap says this was recounted, in spine and out of spine."
-    },
-    {
-      "id": "F-02",
-      "path": "ROADMAP.md",
-      "title": "No marker separates any recorded twin pair after cleaning",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "After cleaning, no marker separates any recorded pair. The only recorded twin vector has 2 of 9 dimensions known."
-    },
-    {
-      "id": "F-03",
-      "path": "ROADMAP.md",
-      "title": "The molecular-complexity hypothesis is a debated proposal, not a matrix column",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The roadmap describes the molecular-complexity hypothesis as debated and keeps it out of the matrix columns."
-    },
-    {
-      "id": "F-04",
-      "path": "ROADMAP.md",
-      "title": "The Lost City case file keeps a radiocarbon-separation panel for pairs 5–8",
+      "title": "Only about 3 of 12 multi-lens census classes keep two independent lenses at reading level A",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The site keeps a \"what radiocarbon cannot separate\" panel covering pairs 5–8 in the Lost City case file; the full twins matrix is assigned to recurrent-abiogenesis."
+      "statement": "Of the 12 census classes with two or more lenses, 5 are in the spine, and about 3 keep two independent lenses at reading level A."
     },
     {
-      "id": "D-0004",
+      "id": "F-02",
+      "path": "ROADMAP.md",
+      "title": "After cleaning, no marker separates any recorded twin pair",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "After cleaning, no marker separates any recorded pair; the only recorded twin vector has 2 of 9 dimensions known."
+    },
+    {
+      "id": "F-03",
+      "path": "ROADMAP.md",
+      "title": "The radiocarbon spine has 97 natural classes and a card for every census row",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The spine is the radiocarbon of a structure's own carbon across the half-life-3 census; it has 97 natural classes, and a card exists for every census row."
+    },
+    {
+      "id": "F-04",
+      "path": "README.md",
+      "title": "The bomb-pulse curve is schematic and labelled as such",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Every number on the page comes from a table of the lab at a pinned tag, except the bomb-pulse curve, which is schematic and labelled so."
+    },
+    {
+      "id": "F-05",
+      "path": "ROADMAP.md",
+      "title": "The review's cuts await the author's decision",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The review cut 3D molecules because SMILES has no coordinates and there are no conformers for large lipids, and also cut the L/D mirror, broad history of science, d3-sankey and Scrollama, while keeping a strip of about 10 radiocarbon events; the cuts are listed among decisions waiting for the author."
+    },
+    {
+      "id": "F-06",
+      "path": "ROADMAP.md",
+      "title": "Carbon pools remain static until fluxes are read from a source",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Carbon pools are shown statically until fluxes are read from a source, specified as IPCC AR6 Fig. 5.12."
+    },
+    {
+      "id": "F-07",
+      "path": "ROADMAP.md",
+      "title": "The molecular-complexity hypothesis is described as a debated proposal, not a matrix column",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The molecular-complexity hypothesis is described as a debated proposal and is not a matrix column."
+    },
+    {
+      "id": "F-08",
+      "path": "ROADMAP.md",
+      "title": "The Lost City case file keeps a 'what radiocarbon cannot separate' panel for pairs 5–8",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The site keeps a 'what radiocarbon cannot separate' panel covering pairs 5–8 in the Lost City case file; the full twins matrix belongs in recurrent-abiogenesis."
+    },
+    {
+      "id": "F-09",
       "path": "ROADMAP.md",
       "title": "The road of precursors follows fate-of-carbon D-0004",
       "type": "summary",
@@ -64,70 +108,37 @@
       "statement": "The road of precursors follows fate-of-carbon D-0004; its statuses come from claims' `shown` marks, and biomarkers stay off the road."
     },
     {
-      "id": "F-06",
-      "path": "ROADMAP.md",
-      "title": "Several proposed features were cut and a short radiocarbon-event strip was kept",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The review cut 3D molecules because SMILES has no coordinates and there are no conformers for large lipids, along with the L/D mirror, the broad history of science, d3-sankey and Scrollama. A strip of about 10 radiocarbon events was kept."
-    },
-    {
-      "id": "F-07",
-      "path": "ROADMAP.md",
-      "title": "The spine covers 97 natural classes, one card per census row",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The spine has 97 natural classes, and a card exists for every census row."
-    },
-    {
-      "id": "F-08",
-      "path": "ROADMAP.md",
-      "title": "Carbon pools remain static until fluxes are read from a source",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Carbon pools are shown statically until fluxes are read from IPCC AR6 Fig. 5.12."
-    },
-    {
-      "id": "F-09",
-      "path": "ROADMAP.md",
-      "title": "Data are split across repositories and read at pinned tags",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Census, lenses and the component dictionary live in half-life-3; twins live in recurrent-abiogenesis; clocks, pools and the radiocarbon history strip live in this repository's `data/`. The site reads upstream data at pinned tags."
-    },
-    {
       "id": "F-10",
-      "path": "ROADMAP.md",
-      "title": "The JS bomb-pulse model is planned to match bomb_profiles.py at 6 points",
+      "path": "WORKFLOW.md",
+      "title": "Claims of 'measured' and 'separates' require reading level A or better",
       "type": "summary",
-      "status": "open",
+      "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The v0.3 scope calls for a JS bomb-pulse and structure-profile model equal to `bomb_profiles.py` at 6 points, with static source pools from AR6 and GLODAP and a radiocarbon history strip with checked dates."
+      "statement": "Gate G2 requires reading level A (abstract read) or better for 'measured' and for 'separates' in the twins matrix; level B (bibliographic match only) is shown as its own state and is never counted."
     },
     {
       "id": "F-11",
-      "path": "README.md",
-      "title": "The bomb-pulse curve is schematic and labelled",
+      "path": "WORKFLOW.md",
+      "title": "Approximate, unverified or recalled values are not rendered",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The README states that every number on the page comes from a pinned lab table, while the bomb-pulse curve is schematic and labelled as such."
+      "statement": "Gate G1 blocks values marked `[P]`, `[U]` or `[A]` from the page; data tables carry a `reading_level` and a `status` per value, and the build fails otherwise."
+    },
+    {
+      "id": "F-12",
+      "path": "README.md",
+      "title": "The offline build is a single HTML file",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "`python scripts/build.py --offline` writes `dist/half-life-3-demo-offline.html`, which opens without a network."
     }
   ],
   "overturned": [],
@@ -135,38 +146,38 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Which licence should the project use?",
+      "title": "Which licence terms should apply to texts, data and code?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Where should each data set live?",
+      "title": "Where should the census, lens, twins and component data live?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Which proposed cuts should be accepted?",
+      "title": "Which of the review's cuts should be kept?",
       "needs": []
     },
     {
       "id": "",
-      "title": "In what order should versions v0.2–v0.6 be released?",
+      "title": "In what order should the versions be built?",
       "needs": []
     },
     {
       "id": "",
-      "title": "How should the debated molecular-complexity proposal be handled?",
+      "title": "Can carbon pools be updated once fluxes are read from IPCC AR6 Fig. 5.12?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
     "sha": "f0328e2ab218812d01cea11836886ac1a51b9020",
-    "generator": 2,
+    "generator": 3,
     "name": "half-life-3-demo",
     "url": "https://github.com/clickbytes/half-life-3-demo",
     "description": "The carbon clock: a popular-science, interactive view of the clickbytes lab's radiocarbon census (half-life-3)",
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-06",
     "stale": false,
     "read_sha": "f0328e2ab218812d01cea11836886ac1a51b9020"
   }

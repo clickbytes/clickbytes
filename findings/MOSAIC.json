@@ -5,52 +5,41 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The project proposes to determine which partition of computational functions into physical and logical modules gives the best feasible tradeoffs under given workloads, resource limits and technology envelopes. It proposes that boundary economics is workload and technology dependent (H-0001), that separating logical from physical granularity may improve feasible frontiers (H-0002), and that joint placement/representation selection may outperform independent choices after search and migration costs (H-0003). The charter marks all three hypotheses unconfirmed.",
+  "hypothesis": "MOSAIC proposes to discover the optimal boundaries of computing: given workloads, resource limits and a hardware technology envelope, it asks which partition of computational functions into physical and logical modules gives the best feasible tradeoffs, and whether joint algorithm/placement/configuration selection is useful beyond existing design-space exploration. It does not assume that modular, relational or active-memory hardware wins; a monolith is an eligible outcome.",
   "counts": null,
   "claims": [
     {
       "id": "M00, M01",
       "path": "README.md",
-      "title": "Initial CI controls passed 2 of 8 gates",
+      "title": "M00 and M01 passed initial CI controls, for 2/8 gates (25%)",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "M00 and M01 passed the initial CI controls, giving 2/8 gates (25%) for implementation and bounded acceptance. The repository limits this result to framework and synthetic partition correctness, not hardware validation."
+      "statement": "The repository reports that M00 and M01 passed the initial CI controls, giving 2/8 gates (25%) for implementation and bounded acceptance. It states that this is only framework and synthetic partition correctness, not hardware validation."
     },
     {
       "id": "E-0001",
       "path": "README.md",
-      "title": "First frozen experiment is a synthetic exact partition oracle, not hardware evidence",
+      "title": "E-0001 is a small synthetic exact partition oracle, not hardware evidence",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "E-0001 is described as a small synthetic exact partition oracle. The repository states that it is not real hardware evidence and that the current result is only framework and synthetic partition correctness."
-    },
-    {
-      "id": "M02",
-      "path": "ROADMAP.md",
-      "title": "Dimensional cost model is next and is prerequisite for chiplet economics",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "M02 is a source audit and dimensional cost model covering traffic, bandwidth, latency, area/yield/package/assembly and lifecycle. It is the next gate and is a prerequisite for meaningful chiplet economics; the repository does not report it as complete."
+      "statement": "The repository describes its first frozen experiment, E-0001, as a small synthetic exact partition oracle. It explicitly says this is not real hardware evidence."
     },
     {
       "id": "H-0001",
       "path": "CHARTER.md",
-      "title": "Boundary economics is proposed to be workload and technology dependent",
+      "title": "Boundary economics is hypothesized to depend on workload and technology",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H-0001 proposes that boundary economics is workload and technology dependent and that neither integration nor modularity extremes are universally dominant. The charter marks the hypothesis unconfirmed."
+      "statement": "H-0001 is listed as an unconfirmed hypothesis that boundary economics is workload and technology dependent and that integration or modularity extremes are not universally dominant."
     },
     {
       "id": "H-0002",
@@ -61,7 +50,7 @@
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H-0002 proposes that separating logical from physical granularity may improve feasible frontiers. The charter marks the hypothesis unconfirmed."
+      "statement": "H-0002 is listed as an unconfirmed hypothesis that separating logical from physical granularity may improve feasible frontiers."
     },
     {
       "id": "H-0003",
@@ -72,29 +61,18 @@
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H-0003 proposes that joint placement/representation selection may outperform independent choices after search and migration costs are included. The charter marks the hypothesis unconfirmed."
+      "statement": "H-0003 is listed as an unconfirmed hypothesis that joint placement/representation selection may outperform independent choices after search and migration costs."
     },
     {
-      "id": "F-07",
+      "id": "F-06",
       "path": "research/SOURCES.md",
-      "title": "External prior-art queue was not read and no claims rest on it",
+      "title": "External prior-art queue was not read in this iteration",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that the external prior-art queue was not read in this iteration and that no claims are based on those sources. The queue lists architecture exploration, graph partitioning, multiobjective optimization, chiplet economics and yield models, UCIe interface costs, PIM/CIM, FPGA/CGRA, NoC placement and routing, and active memory and memory consistency."
-    },
-    {
-      "id": "F-08",
-      "path": "research/SOURCES.md",
-      "title": "NOVA-X PCA concepts are motivation, not MOSAIC evidence",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Design concepts inherited from NOVA-X PCA documentation, read on 2026-12-06 at the cited commit, are described as motivation rather than MOSAIC evidence."
+      "statement": "The repository lists an external prior-art queue but says those sources were not read in this iteration and that no claims are based on them."
     }
   ],
   "overturned": [],
@@ -129,7 +107,7 @@
   "source": "summary",
   "_index": {
     "sha": "0bc54db0b95e026c47a5a55d0efdf1703a6a8b30",
-    "generator": 2,
+    "generator": 3,
     "name": "MOSAIC",
     "url": "https://github.com/clickbytes/MOSAIC",
     "description": "",

@@ -260,11 +260,11 @@
   "source": "project",
   "_index": {
     "sha": "a7fe312739b320a7765252f7e9d6ef0ccf7ef222",
-    "generator": 2,
+    "generator": 3,
     "name": "origins-of-organization",
     "url": "https://github.com/clickbytes/origins-of-organization",
     "description": "",
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-07",
     "stale": false,
     "read_sha": "a7fe312739b320a7765252f7e9d6ef0ccf7ef222"
   }

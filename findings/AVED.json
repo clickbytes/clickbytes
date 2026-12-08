@@ -1,0 +1,55 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "AVED",
+  "repository": "https://github.com/clickbytes/AVED",
+  "version": "0.1.0",
+  "state": "in progress",
+  "released": null,
+  "hypothesis": null,
+  "counts": {
+    "claims": {
+      "assumed": 0,
+      "reported": 0,
+      "checked": 0,
+      "reproduced": 0,
+      "computed": 0,
+      "derived": 0,
+      "open": 0,
+      "refuted": 0,
+      "withdrawn": 0
+    },
+    "questions_open": 1,
+    "questions": 1,
+    "decisions_in_force": 1,
+    "iterations_closed": 0,
+    "sources": 0,
+    "changes": {
+      "for": 0,
+      "against": 0,
+      "neutral": 1
+    }
+  },
+  "claims": [],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "Q-0001",
+      "title": "What is the hypothesis, stated so that an observation could refute it?",
+      "needs": [
+        "author"
+      ]
+    }
+  ],
+  "source": "project",
+  "_index": {
+    "sha": "e7664af96cf4c2d96276d294c450affb2461cbcc",
+    "generator": 3,
+    "name": "AVED",
+    "url": "https://github.com/clickbytes/AVED",
+    "description": "AVED — Axion, Vacuum, Early universe, Desert: three meters (top mass, axion mass, CMB) for one scalar resident of the desert",
+    "pushed": "2026-12-08",
+    "stale": false,
+    "read_sha": "e7664af96cf4c2d96276d294c450affb2461cbcc"
+  }
+}

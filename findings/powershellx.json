@@ -5,19 +5,30 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "powershellx is the reference implementation of research track R6 (the shell and the management surface) of the Windows AOT working paper. R6 proposes that a developer edition let the default shell be chosen at setup, keep Windows PowerShell 5.1 as a compatibility package, and expose a shell-neutral typed schema of management operations (mgmt.*) from which commands and language bindings are generated. Every statement is treated as a hypothesis until a tool in the repository measures it on Windows 10 IoT Enterprise LTSC 2021.",
+  "hypothesis": "R6 asks what the Windows command line would look like if every edition were composed ahead of time from a small base and packages, with a developer edition that lets the developer pick the default shell at setup while Windows PowerShell 5.1 remains a compatibility package. It proposes a shell-neutral, typed schema of management operations (mgmt.*) from which commands for any shell and bindings for any language are generated, alongside the paper's existing settings.*, user.*, and guardian.* namespaces. It holds that every statement is a hypothesis until a tool in the repository measures it on the paper's baseline machine, Windows 10 IoT Enterprise LTSC 2021.",
   "counts": null,
   "claims": [
     {
       "id": "F-01",
       "path": "README.md",
-      "title": "No R6 tool has been built or measured yet",
+      "title": "Nothing is built yet",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that nothing is built yet. It says the research plan and preregistered hypotheses are in docs/research-plan.md and the decision that set up the repository is in docs/adr/0001-r6-reference-implementation.md."
+    },
+    {
+      "id": "F-02",
+      "path": "README.md",
+      "title": "Most Windows administration is stated to be reachable conveniently only through PowerShell cmdlets",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that nothing is built yet. It says every statement remains a hypothesis until a tool in the repository measures it on the paper's baseline machine, Windows 10 IoT Enterprise LTSC 2021."
+      "statement": "The repository states that today most administration of Windows is reachable conveniently only through PowerShell cmdlets. It gives no measurement or source for this statement in the provided text."
     }
   ],
   "overturned": [],
@@ -25,29 +36,34 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Whether a developer edition can let the default shell be picked at setup without lock-in.",
+      "title": "What are the preregistered R6 hypotheses in docs/research-plan.md?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Whether Windows PowerShell 5.1 can remain as a compatibility package rather than the only door to system management.",
+      "title": "What does docs/adr/0001-r6-reference-implementation.md decide?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Whether a shell-neutral, typed mgmt.* schema can generate commands for any shell and bindings for any language.",
+      "title": "Whether the R6 hypotheses hold when measured on Windows 10 IoT Enterprise LTSC 2021.",
       "needs": []
     },
     {
       "id": "",
-      "title": "Whether the R6 statements can be measured on Windows 10 IoT Enterprise LTSC 2021.",
+      "title": "Which R6 tools will produce the results to be exported into the paper's research/results/?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What license will be chosen for the repository?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
     "sha": "4d2e86fdf527b98ab9edf49dfc4d2b1555f88556",
-    "generator": 2,
+    "generator": 3,
     "name": "powershellx",
     "url": "https://github.com/clickbytes/powershellx",
     "description": "R6 of the Windows AOT working paper: the shell and the management surface (research prototype)",

@@ -2,10 +2,10 @@
   "schema": "clickbytes-findings/1",
   "title": "Time Matters Paradox Studies",
   "repository": "https://github.com/clickbytes/time-matters-paradox-studies",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "state": "released",
   "released": {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "date": "2026-12-03"
   },
   "hypothesis": "The change in delay in the OPERA GPS-fibre-to-master-clock path caused by the improperly connected fibre is sufficient, within the published measurement uncertainties, to explain the difference between the corrected means of OPERA–LVD cosmic-muon timing in 2011 and January–March 2012.",
@@ -21,15 +21,15 @@
       "refuted": 0,
       "withdrawn": 0
     },
-    "questions_open": 1,
+    "questions_open": 0,
     "questions": 5,
     "decisions_in_force": 3,
-    "iterations_closed": 2,
-    "sources": 16,
+    "iterations_closed": 3,
+    "sources": 17,
     "changes": {
       "for": 1,
       "against": 0,
-      "neutral": 3
+      "neutral": 4
     }
   },
   "claims": [
@@ -102,32 +102,24 @@
   ],
   "overturned": [],
   "last_iteration": {
-    "id": "I-0003",
-    "path": "iterations/I-0003.md",
-    "title": "Test the OPERA fibre reconnection against two cosmic-muon periods",
-    "question": "Q-0004",
+    "id": "I-0004",
+    "path": "iterations/I-0004.md",
+    "title": "Can a period-matched LVD calibration bound the January–March 2012 reference shift?",
+    "question": "Q-0006",
     "closed": "2026-12-03",
-    "decision": "Q-0004 is answered by C-0007; the independent-reference question Q-0005 is answered by C-0008.",
-    "direction": "for"
+    "decision": "Q-0006 is answered for the specified public search.",
+    "direction": "neutral"
   },
-  "open_questions": [
-    {
-      "id": "Q-0006",
-      "title": "Can a period-matched LVD calibration bound the January–March 2012 reference shift?",
-      "needs": [
-        "data"
-      ]
-    }
-  ],
+  "open_questions": [],
   "source": "project",
   "_index": {
-    "sha": "ee38a76fd598f319dc0ca73824979102cee828f6",
-    "generator": 2,
+    "sha": "c5601df6005cca506ef375e8dabb0c23247bc4d5",
+    "generator": 3,
     "name": "time-matters-paradox-studies",
     "url": "https://github.com/clickbytes/time-matters-paradox-studies",
     "description": "Research compendium on time, motion, and paradox studies",
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-08",
     "stale": false,
-    "read_sha": "ee38a76fd598f319dc0ca73824979102cee828f6"
+    "read_sha": "c5601df6005cca506ef375e8dabb0c23247bc4d5"
   }
 }

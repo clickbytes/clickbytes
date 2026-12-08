@@ -5,107 +5,129 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The first product candidate is an optional, motherboard-resident maintenance path for the motherboard's own BIOS/UEFI: identify the exact platform, discover or import a compatible authorized package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path. No OS, mandatory network or arbitrary SPI writes. For a subset of consumer PC components exposing supported pre-boot update mechanisms, a motherboard-resident UEFI maintenance coordinator can discover compatible firmware, verify and stage owner-approved updates, and preserve normal offline boot without modifying the operating-system kernel or introducing a new bus.",
+  "hypothesis": "RELIVE proposes an optional, motherboard-resident maintenance path for the motherboard's own BIOS/UEFI: identify the exact platform, discover or import a compatible authorized package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path, without an OS, mandatory network or arbitrary SPI writes. More broadly, for a subset of consumer PC components exposing supported pre-boot update mechanisms, a motherboard-resident UEFI maintenance coordinator could discover compatible firmware, verify and stage owner-approved updates, and preserve normal offline boot without modifying the OS kernel or introducing a new bus. The repository states this is a hypothesis, not a proven platform implementation.",
   "counts": null,
   "claims": [
     {
-      "id": "C-0004",
-      "path": "claims/C-0004.md",
-      "title": "A recoverable pre-boot BIOS update path is unproven and unwritten",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository records no platform firmware write or recovery experiment, and I-0002 is partial read-only virtual-machine evidence rather than proof of C-0004. The README adds that no physical update, recovery or manufacturer adoption has been validated."
-    },
-    {
-      "id": "C1",
+      "id": "I-0002 / A-01 to A-10",
       "path": "README.md",
-      "title": "Stage 0.2 read-only alpha is ready for acceptance, with the second reviewer pending",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The README says Stage 0.2 is ready for acceptance and further development, and that C1 checklist items 1 to 12 are met on recorded evidence. Item 13, a second reviewer, is the owner's or a named person's task, and acceptance is not a release. The README also says no write experiment, even virtual, should start before 0.2 closes."
-    },
-    {
-      "id": "A-31, A-32, A-37, A-38",
-      "path": "README.md",
-      "title": "Debian 13.8 boots offline two of two times, including after the RELIVE inventory",
+      "title": "Read-only UEFI inventory in QEMU/OVMF",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Debian 13.8 installed (A-19) and reached the login prompt offline in two of two runs (A-31, A-32), and in two of two runs after the RELIVE inventory in the same boot (A-37, A-38). On the native lab under WHPX it booted in about 15 s (A-39 to A-41)."
+      "statement": "ReliveInventory 0.3.0 lists PCI identity, whitelisted SMBIOS types 0 to 3, FMP with lowest and last-attempt fields, and ESRT, and its builds are reproducible; fictional PCI-linked FMP/ESRT fixtures work, malformed data stays bounded, and a fresh boot shows nothing left behind (A-01 to A-10). Two machines differing only in the fictional board version are told apart exactly, with nothing else changed (A-34, A-35)."
     },
     {
-      "id": "A-66, A-80",
+      "id": "A-19, A-31, A-32, A-37, A-38, A-39 to A…",
       "path": "README.md",
-      "title": "Windows 11 boots offline six of six times and two of two times after inventory",
+      "title": "Installed Debian boots offline",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Windows 11 installed unattended under WHPX (A-58); its settled disk reached the lock screen in six of six runs, in 10 s with one vCPU and 15 s with two (A-66). It also reached the lock screen two of two times after the RELIVE inventory in the same boot (A-80)."
+      "statement": "Debian 13.8 was installed (A-19) and boots offline to the login prompt two of two times (A-31, A-32), and two of two times after the RELIVE inventory in the same boot (A-37, A-38); on the native lab under WHPX it boots in about 15 s (A-39 to A-41)."
     },
     {
-      "id": "A-01 to A-10, A-34, A-35",
+      "id": "A-58, A-64, A-65, A-66, A-67, A-77, A-7…",
       "path": "README.md",
-      "title": "ReliveInventory 0.3.0 reads PCI, SMBIOS, FMP and ESRT, with A-04 still unrun",
+      "title": "Installed Windows 11 boots offline",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "ReliveInventory 0.3.0 lists PCI identity, whitelisted SMBIOS types 0 to 3, FMP with lowest and last-attempt fields, and ESRT, and its builds are reproducible (A-01 to A-10). Fictional PCI-linked FMP/ESRT fixtures work, malformed data stays bounded, and a fresh boot shows nothing left behind (A-01 to A-10); two machines differing only in the fictional board version are told apart exactly (A-34, A-35). A-04 itself, a PCI revision change, is unrun, and there is no malformed-SMBIOS fixture."
+      "statement": "Windows 11 installs unattended under WHPX (A-58), signs in and shuts down cleanly (A-64, A-65); its settled disk boots to the lock screen six of six times, in 10 s with one vCPU and 15 s with two (A-66), and two of two times after the RELIVE inventory in the same boot (A-80). Restarts work with one vCPU (A-67) and, with --cold-restarts, with two (A-77 forced, A-79 requested by Windows)."
     },
     {
-      "id": "T1, T2",
+      "id": "H2, H3",
       "path": "README.md",
-      "title": "The emulated twin matches the recorded Windows SMBIOS, ESRT and FMP view",
+      "title": "Windows-side physical snapshot of the owner's PC",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The twin of the owner's PC matches the recorded Windows view for SMBIOS (T1) and for ESRT and FMP, including the lowest and last-attempt fields (T2). The repository says the physical H4/H5 comparison remains preregistered as E4/T3 and awaits the owner's reboot."
+      "statement": "A read-only Windows-side snapshot of the owner's PC recorded a Gigabyte Z690 GAMING X DDR4 with AMI BIOS F31b and four ESRT entries (H3). A boot stick was built, rehearsed in QEMU, written, and amended to inventory 0.3.0 before the session (H2)."
     },
     {
-      "id": "H3",
+      "id": "I-0005 / T1, T2",
       "path": "README.md",
-      "title": "One Windows-side snapshot records the owner's PC and four ESRT entries",
+      "title": "Emulated twin reproduces the recorded Windows view of the owner's PC",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The physical read-only snapshot records a Gigabyte Z690 GAMING X DDR4 with AMI BIOS F31b and four ESRT entries (H3). The UEFI-shell and Linux views (H4, H5) wait for one reboot by the owner."
+      "statement": "Machine profile format v1 has a validator; a twin of the owner's PC matches the recorded Windows view for SMBIOS (T1), ESRT and FMP including the lowest and last-attempt fields (T2), while the RELIVE OVMF image builds reproducibly and installs nothing without a valid profile. Comparison with the physical H4/H5 views and Windows' own view of the twin remains open."
     },
     {
-      "id": "H-R1, A-74, D-0007",
+      "id": "I-0001",
       "path": "README.md",
-      "title": "A QEMU/WHPX warm-reset defect forces cold restarts with two vCPUs",
+      "title": "Browser model of BIOS discovery, approval, restart, POST confirmation and recovery",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Two vCPUs under WHPX need --cold-restarts because a QEMU/WHPX defect leaves the second vCPU running at a warm reset (H-R1, reproduced without Windows in A-74). The repository says this is avoided, not fixed (D-0007)."
+      "statement": "The browser prototype models BIOS discovery, approval, restart, POST confirmation and independent recovery, including failures, and passes 22 of 22 model tests (I-0001). It is abstract only: no real flash, trust, power loss or hardware I/O."
+    },
+    {
+      "id": "H-R1, A-74",
+      "path": "README.md",
+      "title": "QEMU/WHPX defect at warm reset with two vCPUs",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "With two vCPUs under WHPX, a QEMU defect leaves the second vCPU running at a warm reset (H-R1), reproduced without Windows in A-74; it is avoided with --cold-restarts, not fixed (D-0007)."
     },
     {
       "id": "A-69 to A-73",
       "path": "README.md",
-      "title": "A Debian guest aborts QEMU at a forced reset under WHPX",
+      "title": "Debian guest aborts QEMU at a forced reset under WHPX",
       "type": "summary",
-      "status": "supported",
+      "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository records that a Debian guest aborts QEMU at a forced reset under WHPX (A-69 to A-73). This remains a known limit and a 0.2 loose end."
+      "statement": "A Debian guest aborts QEMU at a forced reset under WHPX (A-69 to A-73), recorded as a known limit and an open 0.2 loose end."
+    },
+    {
+      "id": "Q-0001",
+      "path": "questions/Q-0001.md",
+      "title": "Windows Setup was not shown in A-20 to A-24",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Windows Setup was not shown in A-20 through A-24; A-23 was inconclusive and A-24, a no-input 180-second run, showed the optical boot prompt and OVMF Boot0001 timeout. Repeated-key interference is not a sufficient explanation, so the cause remains open, and A-04 remains unrun."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Offline boot independent of external services is an assumption, not a measurement",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The design requires a healthy supported PC to boot from its local baseline without contacting an external service, but this is an author design requirement, not a measured property. Every ordinary boot run in I-0002 used -net none, and installed Debian and Windows 11 reached login or lock screens with no network, also after the RELIVE inventory in the same boot (A-31, A-32, A-37, A-38, A-41, A-66, A-80); because this is not a hardware measurement, the repository keeps the status as assumed."
+    },
+    {
+      "id": "C-0004",
+      "path": "claims/C-0004.md",
+      "title": "A recoverable pre-boot motherboard BIOS update path is conjectured, not demonstrated",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "C-0004 conjectures that, for a supported subset of motherboards, an optional UEFI maintenance coordinator can identify its own exact platform, import authorized compatible BIOS/UEFI packages, obtain approval and delegate activation to a supported recoverable platform update engine without OS or mandatory internet. No platform firmware write or recovery experiment has been performed; I-0002 is partial read-only virtual-machine evidence, not proof of this claim."
     },
     {
       "id": "C-0001",
@@ -116,29 +138,7 @@
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "C-0001 conjectures that a supported subset of PC devices can be updated by an optional UEFI maintenance coordinator without changing the OS kernel. Its evidence section says the prior-art reading queue is pending and there is no real experiment yet."
-    },
-    {
-      "id": "C-0002",
-      "path": "claims/C-0002.md",
-      "title": "Normal boot independence remains an assumption, not a measured property",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The design requires a healthy supported PC to boot from its local baseline without contacting an external service. Every ordinary boot run in I-0002 used -net none, and installed Debian and Windows 11 reached login or lock screens with no network, also after the RELIVE inventory (A-31, A-32, A-37, A-38, A-41, A-66, A-80). The repository says this is consistent with the requirement but not a hardware measurement, so the status stays assumed."
-    },
-    {
-      "id": "I-0001",
-      "path": "README.md",
-      "title": "The browser model passes 22 of 22 tests but is abstract only",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The README reports a browser prototype of BIOS discovery, approval, restart, POST confirmation and independent recovery, including failures, with 22/22 model tests (I-0001). It is abstract only and accesses no real flash, trust, power loss or hardware I/O."
+      "statement": "C-0001 conjectures that a supported subset of PC devices can be updated by an optional UEFI maintenance coordinator without changing the OS kernel. Its evidence is a prior-art reading queue with no real experiment yet."
     }
   ],
   "overturned": [],
@@ -146,7 +146,17 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Q-0001: Which real consumer devices expose usable pre-boot update interfaces?",
+      "title": "Q-0006: Can a motherboard update its own BIOS/UEFI through a recoverable, owner-controlled pre-boot path?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0007: How faithfully can an emulated machine reproduce a real PC's pre-boot identity, with H4/H5 and E4 still pending?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0001: Which real consumer devices expose usable pre-boot update interfaces, and why did A-20 to A-24 not show Windows Setup?",
       "needs": []
     },
     {
@@ -158,27 +168,17 @@
       "id": "",
       "title": "Q-0003: Can factory-resident baseline support work across OS families without per-kernel binary drivers?",
       "needs": []
-    },
-    {
-      "id": "",
-      "title": "Q-0006: Can a motherboard update its own BIOS/UEFI through a recoverable, owner-controlled pre-boot path?",
-      "needs": []
-    },
-    {
-      "id": "",
-      "title": "Q-0007: How faithfully can an emulated machine reproduce a real PC's pre-boot identity?",
-      "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "782f5026f800569255f466b3c148fc61672ee68c",
-    "generator": 2,
+    "sha": "907cfe4bce13b3601e1c7a80b2cf6768a779931c",
+    "generator": 3,
     "name": "RELIVE",
     "url": "https://github.com/clickbytes/RELIVE",
     "description": "",
     "pushed": "2026-12-08",
     "stale": false,
-    "read_sha": "782f5026f800569255f466b3c148fc61672ee68c"
+    "read_sha": "907cfe4bce13b3601e1c7a80b2cf6768a779931c"
   }
 }

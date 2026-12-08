@@ -8,32 +8,32 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 1 | 1 | 2026-12-08 |
-| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 1 | 1 | 2026-12-08 |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | – | – | – | 0 | 1 | 2026-12-08 |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 11 | 0 | 2 | 1 | 2026-12-08 |
+| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 1 | 2026-12-08 |
+| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-08 |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-08 |
+| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 11 | 1 | 0 | 1 | 2026-12-08 |
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-08 |
-| [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.2.0 | 6 | 0 | 2 | 21 | 2026-12-08 |
-| [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 1 | 1 | 2026-12-08 |
-| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 1 | 0 | 2026-12-08 |
-| [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-06 |
+| [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-08 |
+| [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-08 |
+| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 0 | 0 | 2026-12-08 |
+| [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-08 |
 
 ## [SEED](https://github.com/clickbytes/SEED)
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED, with observables O_k = F_k(λ; K) from one decoder and one parameter λ. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, λ_H(M_Pl) = 0 and β_λ(M_Pl) = 0, which removes one input and ties the Higgs mass to the top mass.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
 
-- **Open questions (5):** Does any short list of inputs reproduce the measured constants with net gain above 10 bits and a sealed prediction that came true?; Is the FOUNDATION condition λ_H = β_λ = 0 at M_Pl correct, and how can F2 be met given β_λ = +1.3·10⁻⁴ at 170.97 GeV in the Standard Model…; What populates the desert below M_Pl, and which candidate supplies the positive transfer of about +0.010, five budgets, in λ_H?; …
+- **Open questions (5):** Can any candidate seed meet all three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness?; What fills the desert below the Planck scale, and can it supply the +0.010 transfer in lambda_H?; How are the hierarchy v/M_Pl and the cosmological term explained?; …
 - **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
 
 *is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter.*
 
-> The project proposes to write 'the desert is empty' as one number, |D| < B with B = 0.0019 in λ(M_Pl) = λ_SM(M_Pl) + D, and to test it by using the top-quark mass as a meter for D when λ(M_Pl) = 0. It continues SEED's FOUNDATION conditions F1 (λ(M_Pl) = 0) and F2 (β_λ(M_Pl) = 0) and studies what can and cannot be tested about the empty desert.
+> The project treats the absence of new physics between the top quark (173 GeV) and the Planck scale (10^19 GeV) as a single budget: λ(M_Pl) = λ_SM(M_Pl) + D, with "the desert is empty" meaning |D| < B = 0.0019. If λ vanishes at the Planck scale, the top-quark mass becomes a meter for D. It names FOUNDATION as λ(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2), and asks which residents can supply D and whether the condition can be tested.
 
-- **Open questions (5):** Whether FOUNDATION's second condition F2 (β_λ(M_Pl) = 0) should be demanded at all.; The sign of the Higgs-inflation jump in 1412.3811 eq. 15 and the scalaron coupling.; How the top-quark mass is defined for the meter; the reading depends on it.; …
+- **Open questions (5):** Whether λ(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2) actually hold, and whether F2 should be demanded at all.; Whether a future threshold scan of top-quark pairs confirms the positive meter reading or misses E14, and by what size and sign.; Which admissible filler is indicated—the vacuum-value singlet, the SMASH axion, or the scalaron—since the data do not choose.; …
 - **Relations:** imported by mass-confusion; continues SEED; imported by THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED
 
@@ -41,17 +41,17 @@ Back to [all domains](../STATUS.md).
 
 *axion, vacuum, early universe: three meters for one scalar in the desert.*
 
+- **Open questions (1):** What is the hypothesis, stated so that an observation could refute it?
 - **Relations:** imports dessert (proposed); imports THEORY-OF-OBJECTIVITY (proposed)
 - **Git submodules:** dessert, THEORY-OF-OBJECTIVITY
-- *Not read by the index yet.*
 
 ## [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY)
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-> The repository presents the project as a proposal, not a confirmed theory, and proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once, applied to five changes: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. It proposes that an objective theory contains no absolute structure except the causal class, with general relativity as the sector in which changes 2 to 5…
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The proposal is that five changes of description belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. Read as a selection rule, an objective theory contains no absolute structure except the causal class, with general relativity as the sector in which changes 2 to 5 are frozen.
 
-- **Open questions (5):** Which form of the closure for Λ is correct, the global form with ΔΛ = 0 or the local form (O5)?; Does ⟨T⟩ count ticks for quantum fields in a general state, and does frame equivalence (E2) hold quantum mechanically?; Can the Dirac–Coulomb treatment be extended to relativistic bound states beyond it and to non-stationary systems?; …
+- **Open questions (5):** Which form of the closure for Λ, global or local, is the author's open choice (O5)?; Do quantum fields in a general state count ticks, and does frame equivalence (E2) hold quantum mechanically?; What explains the hierarchy v/M_Pl, which is an input everywhere?; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 
@@ -72,8 +72,7 @@ Back to [all domains](../STATUS.md).
 
 > The change in delay in the OPERA GPS-fibre-to-master-clock path caused by the improperly connected fibre is sufficient, within the published measurement uncertainties, to explain the difference between the corrected means of OPERA–LVD cosmic-muon timing in 2011 and January–March 2012.
 
-- **Last decision** (I-0003, 2026-12-03): Q-0004 is answered by C-0007; the independent-reference question Q-0005 is answered by C-0008.
-- **Open questions (1):** Can a period-matched LVD calibration bound the January–March 2012 reference shift?
+- **Last decision** (I-0004, 2026-12-03): Q-0006 is answered for the specified public search.
 - **Relations:** applies time-matters
 
 ## [time-will-tell](https://github.com/clickbytes/time-will-tell)

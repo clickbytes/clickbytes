@@ -8,17 +8,17 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [MOSAIC](https://github.com/clickbytes/MOSAIC) | `systems/MOSAIC` | – | 8 | 0 | 0 | 0 | 2026-12-06 |
+| [MOSAIC](https://github.com/clickbytes/MOSAIC) | `systems/MOSAIC` | – | 6 | 0 | 0 | 0 | 2026-12-06 |
 | [SENSILICA](https://github.com/clickbytes/SENSILICA) | `systems/SENSILICA` | 0.32.0 | 55 | 1 | 0 | 0 | 2026-12-07 |
 | [RELIVE](https://github.com/clickbytes/RELIVE) | `systems/RELIVE` | – | 12 | 0 | 0 | 0 | 2026-12-08 |
-| [powershellx](https://github.com/clickbytes/powershellx) | `systems/powershellx` | – | 1 | 0 | 0 | 0 | 2026-12-08 |
+| [powershellx](https://github.com/clickbytes/powershellx) | `systems/powershellx` | – | 2 | 0 | 0 | 0 | 2026-12-08 |
 | [UUL](https://github.com/clickbytes/UUL) | `systems/UUL` | – | 0 | 0 | 0 | 0 | 2026-12-06 |
 
 ## [MOSAIC](https://github.com/clickbytes/MOSAIC)
 
 *where modularity and integration pay off in computing architectures.*
 
-> The project proposes to determine which partition of computational functions into physical and logical modules gives the best feasible tradeoffs under given workloads, resource limits and technology envelopes. It proposes that boundary economics is workload and technology dependent (H-0001), that separating logical from physical granularity may improve feasible frontiers (H-0002), and that joint placement/representation selection may outperform independent choices after search and migration cos…
+> MOSAIC proposes to discover the optimal boundaries of computing: given workloads, resource limits and a hardware technology envelope, it asks which partition of computational functions into physical and logical modules gives the best feasible tradeoffs, and whether joint algorithm/placement/configuration selection is useful beyond existing design-space exploration. It does not assume that modular, relational or active-memory hardware wins; a monolith is an eligible outcome.
 
 - **Open questions (5):** Where does crossing an interface dominate benefits of independent modules?; When does yield/reuse/repair savings outweigh packaging and communication overhead?; When is logical modularity with physical integration superior?; …
 
@@ -35,25 +35,23 @@ Back to [all domains](../STATUS.md).
 
 *BIOS/UEFI update and hardware maintenance life cycle.*
 
-> The first product candidate is an optional, motherboard-resident maintenance path for the motherboard's own BIOS/UEFI: identify the exact platform, discover or import a compatible authorized package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path. No OS, mandatory network or arbitrary SPI writes. For a subset of consumer PC components exposing supported pre-boot update mechanisms, a mo…
+> RELIVE proposes an optional, motherboard-resident maintenance path for the motherboard's own BIOS/UEFI: identify the exact platform, discover or import a compatible authorized package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path, without an OS, mandatory network or arbitrary SPI writes. More broadly, for a subset of consumer PC components exposing supported pre-boot update mechanism…
 
-- **Open questions (5):** Q-0001: Which real consumer devices expose usable pre-boot update interfaces?; Q-0002: Which failure/recovery and trust mechanisms suffice without new hardware?; Q-0003: Can factory-resident baseline support work across OS families without per-kernel binary drivers?; …
+- **Open questions (5):** Q-0006: Can a motherboard update its own BIOS/UEFI through a recoverable, owner-controlled pre-boot path?; Q-0007: How faithfully can an emulated machine reproduce a real PC's pre-boot identity, with H4/H5 and E4 still pending?; Q-0001: Which real consumer devices expose usable pre-boot update interfaces, and why did A-20 to A-24 not show Windows Setup?; …
 
 ## [powershellx](https://github.com/clickbytes/powershellx)
 
 *R6 of the Windows AOT paper: the shell and the management surface.*
 
-> powershellx is the reference implementation of research track R6 (the shell and the management surface) of the Windows AOT working paper. R6 proposes that a developer edition let the default shell be chosen at setup, keep Windows PowerShell 5.1 as a compatibility package, and expose a shell-neutral typed schema of management operations (mgmt.*) from which commands and language bindings are generated. Every statement is treated as a hypothesis until a tool in the repository measures it on Window…
+> R6 asks what the Windows command line would look like if every edition were composed ahead of time from a small base and packages, with a developer edition that lets the developer pick the default shell at setup while Windows PowerShell 5.1 remains a compatibility package. It proposes a shell-neutral, typed schema of management operations (mgmt.*) from which commands for any shell and bindings for any language are generated, alongside the paper's existing settings.*, user.*, and guardian.* name…
 
-- **Open questions (4):** Whether a developer edition can let the default shell be picked at setup without lock-in.; Whether Windows PowerShell 5.1 can remain as a compatibility package rather than the only door to system management.; Whether a shell-neutral, typed mgmt.* schema can generate commands for any shell and bindings for any language.; …
+- **Open questions (5):** What are the preregistered R6 hypotheses in docs/research-plan.md?; What does docs/adr/0001-r6-reference-implementation.md decide?; Whether the R6 hypotheses hold when measured on Windows 10 IoT Enterprise LTSC 2021.; …
 
 ## [UUL](https://github.com/clickbytes/UUL)
 
 *Unified User Layer of Windows AOT (empty).*
 
-> No repository files were included in the prompt, so no project proposal can be stated from the repository text.
-
-- **Open questions (1):** The prompt states that files are included below, but no file contents were provided.
+- **Open questions (1):** No repository files or repository text were included in the prompt, so no findings can be reported.
 
 ## Notes
 

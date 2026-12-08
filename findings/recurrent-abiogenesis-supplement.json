@@ -68,7 +68,7 @@
   "source": "project",
   "_index": {
     "sha": "b5d2ede61c911d0fb66c73a33ad46ecfd9dcff4b",
-    "generator": 2,
+    "generator": 3,
     "name": "recurrent-abiogenesis-supplement",
     "url": "https://github.com/clickbytes/recurrent-abiogenesis-supplement",
     "description": "Supplementary photogranule study, evidence catalogue and reproducible publication pipeline",

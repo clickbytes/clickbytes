@@ -6,10 +6,10 @@ One file per domain, in the domain's folder. The workspace is this repository wi
 
 | Domain | Projects | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Fundamental physics](physics/STATUS.md) | 9 | 299 | 5 | 9 | 52 | 2026-12-08 |
-| [Astrophysics and cosmic structure](astrophysics/STATUS.md) | 3 | 115 | 6 | 2 | 0 | 2026-12-08 |
-| [Origins of life and organised matter](origins/STATUS.md) | 9 | 289 | 10 | 6 | 43 | 2026-12-07 |
-| [Computation and relational formalisms](computation/STATUS.md) | 3 | 92 | 2 | 3 | 0 | 2026-12-08 |
-| [Hardware and systems](systems/STATUS.md) | 5 | 76 | 1 | 0 | 0 | 2026-12-08 |
+| [Fundamental physics](physics/STATUS.md) | 9 | 299 | 6 | 1 | 49 | 2026-12-08 |
+| [Astrophysics and cosmic structure](astrophysics/STATUS.md) | 3 | 114 | 6 | 0 | 0 | 2026-12-08 |
+| [Origins of life and organised matter](origins/STATUS.md) | 9 | 291 | 10 | 6 | 43 | 2026-12-07 |
+| [Computation and relational formalisms](computation/STATUS.md) | 3 | 90 | 4 | 0 | 0 | 2026-12-08 |
+| [Hardware and systems](systems/STATUS.md) | 5 | 75 | 1 | 0 | 0 | 2026-12-08 |
 | [Documents and AI tooling](tooling/STATUS.md) | 5 | 0 | 0 | 0 | 0 | 2026-12-07 |
 | [Lab infrastructure](lab/STATUS.md) | 1 | 0 | 0 | 0 | 1 | 2026-12-05 |

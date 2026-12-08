@@ -976,13 +976,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "60e0df0f32ebc834c2f6a71b1b9a79799a2a174c",
-    "generator": 2,
+    "sha": "6d72dc1f30c54548027bcc31215ed29b77021f82",
+    "generator": 3,
     "name": "GERG",
     "url": "https://github.com/clickbytes/GERG",
     "description": "",
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-08",
     "stale": false,
-    "read_sha": "60e0df0f32ebc834c2f6a71b1b9a79799a2a174c"
+    "read_sha": "6d72dc1f30c54548027bcc31215ed29b77021f82"
   }
 }

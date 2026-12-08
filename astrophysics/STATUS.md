@@ -8,17 +8,17 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 3 | 1 | 0 | 2026-12-08 |
-| [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 1 | 0 | 2026-12-08 |
+| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 8 | 3 | 0 | 0 | 2026-12-08 |
+| [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 0 | 0 | 2026-12-08 |
 | [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-07 |
 
 ## [quasars](https://github.com/clickbytes/quasars)
 
 *is the quasar the last stage of a black hole's life.*
 
-> The project proposes to test whether the quasar is the final stage of a black hole's life by separating three readings of "final": end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing and assembles a catalogue of black holes and quasars with provenance for every mass. It also registers H_C (relighting by a disrupted star or return from inside the horizon) and H_D (an inverse singularity or white hole) as research directi…
+> The project asks whether quasars are the final stage of a black hole's life, separating 'final' into end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing and assembles a catalogue of black holes and quasars with provenance for every mass. Its working reading is that a quasar is a phase of fuelled growth through which massive holes pass, followed by dormancy that can end, rather than the end of a black hole's existence or…
 
-- **Open questions (5):** Will the P1 and P2 literature check with DOIs confirm the abstract-level relighting and Soltan claims?; Can King's maximum-mass cutoff be tested once a virial-mass catalogue is reachable?; Is H_C2 viable for primordial holes after its Planck-star timescale exclusion?; …
+- **Open questions (5):** Do the reactivation cases (tidal-disruption flares, changing-look nuclei, Galactic-centre echoes) hold up under citation?; Does the Soltan argument make quasars an early stage of most massive holes?; Can King's maximum-mass cutoff be tested when a virial-mass catalogue is reachable?; …
 - **Relations:** spin-off of SEED; sibling of THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed)
 
 ## [GERG](https://github.com/clickbytes/GERG)

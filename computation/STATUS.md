@@ -8,9 +8,9 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 1 | 0 | 2026-12-08 |
-| [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 12 | 0 | 1 | 0 | 2026-12-08 |
-| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.27.0 | 67 | 2 | 1 | 0 | 2026-12-08 |
+| [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-08 |
+| [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 10 | 2 | 0 | 0 | 2026-12-08 |
+| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.27.0 | 67 | 2 | 0 | 0 | 2026-12-08 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)
 
@@ -26,9 +26,9 @@ Back to [all domains](../STATUS.md).
 
 *observable-directed relational computation, experimental.*
 
-> NOVA-X proposes observable-directed relational computation and a measurable, sound mechanism for goal-conditioned computation, adaptive representation, incremental updates and hardware execution, to reduce the work required for a specified result. It asks whether one bounded execution contract can discover, select, verify and maintain cheaper representations across computational domains. Exact persistent reduction is sufficient if Q=q∘R and R∘T_a=U_a∘R for all admitted states and inputs; approx…
+> NOVA-X proposes observable-directed relational computation and architectures that can reduce the work required for a specified result. It asks whether the same bounded execution contract can discover, select, verify and maintain cheaper representations across computational domains. The proposed differentiator is a measurable, sound mechanism for goal-conditioned computation, adaptive representation, incremental updates and hardware execution; existing techniques provide strong baselines and nov…
 
-- **Open questions (5):** Can one fixed execution contract reach H2 coverage of at least 20 of 24 frozen categories, given the current 6/24?; Can H3 parity reach at least 20/24 categories at no more than 1.25x a strong matched baseline, given the current 0/24 for the Python refere…; Can H4 specialization reach at least three categories at >=2x end-to-end speedup or <=0.5x energy to solution, given the current 0 categori…; …
+- **Open questions (5):** Are the H2-H5 targets reachable beyond the bounded pilot and current implementations?; Can independent replication be obtained, rather than only same-operator cross-platform portability?; Can energy to solution be measured with calibrated or physical evidence?; …
 - **Relations:** sibling of MATTER; continues NOVA
 
 ## [MATTER](https://github.com/clickbytes/MATTER)

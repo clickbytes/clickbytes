@@ -42,7 +42,15 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "In the article of Wu and others 2016 and in its supplementary file, no value gives the carbon of the particles as a share of their mass, by any method. Carbon is measured for the five waters only, as dissolved organic carbon in ppm of the water (Supplementary Table S1). What the article says of the particles' composition either leaves carbon out or names it without an amount: - The elements seen…"
+      "statement": "In the article of Wu and others 2016 and in its supplementary file, no value gives the carbon of the particles as a share of their mass, by any method. Carbon is measured for the five waters only, as dissolved organic carbon in ppm of the water (Supplementary Table S1). What the article says of the particles' composition either leaves carbon out or names it without an amount: - The elements seen…",
+      "cites": [
+        "wu2016",
+        "wu2016supp"
+      ],
+      "dois": [
+        "10.1038/srep28817",
+        "10.1038/srep28817"
+      ]
     },
     {
       "id": "C-0002",
@@ -53,7 +61,15 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "In the text of the article of Reche and others 2025 held here, and in its supplementary spreadsheet, no value gives the carbon of the particles, their mass, or carbon as a share of anything. The one measurement of carbon is the dissolved organic carbon of the two lake waters, 18.2 and 4.2 mg per litre of water. The spreadsheet holds sizes by light scattering and no cell of text on carbon or on ma…"
+      "statement": "In the text of the article of Reche and others 2025 held here, and in its supplementary spreadsheet, no value gives the carbon of the particles, their mass, or carbon as a share of anything. The one measurement of carbon is the dissolved organic carbon of the two lake waters, 18.2 and 4.2 mg per litre of water. The spreadsheet holds sizes by light scattering and no cell of text on carbon or on ma…",
+      "cites": [
+        "reche2025",
+        "reche2025data"
+      ],
+      "dois": [
+        "10.1007/s10533-025-01284-x",
+        "10.1007/s10533-025-01284-x"
+      ]
     },
     {
       "id": "C-0003",
@@ -64,7 +80,15 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "Of the five waters of Wu and others 2016, four showed a size increase that the authors mark as significant after filtration through 0.22 µm and one week, and one, the water extract of soil, did not. The soil water holds 3.206 ppm of dissolved organic carbon: more than three of the four waters that formed particles (seawater 0.547, Jiaoxi spring 1.520, Wulai spring 1.436) and less than the fourth…"
+      "statement": "Of the five waters of Wu and others 2016, four showed a size increase that the authors mark as significant after filtration through 0.22 µm and one week, and one, the water extract of soil, did not. The soil water holds 3.206 ppm of dissolved organic carbon: more than three of the four waters that formed particles (seawater 0.547, Jiaoxi spring 1.520, Wulai spring 1.436) and less than the fourth…",
+      "cites": [
+        "wu2016",
+        "wu2016supp"
+      ],
+      "dois": [
+        "10.1038/srep28817",
+        "10.1038/srep28817"
+      ]
     },
     {
       "id": "C-0004",
@@ -75,7 +99,15 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "The supplementary spreadsheet of Reche and others 2025 holds, in its sheet `Exp. EDTA`, sizes by dynamic light scattering after a binder of cations (EDTA) was added at 2, 4, 6, 8 and 10 mmol/L, two vials at each: ten vials, 520 readings. The unit is a vial; a reading of the instrument is not an independent sample. The size falls as the concentration rises. Over the ten vials the rank correlation…"
+      "statement": "The supplementary spreadsheet of Reche and others 2025 holds, in its sheet `Exp. EDTA`, sizes by dynamic light scattering after a binder of cations (EDTA) was added at 2, 4, 6, 8 and 10 mmol/L, two vials at each: ten vials, 520 readings. The unit is a vial; a reading of the instrument is not an independent sample. The size falls as the concentration rises. Over the ten vials the rank correlation…",
+      "cites": [
+        "reche2025",
+        "reche2025data"
+      ],
+      "dois": [
+        "10.1007/s10533-025-01284-x",
+        "10.1007/s10533-025-01284-x"
+      ]
     },
     {
       "id": "C-0005",
@@ -86,7 +118,13 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "In the supplementary spreadsheet of Reche and others 2025, the smallest size of any of the ten vials after the binder is 1674 nm by the mean of its readings, 1257 nm by their median and 1606 nm by the source's own vial mean. All three are at the highest concentration, 10 mmol/L. The source's own mean size of the same water at the start of the first phase, before anything had assembled, is 543 nm…"
+      "statement": "In the supplementary spreadsheet of Reche and others 2025, the smallest size of any of the ten vials after the binder is 1674 nm by the mean of its readings, 1257 nm by their median and 1606 nm by the source's own vial mean. All three are at the highest concentration, 10 mmol/L. The source's own mean size of the same water at the start of the first phase, before anything had assembled, is 543 nm…",
+      "cites": [
+        "reche2025data"
+      ],
+      "dois": [
+        "10.1007/s10533-025-01284-x"
+      ]
     },
     {
       "id": "C-0006",
@@ -97,7 +135,15 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "The supplementary spreadsheet of Reche and others 2025 holds sizes after the binder at five concentrations, 2, 4, 6, 8 and 10 mmol/L, two vials at each (its sheet `Exp. EDTA`, and the block `Experimento EDTA` of its sheet `Final Data`). The text of the article names two concentrations, 10 mmol/L in its first experiment and 6 mmol/L in its second, and no series: a search of the text for 2, 4 or 8…"
+      "statement": "The supplementary spreadsheet of Reche and others 2025 holds sizes after the binder at five concentrations, 2, 4, 6, 8 and 10 mmol/L, two vials at each (its sheet `Exp. EDTA`, and the block `Experimento EDTA` of its sheet `Final Data`). The text of the article names two concentrations, 10 mmol/L in its first experiment and 6 mmol/L in its second, and no series: a search of the text for 2, 4 or 8…",
+      "cites": [
+        "reche2025",
+        "reche2025data"
+      ],
+      "dois": [
+        "10.1007/s10533-025-01284-x",
+        "10.1007/s10533-025-01284-x"
+      ]
     },
     {
       "id": "C-0007",
@@ -108,7 +154,17 @@
       "novelty": "known",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "The share of a solid's iron said to be exchanged with dissolved iron, when it is computed from the fraction of the label left in the dissolved iron, is the output of a model and not a measurement of exchange. The model is that a share x of the solid's iron and all of the added iron form one pool mixed evenly, and that the rest of the solid takes no part: x = N_added (f_spike - f) / (N_solid (f -…"
+      "statement": "The share of a solid's iron said to be exchanged with dissolved iron, when it is computed from the fraction of the label left in the dissolved iron, is the output of a model and not a measurement of exchange. The model is that a share x of the solid's iron and all of the added iron form one pool mixed evenly, and that the rest of the solid takes no part: x = N_added (f_spike - f) / (N_solid (f -…",
+      "cites": [
+        "thomasarrigo2018si",
+        "thomasarrigo2017si",
+        "zhou2018si"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03206.s001",
+        "10.1021/acs.est.7b01495.s001",
+        "10.1021/acs.est.8b03407.s001"
+      ]
     },
     {
       "id": "C-0008",
@@ -119,7 +175,15 @@
       "novelty": "known",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "The measure stated in C-0007, applied to the amounts and isotope fractions printed in Tables S4 to S6 of the supporting information of ThomasArrigo and others 2017, gives back the column of iron atoms exchanged that the authors print beside them. There are 56 printed values: eight series, each at seven times from 3 to 168 hours. All 56 are given back within 0.5 percentage points and 51 within 0.1…"
+      "statement": "The measure stated in C-0007, applied to the amounts and isotope fractions printed in Tables S4 to S6 of the supporting information of ThomasArrigo and others 2017, gives back the column of iron atoms exchanged that the authors print beside them. There are 56 printed values: eight series, each at seven times from 3 to 168 hours. All 56 are given back within 0.5 percentage points and 51 within 0.1…",
+      "cites": [
+        "thomasarrigo2017si",
+        "thomasarrigo2018si"
+      ],
+      "dois": [
+        "10.1021/acs.est.7b01495.s001",
+        "10.1021/acs.est.8b03206.s001"
+      ]
     },
     {
       "id": "C-0009",
@@ -130,7 +194,13 @@
       "novelty": "known",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "Six solids were reacted for 840 hours with dissolved iron(II) at three doses (S-0006). The fraction of ferrihydrite that X-ray diffraction finds at the end, over the fraction it found at the start, in percent: | Solid | Carbon, % of dry mass | Carbon per iron, mol/mol | 0.5 mmol/L | 1.0 mmol/L | 5.0 mmol/L | | --- | --- | --- | --- | --- | --- | | ferrihydrite alone (`Fh`) | 0.1 | 0.01 | 25.1 | 2…"
+      "statement": "Six solids were reacted for 840 hours with dissolved iron(II) at three doses (S-0006). The fraction of ferrihydrite that X-ray diffraction finds at the end, over the fraction it found at the start, in percent: | Solid | Carbon, % of dry mass | Carbon per iron, mol/mol | 0.5 mmol/L | 1.0 mmol/L | 5.0 mmol/L | | --- | --- | --- | --- | --- | --- | | ferrihydrite alone (`Fh`) | 0.1 | 0.01 | 25.1 | 2…",
+      "cites": [
+        "thomasarrigo2018si"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03206.s001"
+      ]
     },
     {
       "id": "C-0010",
@@ -141,7 +211,17 @@
       "novelty": "reformulation",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "For the two coprecipitates of ferrihydrite with polygalacturonic acid that hold the most carbon, `Fh-PGA_1.2` (11.5 percent of dry mass, 1.19 moles per mole of iron) and `Fh-PGA_2.5` (16.7 percent, 2.47), reacted for 840 hours with 5.0 mmol/L of dissolved iron(II) enriched in iron-57 on 10 mmol/L of solid iron, the tables of the source give the following without any model of mixing (D-0002, point…"
+      "statement": "For the two coprecipitates of ferrihydrite with polygalacturonic acid that hold the most carbon, `Fh-PGA_1.2` (11.5 percent of dry mass, 1.19 moles per mole of iron) and `Fh-PGA_2.5` (16.7 percent, 2.47), reacted for 840 hours with 5.0 mmol/L of dissolved iron(II) enriched in iron-57 on 10 mmol/L of solid iron, the tables of the source give the following without any model of mixing (D-0002, point…",
+      "step": "keeping",
+      "shown": "with-life",
+      "cites": [
+        "thomasarrigo2018si",
+        "thomasarrigo2018"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03206.s001",
+        "10.1021/acs.est.8b03206"
+      ]
     },
     {
       "id": "C-0011",
@@ -152,7 +232,15 @@
       "novelty": "reformulation",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "ThomasArrigo and others 2018 measured the reacted solids by a second method, Mössbauer spectroscopy at 5 K, and print for each fitted spectrum the share of the signal in each kind of site (their Table S11). For the two coprecipitates richest in carbon there are five fitted spectra: | Solid, dose | Signal in lepidocrocite-like sites, % | Lepidocrocite by diffraction at 840 hours, % | Added iron as…"
+      "statement": "ThomasArrigo and others 2018 measured the reacted solids by a second method, Mössbauer spectroscopy at 5 K, and print for each fitted spectrum the share of the signal in each kind of site (their Table S11). For the two coprecipitates richest in carbon there are five fitted spectra: | Solid, dose | Signal in lepidocrocite-like sites, % | Lepidocrocite by diffraction at 840 hours, % | Added iron as…",
+      "cites": [
+        "thomasarrigo2018si",
+        "thomasarrigo2018"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03206.s001",
+        "10.1021/acs.est.8b03206"
+      ]
     },
     {
       "id": "C-0012",
@@ -163,7 +251,13 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "One of the six solids of ThomasArrigo and others 2018 is not made in the laboratory: a floc from a peatland, sieved under 40 µm (`Floc 5S`), with 18.1 percent carbon of dry mass and 2.18 moles of carbon per mole of iron. By diffraction it starts as 56.50 percent ferrihydrite, 35.71 percent lepidocrocite and 6.23 percent goethite. After 840 hours with dissolved iron(II): | Added iron(II), mmol/L |…"
+      "statement": "One of the six solids of ThomasArrigo and others 2018 is not made in the laboratory: a floc from a peatland, sieved under 40 µm (`Floc 5S`), with 18.1 percent carbon of dry mass and 2.18 moles of carbon per mole of iron. By diffraction it starts as 56.50 percent ferrihydrite, 35.71 percent lepidocrocite and 6.23 percent goethite. After 840 hours with dissolved iron(II): | Added iron(II), mmol/L |…",
+      "cites": [
+        "thomasarrigo2018si"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03206.s001"
+      ]
     },
     {
       "id": "C-0013",
@@ -174,7 +268,17 @@
       "novelty": "known",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "In ThomasArrigo and others 2017 the dissolved iron(II) added was 0.1 mmol/L, under one percent of the iron of the solid it met. After 168 hours at pH 7 the share of the solid's iron exchanged, as the authors print it (the measure of C-0007), was: | Solid | Carbon, % of dry mass | Carbon per iron, mol/mol | Added iron, % of the solid's iron | Exchanged, % | | --- | --- | --- | --- | --- | | ferrih…"
+      "statement": "In ThomasArrigo and others 2017 the dissolved iron(II) added was 0.1 mmol/L, under one percent of the iron of the solid it met. After 168 hours at pH 7 the share of the solid's iron exchanged, as the authors print it (the measure of C-0007), was: | Solid | Carbon, % of dry mass | Carbon per iron, mol/mol | Added iron, % of the solid's iron | Exchanged, % | | --- | --- | --- | --- | --- | | ferrih…",
+      "cites": [
+        "thomasarrigo2017si",
+        "thomasarrigo2018si",
+        "thomasarrigo2017"
+      ],
+      "dois": [
+        "10.1021/acs.est.7b01495.s001",
+        "10.1021/acs.est.8b03206.s001",
+        "10.1021/acs.est.7b01495"
+      ]
     },
     {
       "id": "C-0014",
@@ -185,7 +289,15 @@
       "novelty": "known",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "Zhou and others 2018 precipitated ferrihydrite with five kinds of natural organic matter, all at an intended molar ratio of carbon to iron of 1.6, and reacted the solids with dissolved iron(II). Their Table S2 gives the ratio as measured and the minerals at the end: | Organic matter | Carbon per iron as measured, mol/mol | Minerals at the end | | --- | --- | --- | | Pahokee Peat humic acid | 1.6…"
+      "statement": "Zhou and others 2018 precipitated ferrihydrite with five kinds of natural organic matter, all at an intended molar ratio of carbon to iron of 1.6, and reacted the solids with dissolved iron(II). Their Table S2 gives the ratio as measured and the minerals at the end: | Organic matter | Carbon per iron as measured, mol/mol | Minerals at the end | | --- | --- | --- | | Pahokee Peat humic acid | 1.6…",
+      "cites": [
+        "zhou2018si",
+        "zhou2018"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03407.s001",
+        "10.1021/acs.est.8b03407"
+      ]
     },
     {
       "id": "C-0015",
@@ -196,7 +308,13 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "Table S2 of the supporting information of Zhou and others 2018 has a column headed as the carbon content of the solid, in percent. Its note says the values are calculated from the molar ratio of carbon to iron, with the mineral taken as FeOOH. They are not measurements of carbon per mass of the solid. Recomputed here from the measured ratio in two ways, in percent: | Organic matter | Printed | Ca…"
+      "statement": "Table S2 of the supporting information of Zhou and others 2018 has a column headed as the carbon content of the solid, in percent. Its note says the values are calculated from the molar ratio of carbon to iron, with the mineral taken as FeOOH. They are not measurements of carbon per mass of the solid. Recomputed here from the measured ratio in two ways, in percent: | Organic matter | Printed | Ca…",
+      "cites": [
+        "zhou2018si"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03407.s001"
+      ]
     },
     {
       "id": "C-0016",
@@ -207,7 +325,17 @@
       "novelty": "unknown",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "The carbon of every iron solid read in this iteration, stated as D-0002 requires: | Solid | Carbon | Numerator and denominator | Unit observed | | --- | --- | --- | --- | | ferrihydrite alone (ThomasArrigo and others 2018) | 0.1 % | total carbon per mass of the freeze-dried solid | a batch | | the four coprecipitates with polygalacturonic acid (the same) | 0.6, 6.7, 11.5 and 16.7 % | the same | a…"
+      "statement": "The carbon of every iron solid read in this iteration, stated as D-0002 requires: | Solid | Carbon | Numerator and denominator | Unit observed | | --- | --- | --- | --- | | ferrihydrite alone (ThomasArrigo and others 2018) | 0.1 % | total carbon per mass of the freeze-dried solid | a batch | | the four coprecipitates with polygalacturonic acid (the same) | 0.6, 6.7, 11.5 and 16.7 % | the same | a…",
+      "cites": [
+        "thomasarrigo2018si",
+        "thomasarrigo2017si",
+        "zhou2018si"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03206.s001",
+        "10.1021/acs.est.7b01495.s001",
+        "10.1021/acs.est.8b03407.s001"
+      ]
     },
     {
       "id": "C-0017",
@@ -218,7 +346,15 @@
       "novelty": "known",
       "statement_check": "found in part",
       "introduced": "0.1.0",
-      "statement": "The mass of carbon over the mass of the repeating unit is 44.45 percent for cellulose, C6H10O5 (162.141 g/mol), and 40.92 percent for polygalacturonic acid, C6H8O6 (176.124 g/mol). The research prompt gives about 44.4 percent for cellulose, computed from the repeating unit, as an example to check. The calculation agrees with it. These are shares of a formula. Stated as D-0002 requires: carbon of…"
+      "statement": "The mass of carbon over the mass of the repeating unit is 44.45 percent for cellulose, C6H10O5 (162.141 g/mol), and 40.92 percent for polygalacturonic acid, C6H8O6 (176.124 g/mol). The research prompt gives about 44.4 percent for cellulose, computed from the repeating unit, as an example to check. The calculation agrees with it. These are shares of a formula. Stated as D-0002 requires: carbon of…",
+      "step": "atom",
+      "shown": "calculation",
+      "cites": [
+        "thomasarrigo2018si"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03206.s001"
+      ]
     },
     {
       "id": "C-0018",
@@ -229,7 +365,13 @@
       "novelty": "known",
       "statement_check": "not found",
       "introduced": "0.1.0",
-      "statement": "The research prompt of this repository gives, as an example to check, a carbon content of about 48 percent of the dry mass of cells of *Escherichia coli*, and names Table 1 of Bratbak and Dundas 1984 as its place. The statement is recorded here as the prompt gives it. It is the reference biomass against which the prompt asks a carbon share to be set, so nothing in this repository should be called…"
+      "statement": "The research prompt of this repository gives, as an example to check, a carbon content of about 48 percent of the dry mass of cells of *Escherichia coli*, and names Table 1 of Bratbak and Dundas 1984 as its place. The statement is recorded here as the prompt gives it. It is the reference biomass against which the prompt asks a carbon share to be set, so nothing in this repository should be called…",
+      "cites": [
+        "bratbak1984"
+      ],
+      "dois": [
+        "10.1128/aem.48.4.755-757.1984"
+      ]
     },
     {
       "id": "C-0019",
@@ -251,7 +393,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.1.0",
-      "statement": "Before the reaction, 2.12 percent of the iron of each of the six solids is iron-57, the share in naturally occurring iron. The source does not measure it for these solids: it takes it from its authors' earlier work and uses it in every calculation, and so does this repository. Every quantity here that separates new iron from old rests on it: the share of new iron in the solid, the old iron now di…"
+      "statement": "Before the reaction, 2.12 percent of the iron of each of the six solids is iron-57, the share in naturally occurring iron. The source does not measure it for these solids: it takes it from its authors' earlier work and uses it in every calculation, and so does this repository. Every quantity here that separates new iron from old rests on it: the share of new iron in the solid, the old iron now di…",
+      "cites": [
+        "thomasarrigo2018si",
+        "thomasarrigo2017si"
+      ],
+      "dois": [
+        "10.1021/acs.est.8b03206.s001",
+        "10.1021/acs.est.7b01495.s001"
+      ]
     },
     {
       "id": "C-0021",
@@ -284,7 +434,9 @@
       "novelty": "known",
       "statement_check": "not compared",
       "introduced": "0.2.0",
-      "statement": "The mass of carbon over the mass of the formula, for eight small compounds, with the two repeating units of C-0017 beside them: | Compound | Formula | Mass, g/mol | Carbon, % of mass | Taken here as | | --- | --- | --- | --- | --- | | methane | CH4 | 16.043 | 74.87 | known from places without life | | hydrogen cyanide | HCN | 27.026 | 44.44 | known from places without life | | formaldehyde | CH2O…"
+      "statement": "The mass of carbon over the mass of the formula, for eight small compounds, with the two repeating units of C-0017 beside them: | Compound | Formula | Mass, g/mol | Carbon, % of mass | Taken here as | | --- | --- | --- | --- | --- | | methane | CH4 | 16.043 | 74.87 | known from places without life | | hydrogen cyanide | HCN | 27.026 | 44.44 | known from places without life | | formaldehyde | CH2O…",
+      "step": "atom",
+      "shown": "calculation"
     },
     {
       "id": "C-0024",
@@ -328,7 +480,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Ménez and others 2018 reports evidence that aromatic amino acids were formed without living things, and then preserved, at depth in the altered mantle rock beneath the Atlantis Massif on the Mid-Atlantic Ridge. It says that until then the formation of amino acids without living things had not been demonstrated in any setting on the Earth, and that for hydrocarbons and carboxylic a…"
+      "statement": "The abstract of Ménez and others 2018 reports evidence that aromatic amino acids were formed without living things, and then preserved, at depth in the altered mantle rock beneath the Atlantis Massif on the Mid-Atlantic Ridge. It says that until then the formation of amino acids without living things had not been demonstrated in any setting on the Earth, and that for hydrocarbons and carboxylic a…",
+      "step": "small-compounds",
+      "shown": "earth",
+      "cites": [
+        "menez2018"
+      ],
+      "dois": [
+        "10.1038/s41586-018-0684-z"
+      ]
     },
     {
       "id": "C-0028",
@@ -339,7 +499,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Meng and others 2025 reports that when water at room temperature is sprayed as fine droplets into a gas of nitrogen, methane, carbon dioxide and ammonia, organic molecules form in which carbon is joined to nitrogen. The droplets carry opposite charges and discharge between themselves, with no voltage applied from outside."
+      "statement": "The abstract of Meng and others 2025 reports that when water at room temperature is sprayed as fine droplets into a gas of nitrogen, methane, carbon dioxide and ammonia, organic molecules form in which carbon is joined to nitrogen. The droplets carry opposite charges and discharge between themselves, with no voltage applied from outside.",
+      "step": "small-compounds",
+      "shown": "laboratory",
+      "cites": [
+        "meng2025"
+      ],
+      "dois": [
+        "10.1126/sciadv.adt8979"
+      ]
     },
     {
       "id": "C-0029",
@@ -350,7 +518,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Jerome and others 2022 reports that ribonucleoside triphosphates, incubated with rock glasses, are converted to strands of RNA that average 100 to 300 nucleotides in length. The rate it gives is 2 × 10^-3 picomoles of triphosphate joined each hour for each gram of glass, at 25 °C and pH 7.5, and the strands lasted for months. It concludes that such strands were available on the ea…"
+      "statement": "The abstract of Jerome and others 2022 reports that ribonucleoside triphosphates, incubated with rock glasses, are converted to strands of RNA that average 100 to 300 nucleotides in length. The rate it gives is 2 × 10^-3 picomoles of triphosphate joined each hour for each gram of glass, at 25 °C and pH 7.5, and the strands lasted for months. It concludes that such strands were available on the ea…",
+      "step": "chains",
+      "shown": "laboratory",
+      "cites": [
+        "jerome2022"
+      ],
+      "dois": [
+        "10.1089/ast.2022.0027"
+      ]
     },
     {
       "id": "C-0030",
@@ -361,7 +537,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Biebricher, Eigen and Luce 1986 reports that the replicase of the virus Q beta, given nucleoside triphosphates and no strand to copy, makes strands of RNA of defined lengths whose sequences are not repetitive and differ between experiments run under the same conditions. It reports that the enzyme joins the triphosphates into more or less random short strands. It says that the find…"
+      "statement": "The abstract of Biebricher, Eigen and Luce 1986 reports that the replicase of the virus Q beta, given nucleoside triphosphates and no strand to copy, makes strands of RNA of defined lengths whose sequences are not repetitive and differ between experiments run under the same conditions. It reports that the enzyme joins the triphosphates into more or less random short strands. It says that the find…",
+      "step": "copied",
+      "shown": "with-life",
+      "cites": [
+        "biebricher1986"
+      ],
+      "dois": [
+        "10.1038/321089a0"
+      ]
     },
     {
       "id": "C-0031",
@@ -372,7 +556,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Biebricher and Luce 1996 reports that the RNA polymerase of the virus T7, kept at a high concentration with its building blocks for a long time and with no strand to copy, gives rise to many different strands of RNA that the same enzyme then copies. The strands differed from sample to sample in size and in sequence, were 60 to 120 units long, and shared no common sequence. No such…"
+      "statement": "The abstract of Biebricher and Luce 1996 reports that the RNA polymerase of the virus T7, kept at a high concentration with its building blocks for a long time and with no strand to copy, gives rise to many different strands of RNA that the same enzyme then copies. The strands differed from sample to sample in size and in sequence, were 60 to 120 units long, and shared no common sequence. No such…",
+      "step": "copied",
+      "shown": "with-life",
+      "cites": [
+        "biebricher1996"
+      ],
+      "dois": [
+        "10.1002/j.1460-2075.1996.tb00712.x"
+      ]
     },
     {
       "id": "C-0032",
@@ -383,7 +575,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Liu and others 2020 reports ring molecules, built of units that hold amino acids and bases of nucleic acids, that copy themselves and grow exponentially. It says that the copying starts from units that hold a single base each, where earlier systems of this kind needed short strands made beforehand, and that the copying goes together with the gathering of the rings into ordered sta…"
+      "statement": "The abstract of Liu and others 2020 reports ring molecules, built of units that hold amino acids and bases of nucleic acids, that copy themselves and grow exponentially. It says that the copying starts from units that hold a single base each, where earlier systems of this kind needed short strands made beforehand, and that the copying goes together with the gathering of the rings into ordered sta…",
+      "step": "copied",
+      "shown": "laboratory",
+      "cites": [
+        "liu2020"
+      ],
+      "dois": [
+        "10.1021/jacs.9b10796"
+      ]
     },
     {
       "id": "C-0033",
@@ -394,7 +594,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Schaeffer and others 2022 reports that from a mixture of two synthetic molecules two different self-replicators emerge, and that over repeats of the experiment under the same conditions the two form in differing proportions. It puts the difference down to chance in the first forming of each copier."
+      "statement": "The abstract of Schaeffer and others 2022 reports that from a mixture of two synthetic molecules two different self-replicators emerge, and that over repeats of the experiment under the same conditions the two form in differing proportions. It puts the difference down to chance in the first forming of each copier.",
+      "step": "copied",
+      "shown": "laboratory",
+      "cites": [
+        "schaeffer2022"
+      ],
+      "dois": [
+        "10.1021/jacs.1c12591"
+      ]
     },
     {
       "id": "C-0034",
@@ -405,7 +613,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Gianni and others 2026 describes a strand of RNA of 45 nucleotides, found among random sequences, that joins building blocks of three nucleotides along a strand of RNA given to it, in ice. It reports that the strand makes its own complementary strand from a random pool of such building blocks, with 94.1 percent of the nucleotides right, and makes a copy of itself from building blo…"
+      "statement": "The abstract of Gianni and others 2026 describes a strand of RNA of 45 nucleotides, found among random sequences, that joins building blocks of three nucleotides along a strand of RNA given to it, in ice. It reports that the strand makes its own complementary strand from a random pool of such building blocks, with 94.1 percent of the nucleotides right, and makes a copy of itself from building blo…",
+      "step": "copied",
+      "shown": "laboratory",
+      "cites": [
+        "gianni2026"
+      ],
+      "dois": [
+        "10.1126/science.adt2760"
+      ]
     },
     {
       "id": "C-0035",
@@ -416,7 +632,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Katla, Lin and Pérez-Mercader 2025 reports that, in one vessel and under green light, a uniform mixture of molecules that do not assemble gives vesicles of a polymer that grow and multiply. It ascribes the faster-than-linear rise in their number to pieces thrown off by vesicles that were already there, and says that the vesicles of the second and later generations do the same."
+      "statement": "The abstract of Katla, Lin and Pérez-Mercader 2025 reports that, in one vessel and under green light, a uniform mixture of molecules that do not assemble gives vesicles of a polymer that grow and multiply. It ascribes the faster-than-linear rise in their number to pieces thrown off by vesicles that were already there, and says that the vesicles of the second and later generations do the same.",
+      "step": "copied",
+      "shown": "laboratory",
+      "cites": [
+        "katla2025"
+      ],
+      "dois": [
+        "10.1073/pnas.2412514122"
+      ]
     },
     {
       "id": "C-0036",
@@ -427,7 +651,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Mizuuchi, Furubayashi and Ichihashi 2022 reports a long experiment with RNA that is copied by a replicase which the RNA itself encodes. The RNA diversifies into several lineages that exist together, which the abstract calls hosts and parasites, and whose shares in the population swing at first and then settle. The final population holds five lineages, which act on one another in s…"
+      "statement": "The abstract of Mizuuchi, Furubayashi and Ichihashi 2022 reports a long experiment with RNA that is copied by a replicase which the RNA itself encodes. The RNA diversifies into several lineages that exist together, which the abstract calls hosts and parasites, and whose shares in the population swing at first and then settle. The final population holds five lineages, which act on one another in s…",
+      "step": "variation",
+      "shown": "with-life",
+      "cites": [
+        "mizuuchi2022"
+      ],
+      "dois": [
+        "10.1038/s41467-022-29113-x"
+      ]
     },
     {
       "id": "C-0037",
@@ -438,7 +670,13 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Handler and others 2009 reports that small rods of goethite, an oxide of iron, kept in water that holds dissolved iron(II), exchanged nearly all their iron atoms with the water over thirty days, as followed with a tracer isotope. No other mineral formed, and the size and the shape of the rods did not change appreciably."
+      "statement": "The abstract of Handler and others 2009 reports that small rods of goethite, an oxide of iron, kept in water that holds dissolved iron(II), exchanged nearly all their iron atoms with the water over thirty days, as followed with a tracer isotope. No other mineral formed, and the size and the shape of the rods did not change appreciably.",
+      "cites": [
+        "handler2009"
+      ],
+      "dois": [
+        "10.1021/es802402m"
+      ]
     },
     {
       "id": "C-0038",
@@ -449,7 +687,13 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Handler and others 2014 reports, from a model of mass balance applied to the group's measurements with a tracer isotope, that about 90 percent of the iron of goethite was exchanged with dissolved iron(II) at pH 7.5, in particles of two sizes alike, and that the mineral, the average size of the particles, their crystallinity and their reactivity were unchanged. At pH 5.0 much less…"
+      "statement": "The abstract of Handler and others 2014 reports, from a model of mass balance applied to the group's measurements with a tracer isotope, that about 90 percent of the iron of goethite was exchanged with dissolved iron(II) at pH 7.5, in particles of two sizes alike, and that the mineral, the average size of the particles, their crystallinity and their reactivity were unchanged. At pH 5.0 much less…",
+      "cites": [
+        "handler2014"
+      ],
+      "dois": [
+        "10.1021/es503084u"
+      ]
     },
     {
       "id": "C-0039",
@@ -460,7 +704,13 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Kondepudi, Kaufman and Singh 1990 reports that crystals of sodium chlorate come in two mirror forms although the dissolved compound has none; that from a solution left still the two forms appear in statistically equal numbers; and that from a stirred solution 99.7 percent of the crystals of one sample have the same form, one or the other. It puts this down to crystals bringing abo…"
+      "statement": "The abstract of Kondepudi, Kaufman and Singh 1990 reports that crystals of sodium chlorate come in two mirror forms although the dissolved compound has none; that from a solution left still the two forms appear in statistically equal numbers; and that from a stirred solution 99.7 percent of the crystals of one sample have the same form, one or the other. It puts this down to crystals bringing abo…",
+      "cites": [
+        "kondepudi1990"
+      ],
+      "dois": [
+        "10.1126/science.250.4983.975"
+      ]
     },
     {
       "id": "C-0040",
@@ -471,7 +721,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Petkova and others 2005 reports that fibrils formed by a peptide of 40 amino acids, the beta-amyloid peptide of Alzheimer's disease, come in forms that differ in their molecular structure; that slight differences in the conditions of growth decide which structure prevails; and that the form and the molecular structure are passed on when fibrils grow from seeds made beforehand."
+      "statement": "The abstract of Petkova and others 2005 reports that fibrils formed by a peptide of 40 amino acids, the beta-amyloid peptide of Alzheimer's disease, come in forms that differ in their molecular structure; that slight differences in the conditions of growth decide which structure prevails; and that the form and the molecular structure are passed on when fibrils grow from seeds made beforehand.",
+      "step": "copied",
+      "shown": "laboratory",
+      "cites": [
+        "petkova2005"
+      ],
+      "dois": [
+        "10.1126/science.1105850"
+      ]
     },
     {
       "id": "C-0041",
@@ -482,7 +740,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Schmitt-Kopplin and others 2010 reports that an analysis not aimed at chosen classes of compounds finds, in the organic matter that solvents take out of the Murchison meteorite under mild conditions, tens of thousands of different molecular compositions, which it says are likely to stand for millions of different structures. It says that this variety is high beside that of the com…"
+      "statement": "The abstract of Schmitt-Kopplin and others 2010 reports that an analysis not aimed at chosen classes of compounds finds, in the organic matter that solvents take out of the Murchison meteorite under mild conditions, tens of thousands of different molecular compositions, which it says are likely to stand for millions of different structures. It says that this variety is high beside that of the com…",
+      "step": "small-compounds",
+      "shown": "space",
+      "cites": [
+        "schmittkopplin2010"
+      ],
+      "dois": [
+        "10.1073/pnas.0912157107"
+      ]
     },
     {
       "id": "C-0042",
@@ -493,7 +759,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Glavin and others 2025 reports that samples brought back from the asteroid Bennu, kept from uncontrolled contact with the living things of the Earth, hold amino acids, among them 14 of the 20 that living things use, together with amines, carboxylic acids, aromatic hydrocarbons of several rings, and ring compounds of nitrogen that include all five bases of DNA and RNA. It reports a…"
+      "statement": "The abstract of Glavin and others 2025 reports that samples brought back from the asteroid Bennu, kept from uncontrolled contact with the living things of the Earth, hold amino acids, among them 14 of the 20 that living things use, together with amines, carboxylic acids, aromatic hydrocarbons of several rings, and ring compounds of nitrogen that include all five bases of DNA and RNA. It reports a…",
+      "step": "small-compounds",
+      "shown": "space",
+      "cites": [
+        "glavin2025"
+      ],
+      "dois": [
+        "10.1038/s41550-024-02472-9"
+      ]
     },
     {
       "id": "C-0043",
@@ -504,7 +778,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Glavin and others 2025 lists formaldehyde, a compound of one carbon atom, among the compounds detected in samples brought back from the asteroid Bennu."
+      "statement": "The abstract of Glavin and others 2025 lists formaldehyde, a compound of one carbon atom, among the compounds detected in samples brought back from the asteroid Bennu.",
+      "step": "one-carbon",
+      "shown": "space",
+      "cites": [
+        "glavin2025"
+      ],
+      "dois": [
+        "10.1038/s41550-024-02472-9"
+      ]
     },
     {
       "id": "C-0044",
@@ -515,7 +797,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Proskurowski and others 2008 reports that the hydrocarbons of one to four carbon atoms dissolved in the hydrogen-rich fluids that vent at the Lost City field, which lies in rock of the mantle, show a trend in the isotopes of their carbon and hydrogen that is compatible with their formation without living things, by reactions of the Fischer-Tropsch type. The hydrocarbon of one carb…"
+      "statement": "The abstract of Proskurowski and others 2008 reports that the hydrocarbons of one to four carbon atoms dissolved in the hydrogen-rich fluids that vent at the Lost City field, which lies in rock of the mantle, show a trend in the isotopes of their carbon and hydrogen that is compatible with their formation without living things, by reactions of the Fischer-Tropsch type. The hydrocarbon of one carb…",
+      "step": "one-carbon",
+      "shown": "earth",
+      "cites": [
+        "proskurowski2008"
+      ],
+      "dois": [
+        "10.1126/science.1151194"
+      ]
     },
     {
       "id": "C-0045",
@@ -526,7 +816,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Proskurowski and others 2008 reports that hydrocarbons of up to four carbon atoms, dissolved in the hydrogen-rich fluids that vent at the Lost City field, show a trend in the isotopes of their carbon and hydrogen that is compatible with their formation without living things, by reactions of the Fischer-Tropsch type. In a hydrocarbon of two to four carbon atoms carbon is joined to…"
+      "statement": "The abstract of Proskurowski and others 2008 reports that hydrocarbons of up to four carbon atoms, dissolved in the hydrogen-rich fluids that vent at the Lost City field, show a trend in the isotopes of their carbon and hydrogen that is compatible with their formation without living things, by reactions of the Fischer-Tropsch type. In a hydrocarbon of two to four carbon atoms carbon is joined to…",
+      "step": "small-compounds",
+      "shown": "earth",
+      "cites": [
+        "proskurowski2008"
+      ],
+      "dois": [
+        "10.1126/science.1151194"
+      ]
     },
     {
       "id": "C-0046",
@@ -537,7 +835,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Preiner and others 2020 reports that three minerals of hydrothermal vents, greigite, magnetite and awaruite, catalyse the reaction of carbon dioxide with hydrogen in alkaline water at 100 °C, and that among the products are formate, at up to 200 millimolar, methanol, at up to 100 micromolar, and methane. Each is a compound of one carbon atom."
+      "statement": "The abstract of Preiner and others 2020 reports that three minerals of hydrothermal vents, greigite, magnetite and awaruite, catalyse the reaction of carbon dioxide with hydrogen in alkaline water at 100 °C, and that among the products are formate, at up to 200 millimolar, methanol, at up to 100 micromolar, and methane. Each is a compound of one carbon atom.",
+      "step": "one-carbon",
+      "shown": "laboratory",
+      "cites": [
+        "preiner2020"
+      ],
+      "dois": [
+        "10.1038/s41559-020-1125-6"
+      ]
     },
     {
       "id": "C-0047",
@@ -548,7 +854,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Preiner and others 2020 reports, among the products of carbon dioxide and hydrogen on three minerals in alkaline water at 100 °C, acetate, at up to 100 micromolar, and pyruvate, at up to 10 micromolar. Acetate holds two carbon atoms and pyruvate three, joined to one another."
+      "statement": "The abstract of Preiner and others 2020 reports, among the products of carbon dioxide and hydrogen on three minerals in alkaline water at 100 °C, acetate, at up to 100 micromolar, and pyruvate, at up to 10 micromolar. Acetate holds two carbon atoms and pyruvate three, joined to one another.",
+      "step": "small-compounds",
+      "shown": "laboratory",
+      "cites": [
+        "preiner2020"
+      ],
+      "dois": [
+        "10.1038/s41559-020-1125-6"
+      ]
     },
     {
       "id": "C-0048",
@@ -559,7 +873,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Johnson and others 2008 reports that the extracts of a spark experiment of the 1950s, run in an apparatus that sent a mist of hot water into the spark flask, were found among the experimenter's material and analysed again, and that this apparatus had produced a wider variety of amino acids than the classic one."
+      "statement": "The abstract of Johnson and others 2008 reports that the extracts of a spark experiment of the 1950s, run in an apparatus that sent a mist of hot water into the spark flask, were found among the experimenter's material and analysed again, and that this apparatus had produced a wider variety of amino acids than the classic one.",
+      "step": "small-compounds",
+      "shown": "laboratory",
+      "cites": [
+        "johnson2008"
+      ],
+      "dois": [
+        "10.1126/science.1161527"
+      ]
     },
     {
       "id": "C-0049",
@@ -570,7 +892,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Powner, Gerland and Sutherland 2009 reports that activated ribonucleotides of the pyrimidine bases are formed in a short sequence of reactions from cyanamide, cyanoacetylene, glycolaldehyde, glyceraldehyde and inorganic phosphate, and that the sequence passes through neither free ribose nor the free bases. It says that the direct way, joining a base to ribose, does not occur at al…"
+      "statement": "The abstract of Powner, Gerland and Sutherland 2009 reports that activated ribonucleotides of the pyrimidine bases are formed in a short sequence of reactions from cyanamide, cyanoacetylene, glycolaldehyde, glyceraldehyde and inorganic phosphate, and that the sequence passes through neither free ribose nor the free bases. It says that the direct way, joining a base to ribose, does not occur at al…",
+      "step": "small-compounds",
+      "shown": "laboratory",
+      "cites": [
+        "powner2009"
+      ],
+      "dois": [
+        "10.1038/nature08013"
+      ]
     },
     {
       "id": "C-0050",
@@ -581,7 +911,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Furukawa and others 2019 reports evidence of ribose and of other sugars that living things need in three meteorites of the carbon-rich kind, and that the isotopes of the carbon of these sugars, rich in the heavy one, show that they are of origin beyond the Earth. From the mixture of five-carbon sugars, set beside the products of an experiment, it suggests that they formed by react…"
+      "statement": "The abstract of Furukawa and others 2019 reports evidence of ribose and of other sugars that living things need in three meteorites of the carbon-rich kind, and that the isotopes of the carbon of these sugars, rich in the heavy one, show that they are of origin beyond the Earth. From the mixture of five-carbon sugars, set beside the products of an experiment, it suggests that they formed by react…",
+      "step": "small-compounds",
+      "shown": "space",
+      "cites": [
+        "furukawa2019"
+      ],
+      "dois": [
+        "10.1073/pnas.1907169116"
+      ]
     },
     {
       "id": "C-0051",
@@ -592,7 +930,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Muchowska, Varma and Moran 2019 reports a network of reactions, with no enzyme and promoted by ferrous iron, in which pyruvate and glyoxylate in water build up 9 of the 11 compounds of the Krebs cycle of living things, among them all five from which living things build the rest of what they are made of. The compounds break down to carbon dioxide at the same time. With hydroxylamin…"
+      "statement": "The abstract of Muchowska, Varma and Moran 2019 reports a network of reactions, with no enzyme and promoted by ferrous iron, in which pyruvate and glyoxylate in water build up 9 of the 11 compounds of the Krebs cycle of living things, among them all five from which living things build the rest of what they are made of. The compounds break down to carbon dioxide at the same time. With hydroxylamin…",
+      "step": "small-compounds",
+      "shown": "laboratory",
+      "cites": [
+        "muchowska2019"
+      ],
+      "dois": [
+        "10.1038/s41586-019-1151-1"
+      ]
     },
     {
       "id": "C-0052",
@@ -603,7 +949,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Ferris and others 1996 reports that activated building blocks, nucleotides in one case and amino acids in the other, join in solution into short chains only, the longest typically of ten units, and that on mineral surfaces, a clay for the nucleotides and a clay or a phosphate mineral for the amino acids, chains of up to 55 units form when the building blocks are fed again and agai…"
+      "statement": "The abstract of Ferris and others 1996 reports that activated building blocks, nucleotides in one case and amino acids in the other, join in solution into short chains only, the longest typically of ten units, and that on mineral surfaces, a clay for the nucleotides and a clay or a phosphate mineral for the amino acids, chains of up to 55 units form when the building blocks are fed again and agai…",
+      "step": "chains",
+      "shown": "laboratory",
+      "cites": [
+        "ferris1996"
+      ],
+      "dois": [
+        "10.1038/381059a0"
+      ]
     },
     {
       "id": "C-0053",
@@ -614,7 +968,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Leman, Orgel and Ghadiri 2004 reports that carbonyl sulfide, which it calls a simple volcanic gas, brings about the formation of peptides from amino acids in water under mild conditions, and that, depending on the conditions and on what else is added, the yield of peptides reaches 80 percent within minutes to hours at room temperature."
+      "statement": "The abstract of Leman, Orgel and Ghadiri 2004 reports that carbonyl sulfide, which it calls a simple volcanic gas, brings about the formation of peptides from amino acids in water under mild conditions, and that, depending on the conditions and on what else is added, the yield of peptides reaches 80 percent within minutes to hours at room temperature.",
+      "step": "chains",
+      "shown": "laboratory",
+      "cites": [
+        "leman2004"
+      ],
+      "dois": [
+        "10.1126/science.1102722"
+      ]
     },
     {
       "id": "C-0054",
@@ -625,7 +987,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Forsythe and others 2015 reports that amino acids together with hydroxy acids, taken through cycles of wet and cool and of dry and hot, form chains that hold both ester links and amide links, and that with time the chains come to hold a larger share of amino acids, as ester links are broken by water and exchanged for amide links."
+      "statement": "The abstract of Forsythe and others 2015 reports that amino acids together with hydroxy acids, taken through cycles of wet and cool and of dry and hot, form chains that hold both ester links and amide links, and that with time the chains come to hold a larger share of amino acids, as ester links are broken by water and exchanged for amide links.",
+      "step": "chains",
+      "shown": "laboratory",
+      "cites": [
+        "forsythe2015"
+      ],
+      "dois": [
+        "10.1002/anie.201503792"
+      ]
     },
     {
       "id": "C-0055",
@@ -636,7 +1006,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Deamer 1986, a review, reports that non-polar substances were extracted from the Murchison meteorite and analysed, and that at least some of them can produce boundary structures which resemble membranes."
+      "statement": "The abstract of Deamer 1986, a review, reports that non-polar substances were extracted from the Murchison meteorite and analysed, and that at least some of them can produce boundary structures which resemble membranes.",
+      "step": "bodies",
+      "shown": "laboratory",
+      "cites": [
+        "deamer1986"
+      ],
+      "dois": [
+        "10.1007/BF01809809"
+      ]
     },
     {
       "id": "C-0056",
@@ -647,7 +1025,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Hanczyc, Fujikawa and Szostak 2003 reports that micelles of fatty acid turn into vesicles spontaneously and that particles of the clay montmorillonite speed this; that particles of clay, and RNA held on them, are often enclosed in the vesicles; and that the vesicles grow by taking in fatty acid supplied as micelles, and divide, without thinning what they hold, when they are presse…"
+      "statement": "The abstract of Hanczyc, Fujikawa and Szostak 2003 reports that micelles of fatty acid turn into vesicles spontaneously and that particles of the clay montmorillonite speed this; that particles of clay, and RNA held on them, are often enclosed in the vesicles; and that the vesicles grow by taking in fatty acid supplied as micelles, and divide, without thinning what they hold, when they are presse…",
+      "step": "bodies",
+      "shown": "laboratory",
+      "cites": [
+        "hanczyc2003"
+      ],
+      "dois": [
+        "10.1126/science.1089904"
+      ]
     },
     {
       "id": "C-0057",
@@ -658,7 +1044,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Katla, Lin and Pérez-Mercader 2025 reports that, in one vessel and under green light, a uniform mixture of molecules that do not assemble gives a polymer that gathers into vesicles, as seen under the microscope."
+      "statement": "The abstract of Katla, Lin and Pérez-Mercader 2025 reports that, in one vessel and under green light, a uniform mixture of molecules that do not assemble gives a polymer that gathers into vesicles, as seen under the microscope.",
+      "step": "bodies",
+      "shown": "laboratory",
+      "cites": [
+        "katla2025"
+      ],
+      "dois": [
+        "10.1073/pnas.2412514122"
+      ]
     },
     {
       "id": "C-0058",
@@ -669,7 +1063,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Boekhoven and others 2015 reports that synthetic molecules assemble for a time into materials, driven by the consumption of a chemical fuel, and that in these materials the rates of reaction and the amount of fuel, and not the composition at equilibrium, set properties such as the lifetime, the stiffness and the capacity to regenerate. The fibres of the material grow and shrink at…"
+      "statement": "The abstract of Boekhoven and others 2015 reports that synthetic molecules assemble for a time into materials, driven by the consumption of a chemical fuel, and that in these materials the rates of reaction and the amount of fuel, and not the composition at equilibrium, set properties such as the lifetime, the stiffness and the capacity to regenerate. The fibres of the material grow and shrink at…",
+      "step": "keeping",
+      "shown": "laboratory",
+      "cites": [
+        "boekhoven2015"
+      ],
+      "dois": [
+        "10.1126/science.aac6103"
+      ]
     },
     {
       "id": "C-0059",
@@ -680,7 +1082,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Sievers and von Kiedrowski 1994 reports strands of six units, derivatives of the units of DNA, that are made from halves of three units on strands already there. Two of the four strands are their own complement and two are each other's, and the four compete for the same four halves. It reports that the two that are each other's complement are made about as efficiently as those tha…"
+      "statement": "The abstract of Sievers and von Kiedrowski 1994 reports strands of six units, derivatives of the units of DNA, that are made from halves of three units on strands already there. Two of the four strands are their own complement and two are each other's, and the four compete for the same four halves. It reports that the two that are each other's complement are made about as efficiently as those tha…",
+      "step": "copied",
+      "shown": "laboratory",
+      "cites": [
+        "sievers1994"
+      ],
+      "dois": [
+        "10.1038/369221a0"
+      ]
     },
     {
       "id": "C-0060",
@@ -691,7 +1101,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Lee and others 1996 reports that a peptide of 32 amino acids, built on a part of a protein of yeast, acts as a template for its own making: it speeds the joining of two pieces, of 15 and of 17 amino acids, of which one carries a thioester, in dilute water at neutral pH. It describes the growth as parabolic: the first rate of making goes with the square root of the amount of peptid…"
+      "statement": "The abstract of Lee and others 1996 reports that a peptide of 32 amino acids, built on a part of a protein of yeast, acts as a template for its own making: it speeds the joining of two pieces, of 15 and of 17 amino acids, of which one carries a thioester, in dilute water at neutral pH. It describes the growth as parabolic: the first rate of making goes with the square root of the amount of peptid…",
+      "step": "copied",
+      "shown": "laboratory",
+      "cites": [
+        "lee1996"
+      ],
+      "dois": [
+        "10.1038/382525a0"
+      ]
     },
     {
       "id": "C-0061",
@@ -702,7 +1120,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Lincoln and Joyce 2009 reports two enzymes made of RNA, each of which brings about the making of the other from two pieces of RNA, four pieces in all. It reports that the pair multiplies exponentially, doubling in about an hour, in the absence of proteins or other biological materials, and that the multiplying can be continued indefinitely."
+      "statement": "The abstract of Lincoln and Joyce 2009 reports two enzymes made of RNA, each of which brings about the making of the other from two pieces of RNA, four pieces in all. It reports that the pair multiplies exponentially, doubling in about an hour, in the absence of proteins or other biological materials, and that the multiplying can be continued indefinitely.",
+      "step": "copied",
+      "shown": "with-life",
+      "cites": [
+        "lincoln2009"
+      ],
+      "dois": [
+        "10.1126/science.1167856"
+      ]
     },
     {
       "id": "C-0062",
@@ -713,7 +1139,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Lincoln and Joyce 2009 reports that populations of various pairs of RNA enzymes that make each other were constructed and left to compete for one pool of pieces, and that recombinant copiers arose and grew to dominate the population."
+      "statement": "The abstract of Lincoln and Joyce 2009 reports that populations of various pairs of RNA enzymes that make each other were constructed and left to compete for one pool of pieces, and that recombinant copiers arose and grew to dominate the population.",
+      "step": "variation",
+      "shown": "with-life",
+      "cites": [
+        "lincoln2009"
+      ],
+      "dois": [
+        "10.1126/science.1167856"
+      ]
     },
     {
       "id": "C-0063",
@@ -724,7 +1158,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Adamala and Szostak 2013 reports that citrate protects membranes of fatty acid from the magnesium that the copying of RNA needs, and protects single strands of RNA from being broken by it, and that this allowed strands of RNA to be copied by chemistry alone inside vesicles of fatty acid. The copying went better when the vesicles were bathed in a solution of activated nucleotides t…"
+      "statement": "The abstract of Adamala and Szostak 2013 reports that citrate protects membranes of fatty acid from the magnesium that the copying of RNA needs, and protects single strands of RNA from being broken by it, and that this allowed strands of RNA to be copied by chemistry alone inside vesicles of fatty acid. The copying went better when the vesicles were bathed in a solution of activated nucleotides t…",
+      "step": "copied",
+      "shown": "laboratory",
+      "cites": [
+        "adamala2013"
+      ],
+      "dois": [
+        "10.1126/science.1241888"
+      ]
     },
     {
       "id": "C-0064",
@@ -735,7 +1177,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Gago and others 2009 reports that a viroid of the chrysanthemum, a strand of RNA that codes for no protein and whose copying is done by the RNA polymerases of its host and by short parts of the strand that cut themselves, is copied with a mutation rate of one in 400 for each site, the highest reported for any biological entity. The rate was reckoned from the share of copies in whi…"
+      "statement": "The abstract of Gago and others 2009 reports that a viroid of the chrysanthemum, a strand of RNA that codes for no protein and whose copying is done by the RNA polymerases of its host and by short parts of the strand that cut themselves, is copied with a mutation rate of one in 400 for each site, the highest reported for any biological entity. The rate was reckoned from the share of copies in whi…",
+      "step": "variation",
+      "shown": "with-life",
+      "cites": [
+        "gago2009"
+      ],
+      "dois": [
+        "10.1126/science.1169202"
+      ]
     },
     {
       "id": "C-0065",
@@ -746,7 +1196,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Li and others 2010 reports that populations of prions grown from a single one gradually became mixed, and that different kinds came to prevail under different pressures: kinds adapted to cultured cells outgrew kinds adapted to the brain when the prions were moved from brain to cells, and the reverse when they were moved back; an inhibitor selected a kind that resists it, and witho…"
+      "statement": "The abstract of Li and others 2010 reports that populations of prions grown from a single one gradually became mixed, and that different kinds came to prevail under different pressures: kinds adapted to cultured cells outgrew kinds adapted to the brain when the prions were moved from brain to cells, and the reverse when they were moved back; an inhibitor selected a kind that resists it, and witho…",
+      "step": "variation",
+      "shown": "with-life",
+      "cites": [
+        "li2010"
+      ],
+      "dois": [
+        "10.1126/science.1183218"
+      ]
     },
     {
       "id": "C-0066",
@@ -757,7 +1215,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "The abstract of Hutchison and others 2016 reports that the genome of a bacterium, made by chemical synthesis, was cut down by design in three rounds to 531 thousand base pairs and 473 genes, which is smaller than the genome of any cell found in nature that replicates on its own. A first design, from what was known of the biology of cells, did not give a cell that lives. Of the 473 genes, 149 have…"
+      "statement": "The abstract of Hutchison and others 2016 reports that the genome of a bacterium, made by chemical synthesis, was cut down by design in three rounds to 531 thousand base pairs and 473 genes, which is smaller than the genome of any cell found in nature that replicates on its own. A first design, from what was known of the biology of cells, did not give a cell that lives. Of the 473 genes, 149 have…",
+      "step": "lineage",
+      "shown": "with-life",
+      "cites": [
+        "hutchison2016"
+      ],
+      "dois": [
+        "10.1126/science.aad6253"
+      ]
     },
     {
       "id": "C-0067",
@@ -768,7 +1234,9 @@
       "novelty": "known",
       "statement_check": "not compared",
       "introduced": "0.2.0",
-      "statement": "Counted by formula, each of these compounds holds exactly the atoms of the parts beside it. A part with a minus sign is given off. | Compound | Formula | Holds the atoms of | Carbon atoms | Waters given off | | --- | --- | --- | --- | --- | | adenine | C5H5N5 | 5 HCN | 5 | 0 | | ribose | C5H10O5 | 5 CH2O | 5 | 0 | | glycine | C2H5NO2 | HCN + CH2O + H2O | 2 | 0 | | adenosine monophosphate | C10H14…"
+      "statement": "Counted by formula, each of these compounds holds exactly the atoms of the parts beside it. A part with a minus sign is given off. | Compound | Formula | Holds the atoms of | Carbon atoms | Waters given off | | --- | --- | --- | --- | --- | | adenine | C5H5N5 | 5 HCN | 5 | 0 | | ribose | C5H10O5 | 5 CH2O | 5 | 0 | | glycine | C2H5NO2 | HCN + CH2O + H2O | 2 | 0 | | adenosine monophosphate | C10H14…",
+      "step": "atom",
+      "shown": "calculation"
     },
     {
       "id": "C-0068",
@@ -779,7 +1247,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "In 2002 Shimoyama and Ogasawara reported linear glycylglycine at 11 pmol/g of Yamato-791198 and 4 pmol/g of Murchison, and its cyclic counterpart at 18 and 23 pmol/g of the respective meteorites. They assigned the dimers to the stones. The linear dimer is the chain counted here."
+      "statement": "In 2002 Shimoyama and Ogasawara reported linear glycylglycine at 11 pmol/g of Yamato-791198 and 4 pmol/g of Murchison, and its cyclic counterpart at 18 and 23 pmol/g of the respective meteorites. They assigned the dimers to the stones. The linear dimer is the chain counted here.",
+      "step": "chains",
+      "shown": "space",
+      "cites": [
+        "shimoyama2002"
+      ],
+      "dois": [
+        "10.1023/A:1016015319112"
+      ]
     },
     {
       "id": "C-0069",
@@ -790,7 +1266,10 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "Parker and colleagues reported in 2023 that targeted homopeptides in an unhydrolyzed room-temperature water extract from Murchison USNM 5453 were below identification by their chromatographic assay. A second mass-spectrometric method on the extract gave a tentative glycylglycine assignment."
+      "statement": "Parker and colleagues reported in 2023 that targeted homopeptides in an unhydrolyzed room-temperature water extract from Murchison USNM 5453 were below identification by their chromatographic assay. A second mass-spectrometric method on the extract gave a tentative glycylglycine assignment.",
+      "cites": [
+        "parker2023"
+      ]
     },
     {
       "id": "C-0070",
@@ -801,7 +1280,16 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "Hollow organic globules were observed within sections of the Tagish Lake meteorite. They persisted when the team changed the embedding material. Isotope measurements on organic globules from that fall support an extraterrestrial origin for their organic material."
+      "statement": "Hollow organic globules were observed within sections of the Tagish Lake meteorite. They persisted when the team changed the embedding material. Isotope measurements on organic globules from that fall support an extraterrestrial origin for their organic material.",
+      "cites": [
+        "nakamura2002",
+        "nakamuramessenger2006",
+        "nakamura2002raman"
+      ],
+      "dois": [
+        "10.1017/s1473550402001167",
+        "10.1126/science.1132175"
+      ]
     },
     {
       "id": "C-0071",
@@ -812,7 +1300,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "Milshteyn and colleagues reported vesicles after adding dodecanoic acid to water from Bison Pool outflow and the Midway Geyser Basin in Yellowstone. The 2018 study measured the water chemistry at two sites and imaged the product in prepared samples."
+      "statement": "Milshteyn and colleagues reported vesicles after adding dodecanoic acid to water from Bison Pool outflow and the Midway Geyser Basin in Yellowstone. The 2018 study measured the water chemistry at two sites and imaged the product in prepared samples.",
+      "step": "bodies",
+      "shown": "laboratory",
+      "cites": [
+        "milshteyn2018"
+      ],
+      "dois": [
+        "10.3390/life8020011"
+      ]
     },
     {
       "id": "C-0072",
@@ -823,7 +1319,13 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "Mueller and colleagues (2024) inferred an acetate residence time below one million years in Kidd Creek and Birchtree fracture fluids. Under their steady-state assumption this implies production and consumption above 1 nmol per litre per year at Kidd Creek and above 0.1 nmol per litre per year at Birchtree."
+      "statement": "Mueller and colleagues (2024) inferred an acetate residence time below one million years in Kidd Creek and Birchtree fracture fluids. Under their steady-state assumption this implies production and consumption above 1 nmol per litre per year at Kidd Creek and above 0.1 nmol per litre per year at Birchtree.",
+      "cites": [
+        "mueller2024"
+      ],
+      "dois": [
+        "10.1038/s41467-024-53438-4"
+      ]
     },
     {
       "id": "C-0073",
@@ -834,7 +1336,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "Sherwood Lollar and colleagues reported 480–1000 µmol of formate per litre of Kidd Creek fracture water, alongside 1200–1900 µmol/L acetate. They interpreted the concentrations and carbon isotope signatures as evidence for an abiotic contribution. The road placement here concerns the one-carbon formate."
+      "statement": "Sherwood Lollar and colleagues reported 480–1000 µmol of formate per litre of Kidd Creek fracture water, alongside 1200–1900 µmol/L acetate. They interpreted the concentrations and carbon isotope signatures as evidence for an abiotic contribution. The road placement here concerns the one-carbon formate.",
+      "step": "one-carbon",
+      "shown": "earth",
+      "cites": [
+        "sherwoodlollar2021"
+      ],
+      "dois": [
+        "10.1016/j.gca.2020.11.026"
+      ]
     },
     {
       "id": "C-0074",
@@ -845,7 +1355,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "In Budin and Devaraj's 2012 experiment, the reaction that formed a discrete triazole phospholipid also yielded dye-enclosing vesicles in the same aqueous dispersion. The researchers added a copper catalyst to two precursors. They did not supply a starting vesicle, isolate the product, or move it to a new vessel before assembly."
+      "statement": "In Budin and Devaraj's 2012 experiment, the reaction that formed a discrete triazole phospholipid also yielded dye-enclosing vesicles in the same aqueous dispersion. The researchers added a copper catalyst to two precursors. They did not supply a starting vesicle, isolate the product, or move it to a new vessel before assembly.",
+      "step": "bodies",
+      "shown": "laboratory",
+      "cites": [
+        "budin2012"
+      ],
+      "dois": [
+        "10.1021/ja2076873"
+      ]
     },
     {
       "id": "C-0075",
@@ -856,7 +1374,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "Deamer's 1985 abstract reports that components of a nonpolar extract from Murchison have properties that lead to boundary structures."
+      "statement": "Deamer's 1985 abstract reports that components of a nonpolar extract from Murchison have properties that lead to boundary structures.",
+      "step": "bodies",
+      "shown": "laboratory",
+      "cites": [
+        "deamer1985"
+      ],
+      "dois": [
+        "10.1038/317792a0"
+      ]
     },
     {
       "id": "C-0076",
@@ -867,7 +1393,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "Mills, Peterson and Spiegelman reported in 1967 that a population of viral RNA copied outside cells with supplied biological machinery became shorter and copied faster over serial transfer."
+      "statement": "Mills, Peterson and Spiegelman reported in 1967 that a population of viral RNA copied outside cells with supplied biological machinery became shorter and copied faster over serial transfer.",
+      "step": "variation",
+      "shown": "with-life",
+      "cites": [
+        "mills1967"
+      ],
+      "dois": [
+        "10.1073/pnas.58.1.217"
+      ]
     },
     {
       "id": "C-0077",
@@ -878,7 +1412,15 @@
       "novelty": "known",
       "statement_check": "found",
       "introduced": "0.2.0",
-      "statement": "Budin and Devaraj reported formation of a membrane-forming triazole phospholipid when they coupled a supplied alkyne lysolipid analogue and oleyl azide in an aqueous emulsion. The reaction makes a new carbon–nitrogen linkage in a discrete molecule."
+      "statement": "Budin and Devaraj reported formation of a membrane-forming triazole phospholipid when they coupled a supplied alkyne lysolipid analogue and oleyl azide in an aqueous emulsion. The reaction makes a new carbon–nitrogen linkage in a discrete molecule.",
+      "step": "small-compounds",
+      "shown": "laboratory",
+      "cites": [
+        "budin2012"
+      ],
+      "dois": [
+        "10.1021/ja2076873"
+      ]
     },
     {
       "id": "C-0078",
@@ -1018,13 +1560,144 @@
     }
   ],
   "source": "project",
+  "road": {
+    "steps": [
+      {
+        "step": "atom",
+        "shown": [
+          "calculation"
+        ],
+        "claims": [
+          "C-0017",
+          "C-0023",
+          "C-0067"
+        ]
+      },
+      {
+        "step": "one-carbon",
+        "shown": [
+          "earth",
+          "space",
+          "laboratory"
+        ],
+        "claims": [
+          "C-0043",
+          "C-0044",
+          "C-0046",
+          "C-0073"
+        ]
+      },
+      {
+        "step": "small-compounds",
+        "shown": [
+          "earth",
+          "space",
+          "laboratory"
+        ],
+        "claims": [
+          "C-0027",
+          "C-0028",
+          "C-0041",
+          "C-0042",
+          "C-0045",
+          "C-0047",
+          "C-0048",
+          "C-0049",
+          "C-0050",
+          "C-0051",
+          "C-0077"
+        ]
+      },
+      {
+        "step": "chains",
+        "shown": [
+          "space",
+          "laboratory"
+        ],
+        "claims": [
+          "C-0029",
+          "C-0052",
+          "C-0053",
+          "C-0054",
+          "C-0068"
+        ]
+      },
+      {
+        "step": "bodies",
+        "shown": [
+          "laboratory"
+        ],
+        "claims": [
+          "C-0055",
+          "C-0056",
+          "C-0057",
+          "C-0071",
+          "C-0074",
+          "C-0075"
+        ]
+      },
+      {
+        "step": "keeping",
+        "shown": [
+          "laboratory",
+          "with-life"
+        ],
+        "claims": [
+          "C-0010",
+          "C-0058"
+        ]
+      },
+      {
+        "step": "copied",
+        "shown": [
+          "laboratory",
+          "with-life"
+        ],
+        "claims": [
+          "C-0030",
+          "C-0031",
+          "C-0032",
+          "C-0033",
+          "C-0034",
+          "C-0035",
+          "C-0040",
+          "C-0059",
+          "C-0060",
+          "C-0061",
+          "C-0063"
+        ]
+      },
+      {
+        "step": "variation",
+        "shown": [
+          "with-life"
+        ],
+        "claims": [
+          "C-0036",
+          "C-0062",
+          "C-0064",
+          "C-0065",
+          "C-0076"
+        ]
+      },
+      {
+        "step": "lineage",
+        "shown": [
+          "with-life"
+        ],
+        "claims": [
+          "C-0066"
+        ]
+      }
+    ]
+  },
   "_index": {
     "sha": "8a0af3ef2c620c86ca9420321d6ee9b9bdc8ea49",
-    "generator": 2,
+    "generator": 3,
     "name": "fate-of-carbon",
     "url": "https://github.com/clickbytes/fate-of-carbon",
     "description": "Research compendium on the fate of carbon in natural structures that keep a property while their material is exchanged",
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-07",
     "stale": false,
     "read_sha": "8a0af3ef2c620c86ca9420321d6ee9b9bdc8ea49"
   }

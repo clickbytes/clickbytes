@@ -845,13 +845,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "8b22b6a5e896e6739a29260cfc3c59dd2c543721",
-    "generator": 2,
+    "sha": "99f8b26aeadb7bd0177064eb41280db51a12c027",
+    "generator": 3,
     "name": "MATTER",
     "url": "https://github.com/clickbytes/MATTER",
     "description": "",
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-08",
     "stale": false,
-    "read_sha": "8b22b6a5e896e6739a29260cfc3c59dd2c543721"
+    "read_sha": "99f8b26aeadb7bd0177064eb41280db51a12c027"
   }
 }
