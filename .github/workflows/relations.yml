@@ -1,0 +1,34 @@
+# The registry of relations between the physics and mathematics projects (relations.toml).
+#
+# On every pull request and push that touches it: the checker's tests, the registry's own check, and, on main and on a
+# schedule, whether the public projects' READMEs carry the block generated for them. A README out of step is reported,
+# not rewritten: each project is changed by its own pull request.
+name: relations
+
+on:
+  push:
+    branches: [main]
+    paths: ["relations.toml", "RELATIONS.md", "GLOSSARY.md", "scripts/relations.py", "scripts/test_relations.py", ".github/workflows/relations.yml"]
+  pull_request:
+    paths: ["relations.toml", "RELATIONS.md", "GLOSSARY.md", "scripts/relations.py", "scripts/test_relations.py", ".github/workflows/relations.yml"]
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  relations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest scripts/test_relations.py
+      - run: python scripts/relations.py check
+      - name: Do the public READMEs carry their blocks? (reported, never fails a pull request)
+        if: github.event_name != 'pull_request'
+        run: python scripts/relations.py check --fetch

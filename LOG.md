@@ -1,0 +1,113 @@
+# Lab log
+
+What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
+
+## 2026-12-08 (evening): vacuum discharge worked; pull requests closed
+
+- THEORY-OF-OBJECTIVITY: PRs #4 (DESI DR2 in decision-o5), #2 (CONTRIBUTORS.md) and #1 (related projects block, taken out of draft) reviewed and merged. Work on `main`: [`docs/discharge-plan.md`](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/main/docs/discharge-plan.md) (the tree with status), `docs/discharge-literature.md`, `proofs/discharge.py` (H13, H14, rate, percolation, P0; 116 tests pass). Commit b5c07db.
+- Correction of the entry below: with w₀, w_a free, Ω_K is within 1σ of flat (Table 5 of arXiv:2503.14738); the 2.1σ pull to open space holds only for a cosmological constant. `decision-o5.md` and `BETS.md` corrected.
+- Verdict of the discharge branch: a mechanism, not an observable. One large step is anisotropic (NEG-4, estimate); small steps are a smooth w ≥ −1 fluid; whether nucleation changes ΔΛ is open. The fit to data was not run.
+- Reading levels: the arXiv HTML of Kaloper 2018, Kaloper–Westphal 2023 and Khoury–Muntz–Padilla 2026 came verbatim only in part; the plan says which parts.
+- For dessert (F3), no change made there: the same thin-wall bubble calculation applies to the Higgs vacuum (a different vacuum, ε near the Planck scale). The pointer lives here and in BETS.md.
+- Local state: a stash in physics/THEORY-OF-OBJECTIVITY holds only `docs/figures/thesis-progress.txt` (rewritten by a hook).
+
+## 2026-12-08 (later): the open inputs as bets; vacuum energy first
+
+- `physics/BETS.md`: the owner's working rule (first a small problem with a number, then the unknown), the four places where objectivity says it more simply, and each open field as a bet with its record.
+- THEORY-OF-OBJECTIVITY [PR #4](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/4): DESI DR2 read against O5's global bets. Ω_K = (2.3 ± 1.1) × 10⁻³ leaves closed space 2.1σ out; w₀ > −1 leans toward the transient. Proofs unchanged (107 pass); the fork stays the author's.
+- Slip, corrected: the branch was first pushed to the old `clickbytes/objectivity` repository, a separate repository and not a redirect. The local checkout still has it as remote `old-objectivity`. The branch was deleted there.
+
+## 2026-12-08: the physics domain gets a manager; the workspace is built
+
+Done by Claude (Opus 5.5) at the owner's request, as manager of the physics and mathematics projects.
+
+### Changes prepared earlier that day, applied
+
+| Repository | Change | Pull request |
+|---|---|---|
+| SEED | `docs/seed-function.md` §9, the quantum world as a generator G(α, β). §3 adds the sum of the two lengths: its minimum is 2√2 l_Pl at x = 1/√2, and it is not the hyperbola's geometric vertex. The 77σ miss is now attributed to iteration 104, not 118 | [SEED#188](https://github.com/clickbytes/SEED/pull/188) |
+| dessert | decision 0014, study P13 at state `idea` (the gauge couplings as a second meter) | [dessert#3](https://github.com/clickbytes/dessert/pull/3) |
+| THEORY-OF-OBJECTIVITY | `CONTRIBUTORS.md` | [THEORY-OF-OBJECTIVITY#2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/2) |
+| time-will-tell | roadmap phase 5 hands the ε(f) bound to AVED | [time-will-tell#1](https://github.com/clickbytes/time-will-tell/pull/1) |
+
+Already done before this session: AVED created with step 1 on `version/0.1`, and time-will-tell rebuilt on research-boilerplate with its submodules.
+
+Checks made while applying them:
+- ħ/mc + 2Gm/c²: minimum 2√2 l_Pl.
+- v/M_Pl = 2.02 × 10⁻¹⁷; y_e = 2.9 × 10⁻⁶.
+- HRCM lattice step (D1-098) as a Compton mass: 1.2 × 10⁹ GeV if an atom is one carrier, 1.6 × 10⁴ GeV for separate constituents.
+- Axion frequency table of time-will-tell.
+- ToO D1: 2.34 × 10⁻⁷ s.
+
+### The desert, read across the repositories
+
+[`physics/DESERT.md`](physics/DESERT.md). One resident never meets F2 (dessert P9, P10). A vacuum-value singlet plus one seesaw neutrino meets F1 and F2 at y_N = 0.27, which gives M_N ≈ 4.5 × 10¹³ GeV (ToO L11; checked here at one loop). If the axion field also gives N its mass, the axion sits near 0.02–0.3 µeV rather than SMASH's 50–200 µeV [inference, for AVED].
+
+Issues opened:
+- [dessert#4](https://github.com/clickbytes/dessert/issues/4): P14, reproduce L11 with the validated instrument;
+- [SEED#189](https://github.com/clickbytes/SEED/issues/189): `foundation.md` wording;
+- [THEORY-OF-OBJECTIVITY#3](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/issues/3): reconcile R28 with L11;
+- [AVED#1](https://github.com/clickbytes/AVED/issues/1): the F2 + seesaw branch;
+- [time-will-tell#2](https://github.com/clickbytes/time-will-tell/issues/2): the 4–77 MHz band first.
+
+### The workspace
+
+This repository became the lab's workspace, checked out at the root of the lab's folder ([clickbytes#3](https://github.com/clickbytes/clickbytes/pull/3)):
+- `domains.json` puts the 36 public projects in seven domains.
+- Every project is a submodule at `<domain>/<repository>`, with `<domain>/STATUS.md` beside it, generated by `scripts/status.py`.
+- `scripts/workspace.py` applies a local, untracked layout.
+- The relations registry of [clickbytes#2](https://github.com/clickbytes/clickbytes/pull/2) was merged in and extended to every project, with 12 proposed edges.
+- The README carries a generated domain index: relations and git submodules per project.
+- [GERG#1](https://github.com/clickbytes/GERG/pull/1): the LGLBS cube is read from `$LGLBS_CUBE`, or else from the new `data/` folder.
+
+Moves, by old folder → new place. Each project's Claude Code memory was copied to its new path.
+
+| Old | New |
+|---|---|
+| seed, dessert, AVED, objectivity, time-matters, pradoxes-iteration-03, confusion, NICEIL | physics/SEED, dessert, AVED, THEORY-OF-OBJECTIVITY, time-matters, time-matters-paradox-studies, mass-confusion, NICEIL |
+| quasars, ANDROMEDA, BABE | astrophysics/quasars, GERG, BABE |
+| life-3, fate-of-carbon, half-life-3, half-life-3-demo, reasoning-trail, origins-of-organization, FORMULA-OF-LIFE | origins/… (life-3 → recurrent-abiogenesis-supplement) |
+| NOVA, NOVA-X, matter | computation/NOVA, NOVA-X, MATTER |
+| MOSAIC, SENSILICA, powershellx, UUL | systems/… |
+| md-squared, md2-* | tooling/… |
+| pradoxes (an old research-boilerplate clone) | replaced by a fresh clone at lab/research-boilerplate |
+| private repositories (six) | private/ |
+| personal repositories and tools | personal/ |
+| data folders (the M31 cube, source PDFs, supplement PDFs) | data/ |
+| unversioned studies (a supernova ledger near the Sun, a sky visualisation) | drafts/ |
+
+**Still in the old place (a running process holds them):** time-will-tell, life (recurrent-abiogenesis), are-these-lifeforms-wannabies (lifeform-wannabies), RELIVE, and one personal folder. `python scripts/workspace.py --apply` finishes them once those processes are closed.
+
+### Cleanup
+
+**Removed: content held elsewhere** (on GitHub, or by an unpushed branch kept in its repository):
+- **Worktrees:** two of SEED, three of time-matters, two of RELIVE, three inside recurrent-abiogenesis, one inside the supplement, and one agent worktree in a private repository.
+- **Stale clones:**
+  - a second copy of recurrent-abiogenesis with two worktrees (736 MB);
+  - a second md-squared;
+  - a nested second FORMULA-OF-LIFE;
+  - the old research-boilerplate clone;
+  - a RELIVE status snapshot.
+- **Empty folders:** four.
+- **Duplicate index clone:** the separate clone of this repository.
+
+**Archived** in `_archive/2026-12-08/` (local only, ignored here):
+- uncommitted files of the removed copies and worktrees, among them three Polish reports of the functional-memory study that exist on no branch;
+- two skills from the boilerplate clone;
+- a RELIVE preview image;
+- loose scratch files from the workspace root.
+
+**Broken by the cleanup:** recurrent-abiogenesis `analysis/obelisk_first_detection_sites.py` reads from the removed worktree `external/integration-worktree`. The data are on branch `integration/unify-research`. Fix pending the owner's choice: restore the worktree, or point the script at the branch.
+
+### THEORY-OF-OBJECTIVITY contributors completed
+
+At the owner's request, `CONTRIBUTORS.md` ([THEORY-OF-OBJECTIVITY#2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/2)) now lists every author the docs and proofs cite.
+- **Alexander Friedmann** (with Lemaître, Robertson, Walker) had appeared only in the naming note, though his equations carry T5, E1, B3, L16 and H1–H10. He now has his own row.
+- Thirteen more rows of cited authors were added.
+- Michael Friedman (1983) and Brukner (2014) went to the reading list.
+
+### Findings about the repositories
+
+- **Submodule cycle:** THEORY-OF-OBJECTIVITY holds time-matters, which holds THEORY-OF-OBJECTIVITY. The READMEs of THEORY-OF-OBJECTIVITY and time-will-tell still recommend `--recurse-submodules`; a recursive clone of time-will-tell checks out 28 repositories.
+- **Pins drift:** dessert is pinned at five different commits across the lab.
+- **Repository rename:** `clickbytes/seed` is now `clickbytes/SEED`.

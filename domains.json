@@ -1,0 +1,89 @@
+{
+  "_comment": "The domains of the lab. Each repository is in exactly one domain and lives in the workspace at <domain>/<repository>. scripts/status.py writes <domain>/STATUS.md and STATUS.md from this file and the findings cache.",
+  "domains": [
+    {
+      "id": "physics",
+      "title": "Fundamental physics",
+      "scope": "The inputs of the Standard Model, the desert up to the Planck scale, time carried by matter, quantum measurement, objectivity as invariance, nuclear structure. Most of the lab's mathematics (proofs, theorems, renormalisation-group computations) lives here.",
+      "repos": [
+        {"name": "SEED", "path": "physics/SEED", "role": "the inputs of physics as an inverse problem; parent of dessert and quasars"},
+        {"name": "dessert", "path": "physics/dessert", "role": "is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter"},
+        {"name": "AVED", "path": "physics/AVED", "role": "axion, vacuum, early universe: three meters for one scalar in the desert"},
+        {"name": "THEORY-OF-OBJECTIVITY", "path": "physics/THEORY-OF-OBJECTIVITY", "role": "objectivity as invariance under five changes of description; umbrella of the physics programmes"},
+        {"name": "time-matters", "path": "physics/time-matters", "role": "HRCM, the relational time of matter: registry, proofs, quantum walk"},
+        {"name": "time-matters-paradox-studies", "path": "physics/time-matters-paradox-studies", "role": "paradoxes of time and motion read through HRCM"},
+        {"name": "time-will-tell", "path": "physics/time-will-tell", "role": "is quantum randomness ignorance of a phase"},
+        {"name": "mass-confusion", "path": "physics/mass-confusion", "role": "clock rates assigned to matter, and the standing paradoxes of physics"},
+        {"name": "NICEIL", "path": "physics/NICEIL", "role": "nuclear interactions: separation-energy landscape of mass models"}
+      ]
+    },
+    {
+      "id": "astrophysics",
+      "title": "Astrophysics and cosmic structure",
+      "scope": "Black holes and quasars, galaxies reconstructed from their light, the first structures.",
+      "repos": [
+        {"name": "quasars", "path": "astrophysics/quasars", "role": "is the quasar the last stage of a black hole's life"},
+        {"name": "GERG", "path": "astrophysics/GERG", "role": "the galactic fingerprint: how much of M31 can be reconstructed from light"},
+        {"name": "BABE", "path": "astrophysics/BABE", "role": "a primordial field of subatomic matter and the seeding of galaxies"}
+      ]
+    },
+    {
+      "id": "origins",
+      "title": "Origins of life and organised matter",
+      "scope": "Whether life still begins on Earth, the carbon record of candidate structures, and a balance equation for organised matter.",
+      "repos": [
+        {"name": "recurrent-abiogenesis", "path": "origins/recurrent-abiogenesis", "role": "the hypothesis that abiogenesis recurs on Earth"},
+        {"name": "recurrent-abiogenesis-supplement", "path": "origins/recurrent-abiogenesis-supplement", "role": "photogranules, evidence catalogue, publication pipeline"},
+        {"name": "lifeform-wannabies", "path": "origins/lifeform-wannabies", "role": "microgels, inheritance and the fossil record"},
+        {"name": "fate-of-carbon", "path": "origins/fate-of-carbon", "role": "carbon exchange in structures that keep a property"},
+        {"name": "half-life-3", "path": "origins/half-life-3", "role": "radiocarbon case files of candidate structures"},
+        {"name": "half-life-3-demo", "path": "origins/half-life-3-demo", "role": "interactive popular view of half-life-3"},
+        {"name": "reasoning-trail", "path": "origins/reasoning-trail", "role": "map of the reasoning behind a 500 light-year survey of origin-of-life signatures"},
+        {"name": "origins-of-organization", "path": "origins/origins-of-organization", "role": "multiresolution simulation of transport, chemistry and biology"},
+        {"name": "FORMULA-OF-LIFE", "path": "origins/FORMULA-OF-LIFE", "role": "one balance equation for organised matter and its threshold R = r q tau"}
+      ]
+    },
+    {
+      "id": "computation",
+      "title": "Computation and relational formalisms",
+      "scope": "Relational languages and cores, computability, computing only what an observable needs.",
+      "repos": [
+        {"name": "NOVA", "path": "computation/NOVA", "role": "REL, the relational emergence language; computability theorems"},
+        {"name": "NOVA-X", "path": "computation/NOVA-X", "role": "observable-directed relational computation, experimental"},
+        {"name": "MATTER", "path": "computation/MATTER", "role": "one small relational core for knowledge in context (not physics, despite the name)"}
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Hardware and systems",
+      "scope": "Computer architecture design spaces, sensory hardware, firmware life cycle, the Windows AOT programme.",
+      "repos": [
+        {"name": "MOSAIC", "path": "systems/MOSAIC", "role": "where modularity and integration pay off in computing architectures"},
+        {"name": "SENSILICA", "path": "systems/SENSILICA", "role": "hardware-software co-design of sensory computing"},
+        {"name": "RELIVE", "path": "systems/RELIVE", "role": "BIOS/UEFI update and hardware maintenance life cycle"},
+        {"name": "powershellx", "path": "systems/powershellx", "role": "R6 of the Windows AOT paper: the shell and the management surface"},
+        {"name": "UUL", "path": "systems/UUL", "role": "Unified User Layer of Windows AOT (empty)"}
+      ]
+    },
+    {
+      "id": "tooling",
+      "title": "Documents and AI tooling",
+      "scope": "MD2, the document format for humans and AI context, and its forks.",
+      "repos": [
+        {"name": "md-squared", "path": "tooling/md-squared", "role": "MD2 concept on a fork of Stencila"},
+        {"name": "md2-commonmark-spec", "path": "tooling/md2-commonmark-spec", "role": "executable MD2 spec and conformance tests"},
+        {"name": "md2-llms-txt", "path": "tooling/md2-llms-txt", "role": "llms.txt as an MD2 view"},
+        {"name": "md2-markdown-rs", "path": "tooling/md2-markdown-rs", "role": "parser with MD2 annotations"},
+        {"name": "md2-repomix", "path": "tooling/md2-repomix", "role": "repository to AI-context chunks in MD2"}
+      ]
+    },
+    {
+      "id": "lab",
+      "title": "Lab infrastructure",
+      "scope": "The template every research compendium starts from. The index itself is this repository.",
+      "repos": [
+        {"name": "research-boilerplate", "path": "lab/research-boilerplate", "role": "the template of a research compendium"}
+      ]
+    }
+  ]
+}
