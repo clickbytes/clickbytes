@@ -11,7 +11,7 @@ One meaning per term. A project that uses a term in another sense says so where 
 | **FOUNDATION** | The condition on the Higgs sector at the Planck scale: λ_H(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2). A postulate (O4 of THEORY-OF-OBJECTIVITY), known from Shaposhnikov and Wetterich 2009 and, for λ, Froggatt and Nielsen 1995. In the Standard Model alone F1 fixes the top mass (SEED rows E1 and E14) and F2 then fails by a small amount. It is the only relation between two inputs in SEED with a mechanism. | [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY), `docs/theory.md` O4; [SEED](https://github.com/clickbytes/SEED), `docs/predictions.md` |
 | **the desert** | The range of energies between the top quark (173 GeV) and the Planck scale (about 10¹⁹ GeV) in which no particle beyond the Standard Model has been found. "Empty" means that the total transfer D of everything in it to λ_H is smaller than the budget B = 0.0019. | [DESSERT](https://github.com/clickbytes/dessert), `CHARTER.md` |
 | **DESSERT** | The repository that studies the desert. The spelling differs on purpose: *dessert* is the repository, *desert* is what it looks for. | [DESSERT](https://github.com/clickbytes/dessert), `README.md` |
-| **the meter** | The reading of D from the top mass, if the FOUNDATION holds: D = −λ_SM(M_Pl). Today +0.009 ± 0.005. | DESSERT `CHARTER.md` section 3 |
+| **the meter** | The reading of D from the top mass, if the FOUNDATION holds: D = −λ_SM(M_Pl). The current reading and its error budget are computed in DESSERT study P7 (with the 2026 PDG average of the Monte Carlo mass: about +0.010, five budgets); the charter's first estimate was +0.009 ± 0.005. The number depends on which top mass is used. | DESSERT `studies/P7-meter/REPORT.md`; `CHARTER.md` section 3 |
 | **sealed row** (E1 to E14) | A numerical prediction written into SEED's `docs/predictions.md` before its measurement. Rows are added, never changed. DESSERT copies E1 and E14 and seals them again by hash. | [SEED](https://github.com/clickbytes/SEED), `docs/predictions.md` |
 
 ## Symbols and conventions
@@ -20,7 +20,7 @@ One meaning per term. A project that uses a term in another sense says so where 
 |---|---|
 | λ_H | The Higgs quartic coupling, V = λ_H|H|⁴, so that m_h² = 2λ_H v² with v = 246 GeV. Most documents write plain λ for it; SEED's `seed-function.md` uses λ for the seed and λ_H for the quartic. |
 | M_Pl | 1.22 × 10¹⁹ GeV (the non-reduced Planck mass) in every project that quotes SEED's rows. A condition placed at the reduced Planck mass shifts E14 by 0.02 GeV (SEED iteration 140). |
-| top mass | Three different numbers: the Monte Carlo mass (172.57 ± 0.29 GeV), the pole mass from the cross-section (172.4 ± 0.7) and the short-distance mass m_t(m_t) (E14: 161.44 ± 0.29 at the condition). Always say which. |
+| top mass | Three different quantities: the Monte Carlo mass (SEED's rows were sealed with 172.57 ± 0.29 GeV; DESSERT's P7 uses the PDG 2026 average 172.60 ± 0.27), the pole mass from the cross-section (172.4 ± 0.7) and the short-distance mass m_t(m_t) (E14: 161.44 ± 0.29 at the condition). Always say which, and which year's average. |
 | critical top mass | The top mass at which λ_H(M_Pl) = 0: pole mass 170.97 GeV at three loops (E1), 171.15 GeV with the four-loop QCD term (SEED iteration 164); m_t(m_t) = 161.44 GeV (E14). |
 | bits | The score of SEED's iteration 155: log₂ of the sharpness of a prediction, less the cost of the number of sealed rows. |
 
@@ -31,8 +31,9 @@ The same letters mean different things in different projects. Always write the p
 | Form | Meaning | Where |
 |---|---|---|
 | E1 to E14 | SEED's sealed prediction rows | SEED |
+| E15 | the neutrino-sector row, reserved in SEED's plan and sealed in DESSERT (`sealed/E15.md`, study P5); not listed in SEED's `docs/predictions.md` | DESSERT |
 | F001 to F008 | SEED's findings | SEED |
-| P1 to P9 | DESSERT's studies (work packages of the charter) | DESSERT |
+| P1 to P12 | DESSERT's studies (P1 to P8 are the work packages of the charter; later ones were added by decisions) | DESSERT |
 | F1, F2 | the two conditions of the FOUNDATION | THEORY-OF-OBJECTIVITY, DESSERT |
 | D1 to D4, E1 to E7, S1 to S4, … | propositions proved in `proofs/`; **not** SEED's rows and **not** decision records | THEORY-OF-OBJECTIVITY |
 | C-NNNN, Q-NNNN, D-NNNN, S-NNNN, I-NNNN, T-NNNN | claim, question, decision, source, iteration, task records | every compendium built on research-boilerplate |

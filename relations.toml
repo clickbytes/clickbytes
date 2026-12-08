@@ -177,7 +177,7 @@ from = "mass-confusion"
 to = "dessert"
 kind = "imports"
 status = "declared"
-note = "Q-0008 waits for the closing reports of DESSERT's studies on dark matter (P4), neutrinos (P5) and one resident (P9)."
+note = "Q-0008 imports the closing reports of DESSERT's studies on dark matter (P4), neutrinos (P5) and one resident (P9); all three are closed."
 evidence = "mass-confusion:questions/Q-0008.md"
 
 [[edge]]
