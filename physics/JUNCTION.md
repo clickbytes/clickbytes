@@ -45,7 +45,7 @@ Reading:
 
 **In one sentence:** relativity fixes where the desert ends only up to a factor of order one; objectivity says that only what survives that factor counts; what survives is tangency, which needs one push below 4 × 10¹⁰ GeV and fixes nothing else.
 
-## 5. The next hour (proposed)
+## 5. The next hour (proposed; superseded, see §6)
 
 | Minutes | Step | Repository | Output | Kill or decision criterion |
 |---|---|---|---|---|
@@ -58,3 +58,13 @@ Reading:
 **Also noted:**
 - `physics/big-unknown` (long-shot) searches the window 10¹⁷ to 1.22 × 10¹⁹ GeV for a second relation. That window contains μ*, and β_λ = 0 there is a relation outside its two-term grammar. It could serve as a second positive control.
 - The decisions waiting on the owner are unchanged: merge PR #8 (MODELS-ABC), and whether the carrier gets its own repository.
+
+## 6. Correction, same evening: set against the master prompt of the labs
+
+The owner supplied a master prompt (2026-12-08, 23:45) that records work this note had not seen: dessert P16 to P20 (patches in `dessert-P16-P20.zip`, not in this workspace) and a SMASH branch with its own local repository (`nowe-repo-S0.zip`, studies S0 and S0b). Against it:
+
+- **Already known:** F1's end-scale insensitivity (dessert P6: the end scale times 5 moves M_t by 0.03 GeV) and tangency as the invariant form (P14, P15). What this note adds is only that **F2 at an end point is not objective** (factor 1.9) and that L11's M_N inherits it.
+- **Wrong in §5:** P16 is taken (the seed map); dessert receives **patches only**, because the owner works on it locally, so nothing is pushed there; and "one push suffices" is incomplete, because P17 to P19 kill a scale-free resident, so the resident needs a **second dimensionful input**.
+- **Superseded:** fork (a) of DESERT.md (axion at 0.02 to 0.3 µeV). The live candidate is SMASH with FOUNDATION read on the flattest valley (V2), with the axion at 50 to 200 µeV.
+- **The junction itself:** the question "where on the axis does time sit" is the **renormalisation prescription during inflation**: μ = φ (I, the clock of matter) or μ = φ/Ω (II, the clock of gravity). Prescription II divides by Ω, the conformal factor that is the carrier C of MODELS-ABC. I: n_s 0.971 to 0.976 and r ≈ 0.03. II: n_s ≈ 0.965, 2.8σ from ACT. The computation that decides it is **S2** of the SMASH repository (the full two-field effective potential).
+- **New project:** none is needed for this junction. It is S2 of the SMASH repository, which is already planned and whose name waits on the owner, plus a note in ToO. A separate repository for the carrier is not recommended: its open question is the same S2.
