@@ -97,7 +97,9 @@ jobs:
           keep="$RUNNER_TEMP/generated"
           for attempt in 1 2 3; do
             git add -A README.md findings
-            git add -A STATUS.md status .gitmodules
+            # the overview, the status file of each domain (<domain>/STATUS.md) and the submodule list
+            git add -A STATUS.md .gitmodules
+            git add -A -- '*/STATUS.md'
             [ -f highlights.cache.json ] && git add highlights.cache.json
             if git diff --cached --quiet; then
               # GitHub stops a schedule after 60 days without a commit.
