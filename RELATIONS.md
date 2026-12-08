@@ -21,6 +21,27 @@ flowchart LR
   GERG["GERG"]
   NICEIL["NICEIL"]
   FORMULA_OF_LIFE["FORMULA-OF-LIFE"]
+  AVED["AVED"]
+  time_will_tell["time-will-tell"]
+  recurrent_abiogenesis["recurrent-abiogenesis"]
+  recurrent_abiogenesis_supplement["recurrent-abiogenesis-supplement"]
+  lifeform_wannabies["lifeform-wannabies"]
+  fate_of_carbon["fate-of-carbon"]
+  half_life_3["half-life-3"]
+  half_life_3_demo["half-life-3-demo"]
+  reasoning_trail["reasoning-trail"]
+  origins_of_organization["origins-of-organization"]
+  MOSAIC["MOSAIC"]
+  SENSILICA["SENSILICA"]
+  RELIVE["RELIVE"]
+  powershellx["powershellx"]
+  UUL["UUL"]
+  md_squared["md-squared"]
+  md2_commonmark_spec["md2-commonmark-spec"]
+  md2_llms_txt["md2-llms-txt"]
+  md2_markdown_rs["md2-markdown-rs"]
+  md2_repomix["md2-repomix"]
+  research_boilerplate["research-boilerplate"]
   dessert -->|continues| SEED
   quasars -->|spin-off-of| SEED
   THEORY_OF_OBJECTIVITY -->|imports| SEED
@@ -41,26 +62,59 @@ flowchart LR
   BABE -.->|proposed| quasars
   mass_confusion -.->|proposed| quasars
   GERG -.->|proposed| BABE
+  AVED -.->|proposed| dessert
+  AVED -.->|proposed| THEORY_OF_OBJECTIVITY
+  time_will_tell -.->|proposed| time_matters
+  time_will_tell -.->|proposed| dessert
+  time_will_tell -.->|proposed| THEORY_OF_OBJECTIVITY
+  time_will_tell -.->|proposed| quasars
+  half_life_3_demo -.->|proposed| half_life_3
+  recurrent_abiogenesis_supplement -.->|proposed| recurrent_abiogenesis
+  md2_commonmark_spec -.->|proposed| md_squared
+  md2_llms_txt -.->|proposed| md_squared
+  md2_markdown_rs -.->|proposed| md_squared
+  md2_repomix -.->|proposed| md_squared
 ```
 
 ## Projects
 
 | Project | Field | What it asks | Declared relations |
 |---|---|---|---|
-| [SEED](https://github.com/clickbytes/SEED) | physics and mathematics | What the constants and formulas of physics have in common, measured against chance; the FOUNDATION as the one candidate relation, with sealed predictions. | 5 |
-| [DESSERT](https://github.com/clickbytes/dessert) | physics | Tests the one hidden assumption behind the FOUNDATION rows: that the desert between the top quark and the Planck scale is empty. | 4 |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | physics and mathematics | The proposal that a statement is objective when it survives every admissible change of description; holds the sibling projects as submodules. | 5 |
-| [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | physics | The relational time of matter: clock rates can be assigned to matter, the causal structure cannot. | 6 |
-| [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | physics | Timing paradoxes (OPERA, MINOS) checked with the relational model of time. | 1 |
-| [Mass Confusion](https://github.com/clickbytes/mass-confusion) | physics | Four paradoxes read as differences of scale between kinds of matter. | 4 |
-| [Quasars](https://github.com/clickbytes/quasars) | astrophysics | Are quasars the final stage of a black hole's life? An atlas, a registered hypothesis and a cosmic timeline. | 3 |
-| [REL (NOVA)](https://github.com/clickbytes/NOVA) | mathematics and computation | A relational emergence language with a small fixed core and independent executors. | 2 |
-| [NOVA-X](https://github.com/clickbytes/NOVA-X) | mathematics and computation | Observable-directed relational computation: compute only what matters. | 2 |
-| [MATTER](https://github.com/clickbytes/MATTER) | physics and computation | Relations in context as a core for descriptions of matter across scales. | 2 |
-| [BABE](https://github.com/clickbytes/BABE) | physics and astrophysics | Whether local, conservation-constrained transformations of weighted matter describe its evolution; a primordial-field idea tested against early black holes. | none yet |
-| [GERG](https://github.com/clickbytes/GERG) | astrophysics | How much of the state of matter in a galaxy can be reconstructed from observations (M31 first). | none yet |
-| [NICEIL](https://github.com/clickbytes/NICEIL) | nuclear physics | A landscape of nuclear interactions and configurations, with two mass models compared. | none yet |
-| [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | mathematics of organised matter | One balance equation for organised matter and the threshold at which it keeps itself. | none yet |
+| [SEED](https://github.com/clickbytes/SEED) | Fundamental physics | What the constants and formulas of physics have in common, measured against chance; the FOUNDATION as the one candidate relation, with sealed predictions. | 5 |
+| [DESSERT](https://github.com/clickbytes/dessert) | Fundamental physics | Tests the one hidden assumption behind the FOUNDATION rows: that the desert between the top quark and the Planck scale is empty. | 4 |
+| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | Fundamental physics | The proposal that a statement is objective when it survives every admissible change of description; holds the sibling projects as submodules. | 5 |
+| [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | Fundamental physics | The relational time of matter: clock rates can be assigned to matter, the causal structure cannot. | 6 |
+| [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | Fundamental physics | Timing paradoxes (OPERA, MINOS) checked with the relational model of time. | 1 |
+| [Mass Confusion](https://github.com/clickbytes/mass-confusion) | Fundamental physics | Four paradoxes read as differences of scale between kinds of matter. | 4 |
+| [Quasars](https://github.com/clickbytes/quasars) | Astrophysics and cosmic structure | Are quasars the final stage of a black hole's life? An atlas, a registered hypothesis and a cosmic timeline. | 3 |
+| [REL (NOVA)](https://github.com/clickbytes/NOVA) | Computation and relational formalisms | A relational emergence language with a small fixed core and independent executors. | 2 |
+| [NOVA-X](https://github.com/clickbytes/NOVA-X) | Computation and relational formalisms | Observable-directed relational computation: compute only what matters. | 2 |
+| [MATTER](https://github.com/clickbytes/MATTER) | Computation and relational formalisms | Relations in context as a core for descriptions of matter across scales. | 2 |
+| [BABE](https://github.com/clickbytes/BABE) | Astrophysics and cosmic structure | Whether local, conservation-constrained transformations of weighted matter describe its evolution; a primordial-field idea tested against early black holes. | none yet |
+| [GERG](https://github.com/clickbytes/GERG) | Astrophysics and cosmic structure | How much of the state of matter in a galaxy can be reconstructed from observations (M31 first). | none yet |
+| [NICEIL](https://github.com/clickbytes/NICEIL) | Fundamental physics | A landscape of nuclear interactions and configurations, with two mass models compared. | none yet |
+| [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | Origins of life and organised matter | One balance equation for organised matter and the threshold at which it keeps itself. | none yet |
+| [AVED](https://github.com/clickbytes/AVED) | Fundamental physics | Axion, vacuum, early universe: three meters for one scalar in the desert. | none yet |
+| [time-will-tell](https://github.com/clickbytes/time-will-tell) | Fundamental physics | Is quantum randomness ignorance of a phase. | none yet |
+| [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis) | Origins of life and organised matter | The hypothesis that abiogenesis recurs on Earth. | none yet |
+| [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | Origins of life and organised matter | Photogranules, evidence catalogue, publication pipeline. | none yet |
+| [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies) | Origins of life and organised matter | Microgels, inheritance and the fossil record. | none yet |
+| [fate-of-carbon](https://github.com/clickbytes/fate-of-carbon) | Origins of life and organised matter | Carbon exchange in structures that keep a property. | none yet |
+| [half-life-3](https://github.com/clickbytes/half-life-3) | Origins of life and organised matter | Radiocarbon case files of candidate structures. | none yet |
+| [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | Origins of life and organised matter | Interactive popular view of half-life-3. | none yet |
+| [reasoning-trail](https://github.com/clickbytes/reasoning-trail) | Origins of life and organised matter | Map of the reasoning behind a 500 light-year survey of origin-of-life signatures. | none yet |
+| [origins-of-organization](https://github.com/clickbytes/origins-of-organization) | Origins of life and organised matter | Multiresolution simulation of transport, chemistry and biology. | none yet |
+| [MOSAIC](https://github.com/clickbytes/MOSAIC) | Hardware and systems | Where modularity and integration pay off in computing architectures. | none yet |
+| [SENSILICA](https://github.com/clickbytes/SENSILICA) | Hardware and systems | Hardware-software co-design of sensory computing. | none yet |
+| [RELIVE](https://github.com/clickbytes/RELIVE) | Hardware and systems | BIOS/UEFI update and hardware maintenance life cycle. | none yet |
+| [powershellx](https://github.com/clickbytes/powershellx) | Hardware and systems | R6 of the Windows AOT paper: the shell and the management surface. | none yet |
+| [UUL](https://github.com/clickbytes/UUL) | Hardware and systems | Unified User Layer of Windows AOT (empty). | none yet |
+| [md-squared](https://github.com/clickbytes/md-squared) | Documents and AI tooling | MD2 concept on a fork of Stencila. | none yet |
+| [md2-commonmark-spec](https://github.com/clickbytes/md2-commonmark-spec) | Documents and AI tooling | Executable MD2 spec and conformance tests. | none yet |
+| [md2-llms-txt](https://github.com/clickbytes/md2-llms-txt) | Documents and AI tooling | Llms.txt as an MD2 view. | none yet |
+| [md2-markdown-rs](https://github.com/clickbytes/md2-markdown-rs) | Documents and AI tooling | Parser with MD2 annotations. | none yet |
+| [md2-repomix](https://github.com/clickbytes/md2-repomix) | Documents and AI tooling | Repository to AI-context chunks in MD2. | none yet |
+| [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | Lab infrastructure | The template of a research compendium. | none yet |
 
 ## Declared relations
 
@@ -91,3 +145,15 @@ flowchart LR
 | BABE | sibling-of | Quasars | Both ask how the earliest massive black holes formed (BABE's C-0017 against the earliest observed quasars). |
 | Mass Confusion | sibling-of | Quasars | Its fourth paradox is matter that has collapsed into black holes; its T-0004 asks whether the quasars repository is the home of that work. |
 | GERG | sibling-of | BABE | Both reconstruct the state of matter on galactic scales from observations; GERG names BABE only as a language precedent today. |
+| AVED | imports | DESSERT | AVED holds dessert as a read-only submodule and takes its meter D, the ledger and P10 (SMASH) as inputs. |
+| AVED | imports | THEORY-OF-OBJECTIVITY | AVED holds THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive). |
+| time-will-tell | imports | HRCM (time-matters) | Candidate A, the rest phase of a massive particle (D1-071, D1-099); a submodule on version/0.1. |
+| time-will-tell | imports | DESSERT | Candidate B, the axion phase; P10 leaves the axion mass free. A submodule on version/0.1. |
+| time-will-tell | imports | THEORY-OF-OBJECTIVITY | The Compton phase (P1) and the bounds on ultralight fields (O6, N7 to N10). A submodule on version/0.1. |
+| time-will-tell | imports | Quasars | The epochs of the quasar light used by cosmic Bell tests. A submodule on version/0.1. |
+| half-life-3-demo | part-of | half-life-3 | The popular, interactive view of half-life-3's radiocarbon census. |
+| recurrent-abiogenesis-supplement | part-of | recurrent-abiogenesis | The supplementary photogranule study of the recurrent-abiogenesis paper. |
+| md2-commonmark-spec | part-of | md-squared | An MD² fork listed in md-squared's README. |
+| md2-llms-txt | part-of | md-squared | An MD² fork listed in md-squared's README. |
+| md2-markdown-rs | part-of | md-squared | An MD² fork listed in md-squared's README. |
+| md2-repomix | part-of | md-squared | An MD² fork listed in md-squared's README. |

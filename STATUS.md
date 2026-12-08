@@ -6,7 +6,7 @@ One file per domain, in the domain's folder. The workspace is this repository wi
 
 | Domain | Projects | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Fundamental physics](physics/STATUS.md) | 9 | 299 | 5 | 9 | 47 | 2026-12-08 |
+| [Fundamental physics](physics/STATUS.md) | 9 | 299 | 5 | 9 | 52 | 2026-12-08 |
 | [Astrophysics and cosmic structure](astrophysics/STATUS.md) | 3 | 115 | 6 | 2 | 0 | 2026-12-08 |
 | [Origins of life and organised matter](origins/STATUS.md) | 9 | 289 | 10 | 6 | 43 | 2026-12-07 |
 | [Computation and relational formalisms](computation/STATUS.md) | 3 | 92 | 2 | 3 | 0 | 2026-12-08 |

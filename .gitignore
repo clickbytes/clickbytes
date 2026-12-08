@@ -7,6 +7,10 @@
 !/.gitignore
 !/.gitmodules
 !/README.md
+!/RELATIONS.md
+!/GLOSSARY.md
+!/CONSISTENCY.md
+!/relations.toml
 !/STATUS.md
 !/domains.json
 !/index.json

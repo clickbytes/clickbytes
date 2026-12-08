@@ -21,11 +21,15 @@ import os
 import re
 import subprocess
 import sys
+import tomllib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAINS = os.path.join(ROOT, "domains.json")
 CACHE = os.path.join(ROOT, "findings")
 OVERVIEW = os.path.join(ROOT, "STATUS.md")
+README = os.path.join(ROOT, "README.md")
+RELATIONS = os.path.join(ROOT, "relations.toml")
+INDEX_START, INDEX_END = "<!-- domains:start -->", "<!-- domains:end -->"
 OWNER = "clickbytes"
 NOTES_START, NOTES_END = "<!-- notes:start -->", "<!-- notes:end -->"
 STANDING_OUT = ("refuted", "withdrawn")
@@ -65,7 +69,8 @@ def live(names):
     for i, n in enumerate(names):
         parts.append('r%d: repository(owner: "%s", name: "%s") { name pushedAt isPrivate '
                      'pullRequests(states: OPEN) { totalCount } issues(states: OPEN) { totalCount } '
-                     'defaultBranchRef { name target { oid ... on Commit { committedDate } } } }' % (i, OWNER, n))
+                     'defaultBranchRef { name target { oid ... on Commit { committedDate } } } '
+                     'modules: object(expression: "HEAD:.gitmodules") { ... on Blob { text } } }' % (i, OWNER, n))
     q = "query { %s }" % " ".join(parts)
     try:
         r = subprocess.run(["gh", "api", "graphql", "-f", "query=" + q], capture_output=True, timeout=120)
@@ -83,8 +88,48 @@ def live(names):
         tgt = ref.get("target") or {}
         out[v["name"]] = {"prs": v["pullRequests"]["totalCount"], "issues": v["issues"]["totalCount"],
                           "branch": ref.get("name"), "head": tgt.get("oid"),
-                          "committed": (tgt.get("committedDate") or "")[:10], "pushed": (v.get("pushedAt") or "")[:10]}
+                          "committed": (tgt.get("committedDate") or "")[:10], "pushed": (v.get("pushedAt") or "")[:10],
+                          "submodules": submodules((v.get("modules") or {}).get("text") or "")}
     return out
+
+
+def submodules(gitmodules):
+    """The repositories a .gitmodules text points at: names under the lab's owner, else owner/name."""
+    out = []
+    for m in re.finditer(r"url\s*=\s*\S*github\.com[/:]([^/\s]+)/([^/\s]+?)(?:\.git)?\s*$", gitmodules, re.M):
+        name = m.group(2) if m.group(1).lower() == OWNER else "%s/%s" % (m.group(1), m.group(2))
+        if name not in out:
+            out.append(name)
+    return out
+
+
+def relations():
+    """{project: [(relation as seen from it, other, status)]} from relations.toml; {} if absent."""
+    if not os.path.exists(RELATIONS):
+        return {}
+    with open(RELATIONS, "rb") as f:
+        reg = tomllib.load(f)
+    fwd = {"continues": "continues", "spin-off-of": "spin-off of", "imports": "imports", "applies": "applies",
+           "depends-on": "depends on", "part-of": "part of", "sibling-of": "sibling of"}
+    out = {}
+    for e in reg.get("edge", []):
+        back = reg["kinds"].get(e["kind"], e["kind"])
+        out.setdefault(e["from"], []).append((fwd.get(e["kind"], e["kind"]), e["to"], e["status"]))
+        out.setdefault(e["to"], []).append((back, e["from"], e["status"]))
+    return out
+
+
+def relation_text(rels, name):
+    items = sorted(rels.get(name, []), key=lambda r: (r[2] != "declared", r[1].lower()))
+    return "; ".join("%s %s%s" % (k, o, "" if s == "declared" else " (proposed)") for k, o, s in items)
+
+
+def canon(name, known):
+    """GitHub's spelling of a project name (submodule URLs may differ in case)."""
+    for k in known:
+        if k.lower() == name.lower():
+            return k
+    return name
 
 
 def public_repos():
@@ -122,7 +167,7 @@ def dash(v):
     return "–" if v in (None, "") else str(v)
 
 
-def domain_page(dom, lv):
+def domain_page(dom, lv, rels=None):
     url = "https://github.com/%s/" % OWNER
     out = ["# %s: status" % dom["title"], "", GENERATED, "", dom["scope"], "",
            "Back to [all domains](../STATUS.md).", "",
@@ -152,6 +197,13 @@ def domain_page(dom, lv):
         if oq:
             out.append("- **Open questions (%d):** %s" % (len(oq), "; ".join(cell(q["title"], 140) for q in oq[:3])
                                                          + ("; …" if len(oq) > 3 else "")))
+        rel = relation_text(rels or {}, r["name"])
+        if rel:
+            out.append("- **Relations:** " + rel)
+        subs = lv.get(r["name"], {}).get("submodules")
+        if subs:
+            known = [x["name"] for d in load_domains() for x in d["repos"]]
+            out.append("- **Git submodules:** " + ", ".join(canon(s, known) for s in subs))
         if not f:
             out.append("- *Not read by the index yet.*")
         out.append("")
@@ -177,6 +229,33 @@ def overview(domains, lv, unassigned):
     if unassigned:
         out += ["**Public repositories in no domain** (add them to domains.json): " + ", ".join(unassigned), ""]
     return "\n".join(out)
+
+
+def index(domains, lv, rels):
+    """The domain index of the README: every project, its folder, its relations and its submodules."""
+    url = "https://github.com/%s/" % OWNER
+    known = [r["name"] for d in domains for r in d["repos"]]
+    out = [INDEX_START, "<!-- Generated by scripts/status.py from domains.json, relations.toml and GitHub. -->", ""]
+    for dom in domains:
+        out += ["### [%s](%s/STATUS.md)" % (dom["title"], dom["id"]), "", dom["scope"], "",
+                "| Project | Folder | What it asks | Relations | Submodules |", "| --- | --- | --- | --- | --- |"]
+        for r in dom["repos"]:
+            subs = [canon(s, known) for s in lv.get(r["name"], {}).get("submodules") or []]
+            out.append("| [%s](%s%s) | `%s` | %s | %s | %s |" % (
+                r["name"], url, r["name"], r["path"], cell(r["role"]), cell(relation_text(rels, r["name"])) or "–",
+                ", ".join(subs) or "–"))
+        out.append("")
+    out.append(INDEX_END)
+    return "\n".join(out)
+
+
+def splice_index(block):
+    if not os.path.exists(README):
+        return
+    t = read(README)
+    if t.count(INDEX_START) == 1 and t.count(INDEX_END) == 1:
+        t = t[:t.index(INDEX_START)] + block + t[t.index(INDEX_END) + len(INDEX_END):]
+        write(README, t)
 
 
 def gitmodules(domains):
@@ -209,11 +288,14 @@ def main(argv):
     lv = {} if offline else live(names)
     pub = None if offline else public_repos()
     unassigned = sorted(set(pub) - set(names) - {"clickbytes"}) if pub else []
+    rels = relations()
     for dom in domains:
         path = os.path.join(ROOT, dom["id"], "STATUS.md")
         notes = notes_of(path, "*No notes yet.*")
-        write(path, domain_page(dom, lv) + "\n## Notes\n\n" + NOTES_START + "\n" + notes + "\n" + NOTES_END + "\n")
+        write(path, domain_page(dom, lv, rels) + "\n## Notes\n\n" + NOTES_START + "\n" + notes + "\n" + NOTES_END + "\n")
     write(OVERVIEW, overview(domains, lv, unassigned))
+    if lv:
+        splice_index(index(domains, lv, rels))
     if "--gitmodules" in argv:
         gitmodules(domains)
     if "--pin" in argv:

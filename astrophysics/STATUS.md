@@ -19,6 +19,7 @@ Back to [all domains](../STATUS.md).
 > The project proposes to test whether the quasar is the final stage of a black hole's life by separating three readings of "final": end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing and assembles a catalogue of black holes and quasars with provenance for every mass. It also registers H_C (relighting by a disrupted star or return from inside the horizon) and H_D (an inverse singularity or white hole) as research directi…
 
 - **Open questions (5):** Will the P1 and P2 literature check with DOIs confirm the abstract-level relighting and Soltan claims?; Can King's maximum-mass cutoff be tested once a virial-mass catalogue is reachable?; Is H_C2 viable for primordial holes after its Planck-star timescale exclusion?; …
+- **Relations:** spin-off of SEED; sibling of THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed)
 
 ## [GERG](https://github.com/clickbytes/GERG)
 
@@ -28,6 +29,7 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (I-0030, 2026-12-07): 1.
 - **Open questions (10):** Does the frame of I-0008 hold on the real data of one comparable region of M31: the completeness, the dust density and the scale height mea…; Which of the stellar density, the dust density and the thickness brings the frame of I-0008 to the counts of PHAT, and does the limit of I-…; A: does the similarity of regions of a galaxy survive the observation, or do inclination, dust and resolution make similar regions look dif…; …
+- **Relations:** sibling of BABE (proposed)
 
 ## [BABE](https://github.com/clickbytes/BABE)
 
@@ -37,6 +39,7 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (I-0014, 2026-12-07): No claim on the hypothesis changes.
 - **Open questions (5):** How many independent collapse centres does a cloud form, as a function of its size, density and temperature?; Does a supernova in the model start or stop star formation in the gas around it, and at what distance?; Which observation would tell galaxies seeded by first stars apart from the standard account?; …
+- **Relations:** sibling of GERG (proposed); sibling of quasars (proposed)
 
 ## Notes
 

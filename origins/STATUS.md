@@ -26,6 +26,7 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (D-0046, –): The controlled vocabulary of likeness in recurrent-abiogenesis docs/VOCABULARY.md defines, for this repository, the six causes of likeness, the nine dimensions of comparison, the terms listed there and the senses of the general words.
 - **Open questions (32):** At what rate do replicon lineages appear and disappear in nature?; Does protein-state heredity occur outside cells?; How many particles are active but yield no reads?; …
+- **Relations:** has part recurrent-abiogenesis-supplement (proposed)
 
 ## [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement)
 
@@ -35,6 +36,7 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (DEC-001, –): Use the parent as the pairing unit.
 - **Open questions (1):** Does retained structure shorten recovery?
+- **Relations:** part of recurrent-abiogenesis (proposed)
 
 ## [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies)
 
@@ -58,6 +60,7 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (I-0007, 2026-12-05): Lenses are lab data keyed by census class; the public site reads them at this version (half-life-3-demo issue 26).
 - **Open questions (5):** What is the hypothesis, stated so that an observation could refute it?; Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates i…; When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?; …
+- **Relations:** has part half-life-3-demo (proposed)
 
 ## [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo)
 
@@ -66,6 +69,7 @@ Back to [all domains](../STATUS.md).
 > The project proposes a popular-science, interactive view of the clickbytes lab's radiocarbon axis: the ¹⁴C of the carbon in carbon-based structures, how old it is, where it came from, how little has been measured, and where to look next. Every number on the page is to come from a lab table at a pinned tag, and the bomb-pulse curve is a labelled schematic.
 
 - **Open questions (5):** Which licence should the project use?; Where should each data set live?; Which proposed cuts should be accepted?; …
+- **Relations:** part of half-life-3 (proposed)
 
 ## [reasoning-trail](https://github.com/clickbytes/reasoning-trail)
 

@@ -20,6 +20,7 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (I-0008, 2026-12-06): D-0005 accepts ASM-002 as a bounded empirical conformance result.
 - **Open questions (3):** Which current REL prototypes share a precise core semantics suitable for a frozen baseline?; Can one frozen REL core faithfully model five cases in each of three domains?; Can two-edge relational chains be evaluated without adding REL instructions?
+- **Relations:** dependency of MATTER; continued by NOVA-X
 
 ## [NOVA-X](https://github.com/clickbytes/NOVA-X)
 
@@ -28,6 +29,7 @@ Back to [all domains](../STATUS.md).
 > NOVA-X proposes observable-directed relational computation and a measurable, sound mechanism for goal-conditioned computation, adaptive representation, incremental updates and hardware execution, to reduce the work required for a specified result. It asks whether one bounded execution contract can discover, select, verify and maintain cheaper representations across computational domains. Exact persistent reduction is sufficient if Q=q∘R and R∘T_a=U_a∘R for all admitted states and inputs; approx…
 
 - **Open questions (5):** Can one fixed execution contract reach H2 coverage of at least 20 of 24 frozen categories, given the current 6/24?; Can H3 parity reach at least 20/24 categories at no more than 1.25x a strong matched baseline, given the current 0/24 for the Python refere…; Can H4 specialization reach at least three categories at >=2x end-to-end speedup or <=0.5x energy to solution, given the current 0 categori…; …
+- **Relations:** sibling of MATTER; continues NOVA
 
 ## [MATTER](https://github.com/clickbytes/MATTER)
 
@@ -37,6 +39,8 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (I-0027, 2026-12-07): **A result against the direction as formulated, on three cases, and the author's to weigh.** Criterion 4 says that when every tested case is done as well by an existing method with nothing gained in what is made explicit, the direction is…
 - **Open questions (5):** Which existing formalisms already keep unknown, absent, inapplicable and contradictory apart, and what is left that they do not do?; What is the smallest description of the hydrogen atom that carries its observables and states what it leaves out?; Can the atom and the molecule be connected by a reduction that states its loss?; …
+- **Relations:** depends on NOVA; sibling of NOVA-X
+- **Git submodules:** NOVA
 
 ## Notes
 

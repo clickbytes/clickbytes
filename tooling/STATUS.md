@@ -18,30 +18,35 @@ Back to [all domains](../STATUS.md).
 
 *MD2 concept on a fork of Stencila.*
 
+- **Relations:** has part md2-commonmark-spec (proposed); has part md2-llms-txt (proposed); has part md2-markdown-rs (proposed); has part md2-repomix (proposed)
 - *Not read by the index yet.*
 
 ## [md2-commonmark-spec](https://github.com/clickbytes/md2-commonmark-spec)
 
 *executable MD2 spec and conformance tests.*
 
+- **Relations:** part of md-squared (proposed)
 - *Not read by the index yet.*
 
 ## [md2-llms-txt](https://github.com/clickbytes/md2-llms-txt)
 
 *llms.txt as an MD2 view.*
 
+- **Relations:** part of md-squared (proposed)
 - *Not read by the index yet.*
 
 ## [md2-markdown-rs](https://github.com/clickbytes/md2-markdown-rs)
 
 *parser with MD2 annotations.*
 
+- **Relations:** part of md-squared (proposed)
 - *Not read by the index yet.*
 
 ## [md2-repomix](https://github.com/clickbytes/md2-repomix)
 
 *repository to AI-context chunks in MD2.*
 
+- **Relations:** part of md-squared (proposed)
 - *Not read by the index yet.*
 
 ## Notes

@@ -31,72 +31,180 @@ sibling-of = "sibling of"
 [project.SEED]
 title = "SEED"
 line = "What the constants and formulas of physics have in common, measured against chance; the FOUNDATION as the one candidate relation, with sealed predictions."
-field = "physics and mathematics"
+field = "Fundamental physics"
 
 [project.dessert]
 title = "DESSERT"
 line = "Tests the one hidden assumption behind the FOUNDATION rows: that the desert between the top quark and the Planck scale is empty."
-field = "physics"
+field = "Fundamental physics"
 
 [project.THEORY-OF-OBJECTIVITY]
 title = "THEORY-OF-OBJECTIVITY"
 line = "The proposal that a statement is objective when it survives every admissible change of description; holds the sibling projects as submodules."
-field = "physics and mathematics"
+field = "Fundamental physics"
 
 [project.time-matters]
 title = "HRCM (time-matters)"
 line = "The relational time of matter: clock rates can be assigned to matter, the causal structure cannot."
-field = "physics"
+field = "Fundamental physics"
 
 [project.time-matters-paradox-studies]
 title = "Time Matters Paradox Studies"
 line = "Timing paradoxes (OPERA, MINOS) checked with the relational model of time."
-field = "physics"
+field = "Fundamental physics"
 
 [project.mass-confusion]
 title = "Mass Confusion"
 line = "Four paradoxes read as differences of scale between kinds of matter."
-field = "physics"
+field = "Fundamental physics"
 
 [project.quasars]
 title = "Quasars"
 line = "Are quasars the final stage of a black hole's life? An atlas, a registered hypothesis and a cosmic timeline."
-field = "astrophysics"
+field = "Astrophysics and cosmic structure"
 
 [project.NOVA]
 title = "REL (NOVA)"
 line = "A relational emergence language with a small fixed core and independent executors."
-field = "mathematics and computation"
+field = "Computation and relational formalisms"
 
 [project.NOVA-X]
 title = "NOVA-X"
 line = "Observable-directed relational computation: compute only what matters."
-field = "mathematics and computation"
+field = "Computation and relational formalisms"
 
 [project.MATTER]
 title = "MATTER"
 line = "Relations in context as a core for descriptions of matter across scales."
-field = "physics and computation"
+field = "Computation and relational formalisms"
 
 [project.BABE]
 title = "BABE"
 line = "Whether local, conservation-constrained transformations of weighted matter describe its evolution; a primordial-field idea tested against early black holes."
-field = "physics and astrophysics"
+field = "Astrophysics and cosmic structure"
 
 [project.GERG]
 title = "GERG"
 line = "How much of the state of matter in a galaxy can be reconstructed from observations (M31 first)."
-field = "astrophysics"
+field = "Astrophysics and cosmic structure"
 
 [project.NICEIL]
 title = "NICEIL"
 line = "A landscape of nuclear interactions and configurations, with two mass models compared."
-field = "nuclear physics"
+field = "Fundamental physics"
 
 [project.FORMULA-OF-LIFE]
 title = "FORMULA-OF-LIFE"
 line = "One balance equation for organised matter and the threshold at which it keeps itself."
-field = "mathematics of organised matter"
+field = "Origins of life and organised matter"
+
+# Added 2026-12-08 with the workspace (clickbytes/clickbytes#3): every public project, its field taken from
+# domains.json. They have no declared edges yet, so no README needs a block.
+
+[project.AVED]
+title = "AVED"
+line = "Axion, vacuum, early universe: three meters for one scalar in the desert."
+field = "Fundamental physics"
+
+[project.time-will-tell]
+title = "time-will-tell"
+line = "Is quantum randomness ignorance of a phase."
+field = "Fundamental physics"
+
+[project.recurrent-abiogenesis]
+title = "recurrent-abiogenesis"
+line = "The hypothesis that abiogenesis recurs on Earth."
+field = "Origins of life and organised matter"
+
+[project.recurrent-abiogenesis-supplement]
+title = "recurrent-abiogenesis-supplement"
+line = "Photogranules, evidence catalogue, publication pipeline."
+field = "Origins of life and organised matter"
+
+[project.lifeform-wannabies]
+title = "lifeform-wannabies"
+line = "Microgels, inheritance and the fossil record."
+field = "Origins of life and organised matter"
+
+[project.fate-of-carbon]
+title = "fate-of-carbon"
+line = "Carbon exchange in structures that keep a property."
+field = "Origins of life and organised matter"
+
+[project.half-life-3]
+title = "half-life-3"
+line = "Radiocarbon case files of candidate structures."
+field = "Origins of life and organised matter"
+
+[project.half-life-3-demo]
+title = "half-life-3-demo"
+line = "Interactive popular view of half-life-3."
+field = "Origins of life and organised matter"
+
+[project.reasoning-trail]
+title = "reasoning-trail"
+line = "Map of the reasoning behind a 500 light-year survey of origin-of-life signatures."
+field = "Origins of life and organised matter"
+
+[project.origins-of-organization]
+title = "origins-of-organization"
+line = "Multiresolution simulation of transport, chemistry and biology."
+field = "Origins of life and organised matter"
+
+[project.MOSAIC]
+title = "MOSAIC"
+line = "Where modularity and integration pay off in computing architectures."
+field = "Hardware and systems"
+
+[project.SENSILICA]
+title = "SENSILICA"
+line = "Hardware-software co-design of sensory computing."
+field = "Hardware and systems"
+
+[project.RELIVE]
+title = "RELIVE"
+line = "BIOS/UEFI update and hardware maintenance life cycle."
+field = "Hardware and systems"
+
+[project.powershellx]
+title = "powershellx"
+line = "R6 of the Windows AOT paper: the shell and the management surface."
+field = "Hardware and systems"
+
+[project.UUL]
+title = "UUL"
+line = "Unified User Layer of Windows AOT (empty)."
+field = "Hardware and systems"
+
+[project.md-squared]
+title = "md-squared"
+line = "MD2 concept on a fork of Stencila."
+field = "Documents and AI tooling"
+
+[project.md2-commonmark-spec]
+title = "md2-commonmark-spec"
+line = "Executable MD2 spec and conformance tests."
+field = "Documents and AI tooling"
+
+[project.md2-llms-txt]
+title = "md2-llms-txt"
+line = "Llms.txt as an MD2 view."
+field = "Documents and AI tooling"
+
+[project.md2-markdown-rs]
+title = "md2-markdown-rs"
+line = "Parser with MD2 annotations."
+field = "Documents and AI tooling"
+
+[project.md2-repomix]
+title = "md2-repomix"
+line = "Repository to AI-context chunks in MD2."
+field = "Documents and AI tooling"
+
+[project.research-boilerplate]
+title = "research-boilerplate"
+line = "The template of a research compendium."
+field = "Lab infrastructure"
 
 # ----------------------------------------------------------------------------------------------------------------- edges
 
@@ -261,3 +369,99 @@ kind = "sibling-of"
 status = "proposed"
 note = "Both reconstruct the state of matter on galactic scales from observations; GERG names BABE only as a language precedent today."
 evidence = "GERG:README.md"
+
+[[edge]]
+from = "AVED"
+to = "dessert"
+kind = "imports"
+status = "proposed"
+evidence = "AVED:.gitmodules"
+note = "AVED holds dessert as a read-only submodule and takes its meter D, the ledger and P10 (SMASH) as inputs."
+
+[[edge]]
+from = "AVED"
+to = "THEORY-OF-OBJECTIVITY"
+kind = "imports"
+status = "proposed"
+evidence = "AVED:.gitmodules"
+note = "AVED holds THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive)."
+
+[[edge]]
+from = "time-will-tell"
+to = "time-matters"
+kind = "imports"
+status = "proposed"
+evidence = "time-will-tell:docs/ROADMAP.md"
+note = "Candidate A, the rest phase of a massive particle (D1-071, D1-099); a submodule on version/0.1."
+
+[[edge]]
+from = "time-will-tell"
+to = "dessert"
+kind = "imports"
+status = "proposed"
+evidence = "time-will-tell:docs/ROADMAP.md"
+note = "Candidate B, the axion phase; P10 leaves the axion mass free. A submodule on version/0.1."
+
+[[edge]]
+from = "time-will-tell"
+to = "THEORY-OF-OBJECTIVITY"
+kind = "imports"
+status = "proposed"
+evidence = "time-will-tell:docs/ROADMAP.md"
+note = "The Compton phase (P1) and the bounds on ultralight fields (O6, N7 to N10). A submodule on version/0.1."
+
+[[edge]]
+from = "time-will-tell"
+to = "quasars"
+kind = "imports"
+status = "proposed"
+evidence = "time-will-tell:docs/ROADMAP.md"
+note = "The epochs of the quasar light used by cosmic Bell tests. A submodule on version/0.1."
+
+[[edge]]
+from = "half-life-3-demo"
+to = "half-life-3"
+kind = "part-of"
+status = "proposed"
+evidence = "half-life-3-demo:README.md"
+note = "The popular, interactive view of half-life-3's radiocarbon census."
+
+[[edge]]
+from = "recurrent-abiogenesis-supplement"
+to = "recurrent-abiogenesis"
+kind = "part-of"
+status = "proposed"
+evidence = "recurrent-abiogenesis-supplement:research/tasks.md"
+note = "The supplementary photogranule study of the recurrent-abiogenesis paper."
+
+[[edge]]
+from = "md2-commonmark-spec"
+to = "md-squared"
+kind = "part-of"
+status = "proposed"
+evidence = "md-squared:README.md"
+note = "An MD² fork listed in md-squared's README."
+
+[[edge]]
+from = "md2-llms-txt"
+to = "md-squared"
+kind = "part-of"
+status = "proposed"
+evidence = "md-squared:README.md"
+note = "An MD² fork listed in md-squared's README."
+
+[[edge]]
+from = "md2-markdown-rs"
+to = "md-squared"
+kind = "part-of"
+status = "proposed"
+evidence = "md-squared:README.md"
+note = "An MD² fork listed in md-squared's README."
+
+[[edge]]
+from = "md2-repomix"
+to = "md-squared"
+kind = "part-of"
+status = "proposed"
+evidence = "md-squared:README.md"
+note = "An MD² fork listed in md-squared's README."
