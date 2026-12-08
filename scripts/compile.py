@@ -39,7 +39,7 @@ PROMPTS = os.path.join(ROOT, "scripts", "prompts")
 HIGHLIGHTS = os.path.join(ROOT, "highlights.cache.json")
 START, END = "<!-- findings:start -->", "<!-- findings:end -->"
 # Bump when the way a project is read changes, so that the cache is read again.
-GENERATOR = 2
+GENERATOR = 3
 
 STATUS_WEIGHT = {"derived": 5, "reproduced": 4, "refuted": 4, "computed": 3, "checked": 3, "supported": 3,
                  "reported": 1, "open": 1, "assumed": 0, "withdrawn": 0}
@@ -132,6 +132,45 @@ def safe_path(v):
     return v
 
 
+CLUE_KEYS = (("id", 40), ("title", 300), ("status", 30), ("step", 40), ("shown", 40), ("certainty", 5),
+             ("discriminates", 5), ("strength", 5), ("introduced", 30), ("observed", 400),
+             ("standard_explanation", 400))
+
+
+def shared_scale(d):
+    """The optional `road` and `clues` of a project's findings, in a fixed shape; a key is present only when the
+    project printed something usable, so a project without them is read exactly as before."""
+    out = {}
+    road = d.get("road")
+    if isinstance(road, dict) and isinstance(road.get("steps"), list):
+        steps = []
+        for st in road["steps"]:
+            if isinstance(st, dict) and s_(st.get("step")):
+                one = lambda v: [s_(x, 40) for x in v if s_(x)] if isinstance(v, list) else []
+                steps.append({"step": s_(st.get("step"), 40), "shown": one(st.get("shown")),
+                              "claims": [safe_id(x) for x in one(st.get("claims")) if safe_id(x)]})
+        if steps:
+            out["road"] = {"steps": steps}
+    clues = d.get("clues")
+    if isinstance(clues, list):
+        kept = []
+        for c in clues:
+            if isinstance(c, dict) and s_(c.get("title")):
+                one = {k: s_(c.get(k), n) for k, n in CLUE_KEYS}
+                one["path"] = safe_path(c.get("path"))
+                for key in ("cites", "dois"):
+                    items = [s_(x, 200) for x in c.get(key, []) if s_(x)] if isinstance(c.get(key), list) else []
+                    one[key] = items[:20]
+                kept.append(one)
+        if kept:
+            out["clues"] = kept
+    return out
+
+
+def safe_id(v):
+    return re.sub(r"[^A-Za-z0-9._-]", "", v)[:40]
+
+
 def normalise(d, name, url):
     """Whatever a project printed, a model answered or the cache held, in the one shape the page is built from.
     Nothing here raises: a field of the wrong type becomes empty, a claim without a title is dropped, a claim
@@ -169,6 +208,16 @@ def normalise(d, name, url):
         w = c.get("weight")
         if isinstance(w, (int, float)) and not isinstance(w, bool) and w == w:
             out["claims"][-1]["weight"] = max(0, min(2, w))
+        # Optional, kept as the project printed them so that two projects can be set beside each other: where the
+        # claim stands on the project's own scale (`step`, `shown`) and the published work it rests on, as
+        # bibliography keys and DOIs. Nothing here orders or ranks.
+        for key, limit in (("step", 40), ("shown", 40)):
+            if s_(c.get(key)):
+                out["claims"][-1][key] = s_(c.get(key), limit)
+        for key in ("cites", "dois"):
+            items = [s_(x, 200) for x in c.get(key, []) if s_(x)] if isinstance(c.get(key), list) else []
+            if items:
+                out["claims"][-1][key] = items[:20]
     out["overturned"] = [c["id"] for c in out["claims"] if c["status"] in STANDING_OUT]
     it = d.get("last_iteration")
     if isinstance(it, dict) and (s_(it.get("decision")) or s_(it.get("title"))):
@@ -176,6 +225,7 @@ def normalise(d, name, url):
                                  "title": s_(it.get("title"), 300), "question": s_(it.get("question"), 40),
                                  "closed": s_(it.get("closed"), 20), "decision": s_(it.get("decision"), 400),
                                  "direction": s_(it.get("direction"), 20) or None}
+    out.update(shared_scale(d))
     questions = d.get("open_questions") if isinstance(d.get("open_questions"), list) else []
     for q in questions:
         t = s_(q.get("title"), 300) if isinstance(q, dict) else s_(q, 300)
