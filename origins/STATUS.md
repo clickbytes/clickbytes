@@ -8,15 +8,15 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis) | `life` | 5.208 | 106 | 0 | 1 | 1 | 2026-12-07 |
-| [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | `recurrent-abiogenesis-supplement` | v0.2 | 3 | 0 | 0 | 0 | 2026-12-04 |
-| [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies) | `are-these-lifeforms-wannabies` | 0.6.10 | 6 | 0 | 1 | 0 | 2026-12-07 |
-| [fate-of-carbon](https://github.com/clickbytes/fate-of-carbon) | `fate-of-carbon` | 0.2.0 | 76 | 3 | 1 | 0 | 2026-12-07 |
-| [half-life-3](https://github.com/clickbytes/half-life-3) | `half-life-3` | 0.7.0 | 32 | 1 | 1 | 3 | 2026-12-07 |
-| [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | `half-life-3-demo` | – | 11 | 0 | 0 | 39 | 2026-12-06 |
-| [reasoning-trail](https://github.com/clickbytes/reasoning-trail) | `reasoning-trail` | – | 8 | 0 | 1 | 0 | 2026-12-07 |
-| [origins-of-organization](https://github.com/clickbytes/origins-of-organization) | `origins-of-organization` | 0.8.0 | 16 | 0 | 0 | 0 | 2026-12-07 |
-| [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | `FORMULA-OF-LIFE` | 0.13.0 | 31 | 6 | 1 | 0 | 2026-12-07 |
+| [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis) | `origins/recurrent-abiogenesis` | 5.208 | 106 | 0 | 1 | 1 | 2026-12-07 |
+| [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | `origins/recurrent-abiogenesis-supplement` | v0.2 | 3 | 0 | 0 | 0 | 2026-12-04 |
+| [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies) | `origins/lifeform-wannabies` | 0.6.10 | 6 | 0 | 1 | 0 | 2026-12-07 |
+| [fate-of-carbon](https://github.com/clickbytes/fate-of-carbon) | `origins/fate-of-carbon` | 0.2.0 | 76 | 3 | 1 | 0 | 2026-12-07 |
+| [half-life-3](https://github.com/clickbytes/half-life-3) | `origins/half-life-3` | 0.7.0 | 32 | 1 | 1 | 3 | 2026-12-07 |
+| [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | `origins/half-life-3-demo` | – | 11 | 0 | 0 | 39 | 2026-12-06 |
+| [reasoning-trail](https://github.com/clickbytes/reasoning-trail) | `origins/reasoning-trail` | – | 8 | 0 | 1 | 0 | 2026-12-07 |
+| [origins-of-organization](https://github.com/clickbytes/origins-of-organization) | `origins/origins-of-organization` | 0.8.0 | 16 | 0 | 0 | 0 | 2026-12-07 |
+| [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | `origins/FORMULA-OF-LIFE` | 0.13.0 | 31 | 6 | 1 | 0 | 2026-12-07 |
 
 ## [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis)
 

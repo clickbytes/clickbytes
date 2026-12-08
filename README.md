@@ -8,27 +8,41 @@ Every project belongs to one domain. Each domain has a status file with its proj
 
 | Domain | Projects |
 | --- | --- |
-| [Fundamental physics](status/physics.md) | SEED, dessert, AVED, THEORY-OF-OBJECTIVITY, time-matters, time-matters-paradox-studies, time-will-tell, mass-confusion, NICEIL |
-| [Astrophysics and cosmic structure](status/astrophysics.md) | quasars, GERG, BABE |
-| [Origins of life and organised matter](status/origins.md) | recurrent-abiogenesis, recurrent-abiogenesis-supplement, lifeform-wannabies, fate-of-carbon, half-life-3, half-life-3-demo, reasoning-trail, origins-of-organization, FORMULA-OF-LIFE |
-| [Computation and relational formalisms](status/computation.md) | NOVA, NOVA-X, MATTER |
-| [Hardware and systems](status/systems.md) | MOSAIC, SENSILICA, RELIVE, powershellx, UUL |
-| [Documents and AI tooling](status/tooling.md) | md-squared and the md2 forks |
-| [Lab infrastructure](status/lab.md) | research-boilerplate |
+| [Fundamental physics](physics/STATUS.md) | SEED, dessert, AVED, THEORY-OF-OBJECTIVITY, time-matters, time-matters-paradox-studies, time-will-tell, mass-confusion, NICEIL |
+| [Astrophysics and cosmic structure](astrophysics/STATUS.md) | quasars, GERG, BABE |
+| [Origins of life and organised matter](origins/STATUS.md) | recurrent-abiogenesis, recurrent-abiogenesis-supplement, lifeform-wannabies, fate-of-carbon, half-life-3, half-life-3-demo, reasoning-trail, origins-of-organization, FORMULA-OF-LIFE |
+| [Computation and relational formalisms](computation/STATUS.md) | NOVA, NOVA-X, MATTER |
+| [Hardware and systems](systems/STATUS.md) | MOSAIC, SENSILICA, RELIVE, powershellx, UUL |
+| [Documents and AI tooling](tooling/STATUS.md) | md-squared and the md2 forks |
+| [Lab infrastructure](lab/STATUS.md) | research-boilerplate |
 
 The assignment is [domains.json](domains.json); [scripts/status.py](scripts/status.py) writes the status files from it, from the findings below and from GitHub, and pins every submodule at the head of its project's default branch.
 
 ## The workspace
 
-This repository is also the lab's workspace: every project is a submodule, in the folder named in its domain's status file. Fetch only what you need, and never recursively: several projects hold each other as submodules (THEORY-OF-OBJECTIVITY and time-matters hold one another), and a recursive update nests them.
+This repository is also the lab's workspace. Every project is a submodule at `<domain>/<repository>`, next to its domain's `STATUS.md`:
+
+```text
+lab-workspace/
+├── STATUS.md  domains.json  index.json  findings/  scripts/
+├── physics/        STATUS.md, SEED, dessert, AVED, THEORY-OF-OBJECTIVITY, time-matters, ...
+├── astrophysics/   STATUS.md, quasars, GERG, BABE
+├── origins/        STATUS.md, recurrent-abiogenesis, FORMULA-OF-LIFE, half-life-3, ...
+├── computation/    STATUS.md, NOVA, NOVA-X, MATTER
+├── systems/        STATUS.md, MOSAIC, SENSILICA, RELIVE, powershellx, UUL
+├── tooling/        STATUS.md, md-squared and the md2 forks
+└── lab/            STATUS.md, research-boilerplate
+```
+
+Fetch only what you need, and never recursively: several projects hold each other as submodules (THEORY-OF-OBJECTIVITY and time-matters hold one another), and a recursive update nests them.
 
 ```sh
 git clone https://github.com/clickbytes/clickbytes lab && cd lab
-git submodule update --init seed dessert      # chosen projects
-git submodule update --init                   # or all of them, one level, never --recursive
+git submodule update --init physics/SEED physics/dessert   # chosen projects
+git submodule update --init                                # or all of them, one level, never --recursive
 ```
 
-Everything else in the workspace folder is ignored by `.gitignore`.
+Anything else in the workspace folder (private repositories, data, drafts) is ignored by `.gitignore`. A local `workspace.local.json`, never committed, can list moves into that layout; `python scripts/workspace.py --apply` performs those it can and reports the folders that a running process still holds.
 
 <!-- findings:start -->
 

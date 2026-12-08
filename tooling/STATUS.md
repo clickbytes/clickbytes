@@ -8,11 +8,11 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [md-squared](https://github.com/clickbytes/md-squared) | `md-squared` | – | – | – | 0 | 0 | 2026-12-07 |
-| [md2-commonmark-spec](https://github.com/clickbytes/md2-commonmark-spec) | `md2-commonmark-spec` | – | – | – | 0 | 0 | 2026-10-10 |
-| [md2-llms-txt](https://github.com/clickbytes/md2-llms-txt) | `md2-llms-txt` | – | – | – | 0 | 0 | 2026-12-03 |
-| [md2-markdown-rs](https://github.com/clickbytes/md2-markdown-rs) | `md2-markdown-rs` | – | – | – | 0 | 0 | 2025-04-23 |
-| [md2-repomix](https://github.com/clickbytes/md2-repomix) | `md2-repomix` | – | – | – | 0 | 0 | 2026-12-06 |
+| [md-squared](https://github.com/clickbytes/md-squared) | `tooling/md-squared` | – | – | – | 0 | 0 | 2026-12-07 |
+| [md2-commonmark-spec](https://github.com/clickbytes/md2-commonmark-spec) | `tooling/md2-commonmark-spec` | – | – | – | 0 | 0 | 2026-10-10 |
+| [md2-llms-txt](https://github.com/clickbytes/md2-llms-txt) | `tooling/md2-llms-txt` | – | – | – | 0 | 0 | 2026-12-03 |
+| [md2-markdown-rs](https://github.com/clickbytes/md2-markdown-rs) | `tooling/md2-markdown-rs` | – | – | – | 0 | 0 | 2025-04-23 |
+| [md2-repomix](https://github.com/clickbytes/md2-repomix) | `tooling/md2-repomix` | – | – | – | 0 | 0 | 2026-12-06 |
 
 ## [md-squared](https://github.com/clickbytes/md-squared)
 

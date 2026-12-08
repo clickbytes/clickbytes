@@ -2,7 +2,7 @@
 """The status of every domain of the lab, from domains.json and the findings cache. Standard library only
 (plus `gh` and `git` on PATH for the live columns and the pins).
 
-    python scripts/status.py               write status/<domain>.md and STATUS.md (live data from gh)
+    python scripts/status.py               write <domain>/STATUS.md and STATUS.md (live data from gh)
     python scripts/status.py --offline     the same without gh: open PRs and issues are shown as "–"
     python scripts/status.py --gitmodules  also rewrite .gitmodules from domains.json
     python scripts/status.py --pin         also pin every submodule at the head of its default branch
@@ -25,7 +25,6 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAINS = os.path.join(ROOT, "domains.json")
 CACHE = os.path.join(ROOT, "findings")
-OUT = os.path.join(ROOT, "status")
 OVERVIEW = os.path.join(ROOT, "STATUS.md")
 OWNER = "clickbytes"
 NOTES_START, NOTES_END = "<!-- notes:start -->", "<!-- notes:end -->"
@@ -161,7 +160,7 @@ def domain_page(dom, lv):
 
 def overview(domains, lv, unassigned):
     out = ["# Status of the clickbytes lab", "", GENERATED, "",
-           "One file per domain. The workspace is this repository with every project as a submodule; see the README.", "",
+           "One file per domain, in the domain's folder. The workspace is this repository with every project as a submodule at <domain>/<repository>; see the README.", "",
            "| Domain | Projects | Claims standing | Overturned | Open PRs | Open issues | Last push |",
            "| --- | --- | --- | --- | --- | --- | --- |"]
     for dom in domains:
@@ -172,7 +171,7 @@ def overview(domains, lv, unassigned):
         iss = sum(lv.get(n, {}).get("issues") or 0 for n in names) if lv else None
         last = max([lv.get(n, {}).get("pushed") or ((finding(n) or {}).get("_index") or {}).get("pushed") or ""
                     for n in names] or [""])
-        out.append("| [%s](status/%s.md) | %d | %d | %d | %s | %s | %s |" % (
+        out.append("| [%s](%s/STATUS.md) | %d | %d | %d | %s | %s | %s |" % (
             dom["title"], dom["id"], len(names), up, down, dash(prs), dash(iss), dash(last)))
     out.append("")
     if unassigned:
@@ -211,7 +210,7 @@ def main(argv):
     pub = None if offline else public_repos()
     unassigned = sorted(set(pub) - set(names) - {"clickbytes"}) if pub else []
     for dom in domains:
-        path = os.path.join(OUT, dom["id"] + ".md")
+        path = os.path.join(ROOT, dom["id"], "STATUS.md")
         notes = notes_of(path, "*No notes yet.*")
         write(path, domain_page(dom, lv) + "\n## Notes\n\n" + NOTES_START + "\n" + notes + "\n" + NOTES_END + "\n")
     write(OVERVIEW, overview(domains, lv, unassigned))

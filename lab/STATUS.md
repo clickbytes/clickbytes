@@ -8,7 +8,7 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `research-boilerplate` | – | – | – | 0 | 1 | 2026-12-05 |
+| [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | – | – | – | 0 | 1 | 2026-12-05 |
 
 ## [research-boilerplate](https://github.com/clickbytes/research-boilerplate)
 

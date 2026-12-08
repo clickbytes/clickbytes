@@ -8,9 +8,9 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [NOVA](https://github.com/clickbytes/NOVA) | `NOVA` | 0.2.0 | 13 | 0 | 1 | 0 | 2026-12-08 |
-| [NOVA-X](https://github.com/clickbytes/NOVA-X) | `NOVA-X` | – | 12 | 0 | 1 | 0 | 2026-12-08 |
-| [MATTER](https://github.com/clickbytes/MATTER) | `matter` | 0.27.0 | 67 | 2 | 1 | 0 | 2026-12-08 |
+| [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 1 | 0 | 2026-12-08 |
+| [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 12 | 0 | 1 | 0 | 2026-12-08 |
+| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.27.0 | 67 | 2 | 1 | 0 | 2026-12-08 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)
 

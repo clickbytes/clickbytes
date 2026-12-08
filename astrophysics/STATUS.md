@@ -8,9 +8,9 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [quasars](https://github.com/clickbytes/quasars) | `quasars` | – | 9 | 3 | 1 | 0 | 2026-12-08 |
-| [GERG](https://github.com/clickbytes/GERG) | `ANDROMEDA` | 0.30.0 | 78 | 0 | 0 | 0 | 2026-12-07 |
-| [BABE](https://github.com/clickbytes/BABE) | `BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-07 |
+| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 3 | 1 | 0 | 2026-12-08 |
+| [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 1 | 0 | 2026-12-08 |
+| [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-07 |
 
 ## [quasars](https://github.com/clickbytes/quasars)
 

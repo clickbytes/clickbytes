@@ -8,15 +8,15 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [SEED](https://github.com/clickbytes/SEED) | `seed` | – | 11 | 1 | 1 | 0 | 2026-12-08 |
-| [dessert](https://github.com/clickbytes/dessert) | `dessert` | – | 10 | 2 | 1 | 0 | 2026-12-08 |
-| [AVED](https://github.com/clickbytes/AVED) | `AVED` | – | – | – | 0 | 0 | 2026-12-08 |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `objectivity` | – | 11 | 0 | 2 | 0 | 2026-12-08 |
-| [time-matters](https://github.com/clickbytes/time-matters) | `time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-08 |
-| [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `time-matters-paradox-studies` | 0.2.0 | 6 | 0 | 2 | 21 | 2026-12-08 |
-| [time-will-tell](https://github.com/clickbytes/time-will-tell) | `time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 1 | 0 | 2026-12-08 |
-| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `confusion` | 0.1.0 (in progress) | 12 | 0 | 1 | 0 | 2026-12-08 |
-| [NICEIL](https://github.com/clickbytes/NICEIL) | `NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-06 |
+| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 1 | 0 | 2026-12-08 |
+| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 1 | 0 | 2026-12-08 |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | – | – | – | 0 | 0 | 2026-12-08 |
+| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 11 | 0 | 2 | 0 | 2026-12-08 |
+| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-08 |
+| [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.2.0 | 6 | 0 | 2 | 21 | 2026-12-08 |
+| [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 1 | 0 | 2026-12-08 |
+| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 1 | 0 | 2026-12-08 |
+| [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-06 |
 
 ## [SEED](https://github.com/clickbytes/SEED)
 

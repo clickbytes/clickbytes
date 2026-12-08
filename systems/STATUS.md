@@ -8,11 +8,11 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [MOSAIC](https://github.com/clickbytes/MOSAIC) | `MOSAIC` | – | 8 | 0 | 0 | 0 | 2026-12-06 |
-| [SENSILICA](https://github.com/clickbytes/SENSILICA) | `SENSILICA` | 0.32.0 | 55 | 1 | 0 | 0 | 2026-12-07 |
-| [RELIVE](https://github.com/clickbytes/RELIVE) | `RELIVE` | – | 12 | 0 | 0 | 0 | 2026-12-08 |
-| [powershellx](https://github.com/clickbytes/powershellx) | `powershellx` | – | 1 | 0 | 0 | 0 | 2026-12-08 |
-| [UUL](https://github.com/clickbytes/UUL) | `UUL` | – | 0 | 0 | 0 | 0 | 2026-12-06 |
+| [MOSAIC](https://github.com/clickbytes/MOSAIC) | `systems/MOSAIC` | – | 8 | 0 | 0 | 0 | 2026-12-06 |
+| [SENSILICA](https://github.com/clickbytes/SENSILICA) | `systems/SENSILICA` | 0.32.0 | 55 | 1 | 0 | 0 | 2026-12-07 |
+| [RELIVE](https://github.com/clickbytes/RELIVE) | `systems/RELIVE` | – | 12 | 0 | 0 | 0 | 2026-12-08 |
+| [powershellx](https://github.com/clickbytes/powershellx) | `systems/powershellx` | – | 1 | 0 | 0 | 0 | 2026-12-08 |
+| [UUL](https://github.com/clickbytes/UUL) | `systems/UUL` | – | 0 | 0 | 0 | 0 | 2026-12-06 |
 
 ## [MOSAIC](https://github.com/clickbytes/MOSAIC)
 

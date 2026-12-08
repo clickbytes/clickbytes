@@ -1,6 +1,7 @@
-# This repository is the lab's workspace: it is checked out at the root of the folder that holds every project,
-# and each project is a submodule. Only the index and the gitlinks are tracked; everything else in that folder
-# (private repositories, data, scratch, archives) is ignored here and stays where it is.
+# This repository is the lab's workspace: it is checked out at the root of the folder that holds every project.
+# Public projects are submodules at <domain>/<repository>, next to the domain's STATUS.md. Everything else in the
+# folder is ignored here: private/, personal/, data/, drafts/, _archive/ and workspace.local.json (the local
+# layout, which names private folders).
 /*
 !/.github/
 !/.gitignore
@@ -12,5 +13,13 @@
 !/highlights.cache.json
 !/findings/
 !/scripts/
-!/status/
+!/physics/
+!/astrophysics/
+!/origins/
+!/computation/
+!/systems/
+!/tooling/
+!/lab/
 __pycache__/
+# UUL has no commit yet, so it cannot be a submodule; remove this line once it has one.
+/systems/UUL/
