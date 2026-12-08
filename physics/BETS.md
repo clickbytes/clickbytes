@@ -16,7 +16,11 @@ Coordination note of the physics domain, 2026-12-08. It holds no result of its o
 - It explains why vacuum energy is not huge. It does not explain the value of Λ: the residual has the opposite sign to the observed dark energy (C3).
 - It holds only in the global form of O5, and that choice is the author's (`decision-o5.md`).
 
-**State of the bet, 2026-12-08** ([ToO#4](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/4)). DESI DR2 with the CMB gives Ω_K = (2.3 ± 1.1) × 10⁻³, which leaves closed space 2.1σ out: the first measurement on the wrong side. w₀ > −1 at 2.8 to 4.2σ leans toward the transient the bet needs. The two halves of the bet now point in opposite directions.
+**State of the bet, 2026-12-08** (worked in [ToO `docs/discharge-plan.md`](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/main/docs/discharge-plan.md)):
+- **Curvature.** DESI DR2 + CMB with a cosmological constant gives Ω_K = (2.3 ± 1.1) × 10⁻³, 2.1σ toward open space. This is corrected: with w₀, w_a free, as the global form requires, 10³Ω_K = 0.6 to 1.1 ± 1.3, within 1σ of flat. DESI DR2 does not refute the global form. H8 stays at 0.4 %.
+- **Transient.** w₀ > −1 at 2.8 to 4.2σ leans toward it. A negative constant plus fields with w ≥ −1 never crosses −1 (H13, proved; the idea is known).
+- **Can the transient be a held vacuum that steps down (discharge)?** A full step needs B ≈ 555 and a membrane tension of about (2.5 meV)³, the scale of ρ_Λ^(1/4); bubbles nucleate 0.4 mm wide. But one large step makes the transition redshift direction-dependent by a factor of about 3 (estimate), and many small steps are a smooth w ≥ −1 fluid. So discharge adds a mechanism, not an observable. Whether nucleation changes the sequestering constant ΔΛ is open.
+- Not run: a fit to DESI distances (the surviving model equals the CPL fits already published).
 
 ## 2. Each open field as a bet: which invariance would fix it, and what would it require
 
@@ -29,6 +33,6 @@ The method is Pauli's question, and the lab has already used it once: the axion 
 | mixing angles, fermion masses | flavour symmetry, e.g. modular | specific angles, the neutrino ordering | sealed in SEED (E6 to E8); JUNO, DUNE | SEED `predictions.md` |
 | α_s (no unification) | unification | residents of the desert | fails in the Standard Model alone | dessert |
 | m_H | scale invariance at M_Pl (FOUNDATION) | m_t = 170.97 ± 0.48 GeV | 2.1σ (SEED E1); 2.4σ with the top-mass definition (dessert P7) | SEED `foundation.md` |
-| Λ | invariance under a shift of the vacuum energy | closed space, transient dark energy | leaning against: Ω_K at 2.1σ | ToO H5, H8; §1 |
+| Λ | invariance under a shift of the vacuum energy | closed space, transient dark energy | alive: Ω_K within 1σ of flat when the dark energy is free; w₀ > −1 leans toward the transient | ToO H5, H8, H13; §1 |
 
 None of these bets is won yet. Each has a measurement that can lose it.
