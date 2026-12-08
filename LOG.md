@@ -115,6 +115,10 @@ At the owner's request, `CONTRIBUTORS.md` ([THEORY-OF-OBJECTIVITY#2](https://git
 - **`CONTRIBUTORS.md` in every physics project** (the owner's request: every project of the list has one). The generated list is a PR in each repository, on the branch the list was built from: [SEED#190](https://github.com/clickbytes/SEED/pull/190), [dessert#5](https://github.com/clickbytes/dessert/pull/5), [AVED#2](https://github.com/clickbytes/AVED/pull/2), [time-matters#41](https://github.com/clickbytes/time-matters/pull/41), [time-matters-paradox-studies#32](https://github.com/clickbytes/time-matters-paradox-studies/pull/32), [time-will-tell#3](https://github.com/clickbytes/time-will-tell/pull/3), [mass-confusion#2](https://github.com/clickbytes/mass-confusion/pull/2), [NICEIL#1](https://github.com/clickbytes/NICEIL/pull/1). ToO keeps its hand-written list ([#2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/2)). The name is `CONTRIBUTORS.md`; the other domains have none yet.
 - ToO's own `CONTRIBUTORS.md` also gained the naming note on Krutkov and Lemaître ([THEORY-OF-OBJECTIVITY#2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/2)).
 
+### Merged (2026-12-08, at the owner's request)
+
+All pull requests listed above are merged into their default branches (the version branch where the project works on one): clickbytes#2, #3, #4; SEED#188, #190; dessert#3, #5; THEORY-OF-OBJECTIVITY#2; time-will-tell#1, #3; GERG#1; AVED#2; time-matters#41; time-matters-paradox-studies#32; mass-confusion#2; NICEIL#1. Their checks passed, and none was merged over a failing check. Four pull requests by others stay open and were not touched: time-matters#31, time-matters-paradox-studies#29 and #31, mass-confusion#1. The five issues of the desert note (dessert#4, SEED#189, ToO#3, AVED#1, time-will-tell#2) stay open: they are the work, not a change.
+
 ### Findings about the repositories
 
 - **Submodule cycle:** THEORY-OF-OBJECTIVITY holds time-matters, which holds THEORY-OF-OBJECTIVITY. The READMEs of THEORY-OF-OBJECTIVITY and time-will-tell still recommend `--recurse-submodules`; a recursive clone of time-will-tell checks out 28 repositories.
