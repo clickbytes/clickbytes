@@ -240,3 +240,7 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - Round four (read-only, `lab/runs/2026-12-09/round4-yt-term.md`): the y_t term behind the engine–SMASH offset is not Hempfling and Kniehl's electroweak correction (wrong sign); three candidates of the right size remain (four-loop QCD, the scale of y_t, the vev). CONCLUSIONS node I and `facts.toml` updated; AVED issue 12 informed.
 - After the rename to SPECIAL-THEORY-OF-OBJECTIVITY: relations blocks regenerated in SEED (#194) and quasars (#8), merged; dessert as a patch (`physics/dessert/suppl/dessert-readme-relations-2026-12-09/`). mass-confusion builds its README from a template and time-matters is out of scope: left.
 - SEED #195 merged: `docs/foundation.md` carries the result of L11 under tangency (no mass).
+
+## 2026-12-09: the run, round five (dessert)
+
+- dessert, as a patch (`physics/dessert/suppl/dessert-yt-4loop-2026-12-09/`): the engine uses a four-loop QCD term (−0.00105) for the critical mass but not for Λ; with it Λ moves +0.3 decade, with Buttazzo et al.'s estimate +0.7 to +0.9. P10's window moves 0.4σ to 1.1σ. CONCLUSIONS node I and `facts.toml` updated; report in `lab/runs/2026-12-09/round5-dessert.md`.
