@@ -10,7 +10,7 @@ Back to [all domains](../STATUS.md).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-08 |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 12 | 0 | 0 | 0 | 2026-12-08 |
-| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.27.0 | 67 | 2 | 0 | 0 | 2026-12-08 |
+| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.32.0 | 82 | 2 | 0 | 17 | 2026-12-09 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)
 
@@ -35,10 +35,10 @@ Back to [all domains](../STATUS.md).
 
 *one small relational core for knowledge in context (not physics, despite the name).*
 
-> The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core.** Such…
+> The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core, used a…
 
-- **Last decision** (I-0027, 2026-12-07): **A result against the direction as formulated, on three cases, and the author's to weigh.** Criterion 4 says that when every tested case is done as well by an existing method with nothing gained in what is made explicit, the direction is…
-- **Open questions (5):** Which existing formalisms already keep unknown, absent, inapplicable and contradictory apart, and what is left that they do not do?; What is the smallest description of the hydrogen atom that carries its observables and states what it leaves out?; Can the atom and the molecule be connected by a reduction that states its loss?; …
+- **Last decision** (I-0032, 2026-12-09): **A third tie on the project's own cases, and a real gain in the core's own reader.** No change of the formulation.
+- **Open questions (9):** Which existing formalisms already keep unknown, absent, inapplicable and contradictory apart, and what is left that they do not do?; What is the smallest description of the hydrogen atom that carries its observables and states what it leaves out?; Can the atom and the molecule be connected by a reduction that states its loss?; …
 - **Relations:** depends on NOVA; sibling of NOVA-X
 - **Git submodules:** NOVA
 

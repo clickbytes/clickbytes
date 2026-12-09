@@ -129,36 +129,37 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ## Most interesting findings
 
-- A derived result finds that a harmonic oscillator reading its own Jacobi time with nominal energy (1 + eps) times its true energy undercounts each period by (2/pi) arctan(sqrt(eps)), while a body in free motion undercounts by 1 - (1 + eps)^(-1/2); for eps < 0 the oscillator's reading does not exist near its turning points. [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
-- A derived reformulation shows that every finite Dudenhefner CM2 program and configuration has a total, effective translation into a valid REL counter-source program and configuration preserving each transition and halting status, though it does not assert unbounded physical execution by JavaScript. [C-0002](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0002.md)
-- A computed inventory of six lab projects maps 504 parameters onto the balance equation—48 measured, 11 fitted, 52 from the literature, 347 assumed, with the rest derived or without a value—and finds that 46 concern production by existing material, of which 6 are measured. [C-0004](https://github.com/clickbytes/FORMULA-OF-LIFE/blob/HEAD/claims/C-0004.md)
-- A computed recalibration changed the polymer exchange forecast's mean absolute error from 0.3657 to 0.3625 log units at four preselected times, while the physical comparison remained unresolved. [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md)
-- A derived result finds that, without attenuation and for a static state, the position-position-velocity image is the same for every depth of the emitters along the line of sight. [C-0024](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0024.md)
-- A computed reformulation gives the matter in a Hubble volume 1.08e121 Compton ticks, 84 percent of them dark, against a de Sitter count of 3.31e122. [C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md)
-- A refuted claim held that the central black hole of a galaxy grew from the remnant of one first-generation star, with the galaxy gathering around it. [C-0009](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0009.md)
+- In HRCM, a derived result says an oscillator reading its own Jacobi time with a nominal energy (1 + eps) times its true energy undercounts each period by (2/pi) arctan(sqrt(eps)), while a freely moving body undercounts by 1 − (1 + eps)^(−1/2); for eps < 0 the oscillator's reading does not exist near its turning points. [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
+- In AVED, a derived result under V2 gives the portal as λ_Hσ² = δ m_ρ²/(2 f_A²) and the ρ–Higgs mixing angle as |θ| = √(2δ) v/m_ρ at leading order, with both fixed by m_ρ and f_A alone when δ = δ₀**(m_ρ). [C-0013](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0013.md)
+- REL reports a derived, total and effective step-preserving translation from every finite Dudenhefner CM2 machine into its counter source format, while not asserting unbounded physical execution by JavaScript. [C-0002](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0002.md)
+- FORMULA-OF-LIFE's 2026-12-06 inventory maps 504 parameters onto the balance equation, of which 48 are measured and 347 assumed; 46 concern production by existing material (β), and 6 of those are measured. [C-0004](https://github.com/clickbytes/FORMULA-OF-LIFE/blob/HEAD/claims/C-0004.md)
+- In Origins of Organization, a post-lock source-coordinate check of one calibration point changed the polymer exchange forecast error from 0.3657 to 0.3625 log units, while the physical comparison remained unresolved. [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md)
+- GERG derives that for fixed sky positions, velocities and amplitudes, observed without attenuation and with a state that does not change with the time of emission, the PPV image does not depend on the emitters' coordinates along the line of sight. [C-0024](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0024.md)
+- Mass Confusion computes that matter in a Hubble volume has mass 2.91e52 kg and its Compton ticks number 1.08e121 since the Big Bang, with dark matter carrying 0.843 of them; the de Sitter entropy is 3.31e122. [C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md)
+- The Fate of Carbon claim that no chain and no body would be marked as found on the Earth or beyond it was refuted: it did not stand, and the condition written beside it was that it fails if an abstract reports a chain or a body formed in nature with no living thing making it. [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md)
 
 | Finding | Project | Status | Novelty |
 | --- | --- | --- | --- |
 | [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002) An oscillator is a square-root clock | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | derived | new |
-| [C-0008](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0008.md) Under V2 the SMASH potential sits exactly on the boundary of its own HHSI absolute-stability condition: where the valley quartic touches zero, the inflaton qua… | [AVED](https://github.com/clickbytes/AVED) | derived | – |
+| [C-0013](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0013.md) Under V2 the portal obeys lam_Hsigma^2 = delta m_rho^2 / (2 f_A^2), and the scalar mixes with the Higgs by an angle sqrt(2 delta) v / m_rho at leading order | [AVED](https://github.com/clickbytes/AVED) | derived | reformulation |
 | [C-0002](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0002.md) Every Dudenhefner CM2 machine has an effective step-preserving translation into the REL counter source format | [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | derived | reformulation |
 | [C-0004](https://github.com/clickbytes/FORMULA-OF-LIFE/blob/HEAD/claims/C-0004.md) Six lab projects define 504 parameters of the balance equation, of which 48 are measured and 347 assumed | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | computed | new |
 | [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | new |
 | [C-0024](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0024.md) Without attenuation and for a static state, the position-position-velocity image is the same for every depth of the emitters along the line of sight | [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | derived | – |
+| [C-0082](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0082.md) A reader for the core that goes down by an unvisited dependence and comes back by a parent held at label 3, which is also the visited mark, marks exactly the c… | [MATTER](https://github.com/clickbytes/MATTER) | derived | known |
 | [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md) No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration) | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | refuted | – |
 | [C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md) Matter in the Hubble volume has ticked about 1.1e121 times since the Big Bang, 84 percent of it dark, against a de Sitter count of 3.3e122 | [Mass Confusion](https://github.com/clickbytes/mass-confusion) | computed | reformulation |
-| [C-0033](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0033.md) For H = J sigma1.sigma2 / 4 the singlet and the m=0 triplet have energies -3J/4 and J/4 and the same one-spin state I/2, and any single value is at least J/2 f… | [MATTER](https://github.com/clickbytes/MATTER) | derived | known |
 | [C-0009](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0009.md) The central black hole of a galaxy grew from the remnant of one first-generation star | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | refuted | – |
 
 ## Projects
 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
-| [AVED](https://github.com/clickbytes/AVED) | 0.1.0 | 11 | 1 | 2026-12-09 | project |
+| [AVED](https://github.com/clickbytes/AVED) | 0.8.0 | 44 | 5 | 2026-12-09 | project |
 | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-07 | project |
 | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | 0.13.0 | 31 | 6 | 2026-12-07 | project |
 | [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | 0.30.0 | 78 | 0 | 2026-12-08 | project |
-| [MATTER](https://github.com/clickbytes/MATTER) | 0.27.0 | 67 | 2 | 2026-12-08 | project |
+| [MATTER](https://github.com/clickbytes/MATTER) | 0.32.0 | 82 | 2 | 2026-12-09 | project |
 | [MOSAIC](https://github.com/clickbytes/MOSAIC) | – | 6 | 0 | 2026-12-06 | summary |
 | [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL) | 0.3.0 | 3 | 0 | 2026-12-08 | project |
 | [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | 0.2.0 | 13 | 0 | 2026-12-08 | project |
@@ -188,13 +189,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 > **Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003). Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004). Unknowns: v_σ, λ…
 
-- **Last decision** (I-0001, 2026-12-09 · cut against): Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints.
+- **Last decision** (I-0008, 2026-12-09 · cut neutral): The hypothesis is unchanged.
+- [C-0013](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0013.md) · derived · Under V2 the portal obeys lam_Hsigma^2 = delta m_rho^2 / (2 f_A^2), and the scalar mixes with the Higgs by an angle sqrt(2 delta) v / m_rho at leading order
 - [C-0008](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0008.md) · derived · Under V2 the SMASH potential sits exactly on the boundary of its own HHSI absolute-stability condition: where the valley quartic touches zero, the inflaton quartic and 1 - Theta vanish too
 - [C-0010](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0010.md) · reproduced · The dessert engine reproduces the parent branch's V1 range and V2 thresholds delta0** at 1e5, 1e6, 1e7 GeV within 0.1 percent
-- [C-0009](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0009.md) · computed · In the HHSI branch thermal Peccei-Quinn restoration needs Yukawas inside a window, and the window is open for the V2 thresholds delta of 0.06 to 0.08
-- [C-0011](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0011.md) · computed · At SMASH's inputs the dessert engine's Standard Model instability scale is 1.5e11 GeV, 1.6 decades below SMASH's printed 6.5e12 GeV
-- [C-0012](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0012.md) · computed · Under V2 the m_rho fixed point converges for xi from 0.05 to 1 and f_A from 3e10 to 1.2e11 GeV, at m_rho from 6e5 to 4.5e7 GeV
-- **Overturned:** [C-0001](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0001.md) Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1)
+- [C-0029](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0029.md) · refuted · With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck mas…
+- [C-0032](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0032.md) · refuted · At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it
+- **Overturned:** [C-0001](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0001.md) Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1); [C-0028](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0028.md) At the V2 fixed points the scale of Ballesteros and Tamarit below which the threshold works is 12 to 50 times under the…; [C-0029](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0029.md) With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r =…; [C-0032](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0032.md) At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it; [C-0045](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0045.md) The KSVZ quark in the running of the strong coupling shifts the Higgs quartic at 10^15 GeV by as much as 0.4 to 4.3 sta…
 
 ### [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE)
 
@@ -233,14 +234,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [MATTER](https://github.com/clickbytes/MATTER)
 
-> The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core.** Such descriptions can be stored and transformed by one small, fixed relational core that has no operation made for a particular domain, with every piece of work done outside the core shown and counted. 3.…
+> The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core, used as a ledger.** Such descriptions can be stored by one small, fixed relational core that has no operation made for a particular domain. Numerical work is done by declared modules outside it, and every c…
 
-- **Last decision** (I-0027, 2026-12-07 · cut against): **A result against the direction as formulated, on three cases, and the author's to weigh.** Criterion 4 says that when every tested case is done as well by an existing method with nothing gained in what is made explicit, the direction is…
+- **Last decision** (I-0032, 2026-12-09 · cut neutral): **A third tie on the project's own cases, and a real gain in the core's own reader.** No change of the formulation.
+- [C-0082](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0082.md) · derived · A reader for the core that goes down by an unvisited dependence and comes back by a parent held at label 3, which is also the visited mark, marks exactly the conventions that a value rests on, for ev…
 - [C-0033](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0033.md) · derived · For H = J sigma1.sigma2 / 4 the singlet and the m=0 triplet have energies -3J/4 and J/4 and the same one-spin state I/2, and any single value is at least J/2 from the energy of one of them
 - [C-0013](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0013.md) · checked · Natural numbers carried as chains of entities are added, multiplied, tested for equality and ordered by loops of the core's own instructions, exactly, for every pair in 0..12 whose entities fit in 32…
 - [C-0014](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0014.md) · checked · Integers as differences of naturals and positive rationals as pairs of naturals are added, multiplied and compared exactly by the core, unreduced, in every case of a small domain whose entities fit,…
 - [C-0031](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0031.md) · derived · The routines of 0.6.0 need x + y + xy entities for a product of x and y and 2x + y for a sum, so a product fits in the 32 entities of the core exactly when (x + 1)(y + 1) is at most 33, and 77 of the…
-- [C-0032](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0032.md) · derived · The 31 ordered tuples of arity 0 to 4 over two identities, with the two identities, need 33 entities, one more than the 32 of the core, so no encoding that spends one entity on each tuple and one on…
 - **Overturned:** [C-0049](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0049.md) The capacity that limits the hydrogen runs on the core is the absence of deallocation as much as the encoding of a numb…; [C-0053](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0053.md) On the pinned core, rewriting the one addend chain as well as the accumulator counts the orbitals through level 24 in 2…
 
 ### [MOSAIC](https://github.com/clickbytes/MOSAIC)
@@ -319,16 +320,18 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [Objectivity: the General Theory of Objectivity](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY)
 
-> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. Five changes belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. The proposal is that an objective theory contains no absolute structure except the causal class, with general relativity as the sector in which changes 2 to 5 are frozen, and it differs from general relativity in one observable, a composition-dependent drift of v/Λ_QCD called O6.
+> The project proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once, across five changes: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. The selection rule is that an objective theory contains no absolute structure except the causal class; general relativity is the sector in which changes 2 to 5 are frozen, and objectivity departs from it in one observable, a composition-dependent drift of v/Λ_QCD ("O6"). The repository presents this as an unpublished, non-peer-reviewed proposal, not a confirmed theory, with one open choice, the form of the closure for Λ (O…
 
-- [E1, E1b, E1c](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective; a common change of units maps solutions to solutions
-- [F1, F2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · The metric reduces to its causal class plus one scale carrying no local content
-- [S3, E2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Free fall is a = −c²∇ln m, and a universal m(x) is a change of metric in Dicke's sense
-- [P1, P2, P3, E3, T1, T3](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking, and matter with T = 0 carries no duration
-- [E6, E6b, E6c, E6d](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · A bound clock reads its whole mass, binding included
+- [E7, F3](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · General relativity is the sector of objectivity with changes 2 to 5 frozen
+- [E1, E1b, E1c](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective under a common change of units
+- [F1, F2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · The metric's objective content is its causal class plus one scale
+- [S3, E2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Free fall follows a = −c²∇ln m, with universal m(x) a change of metric
+- [P1, P2, P3, T1, T3, E3](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking, and T = 0 matter has no duration
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [UUL](https://github.com/clickbytes/UUL)
+
+> The prompt states that files from the UUL repository follow, but no file contents were included, so the repository's proposal cannot be determined from the supplied text.
 
 - *This entry is a machine summary of the repository, not computed from records.*
 

@@ -2,10 +2,10 @@
   "schema": "clickbytes-findings/1",
   "title": "AVED",
   "repository": "https://github.com/clickbytes/AVED",
-  "version": "0.1.0",
+  "version": "0.8.0",
   "state": "released",
   "released": {
-    "version": "0.1.0",
+    "version": "0.8.0",
     "date": "2026-12-09"
   },
   "hypothesis": "**Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003). Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class \"scalar with a vacuum value\", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004). Unknowns: v_σ, λ_σ, λ_Hσ (negative), ξ_σ (Q-0006). Conditions: V2, the amplitude A_s, the axion abundance; one parameter stays free, ξ_σ, read through r. Derived: the resident's mass M_σ and the threshold δ = λ_Hσ²/λ_σ, in the forms printed by SMASH (C-0004), not in recalled ones. Every prediction is shown under both renormalisation prescriptions of inflation until Q-0008 is closed.",
@@ -15,21 +15,21 @@
       "reported": 0,
       "checked": 0,
       "reproduced": 1,
-      "computed": 3,
-      "derived": 1,
+      "computed": 35,
+      "derived": 2,
       "open": 0,
-      "refuted": 0,
-      "withdrawn": 1
+      "refuted": 3,
+      "withdrawn": 2
     },
     "questions_open": 8,
-    "questions": 10,
-    "decisions_in_force": 4,
-    "iterations_closed": 1,
-    "sources": 19,
+    "questions": 16,
+    "decisions_in_force": 7,
+    "iterations_closed": 8,
+    "sources": 30,
     "changes": {
-      "for": 1,
-      "against": 3,
-      "neutral": 3
+      "for": 14,
+      "against": 22,
+      "neutral": 21
     }
   },
   "claims": [
@@ -164,19 +164,430 @@
       "statement_check": "found in part",
       "introduced": "0.1.0",
       "statement": "Under V2, with A_s = 2.1 × 10⁻⁹ at N = 55, inputs P7 row A and the self-consistency m_ρ = √(2λ_σ(m_ρ)) f_A, the iteration from m_ρ = 10⁶ GeV converges (|Δ ln m_ρ| < 10⁻³) in 4–6 steps for both prescriptions, ξ ∈ {0.05, 0.1, 1} and f_A ∈ {3, 7, 12} × 10¹⁰ GeV. The fixed points lie at m_ρ = 6.0 × 10⁵ to 4.5 × 10⁷ GeV with δ₀** = 0.067–0.089, λ_σ = 1.7 × 10⁻¹⁰ to 8.4 × 10⁻⁸ and λ_Hσ = −3.5 × 10⁻⁶ to…"
+    },
+    {
+      "id": "C-0013",
+      "path": "claims/C-0013.md",
+      "title": "Under V2 the portal obeys lam_Hsigma^2 = delta m_rho^2 / (2 f_A^2), and the scalar mixes with the Higgs by an angle sqrt(2 delta) v / m_rho at leading order",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "reformulation",
+      "statement_check": "found in part",
+      "introduced": "0.1.0",
+      "statement": "With SMASH's tree-level potential and the definitions of C-0004 (δ = λ_Hσ²/λ_σ, m_ρ = √(2λ_σ) f_A, f_A = v_σ), all at the scale m_ρ: λ_Hσ² = δ m_ρ²/(2 f_A²), so in the HHSI branch λ_Hσ = −√(δ/2) · m_ρ/f_A; and the mixing angle between ρ and the Higgs is |θ| = √(2δ) · v/m_ρ at leading order in v/f_A and m_h/m_ρ. Under V2, δ = δ₀**(m_ρ), so the portal and the mixing are fixed by m_ρ and f_A alone:…"
+    },
+    {
+      "id": "C-0014",
+      "path": "claims/C-0014.md",
+      "title": "Fit of the V2 threshold and touching scale: delta0** = 0.0696 + 0.0110 log10(m_rho/1e6 GeV) with linear shifts in M_t, M_h, alpha_s, and log10 mu* = 15.38 - 0.54 log10(m_rho/1e6 GeV)",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.1.0",
+      "statement": "In the dessert engine at 4e3de7d with the one-loop portal running of C-0010, for m_ρ between 10⁴ and 10⁸ GeV at M_t = 172.57 GeV, M_h = 125.20 GeV, α_s = 0.1180: δ₀** = 0.0696 + 0.0110 · log₁₀(m_ρ/10⁶ GeV) within 0.001, and the scale where the valley quartic touches zero is log₁₀(μ*/GeV) = 15.38 − 0.54 · log₁₀(m_ρ/10⁶ GeV) within 0.05 (the grid's step is 0.048). At m_ρ = 10⁶ GeV the threshold shi…"
+    },
+    {
+      "id": "C-0015",
+      "path": "claims/C-0015.md",
+      "title": "Gate K: the fixed points of prescription II do not depend on the grid end; those of prescription I do not at the central inputs, but at one corner of the input uncertainties the old numbers were an artefact of the grid end",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "Gate K of I-0002. At f_A = 7 × 10¹⁰ GeV, ξ ∈ {0.05, 0.1, 0.3, 1}, N = 55, with the RG grid extended from 30 to 300 M̄_P (same step, first 361 nodes bit-identical): (a) under prescription II (μ = φ/Ω) n_s and r do not change at the central inputs (M_t 172.60, M_h 125.13, α_s 0.1180) or at any of the four corners (M_t ± 0.54 GeV, α_s ± 0.0009); the pivot is read at 1.0 to 4.4 M̄_P; verdict \"robust\"…"
+    },
+    {
+      "id": "C-0016",
+      "path": "claims/C-0016.md",
+      "title": "Two-loop running of the portal raises the V2 threshold by 2.8 to 3.6 percent and lowers log10 mu* by 0.09 to 0.11 (gate A4 of I-0002 failed)",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "Gate A4 of I-0002, failed. With the one- and two-loop β functions of λ_Hσ and λ_σ of the SMASH appendix (arXiv:1610.01639, LaTeX l. 2466 to 2499; Yukawas of the new fermions and y_b set to zero, q = −1/3), integrated above m_ρ on the engine's Standard Model profile at M_t 172.60, M_h 125.13, α_s 0.1180: the two-loop terms raise δ₀** by 3.6 %, 3.2 %, 2.8 % and move log₁₀ μ* by −0.113, −0.106, −0.0…"
+    },
+    {
+      "id": "C-0017",
+      "path": "claims/C-0017.md",
+      "title": "At sourced inputs with their uncertainties the V2 threshold at m_rho = 1e6 GeV is 0.071 (+0.012, -0.013), its slopes agree with C-0014 within 3 percent, and the touching scale spreads over 1.45 decades",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "Gate A2 of I-0002, passed. With M_t = 172.60 ± 0.27 GeV, M_h = 125.13 ± 0.11 GeV, α_s(M_Z) = 0.1180 ± 0.0009 (Gaussian, uncorrelated, 2000 draws, seed 20261210; values as read from the PDG 2026 summary tables, `analysis/facts/inputs_and_literature.md`) and M_W = 80.3625 GeV, at m_ρ = 10⁶ GeV with the one-loop portal: every draw has a V2 root; the Standard Model alone is unstable below 30 M̄_P in…"
+    },
+    {
+      "id": "C-0018",
+      "path": "claims/C-0018.md",
+      "title": "The gap between the engine's Lambda_I and SMASH's 6.5e12 GeV equals a shift of the top Yukawa at M_t by -0.43 percent, or 0.69 GeV of top mass",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "Diagnostic G1' of I-0002 (no tolerance). At SMASH's inputs (M_t 172.38, M_h 125.09, α_s 0.1185, M_W 80.385) the engine gives Λ_I = 1.48 × 10¹¹ GeV where SMASH prints 6.5 × 10¹² GeV (C-0011). The definition is the same (the zero of the running Higgs quartic). The engine reproduces 6.5 × 10¹² GeV if y_t²(M_t) is lowered by 0.85 % (y_t by 0.43 %, from 0.9315 by 0.0040), which is the same as lowering…"
+    },
+    {
+      "id": "C-0019",
+      "path": "claims/C-0019.md",
+      "title": "At the central inputs the observables of prescription II do not depend on the portal at all, those of prescription I depend on it steeply and are largest where V2 is saturated",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "At the central inputs (M_t 172.60, M_h 125.13, α_s 0.1180), f_A = 7 × 10¹⁰ GeV, N = 55, extended grid, with the threshold set to δ = s · δ₀**(m_ρ) and the fixed point m_ρ = √(2λ₀) f_A re-solved for each s: (a) for s < 1 (0.5 and 0.8 tried) the portal does not lift the Standard Model's negative quartic, the valley quartic is negative near μ* and there is no inflation along the valley at any ξ and…"
+    },
+    {
+      "id": "C-0020",
+      "path": "claims/C-0020.md",
+      "title": "The end of inflation chosen by the inherited inflation code is spurious when the valley quartic touches zero at small fields: at M_t 172.06, alpha_s 0.1189 it picks phi = 0.01 M instead of 2.3 M, which shifts n_s by 0.003 and r by 7 to 20 percent",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "`inflation_xi.model` (inherited from the parent, used for C-0012, C-0015 and C-0019) takes as the end of inflation the first field value from the smallest field where slow roll holds. When the valley quartic touches zero near μ* and μ* lies inside the field range of the grid (φ ≥ 10⁻³ M̄ = 2.4 × 10¹⁵ GeV), that point is φ ≈ 0.01 M̄, not the plateau's end at φ ≈ 1 to 2.5 M̄, and N is counted from…"
+    },
+    {
+      "id": "C-0021",
+      "path": "claims/C-0021.md",
+      "title": "SMASH's expression for the number of e-folds gives N = 56.1 to 57.1 at the fixed points, not 55, raising n_s by 0.0007 to 0.0012, and a smooth quartic raises prescription I by a further 0.001 to 0.002",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "(a) With N taken from SMASH's expression for the number of e-folds (arXiv:1610.01639, eq. Reheatquart, l. 757 to 768: instant reheating into radiation, k = 0.05 Mpc⁻¹, Planck 2018 cosmology), N = C + ½ ln(V_k/M̄⁴) − ¼ ln(V_end/M̄⁴) with C = 61.51, the fixed points at f_A = 7 × 10¹⁰ GeV, the central inputs and V2 saturation have N = 56.1 to 56.8 (prescription II, ξ = 0.05 to 1) and 56.7 to 57.1 (p…"
+    },
+    {
+      "id": "C-0022",
+      "path": "claims/C-0022.md",
+      "title": "Under prescription II n_s and r are those of plain non-minimal quartic inflation and do not depend on V2, the inputs or f_A; under prescription I with V2 saturated r = 0.026 with sigma 0.004 from the inputs alone, and n_s and r do not depend on f_A",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "In the corrected setup of C-0020 and C-0021, at f_A = 7 × 10¹⁰ GeV unless stated: (a) Prescription II: n_s and r are exactly those of non-minimally coupled quartic inflation with a constant quartic (0.9650 0.0140, 0.9653 0.0088, 0.9655 0.0052, 0.9656 0.0039 for ξ = 0.05, 0.1, 0.3, 1) for every input within ±2σ of M_t, M_h, α_s, for every portal from the V2 threshold to 1.5 times it, and for f_A f…"
+    },
+    {
+      "id": "C-0023",
+      "path": "claims/C-0023.md",
+      "title": "Under prescription I with V2 saturated the three inputs enter n_s and r through one number, and the prediction is r = 0.027 with spread 0.005 from the inputs alone, n_s = 0.978 with spread 0.001",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "In the corrected setup (C-0020, C-0021), prescription I, ξ = 0.1, f_A = 7 × 10¹⁰ GeV, V2 saturated, for 40 Gaussian draws of M_t (172.60 ± 0.27), M_h (125.13 ± 0.11), α_s (0.1180 ± 0.0009), seed 20261211: (a) n_s = 0.9784 ± 0.0010 and r = 0.0275 ± 0.0047 (16/50/84 %: 0.0229, 0.0262, 0.0330; range 0.0215 to 0.0380). (b) The inputs act through one number: n_s against log₁₀ μ* has rms residual 0.000…"
+    },
+    {
+      "id": "C-0024",
+      "path": "claims/C-0024.md",
+      "title": "The two-loop running of the portal that failed gate A4 moves n_s by -0.00015 and r by -0.0005 under prescription I and nothing under prescription II",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "At the central inputs, m_ρ = 2.0 × 10⁶ and 2.7 × 10⁶ GeV, the valley factor built with the one-plus-two-loop betas of the portal and of λ_σ (C-0016; each with its own δ₀**: 0.0742 → 0.0764 and 0.0761 → 0.0784) instead of the one-loop betas changes the inflation amplitude λ₀ by −4.8 % (m_ρ by −2.4 %), n_s by −0.00015 and r by −0.0005 (0.0265 → 0.0260 and 0.0258 → 0.0253) under prescription I at ξ…"
+    },
+    {
+      "id": "C-0025",
+      "path": "claims/C-0025.md",
+      "title": "At the inflationary scales the valley quartic of V2 is a 96 to 98 percent cancellation between lambda_H and delta, which amplifies a relative change of lambda_H or delta by 25 to 47, so SMASH's tree-level treatment of inflation does not apply to the V2 regime",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "At the central inputs with V2 saturated (m_ρ = 2.70 × 10⁶ GeV, δ₀** = 0.0761), the valley quartic is λ_σ(μ) (1 − δ(μ)/λ_H(μ)), and δ/λ_H = 0.9991, 0.9961, 0.9792, 0.9736, 0.9668, 0.9629, 0.9602 at μ = 1.05 × 10⁻⁴, 0.01, 0.955, 2.9, 9.9, 19.2, 30 M̄. A relative change of λ_H or of δ is therefore amplified in the valley quartic by A = (δ/λ_H)/(1 − δ/λ_H) = 1131, 255, 47, 37, 29, 26, 24. SMASH compu…"
+    },
+    {
+      "id": "C-0026",
+      "path": "claims/C-0026.md",
+      "title": "Under prescription I with V2 the bound r < 0.032 and the n_s of ACT with DESI together leave xi between about 0.04 and 0.15 and r between 0.026 and 0.031, while prescription II is 3.3 sigma below ACT with DESI DR2 at every xi",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.2.0",
+      "statement": "At the central inputs, V2 saturated, f_A = 7 × 10¹⁰ GeV, corrected setup (C-0020 to C-0022), for ξ = 0.005, 0.01, 0.02, 0.03, 0.05, 0.07, 0.1: prescription I has n_s = 0.9614, 0.9647, 0.9682, 0.9705, 0.9738, 0.9760, 0.9782 and r = 0.092, 0.061, 0.041, 0.034, 0.029, 0.027, 0.026, with m_ρ = 3.9 × 10⁵ to 2.7 × 10⁶ GeV; prescription II has n_s = 0.9609, 0.9629, 0.9642, 0.9647, 0.9650, 0.9652, 0.9653…"
+    },
+    {
+      "id": "C-0027",
+      "path": "claims/C-0027.md",
+      "title": "The quartic of the V2 valley runs at 0.17 to 0.22 per e-fold at the inflationary scales, seven times the largest relative loop slope (3 percent) of the published family that raises n_s towards ACT, and lies beyond it in the direction that family predicts",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "Gialamas, Karam, Racioppi and Raidal (arXiv:2504.06002, S-0020) take the quartic of a non-minimally coupled model as λ_eff(φ) = λ(M_P)[1 + δ ln(φ/M_P)] with δ = 0.1 %, 1 % and 3 %, and find that larger δ gives larger n_s and r, towards ACT. At the central inputs, V2 saturated, ξ = 0.1, the logarithmic slope d ln f/d ln μ of the V2 valley quartic is 0.216, 0.193, 0.178, 0.167 at μ = 2, 5, 10, 19 M…"
+    },
+    {
+      "id": "C-0028",
+      "path": "claims/C-0028.md",
+      "title": "At the V2 fixed points the scale of Ballesteros and Tamarit below which the threshold works is 12 to 50 times under the instability scale, and the portal is 140 to 2600 times above the value at which it would fail",
+      "type": "computation",
+      "status": "withdrawn",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.2.0",
+      "statement": "Ballesteros and Tamarit (S-0022) find that the threshold stabilisation needs the Standard Model instability scale Λ_I to be above the scale Λ̂_th = √(2|m_S²|/λ_SH) (their eq. 5.23, read with its symbols missing), which grows without bound as the portal vanishes. Identifying |m_S²| with m_ρ²/2 and λ_SH with |λ_Hσ| (this project's identification, so factors of order one are uncertain), Λ̂ = m_ρ/√|λ…"
+    },
+    {
+      "id": "C-0029",
+      "path": "claims/C-0029.md",
+      "title": "With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck masses",
+      "type": "computation",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.3.0",
+      "statement": "At the V2 fixed point (central inputs, f_A = 7 x 10^10 GeV, corrected setup of C-0020 and C-0021) the Jordan-scale reading mu = phi gives n_s = 0.9738, r = 0.0288 at xi = 0.05 and n_s = 0.9782, r = 0.0258 at xi = 0.10. With the valley quartic held constant above a cut-off scale the result is: cut at the reduced Planck mass 0.9651/0.0140 and 0.9654/0.0088; at 3 reduced Planck masses 0.9651/0.0139…"
+    },
+    {
+      "id": "C-0030",
+      "path": "claims/C-0030.md",
+      "title": "In the family mu = phi / Omega^alpha the n_s of the data fixes only a line in (alpha, xi), the r bound removes nothing, and the pure Einstein scale is 2.5 to 2.8 sigma below the ACT and SPT sets for every xi",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "With the renormalisation scale taken as mu = phi / Omega^alpha (alpha = 0 Jordan scale, alpha = 1 Einstein scale; this project's own interpolation, not the family of arXiv:2305.16208), V2 saturated, f_A = 7 x 10^10 GeV and central inputs, the fixed points over alpha = 0, 0.25, 0.5, 0.75, 1 and xi = 0.03 to 1 give n_s from 0.9647 to 0.9858 and r from 0.0039 to 0.0342. (a) The ends equal the earlie…"
+    },
+    {
+      "id": "C-0031",
+      "path": "claims/C-0031.md",
+      "title": "The V2 valley fills a wedge of the (n_s, r) plane whatever the scale: at the n_s of ACT it needs r above 0.007 and a tilt of the quartic above 0.04, and the running of n_s cannot tell the scales apart",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "On the grid alpha = 0 to 1 (steps of 0.1), xi = 0.03 to 1 (11 values) of the scale mu = phi / Omega^alpha, V2 saturated, central inputs, f_A = 7 x 10^10 GeV: (a) the points fill a wedge of the (n_s, r) plane between the Einstein-scale line (n_s = 0.9647 to 0.9656, r = 0.021 down to 0.0039) and the Jordan-scale curve (0.9705/0.034 to 0.9858/0.029). Its low edge in r, at xi = 1, is r = 0.0039, 0.00…"
+    },
+    {
+      "id": "C-0032",
+      "path": "claims/C-0032.md",
+      "title": "At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it",
+      "type": "computation",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "If the valley quartic touches zero at a scale mu* (which is what V2 says) and is a parabola in ln(mu) around it, then dln(quartic)/dln(mu) = 2 / ln(mu/mu*): a hyperbola in the logarithmic distance from the critical scale, with no coupling in it. On the profiles at the Jordan-scale fixed points (xi = 0.05, 0.1, 0.3, 1; the central inputs and the corners M_t 172.06 and 173.14, alpha_s 0.1171 and 0.…"
+    },
+    {
+      "id": "C-0033",
+      "path": "claims/C-0033.md",
+      "title": "n_s and r of the V2 valley are given in slow roll by the tilt s, xi and N alone, to 0.0009 and 6 % over the scan, and the map can be inverted",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.3.0",
+      "statement": "With x = xi phi^2 / Mbar^2, k = 1 + 6 xi and the tilt s = dln(quartic)/dln(phi), the slow-roll expressions along the valley are g = 4/(1+x) + s; eps = xi g^2 (1+x)^2 / (2 x (1+kx)); r = 16 eps; dN/dx = (1+kx) / (2 xi (1+x)^2 g); n_s - 1 = -2 eps + [xi (1+x)^2 g / (x(1+kx))] [2g'/g + 4x/(1+x) - 2 - 2kx/(1+kx)] with g' = -8x/(1+x)^2 + ds/dln(phi). Taking s constant in the integral for N, the end of…"
+    },
+    {
+      "id": "C-0034",
+      "path": "claims/C-0034.md",
+      "title": "The forward model of the V2 valley (mu* from the profile, tilt 2/L - 0.0204, slow roll in closed form) reproduces the numerical n_s and r on 59 of 59 comparable hold-out points to 0.0002 and 2.1 %",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.3.0",
+      "statement": "The forward model takes the inputs to n_s and r without a numerical inflation calculation: the engine profile at V2 gives the scale mu* at which the valley quartic touches zero; the tilt of the quartic is dln(f)/dL = 2/L - 0.0204, L = ln(mu/mu*); the scale is mu = phi / Omega^alpha; slow roll is in closed form with the tilt kept inside the integral for N, N from SMASH's expression, and m_rho from…"
+    },
+    {
+      "id": "C-0035",
+      "path": "claims/C-0035.md",
+      "title": "The share of the Jordan-scale shift of n_s that survives a cut at the Planck mass is 2 to 4 % for xi up to 0.15 and rises to 24 % at xi near 1, and the forward model with the cut reproduces it",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "With the valley quartic frozen above 1.22 x 10^19 GeV and the Jordan scale, the share of the n_s shift (Jordan minus Einstein) that survives is, over 59 points with the inputs drawn from their errors and xi log-uniform in 0.03 to 1: 0.017 to 0.036 for xi up to 0.15 (26 points), 0.025 to 0.063 for 0.15 to 0.3, 0.056 to 0.185 for 0.3 to 0.6 and 0.125 to 0.235 for 0.6 to 1; its rank correlation with…"
+    },
+    {
+      "id": "C-0036",
+      "path": "claims/C-0036.md",
+      "title": "The offset of the hyperbola follows from the one-loop beta functions at the critical scale: c0 = -h″/(3h′) - 8 delta*/(16 pi^2) = 0.0222",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "With t = ln(mu) and P = 16 pi^2, the cancelled factor c = 1 - delta/lambda_H of the valley obeys c′ = (1 - c) h, h = beta_lambda/lambda_H - 2 gamma + 8 delta/P, gamma = (12 lambda_H + 6 y_t^2 - 4.5 g_2^2 - 0.9 g_1^2)/P. At the critical scale of V2 both c and c′ vanish, so c″ = h′ and c‴ = h″ there, and with the singlet quartic running as 8 delta/P the valley factor has dln(f)/dL = 2/L - c0 with c…"
+    },
+    {
+      "id": "C-0037",
+      "path": "claims/C-0037.md",
+      "title": "On a profile with the two-loop portal the forward model holds with the same constant: the failure of gate A4 moves mu* and nothing else in the chain",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.4.0",
+      "statement": "On a profile in which the portal and the singlet quartic run at two loops (the Appendix of SMASH as transcribed in `analysis/v02/beta2.py`), with the resident mass kept from the one-loop fixed point, over 23 computed points of 24 drawn before the run (inputs from their errors, xi 0.03 to 1, any scale between Einstein and Jordan): the forward model with the unchanged constant 0.0204 is within -0.0…"
+    },
+    {
+      "id": "C-0038",
+      "path": "claims/C-0038.md",
+      "title": "This project's slow-roll expressions reproduce the numbers printed by Hamada, Kawai, Oda and Park for the Jordan scale: the critical quartic, the saddle, the end of inflation, the e-folds and the non-minimal coupling",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.5.0",
+      "statement": "For the potential of Hamada, Kawai, Oda and Park with mu = phi (their prescription II, the Jordan scale), lambda = lambda_min + beta_2/(16 pi^2)^2 ln^2(X/c), beta_2 = 0.5, c = 1, lambda_min at its critical value, this project's expressions (g = 4/(1+x) + s; epsilon = xi g^2 (1+x)^2/(2x(1+kx)); dN/dx = (1+kx)/(2 xi (1+x)^2 g); x = X^2) give: epsilon identical to the printed epsilon_V (6.7e-16 rela…"
+    },
+    {
+      "id": "C-0039",
+      "path": "claims/C-0039.md",
+      "title": "The plateau form reduces at first order in the tilt to the shifts of n_s and r printed by Gialamas, Karam, Racioppi and Raidal, and the numerical expressions agree with them to 2 to 5 %",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.5.0",
+      "statement": "For a quartic with a constant tilt delta read at the Jordan-frame field, lambda(1 + delta ln(phi/M_P)), the plateau form of C-0033 expanded to first order in delta gives n_s - n_s(tree) = 2 xi delta/(1 + 6 xi) and r - r(tree) = 4 delta/N, which are the two expressions printed in appendix B of arXiv:2504.06002 for the metric case. Numerically, the slow-roll expressions without the plateau limit (`…"
+    },
+    {
+      "id": "C-0040",
+      "path": "claims/C-0040.md",
+      "title": "The family of scales mu = phi/Omega^alpha is the family of alpha-frames of McDonald (arXiv:2305.16208); the plateau form with one constant tilt follows that paper's table only within about 0.2 of alpha = 1",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.5.0",
+      "statement": "(1) By reading: the alpha-frames of McDonald (S-0025) divide the masses in the logarithm by Omega^alpha, with alpha = 1 the Einstein frame and alpha = 0 the Jordan frame; this is the family mu = phi/Omega^alpha of C-0030 and C-0031, so between 0 and 1 the wedge of C-0031 is the wedge of the literature's family. (2) That paper also takes alpha above 1; on the V2 valley at the central inputs this l…"
+    },
+    {
+      "id": "C-0041",
+      "path": "claims/C-0041.md",
+      "title": "For the negative portal of V2 the line of singlet minima never ends, so the scale below which the threshold must act (Ballesteros and Tamarit) does not exist, and stability along the line is the condition that V2 saturates",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "known",
+      "statement_check": "found in part",
+      "introduced": "0.5.0",
+      "statement": "In the potential of Ballesteros and Tamarit (S-0022) the line of singlet minima ends at h^2 = 2|m_S^2|/lambda_SH for a positive portal, which defines their scale hat-Lambda_th; for a negative portal the paper states that the line runs for all S^2 above its vacuum value and never touches the h axis. V2 has a negative portal, so hat-Lambda_th does not exist for it and the condition \"the instability…"
+    },
+    {
+      "id": "C-0042",
+      "path": "claims/C-0042.md",
+      "title": "With radiation at equality, the kinetic energy at the end of inflation and the change in the number of species, the constant in SMASH's number of e-folds is lower by 0.52, and n_s by 0.0002 to 0.0003",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.6.0",
+      "statement": "SMASH's expression for the number of e-folds (S-0002, its eq. Reheatquart; `efolds.C`) is corrected in its constant by -(1/4) ln 2 = -0.173 (radiation is half of the density at equality), -(1/4) ln(3/2) = -0.101 (the energy density at the end of inflation is 3/2 of the potential) and -0.251 (the species: g = 124.5 after inflation, 3.363 in energy and 3.909 in entropy today), together -0.525 (-0.5…"
+    },
+    {
+      "id": "C-0043",
+      "path": "claims/C-0043.md",
+      "title": "At summary level the Einstein-scale end of the V2 valley is 2.6 to 3.6 sigma below the ACT and SPT combinations in n_s and inside Planck 2018, and the Jordan scale is allowed for xi between about 0.04 and 0.09",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.6.0",
+      "statement": "With n_s as a Gaussian for each data set and the predictions of the grid of C-0042 (central inputs): the Einstein-scale end of the V2 valley (n_s = 0.9644 to 0.9653) is 0.0 to 0.1 sigma from Planck 2018, 1.5 to 1.7 sigma below P-ACT, 2.9 to 3.2 below P-ACT-LB, 3.3 to 3.6 below P-ACT-LB with DESI DR2 and 2.6 to 2.9 below CMB-SPA with DESI. With r added from BICEP/Keck in two constructions that bra…"
+    },
+    {
+      "id": "C-0044",
+      "path": "claims/C-0044.md",
+      "title": "The symmetry of the singlet and the axion scale do not reach n_s and r; the Yukawa couplings of the right-handed neutrinos lower r at the Jordan scale by 2 % per 0.001 of y4 and do nothing at the Einstein scale",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "Rows of the table of Q-0013, fixed in the plan before any run, at the central inputs. (O1) The symmetry of the singlet: with the one-loop beta functions of a real singlet with Z2 (S-0022) in place of SMASH's complex one, the running of delta is the same to 2 parts in 10^9 at five scales from 10^8 to 10^16 GeV; the difference is of the order of the singlet quartic itself. (O5) The axion scale: no…"
+    },
+    {
+      "id": "C-0045",
+      "path": "claims/C-0045.md",
+      "title": "The KSVZ quark in the running of the strong coupling shifts the Higgs quartic at 10^15 GeV by as much as 0.4 to 4.3 standard errors of alpha_s, for a quark mass of 10^10 to 10^6 GeV (one-loop estimate)",
+      "type": "computation",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.6.0",
+      "statement": "In a one-loop running of the Standard Model couplings from 10^5 to 10^15 GeV started on the engine's values, changing the coefficient of the strong coupling from -7 to -7 + 2/3 above the mass of the KSVZ quark changes the Higgs quartic at 10^15 GeV by +0.00118, +0.00039 and +0.00011 for a quark mass of 10^6, 10^8 and 10^10 GeV. Raising alpha_s(M_Z) by its standard error 0.0009 changes it by +0.00…"
+    },
+    {
+      "id": "C-0046",
+      "path": "claims/C-0046.md",
+      "title": "On the whole admissible range of the jump, V2 has a solution up to y4 = 0.0130 to 0.0133 (cut-off 300 reduced Planck masses), where the pole of the Higgs quartic ends them; with the Higgs quartic below 1 the limit is 0.0105 to 0.0110, a third of SMASH's own bound",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.7.0",
+      "statement": "With the Yukawa term -y4 lambda_sigma(m_rho) in the running of the singlet quartic (y4 = sum Y^4/(16 pi^2 lambda_sigma(m_rho)), constant Yukawas, central inputs, f_A = 7 x 10^10 GeV), and the jump searched over every value for which the Higgs quartic and the singlet quartic stay finite and the latter positive up to the cut-off: V2 has a solution for every y4 up to 0.01300, 0.01325, 0.01325, 0.013…"
+    },
+    {
+      "id": "C-0047",
+      "path": "claims/C-0047.md",
+      "title": "Along y4 the tensor ratio at the Jordan scale falls by 11 % up to y4 near 0.007 and then rises, to +36 % and +95 % at the last root, with n_s up to 0.997 at xi = 1; the Einstein scale does not move at any y4",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.7.0",
+      "statement": "At the V2 solution for each y4 (central inputs, cut-off 300 reduced Planck masses, portal at one loop, numerical model): at the Jordan scale r falls by 4.0 %, 8.1 %, 11.0 %, 11.4 % at y4 = 0.002, 0.004, 0.006, 0.008 for xi = 0.1 and then rises, to -3.8 % at 0.01075 (the last y4 with the Higgs quartic below 1), +7.9 % at 0.012 and +35.9 % at the last solution (0.0130); for xi = 1 it falls by 10.5…"
+    },
+    {
+      "id": "C-0048",
+      "path": "claims/C-0048.md",
+      "title": "V2 allows a lightest right-handed neutrino of at most 0.4 to 3.1 x 10^8 GeV for a hierarchical spectrum inside the axion window, below the 5 x 10^8 GeV of vanilla leptogenesis; a ratio M_2/M_1 of 1.2 to 2.4 is enough by SMASH's own estimate",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.7.0",
+      "statement": "From the definitions with v_sigma = f_A (M_i = Y_ii f_A/sqrt 2, lambda_sigma = m_rho^2/(2 f_A^2)): sum M_i^4 = 2 pi^2 y4 m_rho^2 f_A^2. With SMASH's own y4 this gives its printed bounds M_1 < 0.3 and 0.8 lambda_sigma^(1/4) f_A (0.299 and 0.811). With V2's limit of C-0046 at the Higgs quartic below 1 and the hierarchical spectrum M_2 = M_3 = 3 M_1, the lightest right-handed neutrino is at most 0.8…"
+    },
+    {
+      "id": "C-0049",
+      "path": "claims/C-0049.md",
+      "title": "With the KSVZ quark in the engine's running above its mass, the V2 jump falls by 0.0001 to 0.006 and r at the Jordan scale by 1.4 % to 4.3 %, a quarter or less of the change from one standard error of alpha_s; the Einstein scale does not move",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.8.0",
+      "statement": "With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the numerical model otherwise unchanged: the Standard Model's Higgs quartic at 10^15 GeV rises by 0.00115, 0.00037, 0.00010 for a quark at 10^6, 10^8, 10^10 GeV (th…"
     }
   ],
   "overturned": [
-    "C-0001"
+    "C-0001",
+    "C-0028",
+    "C-0029",
+    "C-0032",
+    "C-0045"
   ],
   "last_iteration": {
-    "id": "I-0001",
-    "path": "iterations/I-0001.md",
-    "title": "Gate of the dessert engine for SMASH under V2, and reproduction of the parent branch",
-    "question": "Q-0003",
+    "id": "I-0008",
+    "path": "iterations/I-0008.md",
+    "title": "Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do?",
+    "question": "Q-0016",
     "closed": "2026-12-09",
-    "decision": "Q-0003 is answered \"fail on Λ_I\": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints.",
-    "direction": "against"
+    "decision": "The hypothesis is unchanged.",
+    "direction": "neutral"
   },
   "open_questions": [
     {
@@ -222,15 +633,15 @@
       ]
     },
     {
-      "id": "Q-0009",
-      "title": "Are the predictions under prescription I (mu = phi) valid when the pivot scale sits at 24 to 31 M_P, at the end of the RG grid and far above the Planck scale?",
+      "id": "Q-0010",
+      "title": "Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?",
       "needs": [
         "data"
       ]
     },
     {
-      "id": "Q-0010",
-      "title": "Is the scalar that V2 requires the Peccei-Quinn field, or any heavy singlet with a negative portal, and which observation tells them apart?",
+      "id": "Q-0012",
+      "title": "Is a prescription that reads the couplings at 15 to 34 reduced Planck masses (mu = phi) meaningful, given that the running there ignores gravity and the valley quartic is extrapolated beyond the Planck scale?",
       "needs": [
         "data"
       ]
@@ -238,13 +649,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "3e720aed1f22dccc6f0e9319b2dc07239e4b3d40",
+    "sha": "095afbb63a52f2b42637cecba287eb7b3e2b18c6",
     "generator": 3,
     "name": "AVED",
     "url": "https://github.com/clickbytes/AVED",
     "description": "AVED — Axion, Vacuum, Early universe, Desert: three meters (top mass, axion mass, CMB) for one scalar resident of the desert",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "3e720aed1f22dccc6f0e9319b2dc07239e4b3d40"
+    "read_sha": "095afbb63a52f2b42637cecba287eb7b3e2b18c6"
   }
 }

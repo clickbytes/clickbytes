@@ -5,12 +5,18 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": null,
+  "hypothesis": "The prompt states that files from the UUL repository follow, but no file contents were included, so the repository's proposal cannot be determined from the supplied text.",
   "counts": null,
   "claims": [],
   "overturned": [],
   "last_iteration": null,
-  "open_questions": [],
+  "open_questions": [
+    {
+      "id": "",
+      "title": "What files and findings does the UUL repository contain?",
+      "needs": []
+    }
+  ],
   "source": "summary",
   "_index": {
     "sha": "",

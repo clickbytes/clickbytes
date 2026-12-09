@@ -51,6 +51,9 @@ Back to [all domains](../STATUS.md).
 
 *Unified User Layer of Windows AOT (empty).*
 
+> The prompt states that files from the UUL repository follow, but no file contents were included, so the repository's proposal cannot be determined from the supplied text.
+
+- **Open questions (1):** What files and findings does the UUL repository contain?
 
 ## Notes
 

@@ -2,34 +2,34 @@
   "schema": "clickbytes-findings/1",
   "title": "MATTER",
   "repository": "https://github.com/clickbytes/MATTER",
-  "version": "0.27.0",
+  "version": "0.32.0",
   "state": "released",
   "released": {
-    "version": "0.27.0",
-    "date": "2026-12-07"
+    "version": "0.32.0",
+    "date": "2026-12-09"
   },
-  "hypothesis": "The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core.** Such descriptions can be stored and transformed by one small, fixed relational core that has no operation made for a particular domain, with every piece of work done outside the core shown and counted. 3. **Across scales.** Descriptions of matter at different scales can be connected in that form by reductions that say which observables they keep and which they lose. It does not say that any of this is new, that it is better or cheaper than existing tools, that it is universal, or that it is a physical theory. Which precise version of parts 1 to 3 is true, false or empty is what the first iterations are to find out.",
+  "hypothesis": "The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core, used as a ledger.** Such descriptions can be stored by one small, fixed relational core that has no operation made for a particular domain. Numerical work is done by declared modules outside it, and every call is written to the core with its inputs, outputs, units and error, so that all work outside the core is shown and counted. A concept enters the core only when two independent domains need it (D-0007, D-0009). 3. **Across scales.** Descriptions of matter at different scales can be connected in that form by reductions that say which observables they keep and which they lose. It does not say that any of this is new, that it is better or cheaper than existing tools, that it is universal, or that…",
   "counts": {
     "claims": {
       "assumed": 2,
       "reported": 14,
-      "checked": 45,
+      "checked": 57,
       "reproduced": 0,
       "computed": 0,
-      "derived": 6,
+      "derived": 9,
       "open": 0,
       "refuted": 1,
       "withdrawn": 1
     },
-    "questions_open": 5,
-    "questions": 25,
-    "decisions_in_force": 6,
-    "iterations_closed": 27,
-    "sources": 30,
+    "questions_open": 9,
+    "questions": 33,
+    "decisions_in_force": 9,
+    "iterations_closed": 32,
+    "sources": 32,
     "changes": {
       "for": 4,
       "against": 9,
-      "neutral": 18
+      "neutral": 23
     }
   },
   "claims": [
@@ -791,6 +791,171 @@
       "statement_check": "not compared",
       "introduced": "0.27.0",
       "statement": "By the rule written in I-0027 before the run, nothing is gained over the best baseline on each of the three cases baselined: on the states of knowledge, a table of worlds collapses no pair (C-0066); on the quantities, the layer reaches the 21 with the three rules the core's program also needed (C-0067); on the automaton, the standard check gives the verdicts and a witness of the same information…"
+    },
+    {
+      "id": "C-0070",
+      "path": "claims/C-0070.md",
+      "title": "On one field with six situations (known, searched within a scope and not found, not searched, a measured negative, inapplicable, absent), an SQL record with NULL and a Python dict with None each give the same output for three of the 15 pairs, and an SQL schema with a table of searches gives equal o…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.29.0",
+      "statement": "On 2026-12-09, for one field of one object in six situations (a value known, searched within a scope on a date and nothing found, not searched, a measured negative from a search with a stated sensitivity, inapplicable, absent), the output of the question 'what is the status of the field' is equal for three of the 15 pairs in an SQL record with NULL (`sqlite3`) and in a Python dict with None, in e…"
+    },
+    {
+      "id": "C-0071",
+      "path": "claims/C-0071.md",
+      "title": "On the pinned core, one program of the six instructions, with no operation beyond them, keeps the six situations of the search field apart in two domains: the class it leaves is the situation in all 12 runs, none of the 15 pairs is collapsed, and the two domains run the same program text",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.29.0",
+      "statement": "On 2026-12-09, on the pinned core at 5e6eeb9, one program of the six instructions with no operation beyond them (the object, the search record and the class tokens built by the host as entities, then a reader of 21 instructions that leaves one of six class tokens in a register) leaves for each of the six situations of the search field the class that names it, in 12 runs (six situations in two dom…"
+    },
+    {
+      "id": "C-0072",
+      "path": "claims/C-0072.md",
+      "title": "A scope held on the core as a chain with one entity per query fits for 30 queries and ends in out of memory for 31 and for 41, the size of the register of 41 dated queries behind claim 78 of fate-of-carbon, where an SQL table of searches holds the 41 rows",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.29.0",
+      "statement": "On 2026-12-09, a scope held on the pinned core as a chain with one entity per query, with the object and the search record, halts for 30 queries (32 entities) and ends in FAILED with the error out of memory for 31 queries and for 41 queries, the size of the register of 41 dated queries on which claim 78 of fate-of-carbon rests; an SQL table of searches holds the 41 rows. The scope as one entity,…"
+    },
+    {
+      "id": "C-0073",
+      "path": "claims/C-0073.md",
+      "title": "By the rule fixed in I-0027 before the run, nothing is gained over the best baseline on the case of a search that found nothing within a stated scope: an SQL schema with a table of searches collapses none of the 15 pairs with the three conventions the core needed, and the core needed no new operati…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.29.0",
+      "statement": "By the rule written in I-0027 and fixed in `analysis/q0027/manifest.json` before any baseline or core run, nothing is gained over the best baseline on the case of a search that found nothing within a stated scope: an SQL schema with a table of searches collapses none of the 15 pairs of the six situations with three conventions, the core collapses none with three, and the core needed no operation…"
+    },
+    {
+      "id": "C-0074",
+      "path": "claims/C-0074.md",
+      "title": "On ten values and five conventions in two domains (physics and radiocarbon dating), an SQL table whose column lists the conventions a value is directly stated under answers right for five of the ten values and misses the five that are derived from other values, while an SQL recursive query over a t…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.30.0",
+      "statement": "On 2026-12-09, in a case of ten values and five conventions (the end scale, the form of FOUNDATION and the top-mass instrument in physics; the reservoir offset and the age scale in radiocarbon dating), where each value is stated under some conventions or derived from other values, an SQL table whose column lists the conventions a value is directly stated under (`sqlite3`) answers right, against t…"
+    },
+    {
+      "id": "C-0075",
+      "path": "claims/C-0075.md",
+      "title": "On the pinned core, ten programs generated by the host from the graph of dependencies, each reading the dependencies of one value to a depth of three and marking the conventions reached, answer right for all ten values, with no operation beyond the six, one reader text for every value in both domai…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "reformulation",
+      "statement_check": "not compared",
+      "introduced": "0.30.0",
+      "statement": "On 2026-12-09, on the pinned core at 5e6eeb9, ten programs generated by the host from the graph of dependencies (a node entity per value and per convention, the dependencies at labels 0 to 2), each reading the dependencies of one value to a depth of three by GET and comparing every node reached with the five conventions, mark on a result entity the conventions the value depends on, and the marks…"
+    },
+    {
+      "id": "C-0076",
+      "path": "claims/C-0076.md",
+      "title": "The reader of the core, which reads dependencies to a depth of three, misses the conventions of a value four steps above them, which a recursive query and a depth-first search find, and a program for one value is 655 to 657 instructions where the recursive query is one statement",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.30.0",
+      "statement": "On 2026-12-09, the reader of the core, which reads dependencies to a depth of three, leaves no mark for a value four steps above a convention (X1, derived from P4, which is derived from P3, which is derived from P1, which is stated under C1 and C2), where the recursive query and the depth-first search give C1 and C2; and one program for one value is 655 to 657 instructions where the recursive que…"
+    },
+    {
+      "id": "C-0077",
+      "path": "claims/C-0077.md",
+      "title": "By the rule fixed in I-0027 before the run, nothing is gained over the best baseline on the case of a value that depends on a convention and passes the dependence to what is derived from it: an SQL recursive query and a script answer all ten values with two conventions, the core answers them with t…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.30.0",
+      "statement": "By the rule written in I-0027 and fixed in `analysis/q0028/manifest.json` before any baseline or core run, nothing is gained over the best baseline on the case of a value that depends on a convention and passes the dependence to what is derived from it: an SQL recursive query and a script answer all 10 values right with two conventions (the layout of the edges, the kind of a node), the core answe…"
+    },
+    {
+      "id": "C-0078",
+      "path": "claims/C-0078.md",
+      "title": "A table whose column lists the conventions a value names directly answers right for a value exactly when every value it is derived from rests on no convention that the value does not name itself, so it is right for a value with no value among its dependencies and wrong for a value derived from one…",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.31.0",
+      "statement": "For every finite directed graph of values and conventions in which a convention has no dependency, the column of conventions named directly (the baseline `sql_column` of `analysis/q0028/run.py`) is right for a value v if and only if every value among the dependencies of v has all its conventions among those v names; so the five values of Q-0028 that the column missed are exactly those with a valu…"
+    },
+    {
+      "id": "C-0079",
+      "path": "claims/C-0079.md",
+      "title": "The reader of the core of C-0075, which reads the dependencies of a value to a depth of three with at most three dependencies at each node, marks exactly the conventions that end a path of at most three edges from the value, so a convention whose shortest path has four or more edges is never marked…",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.31.0",
+      "statement": "The reader of the core of C-0075 marks, for a value, exactly the conventions that end a path of at most three edges from it, provided no node has more than three dependencies; a convention at four edges is never marked, whatever the rest of the graph. So the miss of X1 in C-0076 is the depth bound of this reader and not a limit of the core, which a loop with a visited mark would not have (not tri…"
+    },
+    {
+      "id": "C-0080",
+      "path": "claims/C-0080.md",
+      "title": "Of the five cases baselined under the rule of I-0027 (the states of knowledge, the quantities, the automaton, the dependence on a convention, the meaning of absence) the best baseline gains nothing against the core on all five, and every case, every baseline and every core program was written by th…",
+      "type": "observation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.31.0",
+      "statement": "Of the five cases baselined under the rule of I-0027 (C-0069 for the three of 0.27, C-0073 for the meaning of absence, C-0077 for the dependence on a convention) the best baseline gains nothing against the core in all five, and every case, every baseline and every core program was written by the project; of the 27 nodes of the playground that carry a verdict, none has the core better, 15 tie and…"
+    },
+    {
+      "id": "C-0081",
+      "path": "claims/C-0081.md",
+      "title": "On a twin journey through four frames with exact integer values, 121 items in six questions (which coordinates may be compared, three invariance checks, which quantities may be added, yes or no or depends on the frame, what each of 26 values rests on, what to recompute when a convention is switched…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.32.0",
+      "statement": "On 2026-12-09, on a twin journey through the frames S, S1 (v = 3/5), S2 (v = -3/5) and S3 (v = 5/13) with exact integer values (proper times 8 out, 8 back, 16 in all against 20 on the Earth), 121 items in six questions: Q1 the 55 pairs of event coordinates (comparable or refused), Q2 three invariance checks, Q3 the 28 pairs of quantities that may be added, Q4 four verdicts (depends, same or one-f…"
+    },
+    {
+      "id": "C-0082",
+      "path": "claims/C-0082.md",
+      "title": "A reader for the core that goes down by an unvisited dependence and comes back by a parent held at label 3, which is also the visited mark, marks exactly the conventions that a value rests on, for every graph with at most three dependences per node, cycles and any depth included, and ends after at…",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.32.0",
+      "statement": "The reader of `playground/reach.py` (a loop with a backward jump, label 3 as the parent and the visited mark, a backward step by comparing the returning child with labels 0 and 1) marks exactly the conventions that end a path of at least one edge from the root, for every graph with at most three dependences per node, with cycles and any depth, and visits each node at most once. No operation beyon…"
+    },
+    {
+      "id": "C-0083",
+      "path": "claims/C-0083.md",
+      "title": "The loop with a visited mark is 56 to 94 instructions for one value of the twin journey where the reader of three levels written for Q-0028 is 753 to 791 on the same graphs, and it finds the conventions of a chain of five edges that the reader of three levels misses, so the bound of three of C-0076…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.32.0",
+      "statement": "On the same 52 values of the twin journey, the loop with a visited mark is 56 to 94 instructions for one value, where the reader of three levels of Q-0028 is 753 to 791 on the same graphs; and the loop finds the conventions of a chain of five edges (u5 rests on FS1, FS2, FS3 and U) that the reader of three levels does not. So the bound of three that C-0076 and C-0079 found was that reader's and i…"
+    },
+    {
+      "id": "C-0084",
+      "path": "claims/C-0084.md",
+      "title": "By the rule fixed in I-0027 before the run, nothing is gained over the best baseline on any of the six questions of the twin journey: the baselines answer all 121 items with three conventions, the core with five and with host work of 4,222 operations against 316 and 212, and every prediction of the…",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.32.0",
+      "statement": "By the rule written in I-0027 and fixed in `analysis/q0033/manifest.json` before any run, nothing is gained over the best baseline on any of the six questions of the twin journey: the baselines answer every item with three conventions (the layout of the nodes and edges, the kind of a node, a flag for the invariant), the core answers every item with five (the layout of the node, the kind of a node…"
     }
   ],
   "overturned": [
@@ -798,13 +963,13 @@
     "C-0053"
   ],
   "last_iteration": {
-    "id": "I-0027",
-    "path": "iterations/I-0027.md",
-    "title": "Does any method that already exists do the cases done on the core as well, with nothing gained in what is made explicit: SQL with NULL, plain Python with units, sets of worlds (criterion 4, second branch)?",
-    "question": "Q-0024",
-    "closed": "2026-12-07",
-    "decision": "**A result against the direction as formulated, on three cases, and the author's to weigh.** Criterion 4 says that when every tested case is done as well by an existing method with nothing gained in what is made explicit, the direction is…",
-    "direction": "against"
+    "id": "I-0032",
+    "path": "iterations/I-0032.md",
+    "title": "The twin journey through frames: does the form keep which frame a value is stated in, the invariants, and the answer 'depends on the frame' with no more conventions than the best baseline, on a case that chains more than three frames?",
+    "question": "Q-0033",
+    "closed": "2026-12-09",
+    "decision": "**A third tie on the project's own cases, and a real gain in the core's own reader.** No change of the formulation.",
+    "direction": "neutral"
   },
   "open_questions": [
     {
@@ -841,17 +1006,45 @@
       "needs": [
         "data"
       ]
+    },
+    {
+      "id": "Q-0029",
+      "title": "Does the form detect evidence counted twice through a shared lineage of sources (mass models trained on one edition of the atomic-mass evaluation) better than a recursive query?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0030",
+      "title": "Does the form keep apart what a measured value is about (a soil crust measured, the structure in it not) better than a foreign key to the measured object?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0031",
+      "title": "Which problems that take pages of mathematics reduce, on the core, to a small structural statement (unknowns against independent conditions, a convention switch, a replaced assumption), with the host's work counted?",
+      "needs": [
+        "data"
+      ]
+    },
+    {
+      "id": "Q-0032",
+      "title": "Consolidation after 0.28 to 0.30: which results of the cases taken have a general proof, which have a known precedent, and do the ties on cases the project wrote itself support the second branch of criterion 4?",
+      "needs": [
+        "data"
+      ]
     }
   ],
   "source": "project",
   "_index": {
-    "sha": "99f8b26aeadb7bd0177064eb41280db51a12c027",
+    "sha": "c135a0183aa2b6033f6c2573f39bdb0c4934eb23",
     "generator": 3,
     "name": "MATTER",
     "url": "https://github.com/clickbytes/MATTER",
     "description": "",
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "99f8b26aeadb7bd0177064eb41280db51a12c027"
+    "read_sha": "c135a0183aa2b6033f6c2573f39bdb0c4934eb23"
   }
 }

@@ -5,63 +5,63 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "A statement about the world is objective exactly when it stays the same under every admissible change of description at once. Five changes belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. The proposal is that an objective theory contains no absolute structure except the causal class, with general relativity as the sector in which changes 2 to 5 are frozen, and it differs from general relativity in one observable, a composition-dependent drift of v/Λ_QCD called O6.",
+  "hypothesis": "The project proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once, across five changes: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. The selection rule is that an objective theory contains no absolute structure except the causal class; general relativity is the sector in which changes 2 to 5 are frozen, and objectivity departs from it in one observable, a composition-dependent drift of v/Λ_QCD (\"O6\"). The repository presents this as an unpublished, non-peer-reviewed proposal, not a confirmed theory, with one open choice, the form of the closure for Λ (O5).",
   "counts": null,
   "claims": [
     {
-      "id": "E1, E1b, E1c",
+      "id": "E7, F3",
       "path": "README.md",
-      "title": "Only dimensionless ratios are objective; a common change of units maps solutions to solutions",
+      "title": "General relativity is the sector of objectivity with changes 2 to 5 frozen",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that constants G, Λ and masses are not objective individually; only dimensionless ratios are, and a common change of units maps solutions to solutions. It marks this exact under E1, E1b and E1c."
+      "statement": "The repository states that general relativity is the sector of objectivity in which changes 2 to 5 are frozen, and that the ratios v/M_Pl and Λ_QCD/M_Pl are frozen in general relativity. The row is marked exact and is listed as proved in proofs/."
+    },
+    {
+      "id": "E1, E1b, E1c",
+      "path": "README.md",
+      "title": "Only dimensionless ratios are objective under a common change of units",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Under a common change of units, only dimensionless ratios of masses, rates and lengths are objective, and a common change of units maps solutions to solutions. The repository marks this row exact."
     },
     {
       "id": "F1, F2",
       "path": "README.md",
-      "title": "The metric reduces to its causal class plus one scale carrying no local content",
+      "title": "The metric's objective content is its causal class plus one scale",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that the metric g corresponds to its causal class plus one scale, and that this scale carries no local content. It marks the result exact under F1 and F2."
+      "statement": "The repository states that the metric reduces to its causal class plus one scale, which carries no local content. The row is marked exact."
     },
     {
       "id": "S3, E2",
       "path": "README.md",
-      "title": "Free fall is a = −c²∇ln m, and a universal m(x) is a change of metric in Dicke's sense",
+      "title": "Free fall follows a = −c²∇ln m, with universal m(x) a change of metric",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that free fall follows a = −c²∇ln m and that a universal m(x) is a change of metric in Dicke's sense. It marks this exact under S3 and E2."
+      "statement": "Free fall is given by a = −c²∇ln m, and a universal m(x) is a change of metric in the sense of Dicke. The repository marks this row exact."
     },
     {
-      "id": "S2, N2–N11",
+      "id": "P1, P2, P3, T1, T3, E3",
       "path": "README.md",
-      "title": "The equivalence principle differs because O6 allows a composition-dependent drift, now bounded",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository states that every scale ratio between kinds of matter being constant is not imposed; O6 allows a composition-dependent drift of v/Λ_QCD. It reports that current experiments bound the drift and that a ²²⁹Th nuclear clock will test it, so this bound is reported rather than checked in the text given."
-    },
-    {
-      "id": "P1, P2, P3, E3, T1, T3",
-      "path": "README.md",
-      "title": "Proper time is accumulated scale breaking, and matter with T = 0 carries no duration",
+      "title": "Proper time is accumulated scale breaking, and T = 0 matter has no duration",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that proper time is accumulated scale breaking and gives the identity ∫(−T)d⁴x = Σmτ = ħΦ. It marks the identity exact for classical point matter under P1, P2 and E3, and states that matter with T = 0 carries no duration under P3, T1 and T3."
+      "statement": "For classical point matter, proper time is accumulated scale breaking, with ∫(−T)d⁴x = Σmτ = ħΦ. Null curves have no proper time, and matter with T = 0 carries no duration; the repository marks both rows exact."
     },
     {
       "id": "E6, E6b, E6c, E6d",
@@ -72,73 +72,73 @@
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that a bound clock reads its whole mass, binding included. It marks this exact for stationary, isolated systems in the Dirac–Coulomb case under E6, E6b, E6c and E6d."
+      "statement": "For stationary, isolated systems in the Dirac–Coulomb treatment, a bound clock reads its whole mass, binding included. The repository marks this exact under those stated conditions."
     },
     {
-      "id": "E7, F3",
+      "id": "E5, E5b, E5c",
       "path": "README.md",
-      "title": "General relativity is the sector in which v/M_Pl and Λ_QCD/M_Pl are frozen",
+      "title": "The Hawking lifetime is a pure number of the hole's own ticks",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that general relativity is the sector in which changes 2 to 5 are frozen. In that sector the ratios v/M_Pl and Λ_QCD/M_Pl are constants, under E7 and F3."
+      "statement": "Given the imported loss law, the Hawking lifetime is a pure number of the hole's own ticks, S²/(64π²g). The repository marks this exact given that import."
     },
     {
-      "id": "C5, E4, O5",
+      "id": "B6, B7",
       "path": "README.md",
-      "title": "Λ has the local form κ⟨T⟩/4 plus ΔΛ; the global form adds ΔΛ = 0, and the choice is open",
+      "title": "What moves with the renormalisation regulator is not objective",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Change 5 is exact: what moves with the regulator is not objective, while physical amplitudes and the flow itself are what stay the same. The repository lists B6 and B7 under exact results."
+    },
+    {
+      "id": "H5, H6, H8",
+      "path": "README.md",
+      "title": "The global form requires closed space",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Closed space is required in the global form, whereas spatial curvature is free in general relativity; the repository marks this as differing in the global form only. H5, H6 and H8 are listed as proofs."
+    },
+    {
+      "id": "L9",
+      "path": "README.md",
+      "title": "Free fall leaves at most 1.7·10⁻²¹ at the Earth's surface in Model B",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In Model B, free fall is 4·10⁵ times tighter than the best clock comparison and leaves at most 1.7·10⁻²¹ at the Earth's surface. The figure gives special relativity as 1.2·10⁻¹² at the equator and general relativity as 7·10⁻¹⁰."
+    },
+    {
+      "id": "O5, C5, E4",
+      "path": "README.md",
+      "title": "The form of the Λ closure is an open choice",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states Λ = κ⟨T⟩/4 + ΔΛ, with general relativity as the local form, while the global form adds ΔΛ = 0. It records the choice between the two forms as the author's open choice O5."
+      "statement": "The repository gives Λ = κ⟨T⟩/4 + ΔΛ, with general relativity as the local form and the global form adding ΔΛ = 0. It records the choice between them as open (O5), the author's decision."
     },
     {
-      "id": "L7, L10",
+      "id": "O6, N2 to N11",
       "path": "README.md",
-      "title": "The desert can meet λ(M_Pl) = 0 but not β_λ(M_Pl) = 0 in the cases checked",
+      "title": "Objectivity's one observable is a composition-dependent drift of v/Λ_QCD",
       "type": "summary",
-      "status": "supported",
+      "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository reports that λ(M_Pl) = 0 needs about +0.011 from the desert, which only bosons can supply; a singlet with a vacuum value (any mass from 1 TeV) or SMASH's threshold (10⁸ to 4·10¹⁰ GeV) supplies it. β_λ(M_Pl) = 0 is met by none of them and stays at +7·10⁻⁵ whatever the mass, so it fixes no mass; the Higgs-portal dark-matter scalar is excluded, heavy neutrinos alone make things worse, and no self-coupling of the singlet changes this under L10."
-    },
-    {
-      "id": "L11",
-      "path": "README.md",
-      "title": "A singlet with a vacuum value plus one seesaw neutrino meets both conditions at y_N = 0.27 ± 0.01",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository reports that two residents together, a singlet with a vacuum value and one seesaw neutrino, meet both λ(M_Pl) = 0 and β_λ(M_Pl) = 0 at y_N = 0.27 ± 0.01. It calls this a conditional number, not a prediction."
-    },
-    {
-      "id": "L4, L9",
-      "path": "README.md",
-      "title": "The Newtonian corner has absolute time but composition-dependent free fall; free fall is the sharper test",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository reports that in its Newtonian corner clocks of different matter agree but falling bodies do not. Free fall is 4·10⁵ times tighter than the best clock comparison, leaving at most 1.7·10⁻²¹ at the Earth's surface under L9."
-    },
-    {
-      "id": "L3, L4, L8, L15",
-      "path": "README.md",
-      "title": "Only gravity-sourced Model B is consistent among the dependency models and is the form the bounds use",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository reports that an independent variation per unit length is inconsistent, giving an infinite force as c → ∞, while the same variation per unit c⁻² is consistent and makes all sixteen corners distinct. A variation sourced through gravity is consistent and is the form the bounds use, Model B, in which the corners without gravity fold onto ε = 0. It adds that 'only where gravity does' holds only if the coupling scale is tied to the Planck mass; otherwise the field is a fifth force, and the free-fall bound makes the tie cost a factor 9·10⁵ in the coupling scale under L8 and L15."
+      "statement": "The theory departs from general relativity in one observable, a composition-dependent drift of v/Λ_QCD (\"O6\"). The repository states that current experiments bound it and a ²²⁹Th nuclear clock will test it; it does not report the drift as confirmed."
     }
   ],
   "overturned": [],
@@ -146,39 +146,39 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Which form of Λ is right, the global form or the local form? The repository leaves this as the author's choice O5.",
+      "title": "Which form of the Λ closure should be chosen, global or local (O5)?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Whether ⟨T⟩ counts ticks for quantum fields in a general state is not shown, and frame equivalence may fail quantum mechanically.",
+      "title": "Whether ⟨T⟩ counts ticks for quantum fields in a general state, and whether frame equivalence (E2) holds quantum mechanically.",
       "needs": []
     },
     {
       "id": "",
-      "title": "The hierarchy v/M_Pl is open and is an input everywhere.",
+      "title": "What is the microscopic origin of black-hole entropy?",
       "needs": []
     },
     {
       "id": "",
-      "title": "The microscopic origin of black-hole entropy is open, because the entropy is imported.",
+      "title": "Whether the hierarchy v/M_Pl is an open input rather than something derived.",
       "needs": []
     },
     {
       "id": "",
-      "title": "Singularities, black-hole interiors and the Planck regime are where the theory as stated stops.",
+      "title": "Whether relativistic bound states beyond Dirac–Coulomb, and non-stationary systems, are covered.",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "ca715613e83f74e6676e5183e730482805937a31",
+    "sha": "1ddc34eb25245a571499ef6084657bb6840bd5c4",
     "generator": 3,
     "name": "THEORY-OF-OBJECTIVITY",
     "url": "https://github.com/clickbytes/THEORY-OF-OBJECTIVITY",
     "description": "",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "ca715613e83f74e6676e5183e730482805937a31"
+    "read_sha": "1ddc34eb25245a571499ef6084657bb6840bd5c4"
   }
 }
