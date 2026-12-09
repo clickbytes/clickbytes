@@ -68,3 +68,9 @@ Five agents, one per repository, 11:48 to about 12:00 UTC; reports in [runs/2026
 4. A sealed row for world B: the meter cannot kill B (round 3), so only the joint row proposed in SEED can single it out; sealing it is the author's.
 5. The two-field potential (P), now that the forward model's limits along the Yukawas are known.
 6. The author's: O4 as tangency (SPECIAL-THEORY-OF-OBJECTIVITY) and the document's title, dessert P14 to P20, MATTER's criterion 4, mass-confusion #4 (a rounding test).
+
+## 5. Where the weight goes now (2026-12-09, after the run)
+
+The observations now split exactly where AVED's two inflationary branches split. AVED's chain gives, for α = 0 (Jordan frame), n_s 0.970 to 0.986 and r 0.029 to 0.035; for α = 1 (Einstein frame), n_s 0.9644 to 0.9653 and r 0.004 to 0.021. Planck with ACT DR6 and DESI gives n_s = 0.9743 ± 0.0034 (arXiv 2503.14454), which favours α = 0 and puts α = 1 at about 2.5 to 3σ; the CMB alone (Planck, ACT, SPT) gives 0.9684 ± 0.0030 (arXiv 2512.05108), which admits α = 1; the difference is DESI's BAO. Planck with BICEP/Keck bounds r < 0.036 (95 %), just above α = 0's range, so the next B-mode results can kill or confirm that branch. And the choice of α is a change of description (Jordan or Einstein frame), which is the question of SPECIAL-THEORY-OF-OBJECTIVITY: if observables cannot depend on the description, two values of n_s are a convention leak, and the theory must say which prescription is physical.
+
+So, in order: (1) AVED seals its n_s and r predictions for both α with kill lines before new data; (2) SPECIAL-THEORY-OF-OBJECTIVITY decides whether α is physical; (3) c₀ is derived (0.0204 read against 0.0222 derived moves n_s at the level of today's errors), which needs the two-field potential (P). Node I is closed for the lab (the engine's value stands; the rest needs SMASH's code); MATTER waits for the author's criterion 4; dessert waits for its owner (thirteen patches, E14).
