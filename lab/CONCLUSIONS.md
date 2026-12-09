@@ -62,8 +62,9 @@ Five agents, one per repository, 11:48 to about 12:00 UTC; reports in [runs/2026
 
 ## 4. The next studies, in order
 
-1. Which of three right-sized candidates SMASH used (four-loop QCD, the scale of y_t, the vev; round 4): ask SMASH's authors or find their code. Meanwhile the engine's own four-loop QCD estimate is a theory variation about five times its stated y_t error, so dessert should name it. Every window that rests on the instability scale (dessert P10, P14, P15, the PQ window) is then stated with the engine and a note that SMASH's matching would raise it by about 1.5 decades.
-2. AVED: renumber the held I1 work after version 0.9 lands; read #15's account of μ* and r together with W4a.
-3. A sealed row for world B (empty by the meter, with a seesaw), which no row tests now.
-4. The two-field potential (P), now that the forward model's limits along the Yukawas are known.
-5. The author's: O4 as tangency (THEORY-OF-OBJECTIVITY), dessert P14 to P20 and the two patches, MATTER's criterion 4.
+1. The engine–SMASH offset (I), now about −0.0023 in y_t after exact four-loop QCD (rounds 6, 7): no consistent reading of SMASH's prescription produces it, so it needs SMASH's code or its authors. Until then the engine's value is the lab's.
+2. dessert, the owner's: apply the day's patches in the order of `physics/dessert/suppl/ORDER-2026-12-09.md`; decide E14 (old four-loop formula or a moved pin) and whether Λ uses the four-loop term; then restate P10's window with it (+0.3 decade).
+3. AVED: version 0.10 recorded the definition result (C-0051); carry rounds 2 to 7 into claim 50 (issue 12); read #15's account of μ* and r together with W4a.
+4. A sealed row for world B: the meter cannot kill B (round 3), so only the joint row proposed in SEED can single it out; sealing it is the author's.
+5. The two-field potential (P), now that the forward model's limits along the Yukawas are known.
+6. The author's: O4 as tangency (SPECIAL-THEORY-OF-OBJECTIVITY) and the document's title, dessert P14 to P20, MATTER's criterion 4, mass-confusion #4 (a rounding test).
