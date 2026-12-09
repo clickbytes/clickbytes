@@ -46,7 +46,7 @@ Back to [all domains](../STATUS.md).
 - **Last decision** (I-0010, 2026-12-09): C-0051 recorded; Q-0018 answered (no).
 - **Open questions (8):** What is the hypothesis, stated so that an observation could refute it?; Do the sources confirm every number the master prompt states, and where do they differ?; Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?; …
 - **Relations:** imports dessert (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed)
-- **Git submodules:** dessert, THEORY-OF-OBJECTIVITY
+- **Git submodules:** dessert, SPECIAL-THEORY-OF-OBJECTIVITY
 
 ## [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)
 
@@ -67,7 +67,7 @@ Back to [all domains](../STATUS.md).
 - **Last decision** (0.10.66, 2026-12-04): Exact restricted-locality exclusion (#16, D1-127). Two independently sealed proofs and exact symbolic checks exclude every coefficient tuple of the frozen mass-linear two-split-step family, including its boundary. A simple complex branch point would have to move along k=i*m/2, contradicting the ent…
 - **Open questions (41):** Full geometry and dynamics of general relativity; Equivalence principle, mass, charge and spin; Quantum rules, the CHSH bound and single outcomes; …
 - **Relations:** sibling of dessert; imported by mass-confusion; sibling of quasars; imports SEED; part of SPECIAL-THEORY-OF-OBJECTIVITY; applied by time-matters-paradox-studies; imported by time-will-tell (proposed)
-- **Git submodules:** mass-confusion, THEORY-OF-OBJECTIVITY, SEED, time-matters-paradox-studies, dessert, quasars
+- **Git submodules:** mass-confusion, SPECIAL-THEORY-OF-OBJECTIVITY, SEED, time-matters-paradox-studies, dessert, quasars
 
 ## [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies)
 
@@ -108,12 +108,12 @@ Kept by the lab manager for physics and mathematics. Updated 2026-12-08.
 
 **The objectivist model against the relativistic one, with a model in the middle: [MODELS-ABC.md](MODELS-ABC.md)** (equations, figure, bound; C is an inference).
 
-**The desert, read across the repositories: [DESERT.md](DESERT.md).** Under F1 and F2 with a seesaw neutrino, ToO L11 fixes y_N = 0.27 and M_N ≈ 4.5 × 10¹³ GeV. If the axion field also gives N its mass, the axion sits near 0.1 µeV, not at SMASH's 50–200 µeV. The tasks are in dessert [#4](https://github.com/clickbytes/dessert/issues/4), SEED [#189](https://github.com/clickbytes/SEED/issues/189), ToO [#3](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/issues/3), AVED [#1](https://github.com/clickbytes/AVED/issues/1) and time-will-tell [#2](https://github.com/clickbytes/time-will-tell/issues/2).
+**The desert, read across the repositories: [DESERT.md](DESERT.md).** Under F1 and F2 with a seesaw neutrino, ToO L11 fixes y_N = 0.27 and M_N ≈ 4.5 × 10¹³ GeV. If the axion field also gives N its mass, the axion sits near 0.1 µeV, not at SMASH's 50–200 µeV. The tasks are in dessert [#4](https://github.com/clickbytes/dessert/issues/4), SEED [#189](https://github.com/clickbytes/SEED/issues/189), ToO [#3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/issues/3), AVED [#1](https://github.com/clickbytes/AVED/issues/1) and time-will-tell [#2](https://github.com/clickbytes/time-will-tell/issues/2).
 
 **Waiting for the owner's merge**
 - SEED [#188](https://github.com/clickbytes/SEED/pull/188): section 9, the quantum world as a generator G(α, β); section 3, the sum of the two lengths (minimum 2√2 l_Pl at x = 1/√2); 77σ attributed to iteration 104.
 - dessert [#3](https://github.com/clickbytes/dessert/pull/3): decision 0014, study P13 (the gauge couplings as a second meter).
-- THEORY-OF-OBJECTIVITY [#2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/pull/2): CONTRIBUTORS.md.
+- SPECIAL-THEORY-OF-OBJECTIVITY [#2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/2): CONTRIBUTORS.md.
 - time-will-tell [#1](https://github.com/clickbytes/time-will-tell/pull/1) into `version/0.1`: the ε(f) bound goes to AVED.
 
 **Next, priority 2**
@@ -121,12 +121,12 @@ Kept by the lab manager for physics and mathematics. Updated 2026-12-08.
 - SEED, dessert: Lineweaver and Patel 2023 (Am. J. Phys. 91, 819) in the literature and the CHARTER.
 - AVED: does the SMASH vector-like quark shift α_s measurably (a fourth meter; pointer to dessert P13).
 - time-will-tell: a third candidate, Schrödinger–Newton / Diósi–Penrose.
-- THEORY-OF-OBJECTIVITY: `docs/bridges.md`, β = m_e/m_p as the two origins of mass; flow-invariant relations as objective bridges (Zimmermann); compare the definition with Weyl, Nozick, Klein.
+- SPECIAL-THEORY-OF-OBJECTIVITY: `docs/bridges.md`, β = m_e/m_p as the two origins of mass; flow-invariant relations as objective bridges (Zimmermann); compare the definition with Weyl, Nozick, Klein.
 - time-matters: issue on the lattice step and the desert (D1-098: 1.2·10⁹ GeV with an atom as one carrier, 1.6·10⁴ GeV for constituents); Page–Wootters, Diósi–Penrose, Einstein 1949 in the literature.
-- no-matter-what and middleground do not exist yet; create them only if the umbrella role moves from THEORY-OF-OBJECTIVITY.
+- no-matter-what and middleground do not exist yet; create them only if the umbrella role moves from SPECIAL-THEORY-OF-OBJECTIVITY.
 
 **Risks**
-- Submodule cycle: THEORY-OF-OBJECTIVITY holds time-matters, which holds THEORY-OF-OBJECTIVITY. The READMEs of THEORY-OF-OBJECTIVITY and time-will-tell recommend `--recurse-submodules`; a recursive clone of time-will-tell already checks out 28 repositories. Use `git submodule update --init`, never recursive.
-- Pins drift: dessert is pinned at five different commits across the lab; THEORY-OF-OBJECTIVITY inside time-matters is 36 commits behind.
+- Submodule cycle: SPECIAL-THEORY-OF-OBJECTIVITY holds time-matters, which holds SPECIAL-THEORY-OF-OBJECTIVITY. The READMEs of SPECIAL-THEORY-OF-OBJECTIVITY and time-will-tell recommend `--recurse-submodules`; a recursive clone of time-will-tell already checks out 28 repositories. Use `git submodule update --init`, never recursive.
+- Pins drift: dessert is pinned at five different commits across the lab; SPECIAL-THEORY-OF-OBJECTIVITY inside time-matters is 36 commits behind.
 - Unowned: the horizon edge (quantum black holes: entropy, information, evaporation); only ToO E5c touches it.
 <!-- notes:end -->

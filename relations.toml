@@ -384,7 +384,7 @@ to = "SPECIAL-THEORY-OF-OBJECTIVITY"
 kind = "imports"
 status = "proposed"
 evidence = "AVED:.gitmodules"
-note = "AVED holds THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive)."
+note = "AVED holds SPECIAL-THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive)."
 
 [[edge]]
 from = "time-will-tell"

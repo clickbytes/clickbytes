@@ -17,9 +17,9 @@ The inputs of the Standard Model, the desert up to the Planck scale, time carrie
 | --- | --- | --- | --- | --- |
 | [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | the inputs of physics as an inverse problem; parent of dessert and quasars | continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters | – |
 | [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter | imported by mass-confusion; continues SEED; imported by SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed) | SEED |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | axion, vacuum, early universe: three meters for one scalar in the desert | imports dessert (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed) | dessert, THEORY-OF-OBJECTIVITY |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | axion, vacuum, early universe: three meters for one scalar in the desert | imports dessert (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed) | dessert, SPECIAL-THEORY-OF-OBJECTIVITY |
 | [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | objectivity as invariance under five changes of description; umbrella of the physics programmes | imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed) | SEED, dessert, time-matters, mass-confusion, quasars |
-| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | HRCM, the relational time of matter: registry, proofs, quantum walk | sibling of dessert; imported by mass-confusion; sibling of quasars; imports SEED; part of SPECIAL-THEORY-OF-OBJECTIVITY; applied by time-matters-paradox-studies; imported by time-will-tell (proposed) | mass-confusion, THEORY-OF-OBJECTIVITY, SEED, time-matters-paradox-studies, dessert, quasars |
+| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | HRCM, the relational time of matter: registry, proofs, quantum walk | sibling of dessert; imported by mass-confusion; sibling of quasars; imports SEED; part of SPECIAL-THEORY-OF-OBJECTIVITY; applied by time-matters-paradox-studies; imported by time-will-tell (proposed) | mass-confusion, SPECIAL-THEORY-OF-OBJECTIVITY, SEED, time-matters-paradox-studies, dessert, quasars |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | paradoxes of time and motion read through HRCM | applies time-matters | – |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | is quantum randomness ignorance of a phase | imports dessert (proposed); imports quasars (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed); imports time-matters (proposed) | – |
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | clock rates assigned to matter, and the standing paradoxes of physics | imports dessert; imports SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; imports time-matters; sibling of quasars (proposed) | – |
@@ -104,7 +104,7 @@ This repository is also the lab's workspace. Every project is a submodule at `<d
 ```text
 lab-workspace/
 ├── STATUS.md  domains.json  index.json  findings/  scripts/
-├── physics/        STATUS.md, SEED, dessert, AVED, THEORY-OF-OBJECTIVITY, time-matters, ...
+├── physics/        STATUS.md, SEED, dessert, AVED, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, ...
 ├── astrophysics/   STATUS.md, quasars, GERG, BABE
 ├── origins/        STATUS.md, recurrent-abiogenesis, FORMULA-OF-LIFE, half-life-3, ...
 ├── computation/    STATUS.md, NOVA, NOVA-X, MATTER
@@ -113,7 +113,7 @@ lab-workspace/
 └── lab/            STATUS.md, research-boilerplate
 ```
 
-Fetch only what you need, and never recursively: several projects hold each other as submodules (THEORY-OF-OBJECTIVITY and time-matters hold one another), and a recursive update nests them.
+Fetch only what you need, and never recursively: several projects hold each other as submodules (SPECIAL-THEORY-OF-OBJECTIVITY and time-matters hold one another), and a recursive update nests them.
 
 ```sh
 git clone https://github.com/clickbytes/clickbytes lab && cd lab
@@ -491,10 +491,10 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ## How the physics and mathematics projects relate
 
-Fourteen of the projects above work on physics, mathematics or the computation behind them, and most of them were written to be read together: SEED measures what the constants and formulas have in common and holds the FOUNDATION (the Higgs self-coupling and its beta function vanish at the Planck scale) as its one candidate relation; DESSERT tests the assumption that the desert beneath that condition is empty; THEORY-OF-OBJECTIVITY states the principle that ties them; time-matters, mass-confusion and the others import what their siblings settled.
+Fourteen of the projects above work on physics, mathematics or the computation behind them, and most of them were written to be read together: SEED measures what the constants and formulas have in common and holds the FOUNDATION (the Higgs self-coupling and its beta function vanish at the Planck scale) as its one candidate relation; DESSERT tests the assumption that the desert beneath that condition is empty; SPECIAL-THEORY-OF-OBJECTIVITY states the principle that ties them; time-matters, mass-confusion and the others import what their siblings settled.
 
 - [RELATIONS.md](RELATIONS.md): the map, every declared relation with the file that states it, and the proposals waiting for the author. Source: [`relations.toml`](relations.toml). Each project's README carries the block generated for it (`python scripts/relations.py render NAME`), and a workflow reports a README that does not.
-- [GLOSSARY.md](GLOSSARY.md): one meaning per term and per identifier namespace (E1 in SEED is not E1 in THEORY-OF-OBJECTIVITY), the three top masses, the reading levels side by side.
+- [GLOSSARY.md](GLOSSARY.md): one meaning per term and per identifier namespace (E1 in SEED is not E1 in SPECIAL-THEORY-OF-OBJECTIVITY), the three top masses, the reading levels side by side.
 - [CONSISTENCY.md](CONSISTENCY.md): where the projects differ, the evidence, and how each difference is settled or left to the author.
 
 ## How this page is made

@@ -1,6 +1,6 @@
 # The objectivist model against the relativistic one, and a model in the middle
 
-Coordination note of the physics domain, 2026-12-08. The two ends are the repositories' own: **B** is general relativity (the sector of objectivity with changes 2 to 5 frozen, THEORY-OF-OBJECTIVITY E7), **A** is objectivity with its one observable, O6. **C**, the carrier (*nośnik*) of time between space and matter, is **this note's construction** and is marked [inference]. Every number is cited or recomputed by [`scripts/models_abc.py`](../scripts/models_abc.py), which also checks the equations symbolically.
+Coordination note of the physics domain, 2026-12-08. The two ends are the repositories' own: **B** is general relativity (the sector of objectivity with changes 2 to 5 frozen, SPECIAL-THEORY-OF-OBJECTIVITY E7), **A** is objectivity with its one observable, O6. **C**, the carrier (*nośnik*) of time between space and matter, is **this note's construction** and is marked [inference]. Every number is cited or recomputed by [`scripts/models_abc.py`](../scripts/models_abc.py), which also checks the equations symbolically.
 
 ![Three models of time and mass](figures/models-abc.svg)
 
@@ -76,7 +76,7 @@ What this requires of a model that wants time truly in the middle: a dynamical s
 
 | Repository | Use |
 |---|---|
-| **THEORY-OF-OBJECTIVITY** | decide whether C belongs in the correspondence dictionary as "objectivity with ε = 0"; the sentence "GR is the sector with changes 2 to 5 frozen" would then read "…with ε = 0 and κ absorbed into G" |
+| **SPECIAL-THEORY-OF-OBJECTIVITY** | decide whether C belongs in the correspondence dictionary as "objectivity with ε = 0"; the sentence "GR is the sector with changes 2 to 5 frozen" would then read "…with ε = 0 and κ absorbed into G" |
 | **time-matters** | HRCM's "clock rates belong to matter" is the C row if every kind shares one rate law, and the A row if kinds differ; this note does not decide which |
 | **mass-confusion** | its C-0011 (a few percent shift of the electron at recombination) needs a field; ToO N4 states the price, a universal coupling tuned to zero to about 7 × 10⁻⁸ |
 | **time-will-tell** | none from this note |

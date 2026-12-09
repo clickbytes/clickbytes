@@ -16,7 +16,7 @@ Coordination note for the whole lab, kept by the lab manager. It holds no result
 | AVED | The instability scale against SMASH (claim 11) is still unexplained | still first |
 | AVED | CI still installs no numpy | still open |
 | MATTER 0.29 to 0.32 | Four more iterations: absence within a scope, conventions, a consolidation, frames. **Six ties in all**; a recursive query or a table with one more structure does each case, with fewer conventions. The verdict of criterion 4 is the author's | the evidence favours a plain registry for the lab's bookkeeping; see action 5 |
-| Five issues of 2026-12-08 | SEED #189, dessert #4, AVED #1, THEORY-OF-OBJECTIVITY #3 and time-will-tell #2 all rest on the fork "F2 with two residents puts the axion at 0.02 to 0.3 µeV" | that fork rests on F2 at an end point, which depends on the convention (JUNCTION.md); the issues are out of date |
+| Five issues of 2026-12-08 | SEED #189, dessert #4, AVED #1, SPECIAL-THEORY-OF-OBJECTIVITY #3 and time-will-tell #2 all rest on the fork "F2 with two residents puts the axion at 0.02 to 0.3 µeV" | that fork rests on F2 at an end point, which depends on the convention (JUNCTION.md); the issues are out of date |
 
 ## 2. The best actions, in order
 
@@ -29,7 +29,7 @@ Coordination note for the whole lab, kept by the lab manager. It holds no result
 | 1 | Explain the instability scale: dessert engine 1.48 × 10¹¹ GeV against SMASH's printed 6.5 × 10¹² GeV at the same inputs. Cheapest check first: the definition. Buttazzo et al. give two scales, where λ(μ) crosses zero and where the effective potential does, about a decade apart (from memory, to verify at the source); then matching and loop order. Gate: their printed value at their reference point | AVED (iteration), dessert (patch if the engine is at fault) | S | none |
 | 2 | Install numpy in CI | AVED `.github/workflows/ci.yml` | S or M | none |
 | 3 | Fix the release run that fails on the first push of every new project (research-boilerplate #6); check whether GERG's red release run of 2026-12-08 is the same fault | research-boilerplate, GERG | M | none |
-| 4 | Close or rewrite the five out-of-date issues of 2026-12-08, each with a pointer to JUNCTION.md and ALIGNMENT.md. time-will-tell #2 matters most: its band (4 to 77 MHz) came from the superseded fork; the SMASH-V2 window, 50 to 200 µeV, is 12 to 48 GHz | SEED, dessert, AVED, THEORY-OF-OBJECTIVITY, time-will-tell | M | none |
+| 4 | Close or rewrite the five out-of-date issues of 2026-12-08, each with a pointer to JUNCTION.md and ALIGNMENT.md. time-will-tell #2 matters most: its band (4 to 77 MHz) came from the superseded fork; the SMASH-V2 window, 50 to 200 µeV, is 12 to 48 GHz | SEED, dessert, AVED, SPECIAL-THEORY-OF-OBJECTIVITY, time-will-tell | M | none |
 | 5 | A plain registry of shared facts in the workspace: `facts.toml` (fact, owner record, value, form or sense, status) with a script that checks every repository's citations of them, run by `scripts/`. This is what MATTER's six ties recommend, and ALIGNMENT §1 is its first content | clickbytes | M | none |
 
 ### Second: bring the records into line (no dependencies)
@@ -37,7 +37,7 @@ Coordination note for the whole lab, kept by the lab manager. It holds no result
 | # | Action | Repository | Who |
 |---|---|---|---|
 | 6 | FOUNDATION in four forms; the SMASH row marked "pending the instability scale"; the νMSM note at the E15 pointer | SEED `docs/foundation.md`, `docs/predictions.md` | M |
-| 7 | L11 conditional on F2 at an end point; README item 5 and the PQ window pending the instability scale; a pull request proposing tangency as the objective form | THEORY-OF-OBJECTIVITY | M, then A |
+| 7 | L11 conditional on F2 at an end point; README item 5 and the PQ window pending the instability scale; a pull request proposing tangency as the objective form | SPECIAL-THEORY-OF-OBJECTIVITY | M, then A |
 | 8 | Patches: the νMSM note for E15; "F1 and F2 predict no mass" limited to one resident | dessert (patches) | M, applied by A |
 | 9 | DESERT.md (fork superseded, three worlds); ALIGNMENT §1 and §6 brought to AVED 0.8; QUEUE.md item 1 (its "blocked" state is out of date: AVED did the novelty check in 0.5); new rows in CONSISTENCY.md (forms of FOUNDATION, the instability scale, the axion window, two senses of "empty", what E15 tests) | clickbytes | M |
 | 10 | Regenerate the status files (they show AVED 0.1.0 and MATTER 0.27.0) | clickbytes `scripts/status.py` | M |
@@ -48,11 +48,11 @@ Coordination note for the whole lab, kept by the lab manager. It holds no result
 | # | Action | Repository | Who | Blocked by |
 |---|---|---|---|---|
 | 12 | Why r turns and why μ* answers the quark and the Yukawas as it does: an analytic account of offset and tilt against the jump, predicted before the run | AVED | S | 1 |
-| 13 | The two-field effective potential along the valley (AVED task 7): it decides prescription I or II, which is the question of the conformal factor that joins the desert to THEORY-OF-OBJECTIVITY's carrier (JUNCTION.md) | AVED | S | 1, 12 |
+| 13 | The two-field effective potential along the valley (AVED task 7): it decides prescription I or II, which is the question of the conformal factor that joins the desert to SPECIAL-THEORY-OF-OBJECTIVITY's carrier (JUNCTION.md) | AVED | S | 1, 12 |
 | 14 | The three worlds with their deciding measurements, as a sealed table: A literal emptiness (νMSM, Higgs inflation), B empty by the meter (seesaw below 10¹³ GeV), C populated (SMASH-V2). The top threshold scan separates A and B from C; an axion at 50 to 200 µeV kills A and B; Σm_ν above 0.07 eV kills A; n_s separates prescriptions, not worlds | AVED (question 5) | S | none |
 | 15 | Check the coefficient the AVED session found inconsistent in SMASH (3.5 × 10⁻² printed against 7.1 × 10⁻³ derived) at the full text of both SMASH papers; record it either as a reading error or as a discrepancy | AVED | S | none |
 | 16 | Read the two unread SMASH papers (1608.05414, 1610.05040) and the leptogenesis section; a leptogenesis computation for M₂/M₁ near 2 is outside the tools and stays a pointer | AVED | S | none |
-| 17 | The carrier iteration's remaining steps (clocks, the cosmology of Λ) | THEORY-OF-OBJECTIVITY | S | none |
+| 17 | The carrier iteration's remaining steps (clocks, the cosmology of Λ) | SPECIAL-THEORY-OF-OBJECTIVITY | S | none |
 | 18 | MATTER's next cases: shared lineage (Q-0029, NICEIL), what a value is about (Q-0030), then the structure cases (Q-0031, AVED first) | MATTER | S | the author's verdict on criterion 4 may change the order |
 
 ### What waits for the author
@@ -68,7 +68,7 @@ Coordination note for the whole lab, kept by the lab manager. It holds no result
 | g | Pull request 31 (open since 2026-12-04) and issue 18, "Decisions that wait for the author" | time-matters |
 | h | Write the hypothesis, or retire the project: its first target band is gone (action 4), and 12 to 48 GHz may be out of its instrument's reach | time-will-tell |
 | i | big-unknown: a GitHub repository and an entry in `domains.json`, or stay local | clickbytes |
-| j | The form of Λ (O5); whether the project enters the lab's index | THEORY-OF-OBJECTIVITY |
+| j | The form of Λ (O5); whether the project enters the lab's index | SPECIAL-THEORY-OF-OBJECTIVITY |
 | k | UUL (empty): fill, archive or remove; the three proposed relations of CONSISTENCY row 19 | clickbytes |
 | l | Run `gh auth refresh -h github.com -s delete_repo`, so that the retired design repository of 2026-12-09 can be deleted | GitHub |
 | m | AVED 0.9: the README recommends question 12 (not decidable inside the model, by the session's own report); this plan recommends actions 1, 2 and 12 first | AVED |
@@ -90,7 +90,7 @@ Rules for every leaf: a branch and a pull request, never a push to a default bra
 
 ```
 STAGE 0  preparation (no change anywhere)
-└─ 0.1 fresh clones under D:\work of SEED, THEORY-OF-OBJECTIVITY, research-boilerplate, GERG;
+└─ 0.1 fresh clones under D:\work of SEED, SPECIAL-THEORY-OF-OBJECTIVITY, research-boilerplate, GERG;
        read each AGENTS.md / WORKFLOW.md; read ALIGNMENT.md as it stands now
        (it was edited outside this session)
 
@@ -114,7 +114,7 @@ STAGE 2  out-of-date issues (comments, then close or retitle)
 ├─ 2.1 SEED #189                    F2 with two residents: conditional on the end scale → close, link JUNCTION
 ├─ 2.2 dessert #4                   P14 exists as the owner's patch → comment, leave open for the owner
 ├─ 2.3 AVED #1                      the 0.1 µeV fork superseded; AVED 0.7 answers the Yukawa side → close
-├─ 2.4 THEORY-OF-OBJECTIVITY #3     reconcile R28 with L11 → rewritten as stage 4.1
+├─ 2.4 SPECIAL-THEORY-OF-OBJECTIVITY #3     reconcile R28 with L11 → rewritten as stage 4.1
 └─ 2.5 time-will-tell #2            band 4 to 77 MHz withdrawn; 12 to 48 GHz stated;
                                     the choice (rewrite or retire) left to the author → retitle
 
@@ -125,7 +125,7 @@ STAGE 3  SEED                                              Merge: M (documentati
    ├─ 3.2 docs/foundation.md    SMASH row: "window pending the instability scale"
    └─ 3.3 docs/predictions.md   E15 pointer: the premise comes from the νMSM
 
-STAGE 4  THEORY-OF-OBJECTIVITY
+STAGE 4  SPECIAL-THEORY-OF-OBJECTIVITY
 ├─ branch research/l11-conditional                         Merge: M
 │  ├─ 4.1 docs/theory-space.md  L11 conditional on F2 at an end point (closes #3)
 │  └─ 4.2 README item 5         the PQ window pending the instability scale
@@ -196,6 +196,6 @@ STAGE 9  closing
 
 ## 7. Review of the run (2026-12-09)
 
-- The numbers quoted in SEED, THEORY-OF-OBJECTIVITY and the proposal (0.03 GeV, factor 1.9, 170.776 GeV, μ* = 4.8 × 10¹⁷ GeV, the three end scales) were checked against `physics/JUNCTION.md` lines 14 to 19; they agree. The comparison itself stays exploratory.
+- The numbers quoted in SEED, SPECIAL-THEORY-OF-OBJECTIVITY and the proposal (0.03 GeV, factor 1.9, 170.776 GeV, μ* = 4.8 × 10¹⁷ GeV, the three end scales) were checked against `physics/JUNCTION.md` lines 14 to 19; they agree. The comparison itself stays exploratory.
 - One error of the run found and withdrawn: the numpy pull request in AVED (see section 6). My report called the numerical tests "now running"; they were not.
 - Not merged, by rule: the dessert patch (the owner applies patches to dessert).

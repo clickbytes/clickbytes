@@ -1,4 +1,4 @@
-# Aligning SEED, dessert, AVED and THEORY-OF-OBJECTIVITY
+# Aligning SEED, dessert, AVED and SPECIAL-THEORY-OF-OBJECTIVITY
 
 Coordination note of the physics domain, 2026-12-09. It holds no result of its own. It lists the facts that several repositories use, says which repository owns each, marks where the repositories disagree or are out of date, and gives the order in which to update them.
 
@@ -10,7 +10,7 @@ Coordination note of the physics domain, 2026-12-09. It holds no result of its o
 | dessert (`main`) | `CHARTER.md`, `README.md`, the P3 and P5 reports |
 | dessert (patches, not on `main`) | P14 and P15 in `physics/foundation/dessert-P14-P15.zip`. P16 to P20 are not in the workspace |
 | AVED (`main`, v0.1.0; since then 0.2.0 to 0.8.0, see section 7) | `HYPOTHESIS.md`, `README.md`, C-0011, the open questions |
-| THEORY-OF-OBJECTIVITY | `README.md`, the archived `seed_lambda` handover |
+| SPECIAL-THEORY-OF-OBJECTIVITY | `README.md`, the archived `seed_lambda` handover |
 | workspace notes | DESERT.md, JUNCTION.md, BETS.md, MODELS-ABC.md |
 
 `physics/big-unknown` exists only locally; it has no GitHub repository.
@@ -36,7 +36,7 @@ Coordination note of the physics domain, 2026-12-09. It holds no result of its o
 | 1 | **dessert + AVED** | Resolve Λ_I: dessert engine against SMASH's printed 6.5 × 10¹² at the same inputs. Candidate causes: matching, loop order, the definition of Λ_I, SMASH's own inputs. Gate: reproduce Buttazzo et al. (1307.3536) Λ_I at their reference point | AVED, as the next iteration on its gate (it owns the failed G1); the fix to the engine as a patch for dessert | **1** |
 | 2 | **dessert** | Land P14 to P20 (the owner's local work), with the P20 correction: the bound r < 3 × 10⁻⁸ assumes the barrier at Λ_I with the measured top; the test reads "r detected and top truly 172.6, so the desert is populated" | the owner; patches are ready (P14, P15 in the workspace; P16 to P20 in the owner's files) | **1** |
 | 3 | **SEED** | `docs/foundation.md`: state four forms (F1 and F2 at an end point, tangency, V2 with a resident), say which is invariant under the end scale, and mark F2 at an end point as depending on the convention. Add the note to E15's pointer | PR to SEED (master) | 2 |
-| 4 | **THEORY-OF-OBJECTIVITY** | Mark L11 (y_N, M_N) as conditional on F2 at the end point; propose "the objective form of FOUNDATION is tangency" (change 2 plus change 5) | PR; the author decides what enters `theory.md` | 2 |
+| 4 | **SPECIAL-THEORY-OF-OBJECTIVITY** | Mark L11 (y_N, M_N) as conditional on F2 at the end point; propose "the objective form of FOUNDATION is tangency" (change 2 plus change 5) | PR; the author decides what enters `theory.md` | 2 |
 | 5 | **workspace** | DESERT.md: fork (a) superseded by SMASH-V2; add the three worlds; point to this note | PR to clickbytes | 2 |
 | 6 | **AVED** | Q-0005: the table of the three worlds, with the decisive measurements. The top-mass threshold scan decides H0 cleanly; an axion detection at 50–200 µeV kills the empty desert, and non-detection supports it only weakly; Σm_ν > 0.07 eV kills world A | AVED iteration (after #1) | 3 |
 | 7 | **AVED or dessert** | Branch "D3+": critical Higgs inflation (world A) on the engine. Gate: published n_s, r and ξ of critical Higgs inflation, read at L3 or better. Sources to read first: X-ray and Lyman-α limits on keV sterile neutrinos; the νMSM prediction for the lightest neutrino; Salvio on critical Higgs inflation (the record in the workspace, 1501.03781, is about axions and right-handed neutrinos, not this) | a plan frozen first | 3 |
@@ -69,7 +69,7 @@ AVED released 0.2.0 to 0.6.0 today; read from its README and the report of its s
 | Hamada et al. reproduced (N, ξ within 1 to 2 %), Gialamas et al. first-order shifts within 2 to 5 %; the McDonald table failed twice | none outside AVED | none; the first test of the chain against numbers it did not write |
 | Novelty (D-0005): the mathematics of the chain is published; AVED's own part is the V2 criterion on the SMASH valley, the hyperbola shift and the forward chain | MATTER issue #56 (Q-0031): a case of "pages of mathematics, a small structural statement" | cite as a case there |
 | Against data, the Einstein end is 2.6 to 3.6 σ off in n_s, but **only in data sets that include DESI**; Planck 2018 alone: 0.0 to 0.1 σ | world A (critical Higgs inflation) predicts a similar n_s (from memory, to check), so it is under the same pressure. The data then favour prescription I, the Jordan end: the Ω question of JUNCTION.md | add to the three-worlds table (§2 item 6): n_s separates prescriptions, not worlds, and only if DESI is trusted |
-| Neutrino Yukawas lower r by up to 11 % (Jordan end); the V2 solver finds no root beyond y4 = 0.004 to 0.007 (Q-0015 asks whether that is the solver or V2) | **Corrected 2026-12-09 after reading AVED C-0044:** y4 = ΣY⁴/(16π² λ_σ(m_ρ)), so the bracket is Y⁴ ≲ 0.6 to 1.1 × λ_σ; it is a bound relative to the inflaton's quartic, not Y ≈ 0.27. The earlier remark here, that it might coincide with THEORY-OF-OBJECTIVITY L11's y_N = 0.27, was wrong: L11's singlet has λ_S = 0.1 and is a different resident. What it does touch: with a small λ_σ the heavy neutrinos are light (M_N = Y v_σ/√2), which is the leptogenesis question of Q-0015 | Q-0015 in AVED; state Y and M_N at the sealed points |
+| Neutrino Yukawas lower r by up to 11 % (Jordan end); the V2 solver finds no root beyond y4 = 0.004 to 0.007 (Q-0015 asks whether that is the solver or V2) | **Corrected 2026-12-09 after reading AVED C-0044:** y4 = ΣY⁴/(16π² λ_σ(m_ρ)), so the bracket is Y⁴ ≲ 0.6 to 1.1 × λ_σ; it is a bound relative to the inflaton's quartic, not Y ≈ 0.27. The earlier remark here, that it might coincide with SPECIAL-THEORY-OF-OBJECTIVITY L11's y_N = 0.27, was wrong: L11's singlet has λ_S = 0.1 and is a different resident. What it does touch: with a small λ_σ the heavy neutrinos are light (M_N = Y v_σ/√2), which is the leptogenesis question of Q-0015 | Q-0015 in AVED; state Y and M_N at the sealed points |
 | The KSVZ quark in the running of α_s: 0.4 to 4.3 times the α_s error, depending on its mass (T-0019; needs a dessert patch) | dessert engine (α_s runs the top Yukawa, so it moves D and Λ_I) in world C only | patch for dessert, with the owner's consent |
 | The sealed file's hash is not published | the seal has no anchor outside AVED | the author decides; publishing it in this workspace's LOG is enough |
 
@@ -108,7 +108,7 @@ Order inside each repository is the order of work. "Blocked by" names what must 
 | S2 | The SMASH row (window up to 4.0 × 10¹⁰ GeV): mark as pending Λ_I | `docs/foundation.md` | none (update after A1) |
 | S3 | E15 pointer: add the νMSM note | `docs/predictions.md` | D3 |
 
-### THEORY-OF-OBJECTIVITY
+### SPECIAL-THEORY-OF-OBJECTIVITY
 
 | # | What | Where | Blocked by |
 |---|---|---|---|
@@ -147,7 +147,7 @@ Order inside each repository is the order of work. "Blocked by" names what must 
 
 **The sealed file has an addendum** (`sealed/ADDENDUM-2026-12.md`): the second falsifier, n_s > 0.986, now refutes V2 only together with y4 ≤ 0.004, because r at the Jordan end turns and rises beyond y4 ≈ 0.007. The sealed file itself was not changed.
 
-**[inference, to be checked in AVED against `analysis/explore/forward.py`] The 2/L term.** The tilt of the valley potential, d ln f/dL = 2/L − c₀, equivalently f ∝ L² e^(−c₀L), has a double zero at μ*. A plain crossing of zero would give 1/L. A double zero is tangency, min λ = 0 (JUNCTION.md). If so, at the Jordan end (α = 0) the sky reads the very form of FOUNDATION that JUNCTION found independent of the end scale; at the Einstein end (α = 1) the running disappears (the factor w tends to zero on the plateau) and what remains is Higgs-like inflation with a non-minimal coupling. The two ends differ by the choice of renormalisation scale μ = φ/Ω^α, which is the conformal factor Ω of THEORY-OF-OBJECTIVITY's carrier. Two numbers: c₀ = 0.0204 read from profiles, 0.0222 from the derivation (9 % apart).
+**[inference, to be checked in AVED against `analysis/explore/forward.py`] The 2/L term.** The tilt of the valley potential, d ln f/dL = 2/L − c₀, equivalently f ∝ L² e^(−c₀L), has a double zero at μ*. A plain crossing of zero would give 1/L. A double zero is tangency, min λ = 0 (JUNCTION.md). If so, at the Jordan end (α = 0) the sky reads the very form of FOUNDATION that JUNCTION found independent of the end scale; at the Einstein end (α = 1) the running disappears (the factor w tends to zero on the plateau) and what remains is Higgs-like inflation with a non-minimal coupling. The two ends differ by the choice of renormalisation scale μ = φ/Ω^α, which is the conformal factor Ω of SPECIAL-THEORY-OF-OBJECTIVITY's carrier. Two numbers: c₀ = 0.0204 read from profiles, 0.0222 from the derivation (9 % apart).
 
 **Data:** sets that include DESI reject the Einstein end by 2.6 to 3.6σ in n_s; Planck 2018 alone by 0.0 to 0.1σ. So n_s separates prescriptions, and only if DESI is trusted; it does not separate the worlds A, B and C.
 
@@ -166,7 +166,7 @@ Order inside each repository is the order of work. "Blocked by" names what must 
 | D3, D4 | patch delivered (`dessert-notes-2026-12-09`) |
 | D5 | not needed while the engine stands (audit patch `dessert-instability-audit-2026-12-09`; literature patch `dessert-literature-1307-3536-2026-12-09`) |
 | S1, S2, S3 | done (SEED #191, #192, #193) |
-| T1, T2 | done (THEORY-OF-OBJECTIVITY #5); L11 redone under tangency: no mass (#7) |
+| T1, T2 | done (SPECIAL-THEORY-OF-OBJECTIVITY #5); L11 redone under tangency: no mass (#7) |
 | T3 | proposal merged (#6, #8); the decision on O4 is the author's |
 | W1, W2 | done |
 | M1 to M3 | done (issues commented; MATTER 0.29 to 0.33 released) |
