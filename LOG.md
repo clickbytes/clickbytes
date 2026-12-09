@@ -198,3 +198,10 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - Delivered as a patch, not pushed: dessert notes (README, a note under E15) in `physics/dessert/suppl/dessert-notes-2026-12-09/`.
 - Found: GERG's red release run is not the boilerplate's fault; a claim was merged under a tagged version.
 - `lab/PLAN.md` §6 holds the report.
+
+## 2026-12-09: review of the execution tree
+
+- AVED #11 (numpy in CI) closed on review: it would not have made the numerical tests run (the engine submodule is missing), so its green checks showed nothing; the AVED session's branch `research/ci-analyses` (T-0020) is the fix and needs a pull request from that session. AVED #12 corrected.
+- THEORY-OF-OBJECTIVITY #6 (tangency proposal) merged on the author's order.
+- The numbers written into SEED, THEORY-OF-OBJECTIVITY and the proposal were re-checked against `physics/JUNCTION.md`: they agree.
+- Not merged: the dessert patch (the owner's).
