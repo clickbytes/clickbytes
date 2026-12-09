@@ -15,8 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 # Notes that discuss the facts themselves (they name old values to retire them) are not checked.
-META = {"ALIGNMENT.md", "JUNCTION.md", "PLAN.md", "LOG.md", "CONSISTENCY.md", "QUEUE.md", "BETS.md", "MODELS-ABC.md"}
-SKIP = {"big-unknown", "reviews", ".git", "node_modules", "__pycache__", "archive", "related", "_archive", "private", "personal", "drafts"}
+META = {"ALIGNMENT.md", "JUNCTION.md", "PLAN.md", "RUN-PLAN.md", "CONCLUSIONS.md", "LOG.md", "CONSISTENCY.md", "QUEUE.md", "BETS.md", "MODELS-ABC.md"}
+SKIP = {"big-unknown", "reviews", "runs", ".git", "node_modules", "__pycache__", "archive", "related", "_archive", "private", "personal", "drafts"}
 
 
 def markdown_files():

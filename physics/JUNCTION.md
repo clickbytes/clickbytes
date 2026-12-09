@@ -2,6 +2,8 @@
 
 Coordination note of the physics domain, 2026-12-08, late evening. It reads together [DESERT.md](DESERT.md), [MODELS-ABC.md](MODELS-ABC.md) (PR #8), [BETS.md](BETS.md), and the dessert studies **P14 and P15 that exist only as patches** in `physics/foundation/dessert-P14-P15.zip` (prepared by another session while the connector was read-only; not yet in clickbytes/dessert). Numbers marked **[exploratory]** were computed here with SEED's three-loop engine (`experiments/2026-12-07-iter134/rge134.py`) **without a frozen plan**: by dessert's rules they are a reason to write a plan, not a result.
 
+
+> **Correction 2026-12-09 (run of agents, THEORY-OF-OBJECTIVITY `analysis/l11-tangency/`).** The one-loop estimate below that M_N moves by about 40 % across end scales is superseded: computed, y_N falls from 0.273 (M_Pl) to 0.171 (reduced Planck mass), and M_N by a factor 2.6. Under tangency two residents fix no mass at all (a family, y_N from 0 to 0.27).
 ## 1. The one question that joins the three
 
 FOUNDATION is imposed "at the Planck scale". **Relativity supplies that scale** (through G), but only up to factors of order one: the Planck mass M_Pl = 1.22 × 10¹⁹ GeV, the reduced one M_Pl/√(8π) = 2.43 × 10¹⁸ GeV (the scale of 8πG), or the point where the Compton and Schwarzschild lengths meet, M_Pl/√2 = 8.63 × 10¹⁸ GeV (SEED §3). **Objectivity** (change 2, units; change 5, the renormalisation scale) says that a statement which depends on that choice is not objective. **The desert** is what the statement is about: the running of λ_H from the top quark to that scale.
