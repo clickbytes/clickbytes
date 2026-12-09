@@ -1,0 +1,53 @@
+# The lab's shared facts: one owner each. Read by scripts/facts.py, which looks for stale citations.
+# A line that contains the word "superseded" is never reported (a note may name the old value to retire it).
+# Written 2026-12-09 from physics/ALIGNMENT.md section 1. Add a fact when two repositories quote one value.
+
+[[fact]]
+id = "axion-window"
+what = "The axion mass window of the populated world (SMASH-V2)"
+owner = "AVED, HYPOTHESIS.md"
+value = "50 to 200 micro-eV (12 to 48 GHz)"
+status = "current"
+stale = ['0\.02\s*(?:–|-|to)\s*0\.3\s*(?:µ|u|micro-?)eV', '4\s*(?:–|-|to)\s*77\s*MHz']
+note = "0.02 to 0.3 micro-eV came from F2 at an end point, which depends on the end scale (JUNCTION.md)."
+
+[[fact]]
+id = "f1-f2-one-resident"
+what = "F1 and F2 together fix no mass: true for one resident only"
+owner = "ToO L11; dessert P9, P10"
+value = "two residents (a singlet and one seesaw neutrino) fix y_N, conditional on F2 at an end point"
+status = "current"
+stale = ['F1 and F2 (?:together )?predict no mass(?!.{0,80}one resident)']
+
+[[fact]]
+id = "foundation-forms"
+what = "FOUNDATION has four forms; only tangency is independent of the end scale"
+owner = "SEED, docs/foundation.md (to be updated)"
+value = "F1 at an end point, F2 at an end point, tangency, V2 with a resident"
+status = "pending"
+stale = []
+
+[[fact]]
+id = "instability-scale"
+what = "Instability scale of the Standard Model at SMASH's inputs"
+owner = "dessert (engine); AVED C-0011 holds the gate"
+value = "1.48e11 GeV (dessert engine) against 6.5e12 GeV (printed by SMASH)"
+status = "disputed"
+stale = []
+note = "Texts that depend on it say: pending the instability scale."
+
+[[fact]]
+id = "empty-desert"
+what = "Two senses of 'the desert is empty'"
+owner = "dessert, CHARTER.md (by the meter, |D| < B)"
+value = "by the meter, or literally no particles; a seesaw below 1e13.5 GeV is invisible to the meter"
+status = "current"
+stale = []
+
+[[fact]]
+id = "e15"
+what = "E15 (sum of neutrino masses 0.059 eV) tests the literal empty desert only"
+owner = "dessert, sealed/E15.md"
+value = "its premise (lightest neutrino below 1e-5 eV) is the nu-MSM's"
+status = "pending"
+stale = ['E15[^.\n]{0,120}confirms? the (?:ν|nu)MSM']
