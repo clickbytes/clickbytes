@@ -205,3 +205,7 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - THEORY-OF-OBJECTIVITY #6 (tangency proposal) merged on the author's order.
 - The numbers written into SEED, THEORY-OF-OBJECTIVITY and the proposal were re-checked against `physics/JUNCTION.md`: they agree.
 - Not merged: the dessert patch (the owner's).
+
+## 2026-12-09: lab/RUN-PLAN.md, one agent per repository
+
+- A plan for a 45-minute run: five agents (AVED: the instability scale; THEORY-OF-OBJECTIVITY: L11 under tangency; dessert: what rests on the instability scale, as a patch; SEED: the sealed rows against the question tree; MATTER: Q-0029). The question tree of the lab ("does FOUNDATION hold, and which world is ours"), the rules that keep the run consistent, the report format, and what each outcome would decide. Not yet run.
