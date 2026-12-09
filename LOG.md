@@ -209,3 +209,12 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 ## 2026-12-09: lab/RUN-PLAN.md, one agent per repository
 
 - A plan for a 45-minute run: five agents (AVED: the instability scale; THEORY-OF-OBJECTIVITY: L11 under tangency; dessert: what rests on the instability scale, as a patch; SEED: the sealed rows against the question tree; MATTER: Q-0029). The question tree of the lab ("does FOUNDATION hold, and which world is ours"), the rules that keep the run consistent, the report format, and what each outcome would decide. Not yet run.
+
+## 2026-12-09: the run of five agents (lab/RUN-PLAN.md)
+
+- THEORY-OF-OBJECTIVITY #7 merged: under tangency two residents fix no neutrino mass (a family, y_N from 0 to 0.27); L11's y_N = 0.273 is the edge of the family, and at the reduced Planck mass it is 0.171 (M_N by a factor 2.6). JUNCTION's "about 40 %" corrected; DESERT.md's fixed M_N marked superseded.
+- AVED: the instability-scale gap is not a difference of definition (SMASH also uses λ = 0; λ_eff = 0 closes 0.79 of 1.64 decades; the engine reproduces Buttazzo et al.). **Held**: the work (#13) used Q-0017, I-0009 and C-0050, which another session took for its own version 0.9 (#15) a minute earlier; to be renumbered as 0.10. AVED #14 (CI runs the numerical tests, T-0020) merged.
+- dessert: an audit of the 24 places that rest on the instability scale, delivered as a patch (`physics/dessert/suppl/dessert-instability-audit-2026-12-09/`), with a manager's note.
+- SEED #192 merged: `docs/sealed-rows-map.md` (every sealed row against the worlds and the forms; no row assumes tangency; no row tests world B alone) and `handoff.md` brought to 2026-12-09.
+- MATTER 0.33.0 released (#64): Q-0029, shared lineage, a seventh tie.
+- `facts.toml`: the instability-scale fact with its definition; new facts `l11-mass` and `sealed-rows-forms`. `lab/CONCLUSIONS.md`: the question tree with each node's state. The five agents' reports are in `lab/runs/2026-12-09/`.

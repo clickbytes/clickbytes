@@ -29,12 +29,12 @@ stale = []
 
 [[fact]]
 id = "instability-scale"
-what = "Instability scale of the Standard Model at SMASH's inputs"
-owner = "dessert (engine); AVED C-0011 holds the gate"
-value = "1.48e11 GeV (dessert engine) against 6.5e12 GeV (printed by SMASH)"
+what = "Instability scale of the Standard Model: first scale where the MS-bar quartic lambda(mu) turns negative (three loops, Buttazzo et al. matching)"
+owner = "dessert (engine, mu_cross); AVED holds the comparison with SMASH (its claim 11; the run of 2026-12-09, pull request 13, held)"
+value = "4.04e10 GeV at row A; 1.48e11 GeV at SMASH's inputs, where SMASH prints 6.5e12 GeV with the same definition"
 status = "disputed"
 stale = []
-note = "Texts that depend on it say: pending the instability scale."
+note = "Not a convention: SMASH also uses lambda = 0; lambda_eff = 0 closes 0.79 of the 1.64 decades. The engine reproduces Buttazzo et al.'s printed scales, so the remainder is most likely on SMASH's side (its y_t matching, unread). Texts that depend on it say: pending the instability scale."
 
 [[fact]]
 id = "empty-desert"
@@ -51,3 +51,20 @@ owner = "dessert, sealed/E15.md"
 value = "its premise (lightest neutrino below 1e-5 eV) is the nu-MSM's"
 status = "pending"
 stale = ['E15[^.\n]{0,120}confirms? the (?:ν|nu)MSM']
+
+[[fact]]
+id = "l11-mass"
+what = "Two residents (a singlet with a vacuum value and one seesaw neutrino) and the neutrino mass"
+owner = "THEORY-OF-OBJECTIVITY, docs/theory-space.md (L11 and its paragraph of 2026-12-09), analysis/l11-tangency/output.txt"
+value = "no mass under tangency (a family, y_N from 0 to 0.27); y_N = 0.273 only under F1 and F2 at M_Pl, 0.171 at the reduced Planck mass (M_N 4.5e13 to 1.8e13 GeV)"
+status = "current"
+stale = ['M_N[^.\n]{0,40}is fixed', 'first mass inside the desert that the lab']
+note = "Under the objective form two residents only bound y_N from above, and the bound depends on the end scale."
+
+[[fact]]
+id = "sealed-rows-forms"
+what = "The forms of FOUNDATION the sealed rows assume"
+owner = "SEED, docs/sealed-rows-map.md"
+value = "F1 at M_Pl only (E1, E2, E14; with F2 at M_Pl in E5 and E10's critical variant); no row assumes tangency or V2"
+status = "current"
+stale = []

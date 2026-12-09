@@ -2,7 +2,7 @@
 
 Coordination note of the physics domain, 2026-12-08. **Not a result of its own.** Every number is cited from the record that carries it. The one new step, in section 4, is marked [inference] and is assigned to the project that must check it. The point of the note is that the answer was already split across three repositories, and each one had read only its own part.
 
-> **Update 2026-12-09 (see [ALIGNMENT.md](ALIGNMENT.md) and [JUNCTION.md](JUNCTION.md)).** Section 4 and fork (a) below are **superseded** in part. (1) The axion window 0.02 to 0.3 µeV came from F2 at an end point, which moves by a factor of 1.9 with the choice of the end scale (JUNCTION); AVED works with SMASH-V2 and 50 to 200 µeV (12 to 48 GHz). (2) "Empty" has two senses, empty by the meter (|D| < B) and literally no particles; with them the worlds are three: A literally empty (νMSM, Higgs inflation), B empty by the meter (seesaw below about 10¹³ GeV, invisible to the meter, dessert P5), C populated (SMASH-V2). (3) AVED's V2 bounds the neutrino Yukawas (AVED 0.7). The note is kept as written for the record.
+> **Update 2026-12-09 (see [ALIGNMENT.md](ALIGNMENT.md) and [JUNCTION.md](JUNCTION.md)).** Section 4 and fork (a) below are **superseded** in part. (1) The axion window 0.02 to 0.3 µeV came from F2 at an end point, which moves by a factor of 1.9 with the choice of the end scale (JUNCTION); AVED works with SMASH-V2 and 50 to 200 µeV (12 to 48 GHz). (2) "Empty" has two senses, empty by the meter (|D| < B) and literally no particles; with them the worlds are three: A literally empty (νMSM, Higgs inflation), B empty by the meter (seesaw below about 10¹³ GeV, invisible to the meter, dessert P5), C populated (SMASH-V2). (3) AVED's V2 bounds the neutrino Yukawas (AVED 0.7). (4) **Superseded 2026-12-09:** the neutrino mass of section 4 ("one heavy right-handed neutrino at about 5 × 10¹³ GeV ... the first mass inside the desert that the lab's conditions fix") is not fixed under tangency; it was the edge of a family, set by the end scale (THEORY-OF-OBJECTIVITY, paragraph after L11). The note is kept as written for the record.
 
 ## 1. The question, in one line
 
@@ -34,7 +34,7 @@ These statements do not contradict each other for **one** resident. For **two** 
 Assume FOUNDATION (both F1 and F2) and a seesaw origin of neutrino masses. The records then say:
 
 1. **One boson with a vacuum value**, which gives a threshold jump of about +0.01 somewhere between 1 TeV and 4 × 10¹⁰ GeV. Its mass is not fixed (dessert P3, P9, P10).
-2. **One heavy right-handed neutrino at about 5 × 10¹³ GeV**, with Yukawa coupling 0.27 (ToO L11). Its place is fixed by F2 and the measured atmospheric mass splitting. This is the first mass inside the desert that the lab's conditions fix.
+2. **One heavy right-handed neutrino at about 5 × 10¹³ GeV**, with Yukawa coupling 0.27 (ToO L11). Its place is fixed by F2 and the measured atmospheric mass splitting. This is the first mass inside the desert that the lab's conditions fix. [superseded, see the note at the top]
 
 [inference, to be checked by AVED] If the boson is the Peccei–Quinn field and it also gives N its Majorana mass, as in SMASH (M_N = y_σ v_σ / √2 [memory]), then v_σ = f_A ≳ √2 M_N / y_σ. That is ≳ 6 × 10¹³ GeV for y_σ ≤ 1, and ≳ 2 × 10¹³ GeV even at y_σ = √(4π). The axion mass is then m_A ≈ 57 µeV × (10¹¹ GeV / f_A) ≲ **0.1 to 0.3 µeV** for a heaviest light neutrino of 0.05 eV, and about 0.02 µeV for 0.01 eV: a thousand times below SMASH's window of 50–200 µeV. So F2 and SMASH-as-printed cannot both hold:
 
