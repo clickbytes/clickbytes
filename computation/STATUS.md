@@ -9,7 +9,7 @@ Back to [all domains](../STATUS.md).
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-08 |
-| [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 10 | 2 | 0 | 0 | 2026-12-08 |
+| [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 12 | 0 | 0 | 0 | 2026-12-08 |
 | [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.27.0 | 67 | 2 | 0 | 0 | 2026-12-08 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)
@@ -26,9 +26,9 @@ Back to [all domains](../STATUS.md).
 
 *observable-directed relational computation, experimental.*
 
-> NOVA-X proposes observable-directed relational computation and architectures that can reduce the work required for a specified result. It asks whether the same bounded execution contract can discover, select, verify and maintain cheaper representations across computational domains. The proposed differentiator is a measurable, sound mechanism for goal-conditioned computation, adaptive representation, incremental updates and hardware execution; existing techniques provide strong baselines and nov…
+> NOVA-X proposes observable-directed relational execution: optimizing the work required for a specified observation rather than only executing a fixed instruction sequence. It selects a bounded representation R and reduced evolution U from a verified catalog, with exact persistent reduction sufficient if Q=q∘R and R∘T_a=U_a∘R for all admitted states and inputs, and approximate reductions requiring explicit full-horizon error contracts, numerical assumptions and monitoring.
 
-- **Open questions (5):** Are the H2-H5 targets reachable beyond the bounded pilot and current implementations?; Can independent replication be obtained, rather than only same-operator cross-platform portability?; Can energy to solution be measured with calibrated or physical evidence?; …
+- **Open questions (5):** Can one fixed bounded execution contract support at least 20 of 24 frozen categories without hidden host computation or domain-specific cor…; Can any interpreter or hardware variant reach at least 20/24 categories at no more than 1.25x a strong matched baseline?; Can any hardware mechanism show a cost advantage over strong conventional hardware on the same reductions beyond the one loop shape?; …
 - **Relations:** sibling of MATTER; continues NOVA
 
 ## [MATTER](https://github.com/clickbytes/MATTER)

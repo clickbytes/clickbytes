@@ -10,13 +10,7 @@
   "claims": [],
   "overturned": [],
   "last_iteration": null,
-  "open_questions": [
-    {
-      "id": "",
-      "title": "No repository files or repository text were included in the prompt, so no findings can be reported.",
-      "needs": []
-    }
-  ],
+  "open_questions": [],
   "source": "summary",
   "_index": {
     "sha": "",

@@ -10,8 +10,8 @@ Back to [all domains](../STATUS.md).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 1 | 2026-12-08 |
 | [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-08 |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-08 |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 11 | 1 | 0 | 1 | 2026-12-08 |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.1.0 | 11 | 1 | 0 | 1 | 2026-12-09 |
+| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 0 | 1 | 2026-12-09 |
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-08 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-08 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-08 |
@@ -41,7 +41,10 @@ Back to [all domains](../STATUS.md).
 
 *axion, vacuum, early universe: three meters for one scalar in the desert.*
 
-- **Open questions (1):** What is the hypothesis, stated so that an observation could refute it?
+> **Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003). Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMA…
+
+- **Last decision** (I-0001, 2026-12-09): Q-0003 is answered "fail on Λ_I": the engine reproduces the parent's numbers and the exact inflation limits, and agrees with SMASH's stated δ range, but its Standard Model instability scale is 1.6 decades below the one SMASH prints.
+- **Open questions (8):** What is the hypothesis, stated so that an observation could refute it?; Do the sources confirm every number the master prompt states, and where do they differ?; Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?; …
 - **Relations:** imports dessert (proposed); imports THEORY-OF-OBJECTIVITY (proposed)
 - **Git submodules:** dessert, THEORY-OF-OBJECTIVITY
 
@@ -49,9 +52,9 @@ Back to [all domains](../STATUS.md).
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The proposal is that five changes of description belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. Read as a selection rule, an objective theory contains no absolute structure except the causal class, with general relativity as the sector in which changes 2 to 5 are frozen.
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. Five changes belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. The proposal is that an objective theory contains no absolute structure except the causal class, with general relativity as the sector in which changes 2 to 5 are frozen, and it differs from general relativity in one observable, a composition-…
 
-- **Open questions (5):** Which form of the closure for Λ, global or local, is the author's open choice (O5)?; Do quantum fields in a general state count ticks, and does frame equivalence (E2) hold quantum mechanically?; What explains the hierarchy v/M_Pl, which is an input everywhere?; …
+- **Open questions (5):** Which form of Λ is right, the global form or the local form? The repository leaves this as the author's choice O5.; Whether ⟨T⟩ counts ticks for quantum fields in a general state is not shown, and frame equivalence may fail quantum mechanically.; The hierarchy v/M_Pl is open and is an input everywhere.; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 

@@ -51,7 +51,6 @@ Back to [all domains](../STATUS.md).
 
 *Unified User Layer of Windows AOT (empty).*
 
-- **Open questions (1):** No repository files or repository text were included in the prompt, so no findings can be reported.
 
 ## Notes
 
