@@ -291,3 +291,7 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - Removed from the current tree (DOI and SHA-256 kept in `REMOVED.md`): nine files in recurrent-abiogenesis; the Frantz and Granick article with 116 images derived from it, and three theses and a review, in origins-of-organization. They stay in git history until the author decides on a purge.
 - dessert: patch `suppl/dessert-cc0-2026-12-09/` (item 9 of `ORDER-2026-12-09.md`), not applied. UUL is empty; forks keep their upstream licences.
 - Known: the NOVA-X macOS reproduction job fails now and then on an identical commit (it passed in the sibling run); the README validator of projects made from the template keeps one warning until they take research-boilerplate #9.
+
+## 2026-12-09: plan of a referee's audit of the physics programme
+
+- `lab/AUDIT-PLAN-2026-12-09.md`: a tree of 47 agent tasks (19 Haiku, 28 Sonnet) in nine branches: independence of evidence, novelty and prior work, the frame question, sealing and the choice of data, the registers of claims, provenance of inputs, licences, structure, and SPECIAL-THEORY-OF-OBJECTIVITY; then the coordinator's synthesis. The audit only reads; repairs are planned after it. Not yet run.
