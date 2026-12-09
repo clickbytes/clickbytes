@@ -2982,13 +2982,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "a63207c28c23516936a816fc9a3e468fe9a869e1",
+    "sha": "d5a13735bbb0a6959e480645c4eba931214e0908",
     "generator": 3,
     "name": "time-matters",
     "url": "https://github.com/clickbytes/time-matters",
     "description": "HRCM: a research programme on the relational time of matter - hypothesis, registry of claims, proofs and computational checks",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "a63207c28c23516936a816fc9a3e468fe9a869e1"
+    "read_sha": "d5a13735bbb0a6959e480645c4eba931214e0908"
   }
 }

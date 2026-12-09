@@ -5,85 +5,118 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "Draft for author review: in a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied.",
+  "hypothesis": "In a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied. The formulation is a draft for author review.",
   "counts": null,
   "claims": [
     {
       "id": "C-0001",
       "path": "research/claims/C-0001.md",
-      "title": "The repository's central taught-brevity claim is an open conjecture with no evidence yet.",
+      "title": "Taught brevity is conjectured to reduce output length while preserving essential content",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "C-0001 records the joint prediction in the study protocol as a conjecture with status open, novelty unknown, statement_check not compared, and no evidence; it states that the joint prediction holds on held-out tasks within a tested profile and says \"Awaiting the trial.\""
+      "statement": "The joint prediction is that the study protocol's conditions hold on held-out tasks within a tested profile. The claim is recorded as a conjecture with status open and with evidence 'Awaiting the trial.' The repository states the alternative that English achieves the same compression or the suffix removes essential details."
     },
     {
-      "id": "F-02",
-      "path": "README.md",
-      "title": "No participant responses have been collected, and no model or human trials have been conducted.",
+      "id": "I-0001",
+      "path": "research/iterations/I-0001.md",
+      "title": "Brevity pilot across four task families is planned, with results pending",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The iteration asks whether taught brevity compresses complete answers and predicts that, on tasks with room for compression, taught brevity will reduce output length against baseline while retaining essential content; the English control may match it. Status is planned, the result is 'Pending collection,' and the decision is 'Pending blinded scoring.' Its method follows PROTOCOL.md's fixed task keys and schedule."
+    },
+    {
+      "id": "Q-0002",
+      "path": "research/questions/Q-0002.md",
+      "title": "Whether taught brevity compresses complete answers remains unobserved",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The question asks whether taught brevity compresses complete answers. The repository says 'Protocol design only. No observations collected.' It would be closed by comparing baseline, plain English, taught and untaught suffixes within each task and profile."
+    },
+    {
+      "id": "F-04",
+      "path": "research/PROTOCOL.md",
+      "title": "No model or human trials have been conducted; the brevity pilot schedules 144 responses",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "README states that no participant responses have been collected, and PROTOCOL states that no model or human trials have been conducted."
-    },
-    {
-      "id": "Q-0002",
-      "path": "research/PROTOCOL.md",
-      "title": "The first planned brevity iteration schedules 144 responses and has no result yet.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The brevity pilot is the first planned compendium iteration and schedules 144 responses: three fixed profiles each get twelve tasks in four fresh sessions per task; iteration I-0001 is planned and the result is pending collection."
-    },
-    {
-      "id": "Q-0005",
-      "path": "research/PRIORITY.md",
-      "title": "The priority diagnostic schedules 48 assignments and is the recommended next diagnostic.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The diagnostic develops Q-0005 and generates a 48-row manifest; it asks whether the choice follows the mark when line order reverses, and no observations are recorded."
+      "statement": "The protocol states that no model or human trials have been conducted. Its pilot design schedules 144 responses: three fixed profiles each receive twelve tasks in four fresh sessions per task. Collection and scoring are prepared, but no outcomes are reported."
     },
     {
       "id": "Q-0009",
       "path": "research/SMALL_AGENTS.md",
-      "title": "The small-agent alias pilot schedules 64 assignments and collection is pending.",
+      "title": "Small-agent alias pilot schedules 64 assignments and says collection is pending",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The pilot emits 64 seeded assignments: eight keyed items cross two profiles (Luna at low effort and Terra at medium effort) with English, taught names, taught ASCII and untaught ASCII; the record says collection is pending."
+      "statement": "The pilot crosses eight keyed items with two requested profiles, Luna at low effort and Terra at medium effort, and four arms, English, taught names, taught ASCII and untaught ASCII, for 64 seeded assignments. It predicts that taught aliases preserve the named form's deliverable while token savings may disappear after legend cost or corrections, and names worse comprehension, especially for [?=], as an equally plausible outcome. The document says collection is pending."
     },
     {
-      "id": "F-06",
+      "id": "Q-0005",
+      "path": "research/PRIORITY.md",
+      "title": "Priority diagnostic plans 48 assignments to test whether priority binds to the intended line",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The diagnostic develops Q-0005 and generates a 48-row manifest. Each task asks for a prediction, varies the higher-ranked criterion against preference-line order, English versus taught punctuation, and Luna/low versus Terra/medium, then scores preference selection and mandatory content separately. No collected results are reported."
+    },
+    {
+      "id": "F-07",
       "path": "OPERATOR_TREE.md",
-      "title": "The candidate operator registry defines 23 families: five controls and eighteen task or workflow names.",
+      "title": "The Python registry recognizes 23 operator families: five controls and eighteen task or workflow names",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The registry recognizes five controls and eighteen task or workflow names; readable controls take an optional strength from 2 to 3, and omitting strength selects level 1."
+      "statement": "The candidate map states that the Python registry recognizes five controls and eighteen task or workflow names. Readable controls take an optional strength from 2 to 3, and omitting strength selects level 1."
     },
     {
-      "id": "0.1.0",
-      "path": "research/VERSIONS.md",
-      "title": "Version 0.1.0 is in progress, draft and not released.",
+      "id": "F-08",
+      "path": "README.md",
+      "title": "The reader is implemented, but agent effectiveness and token savings remain open",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "VERSIONS records version 0.1.0 on branch version/0.1 as in progress and not released, and says no version has been released yet; README calls 0.1.0 a draft, not a release."
+      "statement": "The README states that the reader is implemented while agent effectiveness and token savings remain open questions. It reports that no participant responses have been collected and that the three prepared designs study 48, 64 and 144 assignments respectively."
+    },
+    {
+      "id": "F-09",
+      "path": "research/VERSIONS.md",
+      "title": "No version has been released; version 0.1.0 is in progress on branch version/0.1",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that no version has been released yet. Version 0.1.0 is in progress on branch version/0.1 and is not released."
+    },
+    {
+      "id": "F-10",
+      "path": "CREDITS.md",
+      "title": "No sources are recorded: references.bib has no entries and sources/ holds no source records",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The credits file states that no external works are cited or copied yet: research/references.bib has no entries and research/sources/ holds no source records."
     }
   ],
   "overturned": [],
@@ -91,39 +124,39 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Q-0001: What is the hypothesis, stated so that an observation could refute it? (proposed; needs author)",
+      "title": "What is the hypothesis, stated so that an observation could refute it?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0002: Does taught brevity compress complete answers? (proposed; needs data)",
+      "title": "Does taught brevity compress complete answers?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0003: When does shorthand recover its teaching cost? (proposed; needs data)",
+      "title": "When does shorthand recover its teaching cost?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0005: Does priority bind to the intended line? (proposed; needs data)",
+      "title": "Does priority bind to the intended line?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0009: Do smaller agents interpret named and ASCII forms equivalently? (proposed; needs data)",
+      "title": "Do smaller agents interpret named and ASCII forms equivalently?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "6b19ebe106baf5d79b687bf94ebb893a8e1d5365",
+    "sha": "6091c8bbdb9c68bdbdaee76f43c7e3f1caaad0c1",
     "generator": 3,
     "name": "prompt-syntax-operators",
     "url": "https://github.com/clickbytes/prompt-syntax-operators",
     "description": "An experimental prompt micro-language, reference parser, and research protocols for evaluating LLM agents.",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "6b19ebe106baf5d79b687bf94ebb893a8e1d5365"
+    "read_sha": "6091c8bbdb9c68bdbdaee76f43c7e3f1caaad0c1"
   }
 }

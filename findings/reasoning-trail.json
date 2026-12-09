@@ -5,107 +5,118 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The project asks whether we have more signatures of the origin of life than we thought, especially around stars within about 500 light-years, and maps how that question was reasoned. It sets out a balance equation intended to join the lab's projects, with three parameter-count iterations from 3636 to 217, of which 6 decide the origin question. It states that nothing in the project is a detection of life or of its origin.",
+  "hypothesis": "The project asks whether we have more signatures of the origin of life than we thought, especially around stars within about 500 light-years. It proposes to map how that question was reasoned about—steps, measurements, gaps and a ledger of corrections—and states that this is a map of reasoning, not evidence.",
   "counts": null,
   "claims": [
     {
       "id": "F-01",
       "path": "README.md",
-      "title": "Flare and quiescent NUV measurements cover 31 planets within about 500 light-years",
+      "title": "Balance equation is proposed with its parameter count reduced from 3636 to 217, with 6 deciding the origin question",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The Pomiary 500 ly view compares each host star's flare power with the flare criterion of Rimmer et al. 2018, and each planet's quiescent NUV with their quiescent threshold. It presents the 31 planets in a sortable table."
+      "statement": "README.md states that docs/BALANCE.md sets out a balance equation that would join the lab's projects, with three iterations of its parameter count from 3636 to 217, of which 6 decide the origin question. It also lists the measurements each term needs."
     },
     {
       "id": "F-02",
       "path": "README.md",
-      "title": "Balance equation reduces parameter count from 3636 to 217, with 6 deciding the origin question",
+      "title": "The 500 ly view compares flare power and quiescent NUV for 31 planets against Rimmer et al. 2018 thresholds",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Pomiary 500 ly view is described as plotting flare power of each host star against the flare criterion of Rimmer et al. 2018 and quiescent NUV at each planet against their quiescent threshold, with the 31 planets in a sortable table."
+    },
+    {
+      "id": "F-03",
+      "path": "README.md",
+      "title": "Flare detector sensitivity is characterized from injected artificial flares",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Czułość detektora view is described as showing what the flare detector can and cannot see, from injected artificial flares."
+    },
+    {
+      "id": "F-04",
+      "path": "README.md",
+      "title": "The reasoning graph holds 50 nodes and 25 cross-links",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Ślad rozumowania view is described as a reasoning graph of 50 nodes and 25 cross-links, with status filtering and a detail panel per node; a #trail:C6 link opens a node directly."
+    },
+    {
+      "id": "F-05",
+      "path": "README.md",
+      "title": "Per-planet gaps record provenance as measured, partial, model or missing",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Luki view is described as giving, per planet, where each value comes from—measured, partial, model or missing—and the claims that rest on the weakest knowledge, with what would settle them."
+    },
+    {
+      "id": "F-06",
+      "path": "README.md",
+      "title": "The project states it is not a detection of life or of its origin",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "README.md says the project is a map of reasoning, not evidence, and that nothing in it is a detection of life or of its origin. It also says the work is unpublished and not peer reviewed."
+    },
+    {
+      "id": "F-07",
+      "path": "README.md",
+      "title": "Page data are generated from data/inputs by build_data.py",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "README.md states that src/data/data.js is generated from data/inputs/ by scripts/build_data.py, and that every measured number on the page comes from it."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "The analysis scripts have not been re-run from the repository",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "docs/BALANCE.md sets out a balance equation intended to join the lab's projects, with three iterations of its parameter count from 3636 to 217, of which 6 decide the origin question, and lists the measurements each term needs. docs/FORMULA-SEARCH.md records how the equation was found, including wrong turns, and states that it now lives in the public project clickbytes/FORMULA-OF-LIFE."
-    },
-    {
-      "id": "F-03",
-      "path": "README.md",
-      "title": "Reasoning graph has 50 nodes and 25 cross-links",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The Ślad rozumowania view shows a reasoning graph of 50 nodes and 25 cross-links, filterable by status, with a detail panel per node and direct links such as #trail:C6. Each node records status, how it is known, what would refute it, and its history."
-    },
-    {
-      "id": "F-04",
-      "path": "README.md",
-      "title": "Detector sensitivity is derived from injected artificial flares",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The Czułość detektora view records what the flare detector can and cannot see, based on injected artificial flares."
-    },
-    {
-      "id": "F-05",
-      "path": "README.md",
-      "title": "Gap map gives per-planet provenance and identifies weakest claims",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The Luki view records, per planet, whether each value is measured, partial, model or missing, and identifies claims resting on the weakest knowledge with what would settle them."
-    },
-    {
-      "id": "F-06",
-      "path": "README.md",
-      "title": "Census of life relation and radiocarbon status is copied from Half-Life 3",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The Spis half-life-3 view is a census of classes by relation to life and radiocarbon status, copied under CC-BY-4.0 from Half-Life 3's data/census.csv."
-    },
-    {
-      "id": "F-07",
-      "path": "README.md",
-      "title": "Corrections are kept in an append-only ledger",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The Księga zmian is an append-only ledger of changes with reasons; wrong claims are struck through and dated, never deleted."
-    },
-    {
-      "id": "F-08",
-      "path": "README.md",
-      "title": "Analysis scripts have not been re-run from the repository",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The analysis scripts were written in a scratch directory and adapted to repository paths, but have not been re-run from here. They require lightkurve."
+      "statement": "README.md states that the analysis scripts were written in a scratch directory and adapted to repository paths, and have not been re-run from here; they require lightkurve."
     },
     {
       "id": "F-09",
       "path": "README.md",
-      "title": "The site explicitly is not a detection of life or its origin",
+      "title": "The balance-equation search history is recorded and the equation now lives in clickbytes/FORMULA-OF-LIFE",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "README states the project is a map of reasoning, not evidence, and that nothing in it is a detection of life or of its origin. It is unpublished and not peer reviewed."
+      "statement": "README.md states that docs/FORMULA-SEARCH.md records how the balance equation was found, step by step with wrong turns, and where it now lives: the public project clickbytes/FORMULA-OF-LIFE."
+    },
+    {
+      "id": "F-10",
+      "path": "CREDITS.md",
+      "title": "Third-party material comprises 28 files in data/inputs with licence not verified",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "CREDITS.md lists numbers, catalogue rows and coverage tables read from NASA Exoplanet Archive, MAST, MUSCLES, Swift UVOT, Gaia and Half-Life 3 as 28 files in data/inputs/ under LicenseRef-not-verified. It says the Half-Life 3 README states CC-BY-4.0 for its census copy, not re-checked here."
     }
   ],
   "overturned": [],
@@ -118,29 +129,34 @@
     },
     {
       "id": "",
-      "title": "Which claims rest on the weakest knowledge, and what would settle them?",
+      "title": "Where does each per-planet value come from—measured, partial, model or missing—and which claims rest on the weakest knowledge?",
       "needs": []
     },
     {
       "id": "",
-      "title": "What measurements does each term of the balance equation need?",
+      "title": "What would settle the claims that rest on the weakest knowledge?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can the analysis scripts be re-run from the repository?",
+      "title": "What can the flare detector see and not see, according to the injected artificial flares?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What measurements does each term of the balance equation need, and can the equation join the lab's projects?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "96fdb201ec1fe5c9df23bcfb1f9b96f5c4aca499",
+    "sha": "e0613ab2c57e59143d9c1d988b708fefcaaaba7f",
     "generator": 3,
     "name": "reasoning-trail",
     "url": "https://github.com/clickbytes/reasoning-trail",
     "description": "An interactive map of the reasoning behind a 500 light-year survey of origin-of-life signatures: graph of steps, measurements, gaps and a ledger of corrections.",
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "96fdb201ec1fe5c9df23bcfb1f9b96f5c4aca499"
+    "read_sha": "e0613ab2c57e59143d9c1d988b708fefcaaaba7f"
   }
 }

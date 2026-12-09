@@ -8,15 +8,15 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis) | `origins/recurrent-abiogenesis` | 5.208 | 106 | 0 | 1 | 1 | 2026-12-07 |
-| [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | `origins/recurrent-abiogenesis-supplement` | v0.2 | 3 | 0 | 0 | 0 | 2026-12-04 |
-| [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies) | `origins/lifeform-wannabies` | 0.6.10 | 6 | 0 | 1 | 0 | 2026-12-07 |
-| [fate-of-carbon](https://github.com/clickbytes/fate-of-carbon) | `origins/fate-of-carbon` | 0.2.0 | 76 | 3 | 1 | 0 | 2026-12-07 |
-| [half-life-3](https://github.com/clickbytes/half-life-3) | `origins/half-life-3` | 0.7.0 | 32 | 1 | 1 | 3 | 2026-12-07 |
-| [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | `origins/half-life-3-demo` | – | 12 | 0 | 0 | 39 | 2026-12-06 |
-| [reasoning-trail](https://github.com/clickbytes/reasoning-trail) | `origins/reasoning-trail` | – | 9 | 0 | 1 | 0 | 2026-12-07 |
-| [origins-of-organization](https://github.com/clickbytes/origins-of-organization) | `origins/origins-of-organization` | 0.8.0 | 16 | 0 | 0 | 0 | 2026-12-07 |
-| [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | `origins/FORMULA-OF-LIFE` | 0.13.0 | 31 | 6 | 1 | 0 | 2026-12-07 |
+| [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis) | `origins/recurrent-abiogenesis` | 5.208 | 106 | 0 | 1 | 1 | 2026-12-09 |
+| [recurrent-abiogenesis-supplement](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | `origins/recurrent-abiogenesis-supplement` | v0.2 | 3 | 0 | 0 | 0 | 2026-12-09 |
+| [lifeform-wannabies](https://github.com/clickbytes/lifeform-wannabies) | `origins/lifeform-wannabies` | 0.6.10 | 6 | 0 | 1 | 0 | 2026-12-09 |
+| [fate-of-carbon](https://github.com/clickbytes/fate-of-carbon) | `origins/fate-of-carbon` | 0.2.0 | 76 | 3 | 1 | 0 | 2026-12-09 |
+| [half-life-3](https://github.com/clickbytes/half-life-3) | `origins/half-life-3` | 0.7.0 | 32 | 1 | 1 | 3 | 2026-12-09 |
+| [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | `origins/half-life-3-demo` | – | 12 | 0 | 0 | 39 | 2026-12-09 |
+| [reasoning-trail](https://github.com/clickbytes/reasoning-trail) | `origins/reasoning-trail` | – | 10 | 0 | 1 | 0 | 2026-12-09 |
+| [origins-of-organization](https://github.com/clickbytes/origins-of-organization) | `origins/origins-of-organization` | 0.8.0 | 16 | 0 | 0 | 0 | 2026-12-09 |
+| [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | `origins/FORMULA-OF-LIFE` | 0.13.0 | 31 | 6 | 1 | 0 | 2026-12-09 |
 
 ## [recurrent-abiogenesis](https://github.com/clickbytes/recurrent-abiogenesis)
 
@@ -66,18 +66,18 @@ Back to [all domains](../STATUS.md).
 
 *interactive popular view of half-life-3.*
 
-> The project proposes a popular-science, interactive website for the clickbytes lab's radiocarbon axis: the ¹⁴C of carbon inside carbon-based structures found in nature, how old it is, where it came from, how little of it has been measured, and where to look next. It presents the half-life-3 census and sibling research through class cards, lenses, clocks, source pools, a Lost City case file, and a 'what we do not know' section.
+> The project proposes a popular-science, interactive website for the radiocarbon (¹⁴C) of the carbon inside carbon-based structures found in nature: how old it is, where it came from, how little of it has been measured, and where to look next. It builds on the research of half-life-3 and its sibling repositories, drawing every number on the page from lab tables at a pinned tag. The bomb-pulse curve is a labelled schematic.
 
-- **Open questions (5):** Which licence terms should apply to texts, data and code?; Where should the census, lens, twins and component data live?; Which of the review's cuts should be kept?; …
+- **Open questions (5):** Which licence should the project use?; Where should each data table live?; Which of the proposed cuts should be accepted?; …
 - **Relations:** part of half-life-3 (proposed)
 
 ## [reasoning-trail](https://github.com/clickbytes/reasoning-trail)
 
 *map of the reasoning behind a 500 light-year survey of origin-of-life signatures.*
 
-> The project asks whether we have more signatures of the origin of life than we thought, especially around stars within about 500 light-years, and maps how that question was reasoned. It sets out a balance equation intended to join the lab's projects, with three parameter-count iterations from 3636 to 217, of which 6 decide the origin question. It states that nothing in the project is a detection of life or of its origin.
+> The project asks whether we have more signatures of the origin of life than we thought, especially around stars within about 500 light-years. It proposes to map how that question was reasoned about—steps, measurements, gaps and a ledger of corrections—and states that this is a map of reasoning, not evidence.
 
-- **Open questions (4):** Do we have more signatures of the origin of life than we thought, especially around stars within about 500 light-years?; Which claims rest on the weakest knowledge, and what would settle them?; What measurements does each term of the balance equation need?; …
+- **Open questions (5):** Do we have more signatures of the origin of life than we thought, especially around stars within about 500 light-years?; Where does each per-planet value come from—measured, partial, model or missing—and which claims rest on the weakest knowledge?; What would settle the claims that rest on the weakest knowledge?; …
 
 ## [origins-of-organization](https://github.com/clickbytes/origins-of-organization)
 

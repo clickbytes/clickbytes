@@ -211,13 +211,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "fad1eda54f8034a39c5f1d8de5840e25517bb09f",
+    "sha": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
     "generator": 3,
     "name": "mass-confusion",
     "url": "https://github.com/clickbytes/mass-confusion",
     "description": "",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "fad1eda54f8034a39c5f1d8de5840e25517bb09f"
+    "read_sha": "02534cb51fda9150e8c7dae99a30a82f09aadac7"
   }
 }

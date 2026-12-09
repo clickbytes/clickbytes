@@ -113,13 +113,13 @@
   "open_questions": [],
   "source": "project",
   "_index": {
-    "sha": "c5601df6005cca506ef375e8dabb0c23247bc4d5",
+    "sha": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
     "generator": 3,
     "name": "time-matters-paradox-studies",
     "url": "https://github.com/clickbytes/time-matters-paradox-studies",
     "description": "Research compendium on time, motion, and paradox studies",
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "c5601df6005cca506ef375e8dabb0c23247bc4d5"
+    "read_sha": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c"
   }
 }

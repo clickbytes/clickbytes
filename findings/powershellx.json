@@ -5,30 +5,74 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "R6 asks what the Windows command line would look like if every edition were composed ahead of time from a small base and packages, with a developer edition that lets the developer pick the default shell at setup while Windows PowerShell 5.1 remains a compatibility package. It proposes a shell-neutral, typed schema of management operations (mgmt.*) from which commands for any shell and bindings for any language are generated, alongside the paper's existing settings.*, user.*, and guardian.* namespaces. It holds that every statement is a hypothesis until a tool in the repository measures it on the paper's baseline machine, Windows 10 IoT Enterprise LTSC 2021.",
+  "hypothesis": "The project is the reference implementation of research track R6, the shell and management surface, of the Windows AOT working paper. It proposes that a developer edition let the default shell be chosen at setup, with Windows PowerShell 5.1 retained as a compatibility package, and that a shell-neutral typed schema of management operations (mgmt.*) generate commands for any shell and bindings for any language, alongside settings.*, user.* and guardian.*. It holds that every statement is a hypothesis until a repository tool measures it on the paper's baseline machine, Windows 10 IoT Enterprise LTSC 2021.",
   "counts": null,
   "claims": [
     {
-      "id": "F-01",
+      "id": "R6",
       "path": "README.md",
-      "title": "Nothing is built yet",
+      "title": "R6 proposes a shell-neutral typed management surface, mgmt.*.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that nothing is built yet. It says the research plan and preregistered hypotheses are in docs/research-plan.md and the decision that set up the repository is in docs/adr/0001-r6-reference-implementation.md."
+      "statement": "The repository states that most administration of Windows is today reachable conveniently only through PowerShell cmdlets; R6 proposes a shell-neutral, typed schema of management operations from which commands for any shell and bindings for any language are generated, next to settings.*, user.* and guardian.*. No measurement of this proposal is reported in the supplied text."
     },
     {
-      "id": "F-02",
+      "id": "R6 (2)",
       "path": "README.md",
-      "title": "Most Windows administration is stated to be reachable conveniently only through PowerShell cmdlets",
+      "title": "R6 proposes default-shell choice with Windows PowerShell 5.1 kept as a compatibility package.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A developer edition would let the default shell be chosen at setup among PowerShell 7, Nushell, bash in WSL and others, while Windows PowerShell 5.1 stays as a compatibility package rather than the only door to system management. The supplied text reports no test of this proposal."
+    },
+    {
+      "id": "F-03",
+      "path": "README.md",
+      "title": "The repository reports that nothing is built yet.",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that today most administration of Windows is reachable conveniently only through PowerShell cmdlets. It gives no measurement or source for this statement in the provided text."
+      "statement": "The README's Status section states that nothing is built yet and that the research plan and preregistered hypotheses are in docs/research-plan.md. No result is reported in the supplied text."
+    },
+    {
+      "id": "F-04",
+      "path": "README.md",
+      "title": "Every statement is treated as a hypothesis until measured on the named baseline machine.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that every statement is a hypothesis until a tool in the repository measures it on the paper's baseline machine, Windows 10 IoT Enterprise LTSC 2021 (build 19044 per CREDITS.md). This is a methodological commitment, not a measured result."
+    },
+    {
+      "id": "F-05",
+      "path": "README.md",
+      "title": "A capability card moves from hypothesis to measured only after a result is exported.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that the paper's compiler enforces that a card's evidence file exists, so a card moves from hypothesis to measured only after a result from this repository has been exported. No card is reported as having moved in the supplied text."
+    },
+    {
+      "id": "F-06",
+      "path": "results/README.md",
+      "title": "Result files are specified to record tool version and OS build and to avoid user paths.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The results README states that each file records the tool version and the OS build, uses environment-variable placeholders instead of user paths, and reports unreadable values as null. It also states they are exported to the paper with scripts/export-results.ps1. No actual result values are given in the supplied text."
     }
   ],
   "overturned": [],
@@ -36,39 +80,39 @@
   "open_questions": [
     {
       "id": "",
-      "title": "What are the preregistered R6 hypotheses in docs/research-plan.md?",
+      "title": "Does the proposed shell-neutral mgmt.* schema cover the administration operations currently reachable through PowerShell cmdlets?",
       "needs": []
     },
     {
       "id": "",
-      "title": "What does docs/adr/0001-r6-reference-implementation.md decide?",
+      "title": "Can a developer edition offer the default shell choice at setup while keeping Windows PowerShell 5.1 usable as a compatibility package?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Whether the R6 hypotheses hold when measured on Windows 10 IoT Enterprise LTSC 2021.",
+      "title": "What evidence is required to move each R6 capability card from hypothesis to measured?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Which R6 tools will produce the results to be exported into the paper's research/results/?",
+      "title": "What do the R6 tools measure on the baseline Windows 10 IoT Enterprise LTSC 2021 machine?",
       "needs": []
     },
     {
       "id": "",
-      "title": "What license will be chosen for the repository?",
+      "title": "Which preregistered hypotheses are recorded in docs/research-plan.md, whose contents are not supplied?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "4d2e86fdf527b98ab9edf49dfc4d2b1555f88556",
+    "sha": "e95c4ec0812d2182de29de6ea61a4a34fe6afad7",
     "generator": 3,
     "name": "powershellx",
     "url": "https://github.com/clickbytes/powershellx",
     "description": "R6 of the Windows AOT working paper: the shell and the management surface (research prototype)",
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "4d2e86fdf527b98ab9edf49dfc4d2b1555f88556"
+    "read_sha": "e95c4ec0812d2182de29de6ea61a4a34fe6afad7"
   }
 }

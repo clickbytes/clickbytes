@@ -2,34 +2,34 @@
   "schema": "clickbytes-findings/1",
   "title": "AVED",
   "repository": "https://github.com/clickbytes/AVED",
-  "version": "0.10.0",
+  "version": "0.14.0",
   "state": "released",
   "released": {
-    "version": "0.10.0",
+    "version": "0.14.0",
     "date": "2026-12-09"
   },
-  "hypothesis": "**Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003). Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class \"scalar with a vacuum value\", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004). Unknowns: v_σ, λ_σ, λ_Hσ (negative), ξ_σ (Q-0006). Conditions: V2, the amplitude A_s, the axion abundance; one parameter stays free, ξ_σ, read through r. Derived: the resident's mass M_σ and the threshold δ = λ_Hσ²/λ_σ, in the forms printed by SMASH (C-0004), not in recalled ones. Every prediction is shown under both renormalisation prescriptions of inflation until Q-0008 is closed.",
+  "hypothesis": "**H-001 v1, \"One tangency point\"** (the author, 2026-12-09, D-0010). **Thesis.** If the scalar potential of the desert satisfies FOUNDATION, its quartic form becomes degenerate (touches zero) at exactly one scale mu*. Then the inflationary observables depend on the desert only through mu* and the slope constant c0: near mu* the valley quartic has a double zero, giving the tilt d ln f/dL = 2/L - c0 with L = ln(mu/mu*). The axion scale, the portal, the singlet symmetry and the KSVZ quark reach n_s and r only through mu*; the neutrino Yukawas reach them as well, in the Jordan scale only. **Assumptions (not claims):** - A1. FOUNDATION (criticality) is a postulate (C-0006 for its two-field reading, V2). - A2. Given A1 and the measured top mass, the desert is inhabited. This is a conditional consequence: the Standard Model alone needs a top mass of about 170.9 GeV, about 2 sigma below the measured one (the number is from outside, L1, T-0024; C-0011 holds the Standard Model alone unstable at the central inputs). The resident need not be sigma. - A3. The inflaton is the valley direction, HHSI (C-0007). - A4. How much running the inflaton feels is open (Q-0012, Q-0020). With the quartic fr…",
   "counts": {
     "claims": {
       "assumed": 6,
       "reported": 0,
       "checked": 0,
-      "reproduced": 1,
-      "computed": 37,
-      "derived": 2,
+      "reproduced": 2,
+      "computed": 43,
+      "derived": 3,
       "open": 0,
       "refuted": 3,
       "withdrawn": 2
     },
     "questions_open": 8,
-    "questions": 18,
-    "decisions_in_force": 8,
-    "iterations_closed": 10,
-    "sources": 30,
+    "questions": 20,
+    "decisions_in_force": 9,
+    "iterations_closed": 14,
+    "sources": 32,
     "changes": {
-      "for": 15,
+      "for": 17,
       "against": 24,
-      "neutral": 24
+      "neutral": 32
     }
   },
   "claims": [
@@ -593,6 +593,94 @@
       "statement_check": "found in part",
       "introduced": "0.10.0",
       "statement": "SMASH (1610.01639 section 5, figure 5) defines its instability scale as the scale where the Standard Model quartic crosses zero, from the tree-level potential with two-loop running: the definition the engine uses in C-0011. With the engine (three loops, Buttazzo et al. matching) at SMASH's inputs (M_t 172.38, M_h 125.09 GeV, alpha_s 0.1185, M_W 80.385 GeV), lambda = 0 is at 10^11.171 GeV and the…"
+    },
+    {
+      "id": "C-0052",
+      "path": "claims/C-0052.md",
+      "title": "In the V2 chain the Jordan branch (alpha = 0) gives n_s 0.9702 to 0.9855 and r 0.0256 to 0.0345 and the Einstein branch (alpha = 1) gives n_s 0.9644 to 0.9653 and r 0.0040 to 0.0209, and the spread of c0 (0.0204 read, 0.0222 derived) moves n_s by at most 0.0002 and r only at the Jordan end, by -0.5…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.11.0",
+      "statement": "With the forward model unchanged (`analysis/explore/forward.py`, tested in C-0034), central inputs M_t = 172.60, M_h = 125.13, alpha_s = 0.1180, f_A = 7 x 10^10 GeV, the constant in N corrected by -0.5255 (g = 124.5, as in the seal), xi on the seal's eleven values log-spaced from 0.03 to 1, and c0 = 0.0204 or 0.0222 (the offset of the tilt 2/L - c0, read in C-0032 and derived in C-0036): the Jord…"
+    },
+    {
+      "id": "C-0053",
+      "path": "claims/C-0053.md",
+      "title": "Against seven data sets read in the papers the Einstein branch is 0 to 1.5 sigma from the CMB without BAO and 2.9 to 3.4 sigma in n_s from every set with DESI, while the Jordan branch is at most 1.2 sigma from all of them; in the joint reading with the BICEP/Keck bound the Einstein branch is beyond…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.11.0",
+      "statement": "Data sets as printed (n_s, 1-sigma): Planck PR3 0.9649 +- 0.0044 (arXiv:2512.05108, Table 3); P-ACT 0.9709 +- 0.0038 and P-ACT-LB (DESI DR1) 0.974 +- 0.003 (arXiv:2503.14452, sections VIII and I); P-ACT-LB2 (DESI DR2) 0.9752 +- 0.0030 (arXiv:2503.14454, text of Fig. 59, quoting 2503.14452; added after the prediction); CMB-SPA 0.9693 +- 0.0029, CMB-SPA + DESI DR2 0.9737 +- 0.0025 (arXiv:2512.05108…"
+    },
+    {
+      "id": "C-0054",
+      "path": "claims/C-0054.md",
+      "title": "The kill lines of the two frame branches: the Einstein branch dies in n_s above 0.9653 + k sigma (0.9728 at k = 3 and sigma = 0.0025), which only data with DESI cross; the Jordan branch cannot be killed by an n_s below 0.9612 to 0.9627 and dies in r only if the 95 % limit falls below 0.0256; the pr…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.11.0",
+      "statement": "Kill lines, with the ranges of C-0052 (union over both c0). In n_s: the Einstein branch is killed by a measured n_s above 0.9653 + k sigma: 0.9703 (k = 2) and 0.9728 (k = 3) at sigma = 0.0025, 0.9713 and 0.9743 at sigma = 0.0030. The Jordan branch is killed by a measured n_s below 0.9702 - k sigma: 0.9652 and 0.9627 at sigma = 0.0025, 0.9642 and 0.9612 at 0.0030 (and above 0.9855 + k sigma: 0.990…"
+    },
+    {
+      "id": "C-0055",
+      "path": "claims/C-0055.md",
+      "title": "Sections 3.1 and 3.2 of the H-001 prompt reproduce in AVED's own model: delta0** and mu* at three m_rho, n_s and r in three columns at five xi, and beta_eff 0.1767 to 0.1788 at the Jordan pivot",
+      "type": "computation",
+      "status": "reproduced",
+      "novelty": "known",
+      "statement_check": "found",
+      "introduced": "0.12.0",
+      "statement": "With the inputs of the prompt (M_t 172.60, m_h 125.20, alpha_s 0.1180, M_W 80.3692), AVED's engine (`analysis/fastrun.py`, three-loop Standard Model running of dessert with the one-loop valley above m_rho) and AVED's inflation code with the same choices as the outside code (`analysis/gate/inflation_xi.py`, N* = 56.5 interpolated between 55 and 60): delta0** = 0.05904, 0.07029, 0.08146 and mu* = 8…"
+    },
+    {
+      "id": "C-0056",
+      "path": "claims/C-0056.md",
+      "title": "Interpolating the valley quartic linearly between grid nodes, as the outside code and AVED's gate inflation code do, gives an isolated spike in eta: at AVED's inputs, xi 0.1 and N 60 the Jordan-scale n_s is 1.0133 instead of 0.9802; a smooth quartic removes it and raises the Jordan column by about…",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "new",
+      "statement_check": "not compared",
+      "introduced": "0.12.0",
+      "statement": "`analysis/gate/inflation_xi.py::model` and the outside `valley/inflation.py` take the valley quartic as a linear interpolation in ln mu between the 361 grid nodes and compute eta from second differences; the second derivative of a piecewise-linear function is concentrated at the nodes, so a pivot that falls next to a node gives a spurious eta. At AVED's central inputs (m_h 125.13, M_W 80.3625), m…"
+    },
+    {
+      "id": "C-0057",
+      "path": "claims/C-0057.md",
+      "title": "At the Jordan pivot the closed form 2/L - c0 is 1.9 % (c0 0.0204) to 2.9 % (c0 0.0222) below the numerical beta_eff, and the difference of mu* between the prompt (2.11e15 GeV) and AVED's central inputs (1.89e15 GeV) at m_rho 1e6 is the Higgs mass input (125.20 against 125.13 GeV)",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "new",
+      "statement_check": "found in part",
+      "introduced": "0.12.0",
+      "statement": "(1) At the Jordan pivot of section 3.2 the closed form of the tilt 2/L - c0, L = ln(mu_piv/mu*), is 0.1754 to 0.1733 with c0 = 0.0204 and 0.1736 to 0.1715 with c0 = 0.0222, against the numerical beta_eff 0.1788 to 0.1767: 1.9 % and 2.9 % below it. (2) With AVED's central inputs (m_h 125.13 instead of 125.20, M_W 80.3625 instead of 80.3692) delta0** at m_rho 1e6 is 0.07129 instead of 0.07029 and m…"
+    },
+    {
+      "id": "C-0058",
+      "path": "claims/C-0058.md",
+      "title": "The 2 of the tilt 2/L - c0 is the order of a non-degenerate zero: for any resident whose valley quartic is a smooth function of ln mu with a minimum equal to zero at mu*, and with V3 reducing to V1 and V2, only mu* and c0 carry the resident into n_s and r",
+      "type": "theorem",
+      "status": "derived",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.13.0",
+      "statement": "Under assumptions (A) single valley, (B) smooth beta functions, (C) a non-degenerate tangency and (D) a fixed minimising face, stated in `proofs/C-0058.md`: (i) the valley quartic f = m g, with m the quantity FOUNDATION sets to zero and g smooth and positive at mu*, has d ln f/dL = 2/L - c0 + O(L), c0 = -m'''/(3m'') - g'/g at mu*; the 2 is the order of the zero and is 2k/L only for a zero of orde…"
+    },
+    {
+      "id": "C-0059",
+      "path": "claims/C-0059.md",
+      "title": "Across the wedge of the seal the running of the spectral index is -0.00064 to -0.00037; the Jordan and Einstein readings differ by at most 0.00024 at the same xi, so the running tests the whole chain and does not decide between them",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "new",
+      "statement_check": "found in part",
+      "introduced": "0.14.0",
+      "statement": "With the forward model (C-0034) and its closed slow-roll expressions (C-0033), central inputs, f_A 7e10 GeV, the corrected constant in N (C-0042) and c0 = 0.0204, the running of the spectral index alpha_run = d n_s/d ln k at the pivot is -0.00064 to -0.00037 over the 121 points of the seal's wedge; on the Jordan branch (alpha 0) it goes from -0.00064 at xi 0.03 to -0.00037 at xi 1, on the Einstei…"
     }
   ],
   "overturned": [
@@ -603,22 +691,15 @@
     "C-0045"
   ],
   "last_iteration": {
-    "id": "I-0010",
-    "path": "iterations/I-0010.md",
-    "title": "The instability scale at SMASH's inputs: lambda = 0 against lambda_eff = 0",
-    "question": "Q-0018",
+    "id": "I-0014",
+    "path": "iterations/I-0014.md",
+    "title": "Which future measurement decides which part of the map, and against what sealed prediction?",
+    "question": "Q-0005",
     "closed": "2026-12-09",
-    "decision": "C-0051 recorded; Q-0018 answered (no).",
-    "direction": "against"
+    "decision": "Q-0005 gets one more row: the running is a test of the whole chain, not a decider between its readings; r remains the decider (C-0054).",
+    "direction": "neutral"
   },
   "open_questions": [
-    {
-      "id": "Q-0001",
-      "title": "What is the hypothesis, stated so that an observation could refute it?",
-      "needs": [
-        "author"
-      ]
-    },
     {
       "id": "Q-0002",
       "title": "Do the sources confirm every number the master prompt states, and where do they differ?",
@@ -667,17 +748,24 @@
       "needs": [
         "data"
       ]
+    },
+    {
+      "id": "Q-0020",
+      "title": "Is the share alpha of the running that the inflaton feels a physical parameter (a different action) or a leak of convention (the same action with another prescription for the field-dependent cutoff or the renormalisation scale)?",
+      "needs": [
+        "author"
+      ]
     }
   ],
   "source": "project",
   "_index": {
-    "sha": "c7e0970e7906719f4a0114058be9475ba124f4f3",
+    "sha": "d17643a4955079bcaeb43b0497193840912726e8",
     "generator": 3,
     "name": "AVED",
     "url": "https://github.com/clickbytes/AVED",
     "description": "AVED — Axion, Vacuum, Early universe, Desert: three meters (top mass, axion mass, CMB) for one scalar resident of the desert",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "c7e0970e7906719f4a0114058be9475ba124f4f3"
+    "read_sha": "d17643a4955079bcaeb43b0497193840912726e8"
   }
 }

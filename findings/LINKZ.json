@@ -1,0 +1,184 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "LINKZ — Linked Intelligence & Knowledge Zones",
+  "repository": "https://github.com/clickbytes/LINKZ",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "LINKZ — Linked Intelligence & Knowledge Zones proposes to study whether a laboratory can coordinate the evolution of its projects through scoped, typed, evidence-linked knowledge exchange rather than isolated agents or shared text alone. It proposes Research Cells, typed Ports, versioned Links, immutable Tubes and policy-enforcing Valves, with a Governor proposing cross-project actions and an Arbiter and owners enforcing permissions. HYPOTHESIS.md lists H1–H7 covering portfolio benefit, LAMB representation, revision, granularity, adaptive policy, selective connectivity and local autonomy; the repository states no outcome is recorded and the workbench is a communication instrument, not evidence.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "H1",
+      "path": "HYPOTHESIS.md",
+      "title": "H1 proposes a portfolio benefit from typed cross-project knowledge exchange under constrained governance.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H1 proposes that at matched task scope, evidence access, budget and evaluation criteria, typed cross-project knowledge exchange plus constrained governance may increase independently verified useful research outcomes relative to isolated agents, shared retrieval and graph-only baselines. No outcome is recorded; H1 fails to earn support if benefit disappears under fair controls or complexity cost dominates."
+    },
+    {
+      "id": "H2",
+      "path": "HYPOTHESIS.md",
+      "title": "H2 proposes that a LAMB-oriented typed representation may reduce tokens and repair effort.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H2 proposes that a LAMB-oriented typed representation may reduce total tokens and repair effort relative to equally expressive natural language, JSON and conventional code, at equal semantic fidelity. No outcome is recorded; H2 fails if fidelity falls or total cost does not improve."
+    },
+    {
+      "id": "H3",
+      "path": "HYPOTHESIS.md",
+      "title": "H3 proposes that versioned evidence lineage and dependency-aware revision may reduce stale downstream conclusions.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H3 proposes that versioned evidence lineage and dependency-aware revision may reduce stale downstream conclusions without incorrectly retracting independent results. No outcome is recorded; H3 fails if closure or independence is wrong."
+    },
+    {
+      "id": "H4",
+      "path": "HYPOTHESIS.md",
+      "title": "H4 proposes that optimal Tube payload may depend on semantic complexity, evidence completeness and target context.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H4 proposes that optimal Tube payload may depend on semantic complexity, evidence completeness and target context, and that minimum bytes is not necessarily minimum total cost. No outcome is recorded; H4 fails if fixed policies match adaptive selection."
+    },
+    {
+      "id": "H5",
+      "path": "HYPOTHESIS.md",
+      "title": "H5 proposes that a policy learned from independently assessed outcomes may improve future decisions.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H5 proposes that a policy learned from independently assessed outcomes may improve future decisions relative to deterministic scheduling under equal safety and budget constraints. No outcome is recorded; H5 fails if held-out performance or safety does not improve."
+    },
+    {
+      "id": "H6",
+      "path": "HYPOTHESIS.md",
+      "title": "H6 proposes that selective connectivity may outperform dense all-to-all exchange at equal coordination budget.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H6 proposes that at equal total coordination budget, a selectively connected research network may yield more independently verified useful outcomes than dense all-to-all knowledge exchange, without losing unacceptable numbers of relevant discoveries. No outcome is recorded; H6 fails if dense exchange matches or exceeds selective links at acceptable cost, or relevant discoveries are lost."
+    },
+    {
+      "id": "H7",
+      "path": "HYPOTHESIS.md",
+      "title": "H7 proposes that federated, scope-qualified authorization may preserve useful local decisions while matching centralized governance.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H7 proposes that a federated, scope-qualified authorization model may preserve useful local research decisions while matching or exceeding centralized governance under equal constraints. No outcome is recorded; H7 fails if the federated policy produces no benefit or unacceptable coordination and authorization errors."
+    },
+    {
+      "id": "Q-0001",
+      "path": "questions/Q-0001.md",
+      "title": "Correct routing and revision by a deterministic reference engine remains open.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Q-0001 asks whether a deterministic reference engine can correctly route and revise scoped research events. It is open, needs data and an independently defined oracle, and the demo is illustrative and cannot close the question."
+    },
+    {
+      "id": "F-09",
+      "path": "claims/README.md",
+      "title": "No new scientific claim has been accepted.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that no new scientific claim has been accepted and that future claims must record immutable statement, type, status, scope, evidence, uncertainty, independent source roots, falsifier and novelty status. It also states that an illustrative event must never be converted into evidence."
+    },
+    {
+      "id": "F-10",
+      "path": "OPEN_QUESTIONS.md",
+      "title": "The repository lists major unclosed gaps, including no working LAMB compiler, live adapter or measured token savings.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "OPEN_QUESTIONS.md states known gaps: no working LAMB compiler observed, no live adapter, no complete truth-maintenance implementation, no measured token savings, no scientific validation, no chosen production security or storage architecture, and no novelty audit. Additional v0.0.2 gaps include full truth maintenance, dynamic semantic inference, authorization transport, persistence/concurrency, an independently designed oracle, browser coverage and empirical portfolio value."
+    },
+    {
+      "id": "F-11",
+      "path": "research/BENCHMARKS.md",
+      "title": "LINKZ-Bench is planned but not run.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository marks the comparative programme as planned, not run, and says the offline workbench is not a benchmark. It lists suites BENCH-01 through BENCH-06 and requires freezing protocol, inputs, expected outcomes, model versions, budgets, stopping rules, metrics, sample size and analysis before running a candidate."
+    },
+    {
+      "id": "F-12",
+      "path": "research/PLAN_GRAPH.md",
+      "title": "The v0.0.2 research plan contains 241 scope nodes and 36 planned work packages.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The plan states 241 scope nodes, 36 executable research work packages, maximum depth six (root=1) and nine programme gates. Tasks are planned and concept delivery is not proof of completion; existing scope IDs are preserved and scientific feedback may cycle."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Q-0001: Does a deterministic reference engine correctly route and revise scoped research events?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0002: What is the smallest sufficient Tube?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0003: Does LAMB improve expressiveness or cost?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0010: Does LINKZ beat simpler graph-only systems?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0022: Can excessive information flow amplify correlated error?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+    "generator": 3,
+    "name": "LINKZ",
+    "url": "https://github.com/clickbytes/LINKZ",
+    "description": "",
+    "pushed": "2026-12-09",
+    "stale": false,
+    "read_sha": "6bb4ebf0248f96c51084122420a3de337b0a9f01"
+  }
+}

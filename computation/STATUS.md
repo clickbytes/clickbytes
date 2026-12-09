@@ -8,8 +8,8 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-08 |
-| [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 12 | 0 | 0 | 0 | 2026-12-08 |
+| [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-09 |
+| [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
 | [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.33.0 | 84 | 2 | 0 | 17 | 2026-12-09 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)
@@ -26,9 +26,9 @@ Back to [all domains](../STATUS.md).
 
 *observable-directed relational computation, experimental.*
 
-> NOVA-X proposes observable-directed relational execution: optimizing the work required for a specified observation rather than only executing a fixed instruction sequence. It selects a bounded representation R and reduced evolution U from a verified catalog, with exact persistent reduction sufficient if Q=q∘R and R∘T_a=U_a∘R for all admitted states and inputs, and approximate reductions requiring explicit full-horizon error contracts, numerical assumptions and monitoring.
+> NOVA-X proposes observable-directed relational computation: optimize the work required for a specified observation rather than only executing a fixed instruction sequence. For a declared admissible state space, transition, inputs, observable, horizon, tolerance, invariants and metric, it selects a bounded representation and reduced evolution from a verified catalog; exact reductions are sufficient when the observable factors through the representation and commutes with the transition, while app…
 
-- **Open questions (5):** Can one fixed bounded execution contract support at least 20 of 24 frozen categories without hidden host computation or domain-specific cor…; Can any interpreter or hardware variant reach at least 20/24 categories at no more than 1.25x a strong matched baseline?; Can any hardware mechanism show a cost advantage over strong conventional hardware on the same reductions beyond the one loop shape?; …
+- **Open questions (5):** Can the H2-H4 cross-domain coverage, parity and specialization targets be reached?; Can REL-REFINE move beyond the linear symmetric 1D stencil (spatial coarsening) and beat a cached Green kernel on repeated queries?; Can REL-DELTA be integrated into URF and beat bitset-reuse dynamic-closure baselines?; …
 - **Relations:** sibling of MATTER; continues NOVA
 
 ## [MATTER](https://github.com/clickbytes/MATTER)

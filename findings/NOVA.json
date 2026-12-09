@@ -212,13 +212,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "8c82155ae1ead8d1d0085012a99d6682213ee12e",
+    "sha": "bbbd836535425d0eae35e9b9288137d500b7ef91",
     "generator": 3,
     "name": "NOVA",
     "url": "https://github.com/clickbytes/NOVA",
     "description": "REL: Relational Emergence Language research programme",
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "8c82155ae1ead8d1d0085012a99d6682213ee12e"
+    "read_sha": "bbbd836535425d0eae35e9b9288137d500b7ef91"
   }
 }

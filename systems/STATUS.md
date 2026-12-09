@@ -8,17 +8,17 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [MOSAIC](https://github.com/clickbytes/MOSAIC) | `systems/MOSAIC` | – | 6 | 0 | 0 | 0 | 2026-12-06 |
-| [SENSILICA](https://github.com/clickbytes/SENSILICA) | `systems/SENSILICA` | 0.32.0 | 55 | 1 | 0 | 0 | 2026-12-07 |
-| [RELIVE](https://github.com/clickbytes/RELIVE) | `systems/RELIVE` | – | 12 | 0 | 0 | 0 | 2026-12-08 |
-| [powershellx](https://github.com/clickbytes/powershellx) | `systems/powershellx` | – | 2 | 0 | 0 | 0 | 2026-12-08 |
+| [MOSAIC](https://github.com/clickbytes/MOSAIC) | `systems/MOSAIC` | – | 8 | 0 | 0 | 0 | 2026-12-09 |
+| [SENSILICA](https://github.com/clickbytes/SENSILICA) | `systems/SENSILICA` | 0.32.0 | 55 | 1 | 0 | 0 | 2026-12-09 |
+| [RELIVE](https://github.com/clickbytes/RELIVE) | `systems/RELIVE` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
+| [powershellx](https://github.com/clickbytes/powershellx) | `systems/powershellx` | – | 6 | 0 | 0 | 0 | 2026-12-09 |
 | [UUL](https://github.com/clickbytes/UUL) | `systems/UUL` | – | 0 | 0 | 0 | 0 | 2026-12-06 |
 
 ## [MOSAIC](https://github.com/clickbytes/MOSAIC)
 
 *where modularity and integration pay off in computing architectures.*
 
-> MOSAIC proposes to discover the optimal boundaries of computing: given workloads, resource limits and a hardware technology envelope, it asks which partition of computational functions into physical and logical modules gives the best feasible tradeoffs, and whether joint algorithm/placement/configuration selection is useful beyond existing design-space exploration. It does not assume that modular, relational or active-memory hardware wins; a monolith is an eligible outcome.
+> MOSAIC proposes to find the partition of computational functions into physical and logical modules that gives the best feasible tradeoffs under workload, resource and technology constraints, while evaluating monolith, chiplets, heterogeneous SoC, replaceable modules, host-plus-accelerator, PIM and adaptive logical active blocks. It hypothesizes that boundary economics is workload- and technology-dependent, that separating logical from physical granularity may improve feasible frontiers, and tha…
 
 - **Open questions (5):** Where does crossing an interface dominate benefits of independent modules?; When does yield/reuse/repair savings outweigh packaging and communication overhead?; When is logical modularity with physical integration superior?; …
 
@@ -35,23 +35,25 @@ Back to [all domains](../STATUS.md).
 
 *BIOS/UEFI update and hardware maintenance life cycle.*
 
-> RELIVE proposes an optional, motherboard-resident maintenance path for the motherboard's own BIOS/UEFI: identify the exact platform, discover or import a compatible authorized package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path, without an OS, mandatory network or arbitrary SPI writes. More broadly, for a subset of consumer PC components exposing supported pre-boot update mechanism…
+> RELIVE proposes an optional, motherboard-resident UEFI maintenance path for a supported subset of consumer PCs: identify the exact platform, discover or import a compatible authorized BIOS/UEFI package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path. It requires no new operating system, mandatory network or arbitrary SPI writes. A wider optional hardware-independence standard, includin…
 
-- **Open questions (5):** Q-0006: Can a motherboard update its own BIOS/UEFI through a recoverable, owner-controlled pre-boot path?; Q-0007: How faithfully can an emulated machine reproduce a real PC's pre-boot identity, with H4/H5 and E4 still pending?; Q-0001: Which real consumer devices expose usable pre-boot update interfaces, and why did A-20 to A-24 not show Windows Setup?; …
+- **Open questions (5):** Which real consumer devices expose usable pre-boot update interfaces? (Q-0001); Which failure/recovery and trust mechanisms suffice without new hardware? (Q-0002); Can factory-resident baseline support work across OS families without per-kernel binary drivers? (Q-0003); …
 
 ## [powershellx](https://github.com/clickbytes/powershellx)
 
 *R6 of the Windows AOT paper: the shell and the management surface.*
 
-> R6 asks what the Windows command line would look like if every edition were composed ahead of time from a small base and packages, with a developer edition that lets the developer pick the default shell at setup while Windows PowerShell 5.1 remains a compatibility package. It proposes a shell-neutral, typed schema of management operations (mgmt.*) from which commands for any shell and bindings for any language are generated, alongside the paper's existing settings.*, user.*, and guardian.* name…
+> The project is the reference implementation of research track R6, the shell and management surface, of the Windows AOT working paper. It proposes that a developer edition let the default shell be chosen at setup, with Windows PowerShell 5.1 retained as a compatibility package, and that a shell-neutral typed schema of management operations (mgmt.*) generate commands for any shell and bindings for any language, alongside settings.*, user.* and guardian.*. It holds that every statement is a hypoth…
 
-- **Open questions (5):** What are the preregistered R6 hypotheses in docs/research-plan.md?; What does docs/adr/0001-r6-reference-implementation.md decide?; Whether the R6 hypotheses hold when measured on Windows 10 IoT Enterprise LTSC 2021.; …
+- **Open questions (5):** Does the proposed shell-neutral mgmt.* schema cover the administration operations currently reachable through PowerShell cmdlets?; Can a developer edition offer the default shell choice at setup while keeping Windows PowerShell 5.1 usable as a compatibility package?; What evidence is required to move each R6 capability card from hypothesis to measured?; …
 
 ## [UUL](https://github.com/clickbytes/UUL)
 
 *Unified User Layer of Windows AOT (empty).*
 
-- **Open questions (1):** No repository files or repository text were included in the prompt, so no findings can be reported from the repository itself.
+> Not stated in the provided text; no repository files or proposal were included.
+
+- **Open questions (1):** No repository content was provided, so no findings or open questions can be reported from it.
 
 ## Notes
 

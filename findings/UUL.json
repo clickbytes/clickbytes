@@ -5,7 +5,7 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": null,
+  "hypothesis": "Not stated in the provided text; no repository files or proposal were included.",
   "counts": null,
   "claims": [],
   "overturned": [],
@@ -13,7 +13,7 @@
   "open_questions": [
     {
       "id": "",
-      "title": "No repository files or repository text were included in the prompt, so no findings can be reported from the repository itself.",
+      "title": "No repository content was provided, so no findings or open questions can be reported from it.",
       "needs": []
     }
   ],

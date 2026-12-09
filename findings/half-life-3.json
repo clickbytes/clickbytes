@@ -448,13 +448,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "742004da3eedbb578716c27d95865fe6c097e6c3",
+    "sha": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
     "generator": 3,
     "name": "half-life-3",
     "url": "https://github.com/clickbytes/half-life-3",
     "description": "Round up the suspects: radiocarbon case files for structures that might be the start of life. Research programme, not peer reviewed.",
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "742004da3eedbb578716c27d95865fe6c097e6c3"
+    "read_sha": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8"
   }
 }

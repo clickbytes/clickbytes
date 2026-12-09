@@ -10,21 +10,21 @@ Back to [all domains](../STATUS.md).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
 | [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-08 |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.10.0 | 46 | 5 | 0 | 1 | 2026-12-09 |
-| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.14.0 | 54 | 5 | 0 | 1 | 2026-12-09 |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 1 | 0 | 2026-12-09 |
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-09 |
-| [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-08 |
-| [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-08 |
+| [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-09 |
+| [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-09 |
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 0 | 0 | 2026-12-09 |
-| [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-08 |
+| [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-09 |
 
 ## [SEED](https://github.com/clickbytes/SEED)
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-> The project proposes that behind the measured constants of physics there may be a short list of inputs, the SEED, and that below it one condition on the Higgs field at the Planck scale, the FOUNDATION (λ_H = β_λ = 0), may remove one input and tie the Higgs mass to the top mass. It measures what can be measured about both against random controls and writes predictions down before they are tested. The repository states that no seed has passed an out-of-sample test and that the FOUNDATION remains…
+> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass.
 
-- **Open questions (5):** Will a threshold scan of top pairs at 0.1 GeV decide the sealed top-mass rows E1 and E14?; Which desert filler is correct, given that the data do not choose between a singlet with a vacuum value and the SMASH field, the axion incl…; Which neutrino ordering is right, given that E6 predicts inverted while E7 and E8 predict normal and E15 takes either with Σm of 0.059 or 0…; …
+- **Open questions (5):** Whether any seed candidate can meet the three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness.; What populates the desert below the Planck scale, or whether it is empty, and which candidate the data select.; Which form of the FOUNDATION is correct, given that F2 is not met in the Standard Model alone.; …
 - **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
@@ -41,10 +41,10 @@ Back to [all domains](../STATUS.md).
 
 *axion, vacuum, early universe: three meters for one scalar in the desert.*
 
-> **Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003). Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMA…
+> **H-001 v1, "One tangency point"** (the author, 2026-12-09, D-0010). **Thesis.** If the scalar potential of the desert satisfies FOUNDATION, its quartic form becomes degenerate (touches zero) at exactly one scale mu*. Then the inflationary observables depend on the desert only through mu* and the slope constant c0: near mu* the valley quartic has a double zero, giving the tilt d ln f/dL = 2/L - c0 with L = ln(mu/mu*). The axion scale, the portal, the singlet symmetry and the KSVZ quark reach n_…
 
-- **Last decision** (I-0010, 2026-12-09): C-0051 recorded; Q-0018 answered (no).
-- **Open questions (8):** What is the hypothesis, stated so that an observation could refute it?; Do the sources confirm every number the master prompt states, and where do they differ?; Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?; …
+- **Last decision** (I-0014, 2026-12-09): Q-0005 gets one more row: the running is a test of the whole chain, not a decider between its readings; r remains the decider (C-0054).
+- **Open questions (8):** Do the sources confirm every number the master prompt states, and where do they differ?; Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?; Which future measurement decides which part of the map, and against what sealed prediction?; …
 - **Relations:** imports dessert (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed)
 - **Git submodules:** dessert, SPECIAL-THEORY-OF-OBJECTIVITY
 
@@ -52,9 +52,9 @@ Back to [all domains](../STATUS.md).
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-> The project proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once, with five changes—coordinates, units, reference clock, labelling of a history, and renormalisation scale—treated together. It reads this as a selection rule: an objective theory contains no absolute structure except the causal class, and the theory departs from general relativity in one observable, a composition-dependent drift of v/Λ_QCD called…
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The proposal is that five changes belong together—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—so that an objective theory contains no absolute structure except the causal class, with general relativity as the sector where changes 2 to 5 are frozen and one departure in a composition-dependent drift of v/Λ_QCD (O6). Th…
 
-- **Open questions (5):** Which form of Λ does the theory take: the local form, or the global form with ΔΛ = 0, as laid out in decision O5?; Does ⟨T⟩ count ticks for quantum fields in a general state, and does frame equivalence (E2) hold quantum mechanically?; Do relativistic bound states beyond Dirac–Coulomb, and non-stationary systems, fit E6d?; …
+- **Open questions (5):** Which form of the Λ closure is chosen, the local or the global form (O5)?; Does ⟨T⟩ count ticks for quantum fields in a general state, and can frame equivalence (E2) fail quantum mechanically?; Can the microscopic origin of black-hole entropy be derived, since the entropy is imported?; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 

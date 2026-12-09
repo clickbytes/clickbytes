@@ -5,30 +5,30 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "MOSAIC proposes to discover the optimal boundaries of computing: given workloads, resource limits and a hardware technology envelope, it asks which partition of computational functions into physical and logical modules gives the best feasible tradeoffs, and whether joint algorithm/placement/configuration selection is useful beyond existing design-space exploration. It does not assume that modular, relational or active-memory hardware wins; a monolith is an eligible outcome.",
+  "hypothesis": "MOSAIC proposes to find the partition of computational functions into physical and logical modules that gives the best feasible tradeoffs under workload, resource and technology constraints, while evaluating monolith, chiplets, heterogeneous SoC, replaceable modules, host-plus-accelerator, PIM and adaptive logical active blocks. It hypothesizes that boundary economics is workload- and technology-dependent, that separating logical from physical granularity may improve feasible frontiers, and that joint placement/representation selection may outperform independent choices after search and migration costs. It does not assume that modular, relational or active-memory hardware wins; a monolith is an eligible outcome.",
   "counts": null,
   "claims": [
     {
-      "id": "M00, M01",
+      "id": "M00",
       "path": "README.md",
-      "title": "M00 and M01 passed initial CI controls, for 2/8 gates (25%)",
+      "title": "M00 passed initial CI controls",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository reports that M00 and M01 passed the initial CI controls, giving 2/8 gates (25%) for implementation and bounded acceptance. It states that this is only framework and synthetic partition correctness, not hardware validation."
+      "statement": "M00 passed the initial CI controls, counted as part of 2/8 gates (25%) for implementation and bounded acceptance. The repository states this is framework work only, not hardware validation."
     },
     {
-      "id": "E-0001",
+      "id": "M01",
       "path": "README.md",
-      "title": "E-0001 is a small synthetic exact partition oracle, not hardware evidence",
+      "title": "M01 passed initial CI controls using a synthetic exact partition oracle",
       "type": "summary",
-      "status": "reported",
+      "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository describes its first frozen experiment, E-0001, as a small synthetic exact partition oracle. It explicitly says this is not real hardware evidence."
+      "statement": "M01 passed the initial CI controls, contributing to the same 2/8 gates (25%) result. The first frozen experiment, E-0001, is a small synthetic exact partition oracle and is explicitly not real hardware evidence."
     },
     {
       "id": "H-0001",
@@ -39,7 +39,7 @@
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H-0001 is listed as an unconfirmed hypothesis that boundary economics is workload and technology dependent and that integration or modularity extremes are not universally dominant."
+      "statement": "H-0001 is listed as an unconfirmed hypothesis: boundary economics is workload- and technology-dependent, and integration/modularity extremes are not universally dominant. The repository does not report it as established."
     },
     {
       "id": "H-0002",
@@ -50,7 +50,7 @@
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H-0002 is listed as an unconfirmed hypothesis that separating logical from physical granularity may improve feasible frontiers."
+      "statement": "H-0002 is listed as an unconfirmed hypothesis that separating logical from physical granularity may improve feasible frontiers. No result in the provided text settles it."
     },
     {
       "id": "H-0003",
@@ -61,18 +61,40 @@
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H-0003 is listed as an unconfirmed hypothesis that joint placement/representation selection may outperform independent choices after search and migration costs."
+      "statement": "H-0003 is listed as an unconfirmed hypothesis that joint placement/representation selection may outperform independent choices after search and migration costs. The repository does not report this as checked."
     },
     {
-      "id": "F-06",
+      "id": "M02",
+      "path": "ROADMAP.md",
+      "title": "M02 source audit and dimensional cost model remains open",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "M02, the source audit and dimensional cost model, is an exit criterion and is prerequisite for meaningful chiplet economics. The repository does not report M02 as passed."
+    },
+    {
+      "id": "F-07",
       "path": "research/SOURCES.md",
-      "title": "External prior-art queue was not read in this iteration",
+      "title": "External prior-art queue has not been read",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository lists an external prior-art queue but says those sources were not read in this iteration and that no claims are based on them."
+      "statement": "The external prior-art queue is listed as not read in this iteration, and the repository states that no claims are based on those works."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "No hardware implementation, priority or speedup claim is made",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states no claim to priority, physical implementation, Windows compatibility or hardware speedup. Current evidence is limited to framework and synthetic partition correctness."
     }
   ],
   "overturned": [],
@@ -106,13 +128,13 @@
   ],
   "source": "summary",
   "_index": {
-    "sha": "0bc54db0b95e026c47a5a55d0efdf1703a6a8b30",
+    "sha": "f60a9ca472b1fc8933517e81327eaaad5b92ad79",
     "generator": 3,
     "name": "MOSAIC",
     "url": "https://github.com/clickbytes/MOSAIC",
     "description": "",
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "0bc54db0b95e026c47a5a55d0efdf1703a6a8b30"
+    "read_sha": "f60a9ca472b1fc8933517e81327eaaad5b92ad79"
   }
 }

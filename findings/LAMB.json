@@ -5,33 +5,21 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "LAMB is proposed as an alternative language to Python.",
+  "hypothesis": "LAMB is proposed as an alternative language to PYTHON.",
   "counts": null,
-  "claims": [
-    {
-      "id": "F-01",
-      "path": "README.md",
-      "title": "LAMB is described as an alternative language to Python",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository states that LAMB is an alternative language to PYTHON, adding that \"Nobody likes snakes.\" It provides no further detail or evidence."
-    }
-  ],
+  "claims": [],
   "overturned": [],
   "last_iteration": null,
   "open_questions": [],
   "source": "summary",
   "_index": {
-    "sha": "6e4ad6d0654a35786e29ca0f3e8bcd78bb4f7471",
+    "sha": "96d87a86e721739e5193b55a2a19123761da2755",
     "generator": 3,
     "name": "LAMB",
     "url": "https://github.com/clickbytes/LAMB",
     "description": "",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "6e4ad6d0654a35786e29ca0f3e8bcd78bb4f7471"
+    "read_sha": "96d87a86e721739e5193b55a2a19123761da2755"
   }
 }

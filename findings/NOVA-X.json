@@ -5,180 +5,182 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "NOVA-X proposes observable-directed relational execution: optimizing the work required for a specified observation rather than only executing a fixed instruction sequence. It selects a bounded representation R and reduced evolution U from a verified catalog, with exact persistent reduction sufficient if Q=q∘R and R∘T_a=U_a∘R for all admitted states and inputs, and approximate reductions requiring explicit full-horizon error contracts, numerical assumptions and monitoring.",
+  "hypothesis": "NOVA-X proposes observable-directed relational computation: optimize the work required for a specified observation rather than only executing a fixed instruction sequence. For a declared admissible state space, transition, inputs, observable, horizon, tolerance, invariants and metric, it selects a bounded representation and reduced evolution from a verified catalog; exact reductions are sufficient when the observable factors through the representation and commutes with the transition, while approximate reductions require explicit full-horizon error contracts, numerical assumptions and monitoring.",
   "counts": null,
   "claims": [
     {
-      "id": "X10",
-      "path": "STATUS.md",
-      "title": "Frozen 24-category pilot: soundness held but coverage, parity and specialisation missed targets",
+      "id": "X-H2, X-H3, X-H4 (X10)",
+      "path": "HYPOTHESIS.md",
+      "title": "Cross-domain coverage, parity and specialization targets were not met",
       "type": "summary",
-      "status": "supported",
+      "status": "refuted",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The frozen 24-category pilot ran 6 expressible categories for the Python reference interpreter: soundness held on 205 cases, but coverage was 6/24, parity 0/24 and specialisation 0 categories, so the H2, H3 and H4 targets were missed."
-    },
-    {
-      "id": "X08",
-      "path": "STATUS.md",
-      "title": "Strict six-opcode RTL matched the C reference with no divergences and passed mutants and formal properties",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Strict six-opcode RTL matched the C reference over 1,182,755 compared steps with 0 divergences, caught 8/8 RTL mutants, and satisfied an inductive proof of listed properties. It is synthesizable RTL only, with no fabricated hardware and no timing or area result."
-    },
-    {
-      "id": "X09",
-      "path": "STATUS.md",
-      "title": "Gather-reduce engine was bit-exact and used 8.35x fewer cycles than a matched-bus PicoRV32",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The fixed-function gather-reduce engine was bit-exact against an oracle on 500 matrices, caught 6/6 mutants, and used 8.35x fewer cycles than a matched-bus PicoRV32 fast core on one sparse multiply-accumulate loop. Most of the gain is attributed to removed instruction fetch; the protocol was written after the first run and no formal proof is given."
-    },
-    {
-      "id": "X06",
-      "path": "STATUS.md",
-      "title": "Certified support truncation passed on a linear stencil but a cached Green kernel beats repeated queries",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "REL-REFINE passed on a linear symmetric 1D stencil with 39,216 cases plus a mutation-power check: certified support truncation was never violated and used 0.33x the exact-cone work, but a cached Green kernel beats it on repeated queries and online recovery can cost more than the exact cone. Spatial coarsening was not attempted."
+      "statement": "After gates X00–X11, the frozen 24-category pilot ran 6 expressible categories and soundness held on 205 cases, but coverage was 6/24 against a 20/24 target, parity was 0/24 against a 20/24 target, and specialisation was 0 categories against a three-category target for the Python reference interpreter. The repository records H2 and H3 as not met and H4 as not met with energy untested; H1 holds for the finite pilot."
     },
     {
       "id": "X07",
-      "path": "STATUS.md",
-      "title": "RESOLVE selector beat fixed policies on the heat catalog but was not supported on the graph catalog",
+      "path": "README.md",
+      "title": "Calibrated RESOLVE selector helped on the heat catalog but not on the graph catalog",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "RESOLVE's calibrated selector beat fixed policies on the heat catalog with held-out geometric-mean regret 1.05, but was not supported on the graph catalog, where probing loses to a fixed choice. Wall-clock results are noisy."
+      "statement": "RESOLVE passed with a calibrated selector that beats fixed policies on the heat catalog (held-out regret 1.05) but not on the graph catalog, where probing loses to a fixed choice; wall-clock results are described as noisy."
     },
     {
-      "id": "X02",
-      "path": "STATUS.md",
-      "title": "Finite REL-QUOTIENT correctness passed but timing was negative",
+      "id": "X06",
+      "path": "README.md",
+      "title": "Certified support truncation used 0.33x the exact-cone work but was dominated by a cached Green kernel",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Finite REL-QUOTIENT correctness passed an exhaustive bounded test, but the timing result was negative: a validation-matched comparison reduced the slowdown from 2.2x to 1.2x, a persistent minimal machine reached parity at 0.97-0.99x, caching gave at most 1.16x, no speed advantage was found, and setup break-even was 84k-224k queries. The X02-H variant matched Moore and the brute-force oracle on 9,298 cases and removed setup cost on a chain (32x), without changing the X02 conclusions."
+      "statement": "REL-REFINE passed on a linear symmetric stencil: a certified support truncation was never violated and used 0.33x the exact-cone work, but a cached Green kernel beats it on repeated queries and online recovery can cost more than the exact cone. The repository says spatial coarsening was not attempted."
     },
     {
-      "id": "X05",
+      "id": "X05, X05b",
       "path": "STATUS.md",
-      "title": "REL-DELTA passed graph and event tests, but a bitset baseline was 3.7x to 270x faster on four graph workloads",
+      "title": "REL-DELTA passed correctness tests but a bitset-reuse baseline was 3.7x to 270x faster on four graph workloads",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "REL-DELTA passed bounded dynamic graph and event tests against full recompute and strong incremental baselines, with measured positive and negative cost regimes, but it is not integrated into URF. A bitset-reuse dynamic-closure baseline (X05b) was 3.7x to 270x faster than REL-DELTA on four graph workloads, weakening the graph-reachability advantage claim while leaving X05 correctness unaffected."
+      "statement": "REL-DELTA passed bounded dynamic graph and event tests against full recompute and incremental baselines, but timing is workload-dependent and does not establish superiority. A bitset-reuse dynamic-closure baseline was 3.7x to 270x faster than REL-DELTA on four graph workloads, which the repository says weakens the graph-reachability advantage claim without affecting X05 correctness."
+    },
+    {
+      "id": "X09",
+      "path": "README.md",
+      "title": "Fixed-function gather-reduce engine was bit-exact and used 8.35x fewer cycles than a matched-bus PicoRV32 fast core",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The engine was bit-exact against an oracle on 500 matrices and used 8.35x fewer cycles than a matched-bus PicoRV32 on a sparse multiply-accumulate loop, with most of the gain attributed to removed instruction fetch. The repository notes the protocol was written after the first run and has no formal proof."
+    },
+    {
+      "id": "X08",
+      "path": "README.md",
+      "title": "Strict six-opcode RTL matched the C reference over 1,182,755 compared steps",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The strict RTL core matched the C reference with 0 divergences over 1,182,755 compared steps, caught 8/8 mutants and passed an inductive proof of listed properties. It is synthesizable RTL only, with no fabricated hardware and no timing or area result."
+    },
+    {
+      "id": "X11",
+      "path": "README.md",
+      "title": "Pre-layout sky130hd estimate put the engine at about a quarter of PicoRV32 fast area, without place-and-route or signoff",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The open-PDK synthesis-level estimate gives the engine 29,700 um^2 versus 116,437 um^2 for PicoRV32 fast; delays are ABC combinational bounds and energy is assumption-labelled accounting. No place-and-route, signoff timing or measured energy was produced."
+    },
+    {
+      "id": "X02, X02-opt",
+      "path": "STATUS.md",
+      "title": "Finite REL-QUOTIENT correctness passed but no speed advantage was found",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Finite REL-QUOTIENT correctness passed exhaustive bounded tests, but timing was negative; against a validation-matched baseline the X02 slowdown fell from 2.2x to 1.2x, a persistent minimal machine reached parity (0.97–0.99x) and caching gave at most 1.16x, with the no-redundancy control showing the same parity. The repository concludes that no speed advantage of the quotient was found, with setup break-even at 84k–224k queries."
     },
     {
       "id": "X03",
-      "path": "STATUS.md",
-      "title": "Exact rational center-of-mass reduction passed in a bounded discrete model",
+      "path": "README.md",
+      "title": "Exact rational center-of-mass reduction passed bounded positive and negative controls",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Exact rational center-of-mass reduction passed in a bounded discrete model, with uniform-force positive controls and nonuniform-force and internal-observable negative controls passing."
+      "statement": "Exact rational center-of-mass reduction passed uniform-force positive controls and nonuniform-force and internal-observable negative controls in a bounded discrete model; the repository describes it as an exact prototype with a caller-declared guard."
     },
     {
       "id": "X04",
-      "path": "STATUS.md",
+      "path": "README.md",
       "title": "Bounded typed URF0 interpreter passed four independent kernel families",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "A bounded typed URF0 interpreter passed four independent kernel families: dense/CSR/affine domains with BFS, GEMM, stencil and pair-force oracles. The loops are host-driven."
-    },
-    {
-      "id": "X11",
-      "path": "STATUS.md",
-      "title": "Pre-layout sky130hd estimate gives the engine about a quarter of PicoRV32 fast area",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A pre-layout sky130hd synthesis estimate gives the engine 29,700 um^2 versus 116,437 um^2 for PicoRV32 fast, about a quarter of the area. Delays are ABC combinational bounds and energy is assumption-labelled accounting, with no place-and-route, signoff timing or measured energy."
+      "statement": "The typed bounded interpreter covered dense/CSR/affine domains and gather/apply/reduce/snapshot, passing independent BFS, GEMM, stencil and pair-force oracles. The repository notes that loops are host-driven."
     },
     {
       "id": "X01",
-      "path": "README.md",
-      "title": "Inherited ASM-002 campaign reproduced with 20,000 programs and 0 divergences",
+      "path": "REPRODUCE.md",
+      "title": "Inherited ASM-002 C/Assembly campaign reproduced with 0 divergences",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The inherited ASM-002 C/ASM campaign was reproduced in NOVA-X CI twice: 20,000 generated programs and 300,874 state comparisons with 0 divergences. This is not an independently designed replication."
+      "statement": "The inherited suite reproduced 20,000 generated programs and 300,874 state comparisons with 0 divergences between C and Assembly in NOVA-X CI. The repository states this is not an independently designed replication."
     },
     {
-      "id": "P04",
-      "path": "research/pca/architect/P04_REPORT.md",
-      "title": "PCA calibrated selector S1 was a negative result against static and estimator choices",
+      "id": "PCA P02",
+      "path": "research/pca/architect/P02_REPORT.md",
+      "title": "PCA P02 bounded microcode reference matched an independent oracle over 34,599 full-state comparisons",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "PCA P04's calibrated selector S1 did not beat the static choice or the P03 estimator: at R=1, geometric-mean total cost relative to per-pattern best was 8.87 for S1, 5.89 for the estimator and 1.37 for static. The report calls it a negative result."
+      "statement": "The P02 semantic reference and independent oracle matched over 34,599 full-state comparisons from 3,000 random machines and 32,040 single-step executions, with 8/8 mutants detected. The repository records this as a bounded microcode reference separate from the core gates, with WAIT and WAKE deferred to P03."
     }
   ],
-  "overturned": [],
+  "overturned": [
+    "X-H2, X-H3, X-H4 (X10)"
+  ],
   "last_iteration": null,
   "open_questions": [
     {
       "id": "",
-      "title": "Can one fixed bounded execution contract support at least 20 of 24 frozen categories without hidden host computation or domain-specific core semantic changes?",
+      "title": "Can the H2-H4 cross-domain coverage, parity and specialization targets be reached?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can any interpreter or hardware variant reach at least 20/24 categories at no more than 1.25x a strong matched baseline?",
+      "title": "Can REL-REFINE move beyond the linear symmetric 1D stencil (spatial coarsening) and beat a cached Green kernel on repeated queries?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can any hardware mechanism show a cost advantage over strong conventional hardware on the same reductions beyond the one loop shape?",
+      "title": "Can REL-DELTA be integrated into URF and beat bitset-reuse dynamic-closure baselines?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can REL-REFINE spatial coarsening or other variants overcome the cached Green kernel for repeated homogeneous queries?",
+      "title": "Can RESOLVE beat fixed policies on the graph catalog with stable wall-clock results?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Will any independent party replicate the results, and can PCA novelty be established by a full-text prior-art audit?",
+      "title": "Can independent replication and a full-text audit establish the results and novelty, and can hardware claims be extended to place-and-route, signoff timing and measured energy?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "d1cf0462cb45f314c5e658522c4df6cb440205be",
+    "sha": "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac",
     "generator": 3,
     "name": "NOVA-X",
     "url": "https://github.com/clickbytes/NOVA-X",
     "description": "",
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "d1cf0462cb45f314c5e658522c4df6cb440205be"
+    "read_sha": "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac"
   }
 }

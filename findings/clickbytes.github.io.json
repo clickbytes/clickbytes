@@ -1,0 +1,70 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "clickbytes.github.io",
+  "repository": "https://github.com/clickbytes/clickbytes.github.io",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "The project states that it contains only redirects: THEORY-OBJECTIVITY was renamed SPECIAL-THEORY-OBJECTIVITY on 2026-12-09, and old addresses are sent to the new site because GitHub Pages does not follow repository renames.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "F-01",
+      "path": "README.md",
+      "title": "THEORY-OBJECTIVITY was renamed SPECIAL-THEORY-OBJECTIVITY on 2026-12-09",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that THEORY-OBJECTIVITY was renamed SPECIAL-THEORY-OBJECTIVITY on 2026-12-09. It gives no further detail or evidence for the rename."
+    },
+    {
+      "id": "F-02",
+      "path": "README.md",
+      "title": "Old addresses are redirected to the new site",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that THEORY-OBJECTIVITY/index.html and 404.html send the old addresses to the new site. It states that GitHub Pages does not follow repository renames."
+    },
+    {
+      "id": "F-03",
+      "path": "README.md",
+      "title": "The repository contains only redirects",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that the repository contains only redirects. It does not state any research result."
+    },
+    {
+      "id": "F-04",
+      "path": "CREDITS.md",
+      "title": "No third-party material is held and no other work is named",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "CREDITS.md states that no third-party material is held in the repository and that no other work is named. It states that the repository holds only redirect pages."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [],
+  "source": "summary",
+  "_index": {
+    "sha": "5c3bbf6e294bbb59554253e9df318b919eed8aaf",
+    "generator": 3,
+    "name": "clickbytes.github.io",
+    "url": "https://github.com/clickbytes/clickbytes.github.io",
+    "description": "Redirects for renamed project sites of clickbytes",
+    "pushed": "2026-12-09",
+    "stale": false,
+    "read_sha": "5c3bbf6e294bbb59554253e9df318b919eed8aaf"
+  }
+}

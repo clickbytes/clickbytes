@@ -520,13 +520,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "3fc20073beeb97d860663a259b36b970fadd8914",
+    "sha": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
     "generator": 3,
     "name": "FORMULA-OF-LIFE",
     "url": "https://github.com/clickbytes/FORMULA-OF-LIFE",
     "description": "One balance equation for organised matter, and the threshold R = r*q*tau at which it keeps itself. A research compendium of the clickbytes lab, with an interactive maquette.",
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "3fc20073beeb97d860663a259b36b970fadd8914"
+    "read_sha": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168"
   }
 }

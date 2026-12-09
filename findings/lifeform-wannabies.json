@@ -188,13 +188,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "ffcbfc5be2adb0f3c25423c67d29832dcde2550e",
+    "sha": "2f436f2a38fcc695bba410653a48744425a57473",
     "generator": 3,
     "name": "lifeform-wannabies",
     "url": "https://github.com/clickbytes/lifeform-wannabies",
     "description": "Projekt LIFE. Czy życie nadal powstaje na Ziemi? Przegląd badań i analiza danych o mikrożelach, dziedziczeniu i zapisie kopalnym.",
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "ffcbfc5be2adb0f3c25423c67d29832dcde2550e"
+    "read_sha": "2f436f2a38fcc695bba410653a48744425a57473"
   }
 }
