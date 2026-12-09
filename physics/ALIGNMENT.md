@@ -57,3 +57,18 @@ These cross-repository facts are a working case for MATTER:
 - type 1 (a convention: the end scale; the meaning of "empty").
 
 It is recorded there as `reviews/2026-12-09-physics-alignment.md`, an input to Q-0028 and Q-0031.
+
+## 5. Update after AVED 0.5.0 and 0.6.0 (2026-12-09)
+
+AVED released 0.2.0 to 0.6.0 today; read from its README and the report of its session.
+
+| AVED result | What it touches elsewhere | Action |
+|---|---|---|
+| Λ_I against SMASH (C-0011) is still `computed`, not explained, after six versions | AVED's own V2 jump and its sealed predictions (`sealed/PREDICTIONS-2026-12.md`) are computed with the same dessert engine | still **priority 1** (§2 item 1). The seal should say that it rests on an engine whose Λ_I disagrees with SMASH by 1.6 decades |
+| CI does not install numpy, so the numerical tests are skipped there; only local `build.py --test` runs them | every "green CI" statement about AVED | add numpy (and scipy if used) to `ci.yml`; until then, cite AVED results as "tested locally" |
+| Hamada et al. reproduced (N, ξ within 1 to 2 %), Gialamas et al. first-order shifts within 2 to 5 %; the McDonald table failed twice | none outside AVED | none; the first test of the chain against numbers it did not write |
+| Novelty (D-0005): the mathematics of the chain is published; AVED's own part is the V2 criterion on the SMASH valley, the hyperbola shift and the forward chain | MATTER issue #56 (Q-0031): a case of "pages of mathematics, a small structural statement" | cite as a case there |
+| Against data, the Einstein end is 2.6 to 3.6 σ off in n_s, but **only in data sets that include DESI**; Planck 2018 alone: 0.0 to 0.1 σ | world A (critical Higgs inflation) predicts a similar n_s (from memory, to check), so it is under the same pressure. The data then favour prescription I, the Jordan end: the Ω question of JUNCTION.md | add to the three-worlds table (§2 item 6): n_s separates prescriptions, not worlds, and only if DESI is trusted |
+| Neutrino Yukawas lower r by up to 11 % (Jordan end); the V2 solver finds no root beyond y4 = 0.004 to 0.007 (Q-0015 asks whether that is the solver or V2) | THEORY-OF-OBJECTIVITY L11 needs y_N = 0.27 for F2; dessert P5's seesaw window. **If y4 means y⁴, the bracket ends at y ≈ 0.25 to 0.29, around L11's 0.27** | check what y4 denotes in AVED C-0044 before anything else; if it is y⁴, Q-0015 decides whether F2 with two residents and V2 can hold together |
+| The KSVZ quark in the running of α_s: 0.4 to 4.3 times the α_s error, depending on its mass (T-0019; needs a dessert patch) | dessert engine (α_s runs the top Yukawa, so it moves D and Λ_I) in world C only | patch for dessert, with the owner's consent |
+| The sealed file's hash is not published | the seal has no anchor outside AVED | the author decides; publishing it in this workspace's LOG is enough |

@@ -162,3 +162,7 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 ## 2026-12-09: MATTER use-case issues
 
 - clickbytes/MATTER issues #45 to #60 (labels `use-case`, `lab-case`, `beyond-lab`) and the pinned overview #61: sixteen problems a full MATTER would solve. Twelve arose in the lab: stale shared facts, conventions, absence within a search scope, circular evidence, the wrong object, shared lineage, disagreeing computations (Λ_I), stale agents, lost artefacts, failed instruments, two senses of "empty", structure behind pages of mathematics. Four lie beyond it: replication, systematic reviews, standards, AI teams. Each names where the problem happened, what MATTER would do, and the baseline test that decides it; none claims that MATTER is already better than a plain registry.
+
+## 2026-12-09: ALIGNMENT.md after AVED 0.5.0 and 0.6.0
+
+- `physics/ALIGNMENT.md` §5: AVED's new results set against the other repositories. Λ_I is still unexplained, and the seal rests on the same engine. AVED's CI skips the numerical tests (no numpy). The n_s tension appears only with DESI and presses world A as well, so it separates prescriptions, not worlds. AVED's Yukawa bracket (Q-0015) may coincide with THEORY-OF-OBJECTIVITY L11's y_N = 0.27; this needs a check of what y4 denotes. The KSVZ quark in α_s needs a dessert patch.
