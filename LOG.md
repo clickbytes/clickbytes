@@ -152,3 +152,9 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - `reviews/2026-12-09-lab-cases.md`: 12 kinds of knowledge problem found across 31 workspace repositories (keyword search and samples). Queue: Q-0027 (absent within a search scope; fate-of-carbon, recurrent-abiogenesis-supplement, GERG), Q-0028 (convention dependence; physics and radiocarbon), Q-0029 (shared lineage; NICEIL), Q-0030 (what a value is about; half-life-3), Q-0031 (pages of mathematics, small structural statement; AVED first).
 - The Tare design (repository `clickbytes/tare`, withdrawn) is kept in MATTER as `reviews/2026-12-09-tare-proposal.md`; the repository itself still waits for deletion (needs the `delete_repo` scope).
 - Merged clickbytes#8 (MODELS-ABC) and clickbytes#9 (JUNCTION, LOG conflict resolved by keeping both entries).
+
+## 2026-12-09: aligning SEED, dessert, AVED and ToO
+
+- `physics/ALIGNMENT.md`: one owner per shared fact (FOUNDATION forms, "empty", top inputs, Λ_I, seesaw window, axion window, E15, P14 to P20, the three worlds), the conflicts, and an ordered update list. Highest priority: the instability scale (AVED C-0011: dessert engine 1.48 × 10¹¹ GeV against SMASH's printed 6.5 × 10¹² at the same inputs; AVED gate G1 failed) and landing dessert P14 to P20 with the P20 correction.
+- Review of an outside analysis ("empty desert + FOUNDATION = Shaposhnikov's programme"): two errors (heavy N below about 10^13.5 GeV are invisible to the meter, so the νMSM is not forced; E15 assumes the νMSM rather than confirming it), two overstatements (the read-out can supply about 0.5 of 1.8 GeV; the Salvio record in the workspace is about axions and right-handed neutrinos). Three worlds instead of two. Recorded in ALIGNMENT.md §1 and §2.
+- MATTER: the same facts recorded as `reviews/2026-12-09-physics-alignment.md` (input to Q-0028 and Q-0031).
