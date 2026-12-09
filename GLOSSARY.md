@@ -8,7 +8,7 @@ One meaning per term. A project that uses a term in another sense says so where 
 |---|---|---|
 | **SEED** | The question whether the measured constants follow from a short list of inputs (the seed), and the repository that measures what can be measured about it against random controls. | [SEED](https://github.com/clickbytes/SEED), `docs/seed-function.md` |
 | **the seed** (λ in `seed-function.md`) | The initialising parameter of the inverse problem O_k = F_k(λ; K). Written λ there and nowhere else; the Higgs quartic is λ_H. | [SEED](https://github.com/clickbytes/SEED), `docs/seed-function.md` section 1 |
-| **FOUNDATION** | The condition on the Higgs sector at the Planck scale: λ_H(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2). A postulate (O4 of THEORY-OF-OBJECTIVITY), known from Shaposhnikov and Wetterich 2009 and, for λ, Froggatt and Nielsen 1995. In the Standard Model alone F1 fixes the top mass (SEED rows E1 and E14) and F2 then fails by a small amount. With a resident that meets F1, F2 is still not met and adds no condition, so F1 and F2 together predict no mass (DESSERT P9, P10). It is the only relation between two inputs in SEED with a mechanism. The one-page statement, with what follows and what does not, is SEED's `docs/foundation.md`. | [SEED](https://github.com/clickbytes/SEED), `docs/foundation.md`; [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY), `docs/theory.md` O4 |
+| **FOUNDATION** | The condition on the Higgs sector at the Planck scale: λ_H(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2). A postulate (O4 of SPECIAL-THEORY-OF-OBJECTIVITY), known from Shaposhnikov and Wetterich 2009 and, for λ, Froggatt and Nielsen 1995. In the Standard Model alone F1 fixes the top mass (SEED rows E1 and E14) and F2 then fails by a small amount. With a resident that meets F1, F2 is still not met and adds no condition, so F1 and F2 together predict no mass (DESSERT P9, P10). It is the only relation between two inputs in SEED with a mechanism. The one-page statement, with what follows and what does not, is SEED's `docs/foundation.md`. | [SEED](https://github.com/clickbytes/SEED), `docs/foundation.md`; [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY), `docs/theory.md` O4 |
 | **the desert** | The range of energies between the top quark (173 GeV) and the Planck scale (about 10¹⁹ GeV) in which no particle beyond the Standard Model has been found. "Empty" means that the total transfer D of everything in it to λ_H is smaller than the budget B = 0.0019. | [DESSERT](https://github.com/clickbytes/dessert), `CHARTER.md` |
 | **DESSERT** | The repository that studies the desert. The spelling differs on purpose: *dessert* is the repository, *desert* is what it looks for. | [DESSERT](https://github.com/clickbytes/dessert), `README.md` |
 | **the meter** | The reading of D from the top mass, if the FOUNDATION holds: D = −λ_SM(M_Pl). The current reading and its error budget are computed in DESSERT study P7 (with the 2026 PDG average of the Monte Carlo mass: about +0.010, five budgets); the charter's first estimate was +0.009 ± 0.005. The number depends on which top mass is used. | DESSERT `studies/P7-meter/REPORT.md`; `CHARTER.md` section 3 |
@@ -35,10 +35,10 @@ The same letters mean different things in different projects. Always write the p
 | E15 | the neutrino-sector row, reserved in SEED's plan and sealed in DESSERT (`sealed/E15.md`, study P5); not listed in SEED's `docs/predictions.md` | DESSERT |
 | F001 to F008 | SEED's findings | SEED |
 | P1 to P12 | DESSERT's studies (P1 to P8 are the work packages of the charter; later ones were added by decisions) | DESSERT |
-| F1, F2 | the two conditions of the FOUNDATION | THEORY-OF-OBJECTIVITY, DESSERT |
-| D1 to D4, E1 to E7, S1 to S4, … | propositions proved in `proofs/`; **not** SEED's rows and **not** decision records | THEORY-OF-OBJECTIVITY |
+| F1, F2 | the two conditions of the FOUNDATION | SPECIAL-THEORY-OF-OBJECTIVITY, DESSERT |
+| D1 to D4, E1 to E7, S1 to S4, … | propositions proved in `proofs/`; **not** SEED's rows and **not** decision records | SPECIAL-THEORY-OF-OBJECTIVITY |
 | C-NNNN, Q-NNNN, D-NNNN, S-NNNN, I-NNNN, T-NNNN | claim, question, decision, source, iteration, task records | every compendium built on research-boilerplate |
-| O1 to O6 | postulates of THEORY-OF-OBJECTIVITY | THEORY-OF-OBJECTIVITY |
+| O1 to O6 | postulates of SPECIAL-THEORY-OF-OBJECTIVITY | SPECIAL-THEORY-OF-OBJECTIVITY |
 
 ## Reading levels
 

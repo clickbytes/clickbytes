@@ -21,7 +21,7 @@ Model C, the carrier, is this repository's construction (an inference, not a res
 objectivist reading (time carried by mass, units a matter of description) leaves every relativistic observable
 unchanged except Newton's constant.
 
-Nothing here is fitted. q_A is DD eqs. 73 to 75 (as in THEORY-OF-OBJECTIVITY proofs/core_numbers.py); the bound on
+Nothing here is fitted. q_A is DD eqs. 73 to 75 (as in SPECIAL-THEORY-OF-OBJECTIVITY proofs/core_numbers.py); the bound on
 eps is MICROSCOPE's (Touboul et al. 2022), computed as in ToO N2.
 """
 

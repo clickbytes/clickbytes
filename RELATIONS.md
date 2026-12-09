@@ -146,7 +146,7 @@ flowchart LR
 | Mass Confusion | sibling-of | Quasars | Its fourth paradox is matter that has collapsed into black holes; its T-0004 asks whether the quasars repository is the home of that work. |
 | GERG | sibling-of | BABE | Both reconstruct the state of matter on galactic scales from observations; GERG names BABE only as a language precedent today. |
 | AVED | imports | DESSERT | AVED holds dessert as a read-only submodule and takes its meter D, the ledger and P10 (SMASH) as inputs. |
-| AVED | imports | SPECIAL-THEORY-OF-OBJECTIVITY | AVED holds THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive). |
+| AVED | imports | SPECIAL-THEORY-OF-OBJECTIVITY | AVED holds SPECIAL-THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive). |
 | time-will-tell | imports | HRCM (time-matters) | Candidate A, the rest phase of a massive particle (D1-071, D1-099); a submodule on version/0.1. |
 | time-will-tell | imports | DESSERT | Candidate B, the axion phase; P10 leaves the axion mass free. A submodule on version/0.1. |
 | time-will-tell | imports | SPECIAL-THEORY-OF-OBJECTIVITY | The Compton phase (P1) and the bounds on ultralight fields (O6, N7 to N10). A submodule on version/0.1. |

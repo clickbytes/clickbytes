@@ -31,7 +31,7 @@ Each agent works in a fresh clone under `D:\work\run\<repo>`, follows that repos
 | Agent | Repository | Task (node) | Gate fixed before the run | Merge |
 |---|---|---|---|---|
 | 1 | **AVED** | I1: the instability scale. Read 1307.3536 (dessert's note `literature/1307.3536.md`, then the source) for the definition and the printed value of Λ_I. Compute both definitions with the engine: where λ(μ) crosses zero, and where the effective potential does. Then compare with SMASH's 6.5e12 GeV. Also open the pull request from `research/ci-analyses` (T-0020). | reproduce the value Buttazzo et al. print at their reference point, within a tolerance written in the plan | an iteration branch, through the release tool; merged by the manager if CI passes, including the analyses suite |
-| 2 | **THEORY-OF-OBJECTIVITY** | F1: L11 again, with tangency in place of F1 and F2 at M_Pl. Use `archive/handover/seed_lambda/seed_lambda.py` (seconds per point). Question: does a value of y_N still appear, and where? | `seed_lambda.py` reproduces L11's y_N = 0.27 under the old conditions before the new run | research branch; merged by the manager (a new result, marked as computed and conditional) |
+| 2 | **SPECIAL-THEORY-OF-OBJECTIVITY** | F1: L11 again, with tangency in place of F1 and F2 at M_Pl. Use `archive/handover/seed_lambda/seed_lambda.py` (seconds per point). Question: does a value of y_N still appear, and where? | `seed_lambda.py` reproduces L11's y_N = 0.27 under the old conditions before the new run | research branch; merged by the manager (a new result, marked as computed and conditional) |
 | 3 | **dessert** | I2: list every number in dessert that rests on Λ_I = 4.0e10 GeV (P10, P14, P15, the PQ window). For each, say how it would move if Λ_I moved by one decade or by 1.6 decades (estimate only, no rerun). | none (an audit) | **patch only**: files in `physics/dessert/suppl/`; the owner applies |
 | 4 | **SEED** | Audit SEED's sealed rows (E1 to E15) against the tree. For each row: which world it tests, which form of FOUNDATION it assumes, and whether it rests on Λ_I. Then update `handoff.md` to the state of 2026-12-09. | none | documentation; merged by the manager |
 | 5 | **MATTER** | K1: iteration on Q-0029 (shared lineage, NICEIL against AME2020), against a recursive query and Datalog, with the rule of I-0027 | the prediction committed before `run.py` | through the release tool; merged by the manager if CI passes |
@@ -87,7 +87,7 @@ An agent that has not finished by minute 35 stops where it is, and its report sa
 
 1. Whatever I1 leaves open about the instability scale.
 2. The mechanism of μ* and r in AVED, with the 2/L check (W4a), predicted before the run.
-3. The two-field potential along the valley (P): the Ω question shared with THEORY-OF-OBJECTIVITY's carrier.
+3. The two-field potential along the valley (P): the Ω question shared with SPECIAL-THEORY-OF-OBJECTIVITY's carrier.
 4. The three worlds as a sealed table (W), with the measurement that decides each pair.
 5. If F1 keeps a mass: a sealed prediction of M_N from tangency, scored by Σm_ν and leptogenesis.
 6. The author's: landing dessert P14 to P20, and the verdict of MATTER's criterion 4.
