@@ -69,6 +69,72 @@ AVED released 0.2.0 to 0.6.0 today; read from its README and the report of its s
 | Hamada et al. reproduced (N, ξ within 1 to 2 %), Gialamas et al. first-order shifts within 2 to 5 %; the McDonald table failed twice | none outside AVED | none; the first test of the chain against numbers it did not write |
 | Novelty (D-0005): the mathematics of the chain is published; AVED's own part is the V2 criterion on the SMASH valley, the hyperbola shift and the forward chain | MATTER issue #56 (Q-0031): a case of "pages of mathematics, a small structural statement" | cite as a case there |
 | Against data, the Einstein end is 2.6 to 3.6 σ off in n_s, but **only in data sets that include DESI**; Planck 2018 alone: 0.0 to 0.1 σ | world A (critical Higgs inflation) predicts a similar n_s (from memory, to check), so it is under the same pressure. The data then favour prescription I, the Jordan end: the Ω question of JUNCTION.md | add to the three-worlds table (§2 item 6): n_s separates prescriptions, not worlds, and only if DESI is trusted |
-| Neutrino Yukawas lower r by up to 11 % (Jordan end); the V2 solver finds no root beyond y4 = 0.004 to 0.007 (Q-0015 asks whether that is the solver or V2) | THEORY-OF-OBJECTIVITY L11 needs y_N = 0.27 for F2; dessert P5's seesaw window. **If y4 means y⁴, the bracket ends at y ≈ 0.25 to 0.29, around L11's 0.27** | check what y4 denotes in AVED C-0044 before anything else; if it is y⁴, Q-0015 decides whether F2 with two residents and V2 can hold together |
+| Neutrino Yukawas lower r by up to 11 % (Jordan end); the V2 solver finds no root beyond y4 = 0.004 to 0.007 (Q-0015 asks whether that is the solver or V2) | **Corrected 2026-12-09 after reading AVED C-0044:** y4 = ΣY⁴/(16π² λ_σ(m_ρ)), so the bracket is Y⁴ ≲ 0.6 to 1.1 × λ_σ; it is a bound relative to the inflaton's quartic, not Y ≈ 0.27. The earlier remark here, that it might coincide with THEORY-OF-OBJECTIVITY L11's y_N = 0.27, was wrong: L11's singlet has λ_S = 0.1 and is a different resident. What it does touch: with a small λ_σ the heavy neutrinos are light (M_N = Y v_σ/√2), which is the leptogenesis question of Q-0015 | Q-0015 in AVED; state Y and M_N at the sealed points |
 | The KSVZ quark in the running of α_s: 0.4 to 4.3 times the α_s error, depending on its mass (T-0019; needs a dessert patch) | dessert engine (α_s runs the top Yukawa, so it moves D and Λ_I) in world C only | patch for dessert, with the owner's consent |
 | The sealed file's hash is not published | the seal has no anchor outside AVED | the author decides; publishing it in this workspace's LOG is enough |
+
+## 6. Checklist: what to fill in, by repository (2026-12-09)
+
+Order inside each repository is the order of work. "Blocked by" names what must come first.
+
+### AVED (releases by iteration; another session works there)
+
+| # | What | Where | Blocked by |
+|---|---|---|---|
+| A1 | Explain Λ_I: dessert engine 1.48 × 10¹¹ against SMASH's 6.5 × 10¹² GeV. Gate: Λ_I of Buttazzo et al. at their reference point | new iteration on C-0011 | none |
+| A2 | Install numpy in CI so the numerical tests run | `.github/workflows/ci.yml` | none |
+| A3 | Note beside the seal: it rests on an engine whose Λ_I is unexplained (a note; the sealed file is not touched) | `sealed/README.md` | none |
+| A4 | Q-0015: is the end of the Yukawa bracket the solver or V2; give Y and M_N at the sealed points; read SMASH's leptogenesis section | iteration on Q-0015 | A1 |
+| A5 | Three worlds (A literal, B by the meter, C populated) with the deciding measurements; n_s separates prescriptions, and only with DESI | Q-0005 or HYPOTHESIS.md | none |
+| A6 | KSVZ quark in the engine (T-0019) | patch for dessert | A1, owner's consent |
+| A7 | T-0003: bring in the S0 and S0b runs | `analysis/` | none |
+| A8 | Publish the seal's hash | clickbytes `LOG.md` | the author's word |
+
+### dessert (the owner works locally; patches only)
+
+| # | What | Where | Blocked by |
+|---|---|---|---|
+| D1 | Land P14 to P20 | `studies/` | the owner |
+| D2 | P20: the bound r < 3 × 10⁻⁸ assumes the barrier at Λ_I with the measured top | P20 report | D1 |
+| D3 | E15: note that its premise comes from the νMSM, so it tests world A only | `sealed/E15.md` (note; seal unchanged) | none |
+| D4 | "F1 and F2 together predict no mass" holds for one resident; say so | README, OWNER, P9, P10 | none |
+| D5 | Engine fix for Λ_I, if A1 finds the fault there; then every number resting on Λ_I = 4.0 × 10¹⁰ (P10, P14, P15, P20) | engine, reports | A1 |
+
+### SEED
+
+| # | What | Where | Blocked by |
+|---|---|---|---|
+| S1 | FOUNDATION in four forms (F1 at an end point, F2 at an end point, tangency, V2); which is invariant under the end scale | `docs/foundation.md` | none |
+| S2 | The SMASH row (window up to 4.0 × 10¹⁰ GeV): mark as pending Λ_I | `docs/foundation.md` | none (update after A1) |
+| S3 | E15 pointer: add the νMSM note | `docs/predictions.md` | D3 |
+
+### THEORY-OF-OBJECTIVITY
+
+| # | What | Where | Blocked by |
+|---|---|---|---|
+| T1 | L11 (y_N = 0.27, M_N = 4.5 × 10¹³ GeV): conditional on F2 at an end point | `docs/theory-space.md` | none |
+| T2 | README item 5 and `pq_window.py` (m_ρ ≤ 4.4 × 10¹⁰ GeV): pending Λ_I | README, archive note | none (update after A1) |
+| T3 | Proposal: the objective form of FOUNDATION is tangency | PR for the author's decision | S1 |
+
+### Workspace (clickbytes/clickbytes)
+
+| # | What | Where | Blocked by |
+|---|---|---|---|
+| W1 | Fork (a) (axion 0.02 to 0.3 µeV) superseded by 50 to 200 µeV; add the three worlds; point to this note | `physics/DESERT.md` | none |
+| W2 | Section 1 of this note: AVED is at 0.6.0 | `physics/ALIGNMENT.md` | none |
+| W3 | Seal hash | `LOG.md` | A8 |
+
+### MATTER
+
+| # | What | Where | Blocked by |
+|---|---|---|---|
+| M1 | AVED's novelty verdict (D-0005 there) as a case | issue #56 | none |
+| M2 | Λ_I as the working case of "two computations disagree" | issue #51 | A1 gives the answer key |
+| M3 | Next iteration: Q-0027 | `version/0.29` | the author starts the agent |
+
+### Decisions that are the author's
+
+- big-unknown: a GitHub repository or not.
+- AVED 0.7 (the valley in two fields): recommended after A1, A2 and A4.
+- Publishing the seal's hash (A8).
+- Landing dessert P14 to P20 (D1).

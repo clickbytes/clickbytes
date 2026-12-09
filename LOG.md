@@ -166,3 +166,8 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 ## 2026-12-09: ALIGNMENT.md after AVED 0.5.0 and 0.6.0
 
 - `physics/ALIGNMENT.md` §5: AVED's new results set against the other repositories. Λ_I is still unexplained, and the seal rests on the same engine. AVED's CI skips the numerical tests (no numpy). The n_s tension appears only with DESI and presses world A as well, so it separates prescriptions, not worlds. AVED's Yukawa bracket (Q-0015) may coincide with THEORY-OF-OBJECTIVITY L11's y_N = 0.27; this needs a check of what y4 denotes. The KSVZ quark in α_s needs a dessert patch.
+
+## 2026-12-09: ALIGNMENT.md checklist, and a correction
+
+- `physics/ALIGNMENT.md` §6: what to fill in, by repository (AVED A1 to A8, dessert D1 to D5, SEED S1 to S3, THEORY-OF-OBJECTIVITY T1 to T3, workspace W1 to W3, MATTER M1 to M3), with what blocks what.
+- Correction in §5: AVED's y4 is ΣY⁴/(16π² λ_σ), so its bracket does not coincide with L11's y_N = 0.27; the remark of the previous entry is withdrawn.
