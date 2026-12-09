@@ -103,6 +103,8 @@ Back to [all domains](../STATUS.md).
 <!-- notes:start -->
 Kept by the lab manager for physics and mathematics. Updated 2026-12-08.
 
+**The objectivist model against the relativistic one, with a model in the middle: [MODELS-ABC.md](MODELS-ABC.md)** (equations, figure, bound; C is an inference).
+
 **The desert, read across the repositories: [DESERT.md](DESERT.md).** Under F1 and F2 with a seesaw neutrino, ToO L11 fixes y_N = 0.27 and M_N ≈ 4.5 × 10¹³ GeV. If the axion field also gives N its mass, the axion sits near 0.1 µeV, not at SMASH's 50–200 µeV. The tasks are in dessert [#4](https://github.com/clickbytes/dessert/issues/4), SEED [#189](https://github.com/clickbytes/SEED/issues/189), ToO [#3](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/issues/3), AVED [#1](https://github.com/clickbytes/AVED/issues/1) and time-will-tell [#2](https://github.com/clickbytes/time-will-tell/issues/2).
 
 **Waiting for the owner's merge**
