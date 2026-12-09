@@ -224,3 +224,9 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - SEED #193 merged: a proposal (not sealed) for a row that singles out world B. THEORY-OF-OBJECTIVITY #8 merged: the tangency proposal records the result of L11 under tangency.
 - dessert: a patch for the literature note on 1307.3536 (§4.3, eq. 67; the engine's "Λ_I" is Buttazzo et al.'s Λ_λ), in `physics/dessert/suppl/dessert-literature-1307-3536-2026-12-09/`.
 - A read-only study of SMASH's y_t matching: no matching order reproduces SMASH's 6.5e12 GeV; it equals a top mass 0.69 GeV lower (not 1.6 GeV); SMASH's other sections give about 1e11 GeV. `lab/CONCLUSIONS.md` and `facts.toml` updated; reports in `lab/runs/2026-12-09/round2-*.md`.
+
+## 2026-12-09: THEORY-OF-OBJECTIVITY renamed SPECIAL-THEORY-OF-OBJECTIVITY
+
+- At the author's request the public repository is renamed `clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY`. GitHub redirects the old repository URLs; the GitHub Pages site does not redirect, so the repository's own links, badges, site address and build URL change in its pull request 9.
+- Workspace: `.gitmodules` URL, `domains.json` name, `relations.toml` (and `RELATIONS.md` regenerated), `facts.toml`. The submodule keeps its path `physics/THEORY-OF-OBJECTIVITY`: moving the folder failed (it is held open locally); a later change of path is one `git mv` and a `domains.json` edit.
+- Left for follow-up: the generated relations blocks in the READMEs of SEED, quasars, time-matters and mass-confusion name the old title (`python scripts/relations.py render <name>` in each, by pull request); `findings/THEORY-OF-OBJECTIVITY.json` is the compiler's cache under the old name; the document's own title ("the General Theory of Objectivity") is unchanged, the author's call.

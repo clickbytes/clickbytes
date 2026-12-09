@@ -9,7 +9,7 @@ Solid lines are declared and are printed in both projects' READMEs; dotted lines
 flowchart LR
   SEED["SEED"]
   dessert["DESSERT"]
-  THEORY_OF_OBJECTIVITY["THEORY-OF-OBJECTIVITY"]
+  SPECIAL_THEORY_OF_OBJECTIVITY["SPECIAL-THEORY-OF-OBJECTIVITY"]
   time_matters["HRCM (time-matters)"]
   time_matters_paradox_studies["Time Matters Paradox Studies"]
   mass_confusion["Mass Confusion"]
@@ -44,11 +44,11 @@ flowchart LR
   research_boilerplate["research-boilerplate"]
   dessert -->|continues| SEED
   quasars -->|spin-off-of| SEED
-  THEORY_OF_OBJECTIVITY -->|imports| SEED
-  THEORY_OF_OBJECTIVITY -->|imports| dessert
-  time_matters -->|part-of| THEORY_OF_OBJECTIVITY
-  mass_confusion ---|sibling-of| THEORY_OF_OBJECTIVITY
-  quasars ---|sibling-of| THEORY_OF_OBJECTIVITY
+  SPECIAL_THEORY_OF_OBJECTIVITY -->|imports| SEED
+  SPECIAL_THEORY_OF_OBJECTIVITY -->|imports| dessert
+  time_matters -->|part-of| SPECIAL_THEORY_OF_OBJECTIVITY
+  mass_confusion ---|sibling-of| SPECIAL_THEORY_OF_OBJECTIVITY
+  quasars ---|sibling-of| SPECIAL_THEORY_OF_OBJECTIVITY
   mass_confusion -->|imports| time_matters
   mass_confusion -->|imports| SEED
   mass_confusion -->|imports| dessert
@@ -63,10 +63,10 @@ flowchart LR
   mass_confusion -.->|proposed| quasars
   GERG -.->|proposed| BABE
   AVED -.->|proposed| dessert
-  AVED -.->|proposed| THEORY_OF_OBJECTIVITY
+  AVED -.->|proposed| SPECIAL_THEORY_OF_OBJECTIVITY
   time_will_tell -.->|proposed| time_matters
   time_will_tell -.->|proposed| dessert
-  time_will_tell -.->|proposed| THEORY_OF_OBJECTIVITY
+  time_will_tell -.->|proposed| SPECIAL_THEORY_OF_OBJECTIVITY
   time_will_tell -.->|proposed| quasars
   half_life_3_demo -.->|proposed| half_life_3
   recurrent_abiogenesis_supplement -.->|proposed| recurrent_abiogenesis
@@ -82,7 +82,7 @@ flowchart LR
 |---|---|---|---|
 | [SEED](https://github.com/clickbytes/SEED) | Fundamental physics | What the constants and formulas of physics have in common, measured against chance; the FOUNDATION as the one candidate relation, with sealed predictions. | 5 |
 | [DESSERT](https://github.com/clickbytes/dessert) | Fundamental physics | Tests the one hidden assumption behind the FOUNDATION rows: that the desert between the top quark and the Planck scale is empty. | 4 |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | Fundamental physics | The proposal that a statement is objective when it survives every admissible change of description; holds the sibling projects as submodules. | 5 |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | Fundamental physics | The proposal that a statement is objective when it survives every admissible change of description; holds the sibling projects as submodules. | 5 |
 | [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | Fundamental physics | The relational time of matter: clock rates can be assigned to matter, the causal structure cannot. | 6 |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | Fundamental physics | Timing paradoxes (OPERA, MINOS) checked with the relational model of time. | 1 |
 | [Mass Confusion](https://github.com/clickbytes/mass-confusion) | Fundamental physics | Four paradoxes read as differences of scale between kinds of matter. | 4 |
@@ -122,11 +122,11 @@ flowchart LR
 |---|---|---|---|
 | DESSERT | continues | SEED | [dessert:PROVENANCE.md](https://github.com/clickbytes/dessert/blob/HEAD/PROVENANCE.md) |
 | Quasars | spin-off-of | SEED | [quasars:README.md](https://github.com/clickbytes/quasars/blob/HEAD/README.md) |
-| THEORY-OF-OBJECTIVITY | imports | SEED | [THEORY-OF-OBJECTIVITY:docs/bridges.md](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/docs/bridges.md) |
-| THEORY-OF-OBJECTIVITY | imports | DESSERT | [THEORY-OF-OBJECTIVITY:proofs/desert.py](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/proofs/desert.py) |
-| HRCM (time-matters) | part-of | THEORY-OF-OBJECTIVITY | [time-matters:WORKFLOW.md](https://github.com/clickbytes/time-matters/blob/HEAD/WORKFLOW.md) |
-| Mass Confusion | sibling-of | THEORY-OF-OBJECTIVITY | [THEORY-OF-OBJECTIVITY:.gitmodules](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/.gitmodules) |
-| Quasars | sibling-of | THEORY-OF-OBJECTIVITY | [THEORY-OF-OBJECTIVITY:.gitmodules](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/.gitmodules) |
+| SPECIAL-THEORY-OF-OBJECTIVITY | imports | SEED | [SPECIAL-THEORY-OF-OBJECTIVITY:docs/bridges.md](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/docs/bridges.md) |
+| SPECIAL-THEORY-OF-OBJECTIVITY | imports | DESSERT | [SPECIAL-THEORY-OF-OBJECTIVITY:proofs/desert.py](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/proofs/desert.py) |
+| HRCM (time-matters) | part-of | SPECIAL-THEORY-OF-OBJECTIVITY | [time-matters:WORKFLOW.md](https://github.com/clickbytes/time-matters/blob/HEAD/WORKFLOW.md) |
+| Mass Confusion | sibling-of | SPECIAL-THEORY-OF-OBJECTIVITY | [SPECIAL-THEORY-OF-OBJECTIVITY:.gitmodules](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/.gitmodules) |
+| Quasars | sibling-of | SPECIAL-THEORY-OF-OBJECTIVITY | [SPECIAL-THEORY-OF-OBJECTIVITY:.gitmodules](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/.gitmodules) |
 | Mass Confusion | imports | HRCM (time-matters) | [mass-confusion:README.md](https://github.com/clickbytes/mass-confusion/blob/HEAD/README.md) |
 | Mass Confusion | imports | SEED | [mass-confusion:sources/S-0015.md](https://github.com/clickbytes/mass-confusion/blob/HEAD/sources/S-0015.md) |
 | Mass Confusion | imports | DESSERT | [mass-confusion:questions/Q-0008.md](https://github.com/clickbytes/mass-confusion/blob/HEAD/questions/Q-0008.md) |
@@ -146,10 +146,10 @@ flowchart LR
 | Mass Confusion | sibling-of | Quasars | Its fourth paradox is matter that has collapsed into black holes; its T-0004 asks whether the quasars repository is the home of that work. |
 | GERG | sibling-of | BABE | Both reconstruct the state of matter on galactic scales from observations; GERG names BABE only as a language precedent today. |
 | AVED | imports | DESSERT | AVED holds dessert as a read-only submodule and takes its meter D, the ledger and P10 (SMASH) as inputs. |
-| AVED | imports | THEORY-OF-OBJECTIVITY | AVED holds THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive). |
+| AVED | imports | SPECIAL-THEORY-OF-OBJECTIVITY | AVED holds THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive). |
 | time-will-tell | imports | HRCM (time-matters) | Candidate A, the rest phase of a massive particle (D1-071, D1-099); a submodule on version/0.1. |
 | time-will-tell | imports | DESSERT | Candidate B, the axion phase; P10 leaves the axion mass free. A submodule on version/0.1. |
-| time-will-tell | imports | THEORY-OF-OBJECTIVITY | The Compton phase (P1) and the bounds on ultralight fields (O6, N7 to N10). A submodule on version/0.1. |
+| time-will-tell | imports | SPECIAL-THEORY-OF-OBJECTIVITY | The Compton phase (P1) and the bounds on ultralight fields (O6, N7 to N10). A submodule on version/0.1. |
 | time-will-tell | imports | Quasars | The epochs of the quasar light used by cosmic Bell tests. A submodule on version/0.1. |
 | half-life-3-demo | part-of | half-life-3 | The popular, interactive view of half-life-3's radiocarbon census. |
 | recurrent-abiogenesis-supplement | part-of | recurrent-abiogenesis | The supplementary photogranule study of the recurrent-abiogenesis paper. |

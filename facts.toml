@@ -55,7 +55,7 @@ stale = ['E15[^.\n]{0,120}confirms? the (?:ν|nu)MSM']
 [[fact]]
 id = "l11-mass"
 what = "Two residents (a singlet with a vacuum value and one seesaw neutrino) and the neutrino mass"
-owner = "THEORY-OF-OBJECTIVITY, docs/theory-space.md (L11 and its paragraph of 2026-12-09), analysis/l11-tangency/output.txt"
+owner = "SPECIAL-THEORY-OF-OBJECTIVITY, docs/theory-space.md (L11 and its paragraph of 2026-12-09), analysis/l11-tangency/output.txt"
 value = "no mass under tangency (a family, y_N from 0 to 0.27); y_N = 0.273 only under F1 and F2 at M_Pl, 0.171 at the reduced Planck mass (M_N 4.5e13 to 1.8e13 GeV)"
 status = "current"
 stale = ['M_N[^.\n]{0,40}is fixed', 'first mass inside the desert that the lab']

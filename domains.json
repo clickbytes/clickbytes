@@ -9,7 +9,7 @@
         {"name": "SEED", "path": "physics/SEED", "role": "the inputs of physics as an inverse problem; parent of dessert and quasars"},
         {"name": "dessert", "path": "physics/dessert", "role": "is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter"},
         {"name": "AVED", "path": "physics/AVED", "role": "axion, vacuum, early universe: three meters for one scalar in the desert"},
-        {"name": "THEORY-OF-OBJECTIVITY", "path": "physics/THEORY-OF-OBJECTIVITY", "role": "objectivity as invariance under five changes of description; umbrella of the physics programmes"},
+        {"name": "SPECIAL-THEORY-OF-OBJECTIVITY", "path": "physics/THEORY-OF-OBJECTIVITY", "role": "objectivity as invariance under five changes of description; umbrella of the physics programmes"},
         {"name": "time-matters", "path": "physics/time-matters", "role": "HRCM, the relational time of matter: registry, proofs, quantum walk"},
         {"name": "time-matters-paradox-studies", "path": "physics/time-matters-paradox-studies", "role": "paradoxes of time and motion read through HRCM"},
         {"name": "time-will-tell", "path": "physics/time-will-tell", "role": "is quantum randomness ignorance of a phase"},
