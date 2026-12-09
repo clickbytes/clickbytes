@@ -176,3 +176,7 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 
 - `lab/PLAN.md`: a sweep of the 31 repositories (releases, pull requests, issues, CI), AVED at 0.8.0 and MATTER at 0.32.0. Eighteen ordered actions and thirteen decisions for the author. First: the instability scale, AVED's CI, the boilerplate's release fault, five out-of-date issues of 2026-12-08 (time-will-tell's band among them), and a plain registry of shared facts in the workspace, which MATTER's six ties recommend.
 - From AVED 0.7 and 0.8: ALIGNMENT §6 items A4, A6 and A8 are done or closed (V2 bounds the Yukawas; the KSVZ quark is negligible; the hashes are published).
+
+## 2026-12-09: lab/PLAN.md §5, the execution tree
+
+- Nine stages of changes the manager applies: the workspace (with `facts.toml` and its checker), five out-of-date issues, SEED, THEORY-OF-OBJECTIVITY, dessert patches, an AVED hand-off, the boilerplate's release fault, MATTER's issues, and the closing pins. Not yet run.

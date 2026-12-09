@@ -83,3 +83,90 @@ NOVA, NOVA-X, NICEIL, BABE, quasars, mass-confusion (its block on `main` waits f
 - The contents of P16 to P20, which are not in the workspace.
 - Whether the instability-scale difference is a definition; that sentence is from memory.
 - The reach of time-will-tell's instrument at 12 to 48 GHz.
+
+## 5. Execution tree: the changes the lab manager applies (2026-12-09)
+
+Rules for every leaf: a branch and a pull request, never a push to a default branch; `build.py --check` (or the repository's own check) before each commit; records of other repositories named in words where a validator reads identifiers as local; one LOG entry per stage. "Merge: M" means the manager merges once the checks pass; "Merge: A" means the pull request waits for the author; "Patch" means files delivered for the owner to apply.
+
+```
+STAGE 0  preparation (no change anywhere)
+└─ 0.1 fresh clones under D:\work of SEED, THEORY-OF-OBJECTIVITY, research-boilerplate, GERG;
+       read each AGENTS.md / WORKFLOW.md; read ALIGNMENT.md as it stands now
+       (it was edited outside this session)
+
+STAGE 1  the workspace (clickbytes/clickbytes)              Merge: M
+├─ 1.1 physics/DESERT.md      fork (a) superseded; three worlds; pointer to ALIGNMENT
+├─ 1.2 physics/ALIGNMENT.md   §1 and §6 to AVED 0.8 (A4, A6, A8 closed); new §7:
+│                             the 2/L term as the mark of tangency [inference, to be checked in AVED]
+├─ 1.3 physics/QUEUE.md       item 1 no longer blocked; items from lab/PLAN.md
+├─ 1.4 CONSISTENCY.md         rows 20 to 24: forms of FOUNDATION, the instability scale,
+│                             the axion window, two senses of "empty", what E15 tests
+├─ 1.5 STATUS files           run scripts/status.py (AVED 0.8.0, MATTER 0.32.0)
+└─ 1.6 facts.toml + scripts/facts.py
+       ├─ facts.toml: one entry per shared fact of ALIGNMENT §1
+       │              (id, owner repository and record, value, form or sense, status)
+       ├─ facts.py:   for each fact, search the submodules for its stale values and
+       │              report file and line; exit 1 on a stale citation of a superseded fact
+       ├─ .gitignore: allow /facts.toml
+       └─ first run recorded in LOG (expected to flag DESERT's old window before 1.1, none after)
+
+STAGE 2  out-of-date issues (comments, then close or retitle)
+├─ 2.1 SEED #189                    F2 with two residents: conditional on the end scale → close, link JUNCTION
+├─ 2.2 dessert #4                   P14 exists as the owner's patch → comment, leave open for the owner
+├─ 2.3 AVED #1                      the 0.1 µeV fork superseded; AVED 0.7 answers the Yukawa side → close
+├─ 2.4 THEORY-OF-OBJECTIVITY #3     reconcile R28 with L11 → rewritten as stage 4.1
+└─ 2.5 time-will-tell #2            band 4 to 77 MHz withdrawn; 12 to 48 GHz stated;
+                                    the choice (rewrite or retire) left to the author → retitle
+
+STAGE 3  SEED                                              Merge: M (documentation only)
+└─ branch docs/foundation-forms
+   ├─ 3.1 docs/foundation.md    four forms (F1 at an end point, F2 at an end point, tangency, V2);
+   │                            which is invariant under the end scale; F2 marked as convention-dependent
+   ├─ 3.2 docs/foundation.md    SMASH row: "window pending the instability scale"
+   └─ 3.3 docs/predictions.md   E15 pointer: the premise comes from the νMSM
+
+STAGE 4  THEORY-OF-OBJECTIVITY
+├─ branch research/l11-conditional                         Merge: M
+│  ├─ 4.1 docs/theory-space.md  L11 conditional on F2 at an end point (closes #3)
+│  └─ 4.2 README item 5         the PQ window pending the instability scale
+└─ branch research/foundation-tangency                     Merge: A
+   └─ 4.3 a proposal page: tangency as the objective form of FOUNDATION;
+          theory.md itself untouched
+
+STAGE 5  dessert                                           Patch (the owner applies)
+└─ patches with APPLY.md, numbered after the last delivered patch
+   ├─ 5.1 sealed/E15.md         a note under the seal: tests the literal empty desert only
+   ├─ 5.2 README, OWNER         "F1 and F2 predict no mass": for one resident
+   └─ 5.3 P20 wording           written as a text for the owner, since P20 is not in the workspace
+
+STAGE 6  AVED (another session works there: nothing merged by the manager)
+├─ 6.1 pull request ci-numpy    .github/workflows/ci.yml installs numpy     Merge: that session or A
+└─ 6.2 one issue "hand-off from the lab plan": actions 1, 12 to 16 of section 2,
+       the candidate cause of the instability-scale gap (two definitions, to verify),
+       and the 2/L remark to check against forward.py
+
+STAGE 7  research-boilerplate and GERG                     Merge: M after tests
+├─ 7.1 read the failed step of GERG's release run of 2026-12-08; decide whether it is #6
+├─ 7.2 research-boilerplate: `release.py --decide` answers "nothing" in the bootstrap state
+│      (no tag, nothing released); a test for it; closes #6
+└─ 7.3 GERG: only if 7.1 shows a different fault, a separate fix; otherwise a note
+
+STAGE 8  MATTER                                            issues only, no record changed
+├─ 8.1 #47  result of iteration 29: a tie
+├─ 8.2 #46  result of iteration 30: a tie
+├─ 8.3 #51  the instability scale as the working case; answer key pending AVED
+├─ 8.4 #56  AVED's novelty verdict as a case
+├─ 8.5 #45, #55  point to facts.toml (stage 1.6) as the plain baseline now running
+└─ 8.6 #61  overview: six ties; the verdict of criterion 4 is the author's
+
+STAGE 9  closing
+├─ 9.1 bump the submodule pins of the workspace to the merged commits
+├─ 9.2 run facts.py again; LOG entry with every pull request and issue link
+└─ 9.3 report: what merged, what waits for the author, what was not done
+```
+
+**Order and dependencies.** 0 → 1 → 2 (2 cites 1.1 and 1.2). Stages 3, 4, 5, 6, 7 and 8 are independent of one another and follow 1. Stage 9 is last. Nothing here waits for the instability scale; every text that depends on it is written as "pending".
+
+**Not in this tree:** any physics computation (actions 1 and 12 to 17 of section 2), the origins pull requests, time-matters, and every decision listed for the author.
+
+**Stop conditions:** a validator that fails twice after one honest fix; a repository whose rules forbid the change; a conflict with work that appeared since the clone. In each case the leaf is skipped and reported, not forced.
