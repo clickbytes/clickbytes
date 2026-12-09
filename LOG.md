@@ -248,3 +248,7 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 ## 2026-12-09: the run, round six
 
 - Read-only (`lab/runs/2026-12-09/round6-4loop.md`): the exact four-loop QCD shift of y_t(M_t) is −0.00118 ± 0.00003 (Marquard et al.); Buttazzo et al.'s −0.00244 is an older estimate, the engine's −0.00104 is 12 % low. Four-loop QCD explains about 0.4 of the engine–SMASH offset. CONCLUSIONS node I, `facts.toml` and ALIGNMENT unchanged in status (disputed); AVED issue 12 informed; dessert's `dyt4` fix is the owner's.
+
+## 2026-12-09: the run, round seven
+
+- Read-only (`lab/runs/2026-12-09/round7-vev-scale.md`): Hempfling and Kniehl's full one-loop electroweak term agrees with Buttazzo et al. (round four's +1.5 % withdrawn); no consistent literal reading of SMASH's prescription produces the missing −0.0023 in y_t. Node I: the offset most likely lies in SMASH's numerics; closing it needs SMASH's code. CONCLUSIONS, `facts.toml` updated; AVED issue 12 informed.
