@@ -170,3 +170,26 @@ STAGE 9  closing
 **Not in this tree:** any physics computation (actions 1 and 12 to 17 of section 2), the origins pull requests, time-matters, and every decision listed for the author.
 
 **Stop conditions:** a validator that fails twice after one honest fix; a repository whose rules forbid the change; a conflict with work that appeared since the clone. In each case the leaf is skipped and reported, not forced.
+
+## 6. Execution report (2026-12-09)
+
+| Stage | Leaf | State | Where |
+|---|---|---|---|
+| 0 | clones, rules, ALIGNMENT re-read | done | `D:\work\stage\` |
+| 1 | 1.1 DESERT banner; 1.2 ALIGNMENT §7; 1.3 QUEUE; 1.4 CONSISTENCY 20 to 24; 1.6 `facts.toml` and checker | merged | clickbytes #18 |
+| 1 | 1.5 status files | not done by hand: the `compile` workflow rewrites them on every push to `main` | — |
+| 2 | SEED #189 and AVED #1 closed; dessert #4, ToO #3 and time-will-tell #2 commented (the last retitled) | done | issues |
+| 3 | SEED: four forms of FOUNDATION, "no mass" for one resident, SMASH row pending, E15 note | merged | SEED #191 |
+| 4 | 4.1, 4.2 ToO L11 conditional, README item 5 (closes #3) | merged | ToO #5 |
+| 4 | 4.3 proposal: tangency as the objective form | **waits for the author** | ToO #6 |
+| 5 | dessert: one patch (README, a note under E15) and APPLY.md | delivered, not pushed; the owner applies | `physics/dessert/suppl/dessert-notes-2026-12-09/` (local) |
+| 6 | 6.1 numpy in CI (all checks green with it) | **open, waits for the AVED session or the author** | AVED #11 |
+| 6 | 6.2 hand-off issue | done | AVED #12 |
+| 7 | 7.2 `--decide` answers `nothing` in the bootstrap state, with a test (closes #6) | merged | research-boilerplate #7 |
+| 7 | 7.1, 7.3 GERG's red release run | **a different fault, not touched**: after the tag v0.30.0, a task branch merged to `main` added claim C-0078 under a tagged version, and the pipeline rightly refuses; the author or the project's session opens a version for it | GERG, run of 2026-12-08 |
+| 8 | MATTER issues #45, #46, #47, #51, #55, #56, #61 commented; nothing closed | done | issues |
+| 9 | pins | automatic (compile workflow) | — |
+
+**Not done, with the reason.** Stage 5 stays local until the owner applies the patch. The workspace checkouts under `physics/` and elsewhere were not updated (they hold local state of other sessions), so `python scripts/facts.py` run there still reports the old SEED lines until they are pulled; on the merged SEED `master` it reports none. The audit of dessert reports one problem on the patch branch only because its `upstream/seed` submodule is empty in the scratch clone.
+
+**What the first run of the plan showed.** The plan's assumption that the red GERG run was the boilerplate's fault was wrong (stage 7.1); the status files and pins need no manual stage (1.5, 9.1); and the checker exits 0 unless run with `--strict`, because it would otherwise fail until the dessert patch is applied.
