@@ -150,3 +150,23 @@ Order inside each repository is the order of work. "Blocked by" names what must 
 **[inference, to be checked in AVED against `analysis/explore/forward.py`] The 2/L term.** The tilt of the valley potential, d ln f/dL = 2/L − c₀, equivalently f ∝ L² e^(−c₀L), has a double zero at μ*. A plain crossing of zero would give 1/L. A double zero is tangency, min λ = 0 (JUNCTION.md). If so, at the Jordan end (α = 0) the sky reads the very form of FOUNDATION that JUNCTION found independent of the end scale; at the Einstein end (α = 1) the running disappears (the factor w tends to zero on the plateau) and what remains is Higgs-like inflation with a non-minimal coupling. The two ends differ by the choice of renormalisation scale μ = φ/Ω^α, which is the conformal factor Ω of THEORY-OF-OBJECTIVITY's carrier. Two numbers: c₀ = 0.0204 read from profiles, 0.0222 from the derivation (9 % apart).
 
 **Data:** sets that include DESI reject the Einstein end by 2.6 to 3.6σ in n_s; Planck 2018 alone by 0.0 to 0.1σ. So n_s separates prescriptions, and only if DESI is trusted; it does not separate the worlds A, B and C.
+
+## 8. State of the checklist of section 6 (2026-12-09, after the run of agents)
+
+| Item | State |
+|---|---|
+| A1 instability scale | narrowed: not a definition, not a matching order; SMASH's §5.4 value equals a top mass 0.69 GeV lower; the engine is the lab's value (`lab/CONCLUSIONS.md`, node I). The AVED record of it is held (#13, identifier collision) |
+| A2 numpy in CI | done by the AVED session (T-0020, #14 merged): the analyses suite is now required in CI |
+| A3 note beside the seal | open |
+| A4, A6, A8 | done (section 7) |
+| A5 three worlds | partly: SEED `docs/sealed-rows-map.md` and the world-B proposal (`docs/proposal-world-b-row.md`) |
+| A7 S0 runs | open |
+| D1 P14 to P20 | the owner's |
+| D2 P20 wording | text in `physics/dessert/suppl/dessert-notes-2026-12-09/APPLY.md` |
+| D3, D4 | patch delivered (`dessert-notes-2026-12-09`) |
+| D5 | not needed while the engine stands (audit patch `dessert-instability-audit-2026-12-09`; literature patch `dessert-literature-1307-3536-2026-12-09`) |
+| S1, S2, S3 | done (SEED #191, #192, #193) |
+| T1, T2 | done (THEORY-OF-OBJECTIVITY #5); L11 redone under tangency: no mass (#7) |
+| T3 | proposal merged (#6, #8); the decision on O4 is the author's |
+| W1, W2 | done |
+| M1 to M3 | done (issues commented; MATTER 0.29 to 0.33 released) |
