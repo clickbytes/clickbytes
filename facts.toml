@@ -29,12 +29,12 @@ stale = []
 
 [[fact]]
 id = "instability-scale"
-what = "Instability scale of the Standard Model: first scale where the MS-bar quartic lambda(mu) turns negative (three loops, Buttazzo et al. matching)"
+what = "Instability scale of the Standard Model: first scale where the MS-bar quartic lambda(mu) turns negative (three loops, Buttazzo et al. matching); Buttazzo et al. call this Lambda_lambda, and their Lambda_I (lambda_eff = 0) is 0.81 decades higher"
 owner = "dessert (engine, mu_cross); AVED holds the comparison with SMASH (its claim 11; the run of 2026-12-09, pull request 13, held)"
 value = "4.04e10 GeV at row A; 1.48e11 GeV at SMASH's inputs, where SMASH prints 6.5e12 GeV with the same definition"
 status = "disputed"
 stale = []
-note = "Not a convention: SMASH also uses lambda = 0; lambda_eff = 0 closes 0.79 of the 1.64 decades. The engine reproduces Buttazzo et al.'s printed scales, so the remainder is most likely on SMASH's side (its y_t matching, unread). Texts that depend on it say: pending the instability scale."
+note = "Not a convention: SMASH also uses lambda = 0; lambda_eff = 0 closes 0.79 of the 1.64 decades. The engine reproduces Buttazzo et al.'s printed scales; no order of y_t matching reproduces SMASH's number, which equals a top mass 0.69 GeV lower; SMASH's other sections give about 1e11 GeV. Texts that depend on it say: pending the instability scale."
 
 [[fact]]
 id = "empty-desert"

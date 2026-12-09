@@ -218,3 +218,9 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - SEED #192 merged: `docs/sealed-rows-map.md` (every sealed row against the worlds and the forms; no row assumes tangency; no row tests world B alone) and `handoff.md` brought to 2026-12-09.
 - MATTER 0.33.0 released (#64): Q-0029, shared lineage, a seventh tie.
 - `facts.toml`: the instability-scale fact with its definition; new facts `l11-mass` and `sealed-rows-forms`. `lab/CONCLUSIONS.md`: the question tree with each node's state. The five agents' reports are in `lab/runs/2026-12-09/`.
+
+## 2026-12-09: the run, round two
+
+- SEED #193 merged: a proposal (not sealed) for a row that singles out world B. THEORY-OF-OBJECTIVITY #8 merged: the tangency proposal records the result of L11 under tangency.
+- dessert: a patch for the literature note on 1307.3536 (§4.3, eq. 67; the engine's "Λ_I" is Buttazzo et al.'s Λ_λ), in `physics/dessert/suppl/dessert-literature-1307-3536-2026-12-09/`.
+- A read-only study of SMASH's y_t matching: no matching order reproduces SMASH's 6.5e12 GeV; it equals a top mass 0.69 GeV lower (not 1.6 GeV); SMASH's other sections give about 1e11 GeV. `lab/CONCLUSIONS.md` and `facts.toml` updated; reports in `lab/runs/2026-12-09/round2-*.md`.
