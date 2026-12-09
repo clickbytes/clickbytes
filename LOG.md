@@ -272,3 +272,9 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - mass-confusion: GitHub Actions had never run there although its workflows were active; re-enabled (toggled off and on through the API). #5 merged: the scales table is compared as numbers (closes #4, a last-digit rounding boundary). #6 merged: `release.py --decide` ported from research-boilerplate #7 (the first release run on main had refused a bootstrap push); release now green.
 - Not repaired (others' decisions): time-will-tell's release refuses for the same bootstrap reason (its future is the author's); fate-of-carbon's and GERG's refuse because reader files changed under a tag (a new version is the author's). The local folder `physics/THEORY-OF-OBJECTIVITY` cannot be renamed while VS Code and other sessions hold it.
 - `lab/CONCLUSIONS.md` §5: the weight moves to AVED's inflationary predictions and to whether α (the frame) is physical, the question of SPECIAL-THEORY-OF-OBJECTIVITY.
+
+## 2026-12-09: the old site address of SPECIAL-THEORY-OF-OBJECTIVITY redirects
+
+- GitHub Pages does not follow repository renames, so `clickbytes.github.io/THEORY-OF-OBJECTIVITY/` returned 404. A new public repository `clickbytes/clickbytes.github.io` (the organisation's Pages site) holds only redirects: `THEORY-OF-OBJECTIVITY/index.html` and a `404.html` that sends every old path to the same path under `/SPECIAL-THEORY-OF-OBJECTIVITY/`. Checked: the old address answers 200 and redirects; the new site is unchanged.
+- The repository's description is set ("The Special Theory of Objectivity: …").
+- Left as decided: the local folder `physics/THEORY-OF-OBJECTIVITY` keeps its name (the author's call, to avoid disturbing other sessions); historical records keep the old name; dessert's two patches wait for its owner.
