@@ -68,3 +68,12 @@ owner = "SEED, docs/sealed-rows-map.md"
 value = "F1 at M_Pl only (E1, E2, E14; with F2 at M_Pl in E5 and E10's critical variant); no row assumes tangency or V2"
 status = "current"
 stale = []
+
+[[fact]]
+id = "seesaw-bound-world-b"
+what = "The meter's bound on the heavy-neutrino mass, as a function of the light neutrino mass it carries"
+owner = "dessert, notes/n-bound/NOTE.md (patch of 2026-12-09, not yet applied by the owner)"
+value = "three degenerate N: 10^13.16 GeV at 0.1 eV to 10^15.31 GeV at 0.001 eV (one N: 0.30 decades higher); M_N,max close to 1/m_nu; always 3.9 decades or more above the thermal-leptogenesis floor (5e8 to 2e9 GeV, from memory)"
+status = "pending"
+stale = []
+note = "World B (empty by the meter, with a seesaw) with thermal leptogenesis has no kill line from the meter: 10^9.3 to 10^13.2 GeV stay open."
