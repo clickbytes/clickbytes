@@ -12,7 +12,7 @@
 	ignore = dirty
 [submodule "physics/THEORY-OF-OBJECTIVITY"]
 	path = physics/THEORY-OF-OBJECTIVITY
-	url = https://github.com/clickbytes/THEORY-OF-OBJECTIVITY.git
+	url = https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git
 	ignore = dirty
 [submodule "physics/time-matters"]
 	path = physics/time-matters
