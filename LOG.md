@@ -256,3 +256,4 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 ## 2026-12-09: the run, round eight (dessert)
 
 - dessert, as a patch (`physics/dessert/suppl/dessert-dyt4-exact-2026-12-09/`): the exact four-loop term in `critical.dyt4` (Marquard et al., −0.001175 at 172.5 GeV); the four-loop critical top mass moves +0.024 GeV. It fails one pinned test (E14's centre) by design: the owner decides whether to keep the old formula for E14 or move the pin, and whether Λ should use the term. Report `lab/runs/2026-12-09/round8-dessert.md`.
+- Coordinator: patch 0003 added to `dessert-dyt4-exact-2026-12-09` (citation label in `qcd.py`, `pole_mass` docstring). All twelve dessert patches of the day apply in sequence on a fresh clone; the order is in `physics/dessert/suppl/ORDER-2026-12-09.md` (local, beside the patches).
