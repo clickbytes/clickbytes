@@ -133,3 +133,5 @@ Five pull requests by others, and one of mine, were examined before merging. Rul
 - **Submodule cycle:** THEORY-OF-OBJECTIVITY holds time-matters, which holds THEORY-OF-OBJECTIVITY. The READMEs of THEORY-OF-OBJECTIVITY and time-will-tell still recommend `--recurse-submodules`; a recursive clone of time-will-tell checks out 28 repositories.
 - **Pins drift:** dessert is pinned at five different commits across the lab.
 - **Repository rename:** `clickbytes/seed` is now `clickbytes/SEED`.
+
+**2026-12-09.** Converged MCMC for CPL with the unbinned CamSpec NPIPE joint likelihood (four chains, R̂ 1.005, 1.008, 1.05): w = −0.86 ± 0.05, w_a = −0.47 ± 0.19. This corrects an earlier note that the posterior was centred on ΛCDM, which was the burn-in of one chain. The step-down chains did not converge. Still not done: the official `clik` (Planck archive HTTP 503), the algebra of KMP V.B to VI.
