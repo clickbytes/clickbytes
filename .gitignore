@@ -7,6 +7,9 @@
 !/.gitignore
 !/.gitmodules
 !/README.md
+!/LICENSE
+!/CREDITS.md
+!/REUSE.toml
 !/LOG.md
 !/contributors.cache.json
 !/RELATIONS.md

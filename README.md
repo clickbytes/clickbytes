@@ -516,3 +516,9 @@ Fourteen of the projects above work on physics, mathematics or the computation b
 ## How this page is made
 
 `.github/workflows/compile.yml` runs `scripts/compile.py` every day and whenever a project signals a change. For each repository of the account it runs the project's `tools/findings.py`, which prints the project's claims, their status and novelty, as computed from its records. A repository without records is summarised by opencode instead, and its entry says so. Findings are ranked by status and novelty; only the part between the markers is rewritten.
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3

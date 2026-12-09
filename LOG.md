@@ -278,3 +278,8 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 - GitHub Pages does not follow repository renames, so `clickbytes.github.io/THEORY-OF-OBJECTIVITY/` returned 404. A new public repository `clickbytes/clickbytes.github.io` (the organisation's Pages site) holds only redirects: `THEORY-OF-OBJECTIVITY/index.html` and a `404.html` that sends every old path to the same path under `/SPECIAL-THEORY-OF-OBJECTIVITY/`. Checked: the old address answers 200 and redirects; the new site is unchanged.
 - The repository's description is set ("The Special Theory of Objectivity: …").
 - Left as decided: the local folder `physics/THEORY-OF-OBJECTIVITY` keeps its name (the author's call, to avoid disturbing other sessions); historical records keep the old name; dessert's two patches wait for its owner.
+
+## 2026-12-09: public domain (CC0 1.0) across the lab
+
+- At the author's request every project's own work is dedicated to the public domain (CC0 1.0); no rights are claimed. Third-party material keeps its licence and is listed in each project's `CREDITS.md` and marked in `REUSE.toml`. The README of each project carries the author's note: "If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3".
+- The pattern is research-boilerplate #8; the workspace follows here; ten agents carry it into the other repositories by pull request, reviewed by the coordinator. Full texts whose licence forbids redistribution are removed from recurrent-abiogenesis and origins-of-organization (DOI and SHA-256 kept in `REMOVED.md`); purging them from git history waits for the author's decision. Forks keep their upstream licences.
