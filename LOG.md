@@ -234,3 +234,9 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 ## 2026-12-09: the run, round three (dessert)
 
 - dessert, as a patch (`physics/dessert/suppl/dessert-n-bound-2026-12-09/`): the meter's bound on the heavy-neutrino mass as a function of the light neutrino mass (one and three degenerate N, 0.001 to 0.1 eV), reproducing P5 at 0.0502 eV. The bound stays at least 3.9 decades above the thermal-leptogenesis floor, so world B has no kill line from the meter. `facts.toml` (new fact `seesaw-bound-world-b`) and `lab/CONCLUSIONS.md` (node W) updated; report in `lab/runs/2026-12-09/round3-dessert.md`.
+
+## 2026-12-09: the run, round four; relations blocks after the rename
+
+- Round four (read-only, `lab/runs/2026-12-09/round4-yt-term.md`): the y_t term behind the engine–SMASH offset is not Hempfling and Kniehl's electroweak correction (wrong sign); three candidates of the right size remain (four-loop QCD, the scale of y_t, the vev). CONCLUSIONS node I and `facts.toml` updated; AVED issue 12 informed.
+- After the rename to SPECIAL-THEORY-OF-OBJECTIVITY: relations blocks regenerated in SEED (#194) and quasars (#8), merged; dessert as a patch (`physics/dessert/suppl/dessert-readme-relations-2026-12-09/`). mass-confusion builds its README from a template and time-matters is out of scope: left.
+- SEED #195 merged: `docs/foundation.md` carries the result of L11 under tangency (no mass).
