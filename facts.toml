@@ -34,7 +34,7 @@ owner = "dessert (engine, mu_cross); AVED holds the comparison with SMASH (its c
 value = "4.04e10 GeV at row A; 1.48e11 GeV at SMASH's inputs, where SMASH prints 6.5e12 GeV with the same definition"
 status = "disputed"
 stale = []
-note = "Not a convention: SMASH also uses lambda = 0; lambda_eff = 0 closes 0.79 of the 1.64 decades. The engine reproduces Buttazzo et al.'s printed scales; no order of y_t matching reproduces SMASH's number, which equals a top mass 0.69 GeV lower; SMASH's other sections give about 1e11 GeV. Texts that depend on it say: pending the instability scale."
+note = "Not a convention: SMASH also uses lambda = 0; lambda_eff = 0 closes 0.79 of the 1.64 decades. The engine reproduces Buttazzo et al.'s printed scales; SMASH is self-consistent (about 1e11 GeV at m_t 173.34, 6.5e12 at 172.38, one curve); the engine matches SMASH's curve with m_t lowered by a constant 0.61 GeV (y_t about 0.0035 lower), so the offset is in SMASH's top-Yukawa matching. Texts that depend on it say: pending the instability scale."
 
 [[fact]]
 id = "empty-desert"
