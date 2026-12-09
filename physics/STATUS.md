@@ -8,23 +8,23 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 1 | 0 | 2026-12-09 |
+| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
 | [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-08 |
 | [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.10.0 | 46 | 5 | 0 | 1 | 2026-12-09 |
-| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
-| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-08 |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
+| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-09 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-08 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-08 |
-| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 0 | 0 | 2026-12-08 |
+| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 0 | 0 | 2026-12-09 |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-08 |
 
 ## [SEED](https://github.com/clickbytes/SEED)
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED (28; 33 with the cosmological ones). Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, lambda_H = beta_lambda = 0, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
+> The project proposes that behind the measured constants of physics there may be a short list of inputs, the SEED, and that below it one condition on the Higgs field at the Planck scale, the FOUNDATION (λ_H = β_λ = 0), may remove one input and tie the Higgs mass to the top mass. It measures what can be measured about both against random controls and writes predictions down before they are tested. The repository states that no seed has passed an out-of-sample test and that the FOUNDATION remains…
 
-- **Open questions (5):** Whether any seed candidate can meet the repository's three conditions: net gain above 10 bits, a sealed prediction that came true, and robu…; Whether the desert between the top quark and the Planck scale is empty, and which candidate fills it if not.; Which neutrino ordering, sum of masses and CP phase is correct, since E6 predicts inverted ordering while E7 and E8 predict normal ordering…; …
+- **Open questions (5):** Will a threshold scan of top pairs at 0.1 GeV decide the sealed top-mass rows E1 and E14?; Which desert filler is correct, given that the data do not choose between a singlet with a vacuum value and the SMASH field, the axion incl…; Which neutrino ordering is right, given that E6 predicts inverted while E7 and E8 predict normal and E15 takes either with Σm of 0.059 or 0…; …
 - **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
@@ -52,9 +52,9 @@ Back to [all domains](../STATUS.md).
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The project proposes that five changes—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—belong together, with an objective theory containing no absolute structure except the causal class. General relativity is the sector where changes 2 to 5 are frozen; the proposal departs from it in one observable, a composition-depende…
+> The project proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once, with five changes—coordinates, units, reference clock, labelling of a history, and renormalisation scale—treated together. It reads this as a selection rule: an objective theory contains no absolute structure except the causal class, and the theory departs from general relativity in one observable, a composition-dependent drift of v/Λ_QCD called…
 
-- **Open questions (5):** Which form of the closure for Λ should be chosen: global or local (O5)?; Does L11 still fix y_N when FOUNDATION is read as tangency, as planned in analysis/l11-tangency/PLAN.md?; Does ⟨T⟩ count ticks for quantum fields in a general state, and may frame equivalence (E2) fail quantum mechanically?; …
+- **Open questions (5):** Which form of Λ does the theory take: the local form, or the global form with ΔΛ = 0, as laid out in decision O5?; Does ⟨T⟩ count ticks for quantum fields in a general state, and does frame equivalence (E2) hold quantum mechanically?; Do relativistic bound states beyond Dirac–Coulomb, and non-stationary systems, fit E6d?; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 

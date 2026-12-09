@@ -8,7 +8,7 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 8 | 3 | 0 | 0 | 2026-12-08 |
+| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 3 | 0 | 0 | 2026-12-09 |
 | [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 0 | 0 | 2026-12-08 |
 | [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-07 |
 
@@ -16,9 +16,9 @@ Back to [all domains](../STATUS.md).
 
 *is the quasar the last stage of a black hole's life.*
 
-> The project asks whether quasars are the final stage of a black hole's life, separating 'final' into end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing and assembles a catalogue of black holes and quasars with provenance for every mass. Its working reading is that a quasar is a phase of fuelled growth through which massive holes pass, followed by dormancy that can end, rather than the end of a black hole's existence or…
+> The project asks whether the quasar is the final stage of a black hole's life, separating 'final' into end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing and assembles a catalogue of black holes and quasars with provenance for every mass. The current reading favours the quasar as a phase of fuelled growth that can relight, not the final stage.
 
-- **Open questions (5):** Do the reactivation cases (tidal-disruption flares, changing-look nuclei, Galactic-centre echoes) hold up under citation?; Does the Soltan argument make quasars an early stage of most massive holes?; Can King's maximum-mass cutoff be tested when a virial-mass catalogue is reachable?; …
+- **Open questions (5):** Does the Soltan argument make quasars an early stage of most massive holes (P2)?; Does a maximum-mass cutoff exist, given that the Eddington-floor sample is flux limited and does not test it (T1)?; Does H_C2, matter returning from inside the horizon, operate for primordial holes?; …
 - **Relations:** spin-off of SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed)
 
 ## [GERG](https://github.com/clickbytes/GERG)

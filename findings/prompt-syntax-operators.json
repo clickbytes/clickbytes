@@ -1,0 +1,129 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Prompt Syntax Operators",
+  "repository": "https://github.com/clickbytes/prompt-syntax-operators",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "Draft for author review: in a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "C-0001",
+      "path": "research/claims/C-0001.md",
+      "title": "The repository's central taught-brevity claim is an open conjecture with no evidence yet.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "C-0001 records the joint prediction in the study protocol as a conjecture with status open, novelty unknown, statement_check not compared, and no evidence; it states that the joint prediction holds on held-out tasks within a tested profile and says \"Awaiting the trial.\""
+    },
+    {
+      "id": "F-02",
+      "path": "README.md",
+      "title": "No participant responses have been collected, and no model or human trials have been conducted.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "README states that no participant responses have been collected, and PROTOCOL states that no model or human trials have been conducted."
+    },
+    {
+      "id": "Q-0002",
+      "path": "research/PROTOCOL.md",
+      "title": "The first planned brevity iteration schedules 144 responses and has no result yet.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The brevity pilot is the first planned compendium iteration and schedules 144 responses: three fixed profiles each get twelve tasks in four fresh sessions per task; iteration I-0001 is planned and the result is pending collection."
+    },
+    {
+      "id": "Q-0005",
+      "path": "research/PRIORITY.md",
+      "title": "The priority diagnostic schedules 48 assignments and is the recommended next diagnostic.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The diagnostic develops Q-0005 and generates a 48-row manifest; it asks whether the choice follows the mark when line order reverses, and no observations are recorded."
+    },
+    {
+      "id": "Q-0009",
+      "path": "research/SMALL_AGENTS.md",
+      "title": "The small-agent alias pilot schedules 64 assignments and collection is pending.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The pilot emits 64 seeded assignments: eight keyed items cross two profiles (Luna at low effort and Terra at medium effort) with English, taught names, taught ASCII and untaught ASCII; the record says collection is pending."
+    },
+    {
+      "id": "F-06",
+      "path": "OPERATOR_TREE.md",
+      "title": "The candidate operator registry defines 23 families: five controls and eighteen task or workflow names.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The registry recognizes five controls and eighteen task or workflow names; readable controls take an optional strength from 2 to 3, and omitting strength selects level 1."
+    },
+    {
+      "id": "0.1.0",
+      "path": "research/VERSIONS.md",
+      "title": "Version 0.1.0 is in progress, draft and not released.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "VERSIONS records version 0.1.0 on branch version/0.1 as in progress and not released, and says no version has been released yet; README calls 0.1.0 a draft, not a release."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Q-0001: What is the hypothesis, stated so that an observation could refute it? (proposed; needs author)",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0002: Does taught brevity compress complete answers? (proposed; needs data)",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0003: When does shorthand recover its teaching cost? (proposed; needs data)",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0005: Does priority bind to the intended line? (proposed; needs data)",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0009: Do smaller agents interpret named and ASCII forms equivalently? (proposed; needs data)",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "6b19ebe106baf5d79b687bf94ebb893a8e1d5365",
+    "generator": 3,
+    "name": "prompt-syntax-operators",
+    "url": "https://github.com/clickbytes/prompt-syntax-operators",
+    "description": "An experimental prompt micro-language, reference parser, and research protocols for evaluating LLM agents.",
+    "pushed": "2026-12-09",
+    "stale": false,
+    "read_sha": "6b19ebe106baf5d79b687bf94ebb893a8e1d5365"
+  }
+}

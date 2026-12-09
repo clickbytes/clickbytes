@@ -51,9 +51,7 @@ Back to [all domains](../STATUS.md).
 
 *Unified User Layer of Windows AOT (empty).*
 
-> No repository text was included in the prompt, so no hypothesis can be reported from it.
-
-- **Open questions (1):** The supplied prompt contains no files or excerpts from the UUL repository; please provide them.
+- **Open questions (1):** No repository files or repository text were included in the prompt, so no findings can be reported from the repository itself.
 
 ## Notes
 
