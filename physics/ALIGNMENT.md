@@ -9,7 +9,7 @@ Coordination note of the physics domain, 2026-12-09. It holds no result of its o
 | SEED (`master`) | `docs/foundation.md`, `docs/predictions.md`, `docs/leads.md` |
 | dessert (`main`) | `CHARTER.md`, `README.md`, the P3 and P5 reports |
 | dessert (patches, not on `main`) | P14 and P15 in `physics/foundation/dessert-P14-P15.zip`. P16 to P20 are not in the workspace |
-| AVED (`main`, v0.1.0) | `HYPOTHESIS.md`, `README.md`, C-0011, the open questions |
+| AVED (`main`, v0.1.0; since then 0.2.0 to 0.8.0, see section 7) | `HYPOTHESIS.md`, `README.md`, C-0011, the open questions |
 | THEORY-OF-OBJECTIVITY | `README.md`, the archived `seed_lambda` handover |
 | workspace notes | DESERT.md, JUNCTION.md, BETS.md, MODELS-ABC.md |
 
@@ -138,3 +138,15 @@ Order inside each repository is the order of work. "Blocked by" names what must 
 - AVED 0.7 (the valley in two fields): recommended after A1, A2 and A4.
 - Publishing the seal's hash (A8).
 - Landing dessert P14 to P20 (D1).
+
+## 7. Update after AVED 0.7.0 and 0.8.0, and a remark on the sky (2026-12-09)
+
+**Done in AVED, so closed in section 6:** A4 (V2 bounds the Yukawa couplings: y4 ≈ 0.0105 to 0.0110 if the Higgs quartic is to stay below 1, a conventional threshold, about three times tighter than SMASH's own condition; the end of 0.6's bracket was the solver's interval), A6 (the KSVZ quark moves r by −1.4 to −4.3 %, at most a quarter of the α_s error; the estimate of 0.6 is refuted), A8 (the hashes are in the release notes of v0.6.0 and v0.7.0; the author agreed on 2026-12-09).
+
+**Still open:** A1 (the instability scale), A2 (numpy in AVED's CI), A3 (a note beside the seal), A5, A7. New: the account of why r turns and why μ* answers the Yukawas and the quark as it does (two predictions of direction failed in 0.7 and 0.8).
+
+**The sealed file has an addendum** (`sealed/ADDENDUM-2026-12.md`): the second falsifier, n_s > 0.986, now refutes V2 only together with y4 ≤ 0.004, because r at the Jordan end turns and rises beyond y4 ≈ 0.007. The sealed file itself was not changed.
+
+**[inference, to be checked in AVED against `analysis/explore/forward.py`] The 2/L term.** The tilt of the valley potential, d ln f/dL = 2/L − c₀, equivalently f ∝ L² e^(−c₀L), has a double zero at μ*. A plain crossing of zero would give 1/L. A double zero is tangency, min λ = 0 (JUNCTION.md). If so, at the Jordan end (α = 0) the sky reads the very form of FOUNDATION that JUNCTION found independent of the end scale; at the Einstein end (α = 1) the running disappears (the factor w tends to zero on the plateau) and what remains is Higgs-like inflation with a non-minimal coupling. The two ends differ by the choice of renormalisation scale μ = φ/Ω^α, which is the conformal factor Ω of THEORY-OF-OBJECTIVITY's carrier. Two numbers: c₀ = 0.0204 read from profiles, 0.0222 from the derivation (9 % apart).
+
+**Data:** sets that include DESI reject the Einstein end by 2.6 to 3.6σ in n_s; Planck 2018 alone by 0.0 to 0.1σ. So n_s separates prescriptions, and only if DESI is trusted; it does not separate the worlds A, B and C.

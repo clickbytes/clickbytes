@@ -2,6 +2,8 @@
 
 Coordination note of the physics domain, 2026-12-08. **Not a result of its own.** Every number is cited from the record that carries it. The one new step, in section 4, is marked [inference] and is assigned to the project that must check it. The point of the note is that the answer was already split across three repositories, and each one had read only its own part.
 
+> **Update 2026-12-09 (see [ALIGNMENT.md](ALIGNMENT.md) and [JUNCTION.md](JUNCTION.md)).** Section 4 and fork (a) below are **superseded** in part. (1) The axion window 0.02 to 0.3 µeV came from F2 at an end point, which moves by a factor of 1.9 with the choice of the end scale (JUNCTION); AVED works with SMASH-V2 and 50 to 200 µeV (12 to 48 GHz). (2) "Empty" has two senses, empty by the meter (|D| < B) and literally no particles; with them the worlds are three: A literally empty (νMSM, Higgs inflation), B empty by the meter (seesaw below about 10¹³ GeV, invisible to the meter, dessert P5), C populated (SMASH-V2). (3) AVED's V2 bounds the neutrino Yukawas (AVED 0.7). The note is kept as written for the record.
+
 ## 1. The question, in one line
 
 The desert is the stretch from the top quark (173 GeV) to the Planck mass (1.22 × 10¹⁹ GeV). DESSERT writes everything in it as one number: λ_H(M_Pl) = λ_SM(M_Pl) + D. FOUNDATION asks for λ_H(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2) ([SEED `docs/foundation.md`](https://github.com/clickbytes/SEED/blob/master/docs/foundation.md)).
@@ -21,7 +23,7 @@ The desert is the stretch from the top quark (173 GeV) to the Planck mass (1.22 
 
 ## 3. Where the records disagree
 
-- **dessert** (README, OWNER, P9, P10) and **SEED `docs/foundation.md`** say: *"F1 and F2 together predict no mass."*
+- **dessert** (README, OWNER, P9, P10) and **SEED `docs/foundation.md`** say: *"F1 and F2 together predict no mass."* [superseded, see the note at the top]
 - **ToO review R28** recommends the phrase *"F2 is met by none of the residents studied, so it fixes no mass."*
 - **ToO L11** (`docs/theory-space.md`, section *Two residents together*) finds that two residents meet F2, and that the seesaw then turns the pair of conditions into a number: y_N, and through it M_N.
 
@@ -46,7 +48,7 @@ The data choose between these. Two of the measurements already exist as instrume
 | Fork | What decides it | Who measures |
 |---|---|---|
 | (d) against (a, b, c) | top pole mass to about 0.1 GeV (threshold scan) | FCC-ee class; scored by the rule sealed in dessert P8 |
-| (a) against (b) | axion at 0.02–0.3 µeV (f = 4–77 MHz) or at 50–200 µeV (12–48 GHz) | lumped-element haloscopes (ABRACADABRA, DMRadio class) against MADMAX class [memory]; **time-will-tell's QRNG search reaches 4–77 MHz with raw streams** |
+| (a) against (b) | axion at 0.02–0.3 µeV (f = 4–77 MHz) or at 50–200 µeV (12–48 GHz) | lumped-element haloscopes (ABRACADABRA, DMRadio class) against MADMAX class [memory]; **time-will-tell's QRNG search reaches 4–77 MHz with raw streams** | [superseded, see the note at the top]
 | (a) | heaviest light neutrino mass, through M_N | Σm_ν from cosmology (dessert E15) |
 | (a) | r and isocurvature | LiteBIRD, CMB-S4 |
 
@@ -58,7 +60,7 @@ The data choose between these. Two of the measurements already exist as instrume
 | **SEED** | `docs/foundation.md`: the same correction, with the L11 row in "Who can supply it" | it is the page every project links to |
 | **THEORY-OF-OBJECTIVITY** | Reconcile review R28's recommended phrase with L11; state L11 under D4 | the phrase is propagating to other repositories |
 | **AVED** | Add a branch to the plan of step 4: σ gives N its mass. Compute the f_A bound, PQ restoration after inflation, isocurvature and abundance: does fork (a) close? | this is exactly AVED's oasis-or-mirage question, now with a sharp input |
-| **time-will-tell** | Phase 3: put 4–77 MHz (m_A 0.02–0.3 µeV) first in the frequency grid | fork (a) puts the axion inside the band raw QRNG streams reach |
+| **time-will-tell** | Phase 3: put 4–77 MHz (m_A 0.02–0.3 µeV) first in the frequency grid | fork (a) puts the axion inside the band raw QRNG streams reach | [superseded, see the note at the top]
 | **time-matters**, **mass-confusion**, **quasars** | none from this note | the HRCM lattice bounds (10⁴ and 10⁹ GeV) have no coupling to the Higgs yet (dessert P13 pointer) |
 
 ## 6. What this note does not show
