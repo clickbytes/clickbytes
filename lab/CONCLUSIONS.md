@@ -56,6 +56,8 @@ Five agents, one per repository, 11:48 to about 12:00 UTC; reports in [runs/2026
 
 **Round seven (read-only, `round7-vev-scale.md`):** SMASH's prescription, read literally and done consistently, reproduces the engine; the remaining offset most likely lies in SMASH's numerics or its figure, which cannot be settled without its code.
 
+**Round eight, dessert (patch `dessert-dyt4-exact-2026-12-09`, for the owner):** `critical.dyt4` set to the exact four-loop term (−0.001175); the four-loop critical top mass moves from 171.151 to 171.175 GeV. One pinned test (sealed row E14's centre) then fails: keep the old formula for E14 or move the pin, the owner's decision; Λ still does not use dyt4.
+
 **Corrections it forced:** JUNCTION's one-loop "about 40 %" for M_N is a factor 2.6 (corrected there); DESERT.md's fixed M_N is superseded; the dessert audit's reading that the engine's soundness "points to a definition" is overruled by I1 (note appended to the audit); the "about 1.6 GeV of top mass" for the gap is 0.61 to 0.69 GeV (rounds 2 and 3); round two's "SMASH's other sections give about 10¹¹ GeV" compared two top masses (round 3).
 
 ## 4. The next studies, in order
