@@ -10,8 +10,8 @@ Back to [all domains](../STATUS.md).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
 | [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-08 |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.8.0 | 44 | 5 | 0 | 0 | 2026-12-09 |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 1 | 1 | 2026-12-09 |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.8.0 | 44 | 5 | 2 | 1 | 2026-12-09 |
+| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-08 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-08 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-08 |
@@ -22,9 +22,9 @@ Back to [all domains](../STATUS.md).
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED, and below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
 
-- **Open questions (5):** Can any candidate seed meet all three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness?; What fills the desert below the Planck scale, and can it supply the +0.010 transfer in lambda_H?; How are the hierarchy v/M_Pl and the cosmological term explained?; …
+- **Open questions (5):** Does any seed candidate meet all three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness?; Is the desert between the top quark and M_Pl empty, and if not, what fills it?; Can the FOUNDATION condition F2 be met, and what resident would meet it?; …
 - **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
@@ -52,9 +52,9 @@ Back to [all domains](../STATUS.md).
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-> The project proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once, across five changes: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale. The selection rule is that an objective theory contains no absolute structure except the causal class; general relativity is the sector in which changes 2 to 5 are frozen, and objectivity departs from it in one observable, a c…
+> The project proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once. It groups five changes—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—as belonging together, with general relativity as the sector where changes 2 to 5 are frozen. It states the selection rule that an objective theory contains no absolute structure except the causal class, predicts one departur…
 
-- **Open questions (5):** Which form of the Λ closure should be chosen, global or local (O5)?; Whether ⟨T⟩ counts ticks for quantum fields in a general state, and whether frame equivalence (E2) holds quantum mechanically.; What is the microscopic origin of black-hole entropy?; …
+- **Open questions (5):** Which form of Λ—global or local—does the author choose (O5)?; Do two residents still fix y_N when FOUNDATION is read as tangency (L11-tangency plan)?; Does ⟨T⟩ count ticks for quantum fields in a general state?; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 

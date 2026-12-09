@@ -2,10 +2,10 @@
   "schema": "clickbytes-findings/1",
   "title": "MATTER",
   "repository": "https://github.com/clickbytes/MATTER",
-  "version": "0.32.0",
+  "version": "0.33.0",
   "state": "released",
   "released": {
-    "version": "0.32.0",
+    "version": "0.33.0",
     "date": "2026-12-09"
   },
   "hypothesis": "The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core, used as a ledger.** Such descriptions can be stored by one small, fixed relational core that has no operation made for a particular domain. Numerical work is done by declared modules outside it, and every call is written to the core with its inputs, outputs, units and error, so that all work outside the core is shown and counted. A concept enters the core only when two independent domains need it (D-0007, D-0009). 3. **Across scales.** Descriptions of matter at different scales can be connected in that form by reductions that say which observables they keep and which they lose. It does not say that any of this is new, that it is better or cheaper than existing tools, that it is universal, or that…",
@@ -13,7 +13,7 @@
     "claims": {
       "assumed": 2,
       "reported": 14,
-      "checked": 57,
+      "checked": 59,
       "reproduced": 0,
       "computed": 0,
       "derived": 9,
@@ -21,15 +21,15 @@
       "refuted": 1,
       "withdrawn": 1
     },
-    "questions_open": 9,
+    "questions_open": 8,
     "questions": 33,
     "decisions_in_force": 9,
-    "iterations_closed": 32,
+    "iterations_closed": 33,
     "sources": 32,
     "changes": {
       "for": 4,
       "against": 9,
-      "neutral": 23
+      "neutral": 24
     }
   },
   "claims": [
@@ -956,6 +956,28 @@
       "statement_check": "not compared",
       "introduced": "0.32.0",
       "statement": "By the rule written in I-0027 and fixed in `analysis/q0033/manifest.json` before any run, nothing is gained over the best baseline on any of the six questions of the twin journey: the baselines answer every item with three conventions (the layout of the nodes and edges, the kind of a node, a flag for the invariant), the core answers every item with five (the layout of the node, the kind of a node…"
+    },
+    {
+      "id": "C-0085",
+      "path": "claims/C-0085.md",
+      "title": "On a lineage of twelve sources taken from NICEIL (four editions of the atomic-mass evaluation, FRDM2012, HFB-24 and what is computed from them), 56 of the 66 pairs share a root of input, and a recursive SQL query, a Datalog fixpoint and the core's loop reader find all of them",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.33.0",
+      "statement": "On a graph of twelve sources and six roots of input taken from NICEIL at commit 855b681 (the master document, section 12.2, and its source audit of 2026-12-05), with the assumption that an edition of the evaluation carries the earlier input forward, 56 of the 66 pairs of sources share at least one root (are counted twice when taken as agreeing). Of the six agreements NICEIL names, five are counte…"
+    },
+    {
+      "id": "C-0086",
+      "path": "claims/C-0086.md",
+      "title": "By the rule of I-0027, the form gains nothing over a recursive query or a Datalog fixpoint in finding evidence counted twice through a shared lineage: all answer the 84 items, the baselines with two conventions and the core with three and about nine times the host work",
+      "type": "computation",
+      "status": "checked",
+      "novelty": "known",
+      "statement_check": "not compared",
+      "introduced": "0.33.0",
+      "statement": "By the rule written in I-0027 and fixed in `analysis/q0029/manifest.json` before the run, nothing is gained over the best baseline on any of the three questions of the shared lineage: the recursive SQL query and the Datalog fixpoint answer all 84 items with two conventions each (the layout of nodes and edges, the kind of a node), the core with three (the node layout, a root compared by identity,…"
     }
   ],
   "overturned": [
@@ -963,12 +985,12 @@
     "C-0053"
   ],
   "last_iteration": {
-    "id": "I-0032",
-    "path": "iterations/I-0032.md",
-    "title": "The twin journey through frames: does the form keep which frame a value is stated in, the invariants, and the answer 'depends on the frame' with no more conventions than the best baseline, on a case that chains more than three frames?",
-    "question": "Q-0033",
+    "id": "I-0033",
+    "path": "iterations/I-0033.md",
+    "title": "Does the form detect evidence counted twice through a shared lineage of sources (mass models trained on one edition of the atomic-mass evaluation) better than a recursive query?",
+    "question": "Q-0029",
     "closed": "2026-12-09",
-    "decision": "**A third tie on the project's own cases, and a real gain in the core's own reader.** No change of the formulation.",
+    "decision": "**A seventh tie, on the first case taken from another project of the lab.** No change of the formulation.",
     "direction": "neutral"
   },
   "open_questions": [
@@ -1008,13 +1030,6 @@
       ]
     },
     {
-      "id": "Q-0029",
-      "title": "Does the form detect evidence counted twice through a shared lineage of sources (mass models trained on one edition of the atomic-mass evaluation) better than a recursive query?",
-      "needs": [
-        "data"
-      ]
-    },
-    {
       "id": "Q-0030",
       "title": "Does the form keep apart what a measured value is about (a soil crust measured, the structure in it not) better than a foreign key to the measured object?",
       "needs": [
@@ -1038,13 +1053,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "c135a0183aa2b6033f6c2573f39bdb0c4934eb23",
+    "sha": "085534e86d0b36ae0a66dfe65c97a07ce590c74b",
     "generator": 3,
     "name": "MATTER",
     "url": "https://github.com/clickbytes/MATTER",
     "description": "",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "c135a0183aa2b6033f6c2573f39bdb0c4934eb23"
+    "read_sha": "085534e86d0b36ae0a66dfe65c97a07ce590c74b"
   }
 }

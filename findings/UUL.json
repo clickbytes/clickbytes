@@ -5,7 +5,7 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The prompt states that files from the UUL repository follow, but no file contents were included, so the repository's proposal cannot be determined from the supplied text.",
+  "hypothesis": null,
   "counts": null,
   "claims": [],
   "overturned": [],
@@ -13,7 +13,7 @@
   "open_questions": [
     {
       "id": "",
-      "title": "What files and findings does the UUL repository contain?",
+      "title": "No file contents from the UUL repository were included in the prompt, so no findings, statuses, or claims can be reported from the repository text alone.",
       "needs": []
     }
   ],
