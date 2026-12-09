@@ -155,11 +155,11 @@ Order inside each repository is the order of work. "Blocked by" names what must 
 
 | Item | State |
 |---|---|
-| A1 instability scale | narrowed: not a definition, not a matching order; SMASH's §5.4 value equals a top mass 0.69 GeV lower; the engine is the lab's value (`lab/CONCLUSIONS.md`, node I). The AVED record of it is held (#13, identifier collision) |
+| A1 instability scale | explained in kind (rounds 2 to 5, `lab/CONCLUSIONS.md` node I): SMASH is self-consistent; the engine matches its curve with m_t 0.61 GeV lower; the offset is in SMASH's y_t matching (not Hempfling and Kniehl's term); candidates: four-loop QCD, the scale of y_t, the vev. The engine applies its four-loop term to the critical mass but not to Λ (dessert patch `dessert-yt-4loop-2026-12-09`). AVED recorded the definition result as 0.10 (C-0051); #13 closed |
 | A2 numpy in CI | done by the AVED session (T-0020, #14 merged): the analyses suite is now required in CI |
 | A3 note beside the seal | open |
 | A4, A6, A8 | done (section 7) |
-| A5 three worlds | partly: SEED `docs/sealed-rows-map.md` and the world-B proposal (`docs/proposal-world-b-row.md`) |
+| A5 three worlds | partly: SEED `docs/sealed-rows-map.md` and the world-B proposal; dessert patch `dessert-n-bound-2026-12-09` shows the meter cannot kill world B (bound ≥ 3.9 decades above the leptogenesis floor) |
 | A7 S0 runs | open |
 | D1 P14 to P20 | the owner's |
 | D2 P20 wording | text in `physics/dessert/suppl/dessert-notes-2026-12-09/APPLY.md` |
