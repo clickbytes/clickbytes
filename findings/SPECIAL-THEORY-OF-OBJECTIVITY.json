@@ -1,0 +1,186 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Objectivity: the General Theory of Objectivity",
+  "repository": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The project proposes that five changes—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—belong together, with an objective theory containing no absolute structure except the causal class. General relativity is the sector where changes 2 to 5 are frozen; the proposal departs from it in one observable, a composition-dependent drift of v/Λ_QCD (O6), and has one open choice, the closure for Λ (O5).",
+  "counts": null,
+  "claims": [
+    {
+      "id": "L11",
+      "path": "README.md",
+      "title": "Two desert residents meet both F1 and F2 only at a conditional y_N",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A singlet with a vacuum value and one seesaw neutrino together satisfy F1 and F2 at y_N = 0.27 ± 0.01; the repository calls this a conditional number, not a prediction. The L11 gate in the tangency plan states y_N = 0.273 ± 0.003 and M_N = 4.5·10¹³ GeV at M_Pl."
+    },
+    {
+      "id": "L7, L10",
+      "path": "README.md",
+      "title": "The desert budget needs about +0.011 for F1, and no listed candidate meets F2 at +7·10⁻⁵",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "F1's λ(M_Pl) = 0 needs about +0.011 from the desert, which only bosons can supply; a singlet with a vacuum value (any mass from 1 TeV) or SMASH's threshold (10⁸ to 4·10¹⁰ GeV) supplies it. F2's β_λ(M_Pl) = 0 is met by none of them and stays at +7·10⁻⁵ whatever the mass, so it fixes no mass; the Higgs-portal dark-matter scalar is excluded, heavy neutrinos alone make things worse, and no self-coupling of the singlet changes this."
+    },
+    {
+      "id": "L9",
+      "path": "README.md",
+      "title": "Free fall is 4·10⁵ times tighter than the best clock comparison",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In objectivity's Newtonian corner, clocks of different matter agree but falling bodies do not. Free fall is 4·10⁵ times tighter than the best clock comparison, leaving at most 1.7·10⁻²¹ at the Earth's surface."
+    },
+    {
+      "id": "E5, E5b, E5c",
+      "path": "README.md",
+      "title": "Hawking lifetime is a pure number of the hole's own ticks",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The Hawking lifetime ∝ M³ is expressed as a pure number of the hole's own ticks, S²/(64π²g), exact given the imported loss law."
+    },
+    {
+      "id": "L3",
+      "path": "README.md",
+      "title": "Independent variation per unit length is inconsistent",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "An independent variation per unit length is inconsistent: as c → ∞ it gives an infinite force."
+    },
+    {
+      "id": "L4",
+      "path": "README.md",
+      "title": "The c⁻²-scaled and gravity-sourced variations are consistent",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The same variation per unit c⁻² is consistent and makes all sixteen corners distinct. A variation sourced through gravity is consistent and is Model B, in which the corners without gravity fold onto ε = 0."
+    },
+    {
+      "id": "E1, E1b, E1c",
+      "path": "README.md",
+      "title": "Only dimensionless ratios are objective, and a common unit change maps solutions to solutions",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A common change of units maps solutions to solutions, so the objective content is dimensionless ratios of masses, rates and lengths; constants G, Λ and masses themselves are not objective."
+    },
+    {
+      "id": "F1, F2",
+      "path": "README.md",
+      "title": "The metric's objective content is its causal class plus one scale with no local content",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The metric contributes its causal class plus one scale, and that scale carries no local content; this is exact."
+    },
+    {
+      "id": "S3, E2",
+      "path": "README.md",
+      "title": "Free fall is a = −c²∇ln m, and a universal m(x) is a change of metric",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Free fall is a = −c²∇ln m, and a universal m(x) is a change of metric in Dicke's sense; this is exact."
+    },
+    {
+      "id": "P1, P2, E3",
+      "path": "README.md",
+      "title": "Proper time is accumulated scale breaking",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Proper time τ is accumulated scale breaking, with ∫(−T)d⁴x = Σmτ = ħΦ, exact for classical point matter."
+    },
+    {
+      "id": "E6, E6b, E6c, E6d",
+      "path": "README.md",
+      "title": "A bound clock reads its whole mass, binding included",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A bound clock reads its whole mass, binding included; this is exact for stationary, isolated systems and the Dirac–Coulomb ground state with an external nucleus, without radiative corrections."
+    },
+    {
+      "id": "C5, E4",
+      "path": "README.md",
+      "title": "The closure for Λ has an open global-versus-local choice",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Λ = κ⟨T⟩/4 + ΔΛ: general relativity is the local form, while the global form adds ΔΛ = 0. This is the one open choice (O5), left to the author."
+    }
+  ],
+  "overturned": [
+    "L3"
+  ],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Which form of the closure for Λ should be chosen: global or local (O5)?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Does L11 still fix y_N when FOUNDATION is read as tangency, as planned in analysis/l11-tangency/PLAN.md?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Does ⟨T⟩ count ticks for quantum fields in a general state, and may frame equivalence (E2) fail quantum mechanically?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What fixes the hierarchy v/M_Pl?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What is the microscopic origin of black-hole entropy?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "771b326cb0db0cc928c4a44e6307d7b7a7373917",
+    "generator": 3,
+    "name": "SPECIAL-THEORY-OF-OBJECTIVITY",
+    "url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+    "description": "",
+    "pushed": "2026-12-09",
+    "stale": true,
+    "read_sha": "fc3503b495c5532ae0de38ab5adce78d915cd596"
+  }
+}

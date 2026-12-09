@@ -19,7 +19,7 @@ Back to [all domains](../STATUS.md).
 > The project asks whether quasars are the final stage of a black hole's life, separating 'final' into end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing and assembles a catalogue of black holes and quasars with provenance for every mass. Its working reading is that a quasar is a phase of fuelled growth through which massive holes pass, followed by dormancy that can end, rather than the end of a black hole's existence or…
 
 - **Open questions (5):** Do the reactivation cases (tidal-disruption flares, changing-look nuclei, Galactic-centre echoes) hold up under citation?; Does the Soltan argument make quasars an early stage of most massive holes?; Can King's maximum-mass cutoff be tested when a virial-mass catalogue is reachable?; …
-- **Relations:** spin-off of SEED; sibling of THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed)
+- **Relations:** spin-off of SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed)
 
 ## [GERG](https://github.com/clickbytes/GERG)
 

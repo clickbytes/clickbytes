@@ -15,14 +15,14 @@ The inputs of the Standard Model, the desert up to the Planck scale, time carrie
 
 | Project | Folder | What it asks | Relations | Submodules |
 | --- | --- | --- | --- | --- |
-| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | the inputs of physics as an inverse problem; parent of dessert and quasars | continued by dessert; imported by mass-confusion; spun off as quasars; imported by THEORY-OF-OBJECTIVITY; imported by time-matters | – |
-| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter | imported by mass-confusion; continues SEED; imported by THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed) | SEED |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | axion, vacuum, early universe: three meters for one scalar in the desert | imports dessert (proposed); imports THEORY-OF-OBJECTIVITY (proposed) | dessert, THEORY-OF-OBJECTIVITY |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | objectivity as invariance under five changes of description; umbrella of the physics programmes | imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed) | SEED, dessert, time-matters, mass-confusion, quasars |
-| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | HRCM, the relational time of matter: registry, proofs, quantum walk | sibling of dessert; imported by mass-confusion; sibling of quasars; imports SEED; part of THEORY-OF-OBJECTIVITY; applied by time-matters-paradox-studies; imported by time-will-tell (proposed) | mass-confusion, THEORY-OF-OBJECTIVITY, SEED, time-matters-paradox-studies, dessert, quasars |
+| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | the inputs of physics as an inverse problem; parent of dessert and quasars | continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters | – |
+| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter | imported by mass-confusion; continues SEED; imported by SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed) | SEED |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | axion, vacuum, early universe: three meters for one scalar in the desert | imports dessert (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed) | dessert, THEORY-OF-OBJECTIVITY |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | objectivity as invariance under five changes of description; umbrella of the physics programmes | imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed) | SEED, dessert, time-matters, mass-confusion, quasars |
+| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | HRCM, the relational time of matter: registry, proofs, quantum walk | sibling of dessert; imported by mass-confusion; sibling of quasars; imports SEED; part of SPECIAL-THEORY-OF-OBJECTIVITY; applied by time-matters-paradox-studies; imported by time-will-tell (proposed) | mass-confusion, THEORY-OF-OBJECTIVITY, SEED, time-matters-paradox-studies, dessert, quasars |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | paradoxes of time and motion read through HRCM | applies time-matters | – |
-| [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | is quantum randomness ignorance of a phase | imports dessert (proposed); imports quasars (proposed); imports THEORY-OF-OBJECTIVITY (proposed); imports time-matters (proposed) | – |
-| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | clock rates assigned to matter, and the standing paradoxes of physics | imports dessert; imports SEED; sibling of THEORY-OF-OBJECTIVITY; imports time-matters; sibling of quasars (proposed) | – |
+| [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | is quantum randomness ignorance of a phase | imports dessert (proposed); imports quasars (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed); imports time-matters (proposed) | – |
+| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | clock rates assigned to matter, and the standing paradoxes of physics | imports dessert; imports SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; imports time-matters; sibling of quasars (proposed) | – |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | nuclear interactions: separation-energy landscape of mass models | – | – |
 
 ### [Astrophysics and cosmic structure](astrophysics/STATUS.md)
@@ -31,7 +31,7 @@ Black holes and quasars, galaxies reconstructed from their light, the first stru
 
 | Project | Folder | What it asks | Relations | Submodules |
 | --- | --- | --- | --- | --- |
-| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | is the quasar the last stage of a black hole's life | spin-off of SEED; sibling of THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed) | – |
+| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | is the quasar the last stage of a black hole's life | spin-off of SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed) | – |
 | [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | the galactic fingerprint: how much of M31 can be reconstructed from light | sibling of BABE (proposed) | – |
 | [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | a primordial field of subatomic matter and the seeding of galaxies | sibling of GERG (proposed); sibling of quasars (proposed) | – |
 
@@ -155,7 +155,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
-| [AVED](https://github.com/clickbytes/AVED) | 0.8.0 | 44 | 5 | 2026-12-09 | project |
+| [AVED](https://github.com/clickbytes/AVED) | 0.10.0 | 46 | 5 | 2026-12-09 | project |
 | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-07 | project |
 | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | 0.13.0 | 31 | 6 | 2026-12-07 | project |
 | [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | 0.30.0 | 78 | 0 | 2026-12-08 | project |
@@ -167,7 +167,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [RELIVE (Resilient Electronics Lifecycle, Initialization & Versioning Ecosystem)](https://github.com/clickbytes/RELIVE) | – | 12 | 0 | 2026-12-08 | summary |
 | [SEED and FOUNDATION](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-09 | summary |
 | [SENSILICA](https://github.com/clickbytes/SENSILICA) | 0.32.0 | 55 | 1 | 2026-12-07 | project |
-| [Objectivity: the General Theory of Objectivity](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | – | 12 | 0 | 2026-12-09 | summary |
+| [Objectivity: the General Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 11 | 1 | 2026-12-09 | summary |
 | [UUL](https://github.com/clickbytes/UUL) | – | 0 | 0 | 2026-12-06 | summary |
 | [DESSERT](https://github.com/clickbytes/dessert) | – | 10 | 2 | 2026-12-08 | summary |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.2.0 | 76 | 3 | 2026-12-07 | project |
@@ -189,12 +189,12 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 > **Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003). Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004). Unknowns: v_σ, λ…
 
-- **Last decision** (I-0008, 2026-12-09 · cut neutral): The hypothesis is unchanged.
+- **Last decision** (I-0010, 2026-12-09 · cut against): C-0051 recorded; Q-0018 answered (no).
 - [C-0013](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0013.md) · derived · Under V2 the portal obeys lam_Hsigma^2 = delta m_rho^2 / (2 f_A^2), and the scalar mixes with the Higgs by an angle sqrt(2 delta) v / m_rho at leading order
 - [C-0008](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0008.md) · derived · Under V2 the SMASH potential sits exactly on the boundary of its own HHSI absolute-stability condition: where the valley quartic touches zero, the inflaton quartic and 1 - Theta vanish too
 - [C-0010](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0010.md) · reproduced · The dessert engine reproduces the parent branch's V1 range and V2 thresholds delta0** at 1e5, 1e6, 1e7 GeV within 0.1 percent
 - [C-0029](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0029.md) · refuted · With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r = 0.027, n_s = 0.978 is made entirely by running read above 10 reduced Planck mas…
-- [C-0032](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0032.md) · refuted · At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it
+- [C-0051](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0051.md) · computed · The 1.6-decade gap between the dessert engine's Standard Model instability scale (1.5e11 GeV) and SMASH's 6.5e12 GeV is not a difference of definition: both use lambda = 0, and the lambda_eff = 0 sca…
 - **Overturned:** [C-0001](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0001.md) Assumed: the Higgs quartic vanishes at the Planck scale (FOUNDATION F1); [C-0028](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0028.md) At the V2 fixed points the scale of Ballesteros and Tamarit below which the threshold works is 12 to 50 times under the…; [C-0029](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0029.md) With the valley quartic frozen above the Planck mass the Jordan-scale shift of n_s and r disappears: the prediction r =…; [C-0032](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0032.md) At V2 the tilt of the valley quartic is a hyperbola: 0.89 times 2 / ln(mu / mu*), with no coupling in it; [C-0045](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0045.md) The KSVZ quark in the running of the strong coupling shifts the Higgs quartic at 10^15 GeV by as much as 0.4 to 4.3 sta…
 
 ### [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE)
@@ -296,14 +296,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [SEED and FOUNDATION](https://github.com/clickbytes/SEED)
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED, and below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED (28; 33 with the cosmological ones). Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, lambda_H = beta_lambda = 0, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
 
-- [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) · refuted · Units do not fix most physics laws as originally claimed (withdrawn).
-- [F005](https://github.com/clickbytes/SEED/blob/HEAD/findings/F005-laws-are-compressible-by-shared-pieces.md) · supported · A small dictionary of shared pieces compresses the 100 Feynman formulas within the source.
-- [F008](https://github.com/clickbytes/SEED/blob/HEAD/findings/F008-pi-is-geometry-cycle-or-normalisation.md) · supported · About half the pi nodes in formulas are explained as geometry, cycles or Gaussian normalisation.
-- [F007](https://github.com/clickbytes/SEED/blob/HEAD/findings/F007-simple-structural-symmetries.md) · supported · Formulas show modest exchange symmetry and power-law scaling above a shuffled baseline.
-- [F006](https://github.com/clickbytes/SEED/blob/HEAD/findings/F006-limit-relations-between-laws.md) · supported · Exact limit relations between laws exist in one independent corpus and are sparse.
-- **Overturned:** [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) Units do not fix most physics laws as originally claimed (withdrawn).
+- [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) · refuted · Units fix most physics laws, withdrawn as stated
+- [E5](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · The asymptotic-safety Higgs mass prediction came true at 0.59 sigma
+- [F005](https://github.com/clickbytes/SEED/blob/HEAD/findings/F005-laws-are-compressible-by-shared-pieces.md) · supported · A small dictionary of shared pieces compresses the 100 Feynman formulas within source
+- [F003](https://github.com/clickbytes/SEED/blob/HEAD/findings/F003-no-short-formula-for-codata-ratios.md) · supported · No short formula reproduces the precise CODATA mass ratios
+- [F008](https://github.com/clickbytes/SEED/blob/HEAD/findings/F008-pi-is-geometry-cycle-or-normalisation.md) · supported · The pi in formulas is mostly a sphere, a cycle or a Gaussian normalisation
+- **Overturned:** [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) Units fix most physics laws, withdrawn as stated
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [SENSILICA](https://github.com/clickbytes/SENSILICA)
@@ -318,18 +318,22 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [C-0012](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0012.md) · computed · Dense with int4 weights moves as few bytes as exact delta on synthetic audio and touch streams
 - **Overturned:** [C-0010](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0010.md) On three synthetic streams no delta operator lowers the worst-case step below the dense one
 
-### [Objectivity: the General Theory of Objectivity](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY)
+### [Objectivity: the General Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)
 
-> The project proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once. It groups five changes—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—as belonging together, with general relativity as the sector where changes 2 to 5 are frozen. It states the selection rule that an objective theory contains no absolute structure except the causal class, predicts one departure from general relativity (a composition-dependent drift of v/Λ_QCD, O6), and leaves the closure for Λ as an open choice (O5).
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The project proposes that five changes—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—belong together, with an objective theory containing no absolute structure except the causal class. General relativity is the sector where changes 2 to 5 are frozen; the proposal departs from it in one observable, a composition-dependent drift of v/Λ_QCD (O6), and has one open choice, the closure for Λ (O5).
 
-- [E7](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · General relativity is the sector of objectivity in which changes 2 to 5 are frozen
-- [E1, E1b, E1c](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective, and a common change of units maps solutions to solutions
-- [S3, E2](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Free fall obeys a = −c²∇ln m, and a universal m(x) is a change of metric
-- [P1, P2, E3](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking for classical point matter
-- [E6, E6b, E6c, E6d](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · A bound clock reads its whole mass, binding included
+- [L3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · refuted · Independent variation per unit length is inconsistent
+- [L11](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Two desert residents meet both F1 and F2 only at a conditional y_N
+- [L7, L10](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · The desert budget needs about +0.011 for F1, and no listed candidate meets F2 at +7·10⁻⁵
+- [L9](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Free fall is 4·10⁵ times tighter than the best clock comparison
+- [E5, E5b, E5c](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Hawking lifetime is a pure number of the hole's own ticks
+- **Overturned:** [L3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) Independent variation per unit length is inconsistent
 - *This entry is a machine summary of the repository, not computed from records.*
+- *The summary is of an earlier commit (fc3503b); the repository has moved since.*
 
 ### [UUL](https://github.com/clickbytes/UUL)
+
+> No repository text was included in the prompt, so no hypothesis can be reported from it.
 
 - *This entry is a machine summary of the repository, not computed from records.*
 

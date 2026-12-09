@@ -8,10 +8,10 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
+| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 1 | 0 | 2026-12-09 |
 | [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-08 |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.8.0 | 44 | 5 | 2 | 1 | 2026-12-09 |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.10.0 | 46 | 5 | 0 | 1 | 2026-12-09 |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-08 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-08 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-08 |
@@ -22,10 +22,10 @@ Back to [all domains](../STATUS.md).
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED, and below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED (28; 33 with the cosmological ones). Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, lambda_H = beta_lambda = 0, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
 
-- **Open questions (5):** Does any seed candidate meet all three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness?; Is the desert between the top quark and M_Pl empty, and if not, what fills it?; Can the FOUNDATION condition F2 be met, and what resident would meet it?; …
-- **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by THEORY-OF-OBJECTIVITY; imported by time-matters
+- **Open questions (5):** Whether any seed candidate can meet the repository's three conditions: net gain above 10 bits, a sealed prediction that came true, and robu…; Whether the desert between the top quark and the Planck scale is empty, and which candidate fills it if not.; Which neutrino ordering, sum of masses and CP phase is correct, since E6 predicts inverted ordering while E7 and E8 predict normal ordering…; …
+- **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
 
@@ -34,7 +34,7 @@ Back to [all domains](../STATUS.md).
 > The project treats the absence of new physics between the top quark (173 GeV) and the Planck scale (10^19 GeV) as a single budget: λ(M_Pl) = λ_SM(M_Pl) + D, with "the desert is empty" meaning |D| < B = 0.0019. If λ vanishes at the Planck scale, the top-quark mass becomes a meter for D. It names FOUNDATION as λ(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2), and asks which residents can supply D and whether the condition can be tested.
 
 - **Open questions (5):** Whether λ(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2) actually hold, and whether F2 should be demanded at all.; Whether a future threshold scan of top-quark pairs confirms the positive meter reading or misses E14, and by what size and sign.; Which admissible filler is indicated—the vacuum-value singlet, the SMASH axion, or the scalaron—since the data do not choose.; …
-- **Relations:** imported by mass-confusion; continues SEED; imported by THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
+- **Relations:** imported by mass-confusion; continues SEED; imported by SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED
 
 ## [AVED](https://github.com/clickbytes/AVED)
@@ -43,18 +43,18 @@ Back to [all domains](../STATUS.md).
 
 > **Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003). Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class "scalar with a vacuum value", the SMA…
 
-- **Last decision** (I-0008, 2026-12-09): The hypothesis is unchanged.
+- **Last decision** (I-0010, 2026-12-09): C-0051 recorded; Q-0018 answered (no).
 - **Open questions (8):** What is the hypothesis, stated so that an observation could refute it?; Do the sources confirm every number the master prompt states, and where do they differ?; Where on the Compton line do the top mass, the axion mass and the CMB together allow the resident, and where can they not?; …
-- **Relations:** imports dessert (proposed); imports THEORY-OF-OBJECTIVITY (proposed)
+- **Relations:** imports dessert (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed)
 - **Git submodules:** dessert, THEORY-OF-OBJECTIVITY
 
-## [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY)
+## [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-> The project proposes that a statement about the world is objective exactly when it stays the same under every admissible change of description at once. It groups five changes—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—as belonging together, with general relativity as the sector where changes 2 to 5 are frozen. It states the selection rule that an objective theory contains no absolute structure except the causal class, predicts one departur…
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The project proposes that five changes—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—belong together, with an objective theory containing no absolute structure except the causal class. General relativity is the sector where changes 2 to 5 are frozen; the proposal departs from it in one observable, a composition-depende…
 
-- **Open questions (5):** Which form of Λ—global or local—does the author choose (O5)?; Do two residents still fix y_N when FOUNDATION is read as tangency (L11-tangency plan)?; Does ⟨T⟩ count ticks for quantum fields in a general state?; …
+- **Open questions (5):** Which form of the closure for Λ should be chosen: global or local (O5)?; Does L11 still fix y_N when FOUNDATION is read as tangency, as planned in analysis/l11-tangency/PLAN.md?; Does ⟨T⟩ count ticks for quantum fields in a general state, and may frame equivalence (E2) fail quantum mechanically?; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 
@@ -66,7 +66,7 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (0.10.66, 2026-12-04): Exact restricted-locality exclusion (#16, D1-127). Two independently sealed proofs and exact symbolic checks exclude every coefficient tuple of the frozen mass-linear two-split-step family, including its boundary. A simple complex branch point would have to move along k=i*m/2, contradicting the ent…
 - **Open questions (41):** Full geometry and dynamics of general relativity; Equivalence principle, mass, charge and spin; Quantum rules, the CHSH bound and single outcomes; …
-- **Relations:** sibling of dessert; imported by mass-confusion; sibling of quasars; imports SEED; part of THEORY-OF-OBJECTIVITY; applied by time-matters-paradox-studies; imported by time-will-tell (proposed)
+- **Relations:** sibling of dessert; imported by mass-confusion; sibling of quasars; imports SEED; part of SPECIAL-THEORY-OF-OBJECTIVITY; applied by time-matters-paradox-studies; imported by time-will-tell (proposed)
 - **Git submodules:** mass-confusion, THEORY-OF-OBJECTIVITY, SEED, time-matters-paradox-studies, dessert, quasars
 
 ## [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies)
@@ -83,7 +83,7 @@ Back to [all domains](../STATUS.md).
 *is quantum randomness ignorance of a phase.*
 
 - **Open questions (1):** What is the hypothesis, stated so that an observation could refute it?
-- **Relations:** imports dessert (proposed); imports quasars (proposed); imports THEORY-OF-OBJECTIVITY (proposed); imports time-matters (proposed)
+- **Relations:** imports dessert (proposed); imports quasars (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed); imports time-matters (proposed)
 
 ## [mass-confusion](https://github.com/clickbytes/mass-confusion)
 
@@ -92,7 +92,7 @@ Back to [all domains](../STATUS.md).
 > Within general relativity the rate of clocks can be assigned to matter, and that assignment is a convention for as long as every kind of matter shares one scale (C-0001, taken from the sibling project time-matters). It becomes a physical claim only where two kinds of matter carry different scales. **Mass Confusion asks whether any standing paradox of physics is such a case**, that is, whether the paradox goes away once one kind of matter is allowed a scale of its own relative to another: 1. the…
 
 - **Open questions (6):** What is the hypothesis, stated so that an observation could refute it?; Is the preference for a heavier electron at recombination a case of two scales, and do existing bounds exclude it?; What do observations allow for a difference of scale between dark and ordinary matter?; …
-- **Relations:** imports dessert; imports SEED; sibling of THEORY-OF-OBJECTIVITY; imports time-matters; sibling of quasars (proposed)
+- **Relations:** imports dessert; imports SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; imports time-matters; sibling of quasars (proposed)
 
 ## [NICEIL](https://github.com/clickbytes/NICEIL)
 

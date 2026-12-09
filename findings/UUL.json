@@ -5,7 +5,7 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": null,
+  "hypothesis": "No repository text was included in the prompt, so no hypothesis can be reported from it.",
   "counts": null,
   "claims": [],
   "overturned": [],
@@ -13,7 +13,7 @@
   "open_questions": [
     {
       "id": "",
-      "title": "No file contents from the UUL repository were included in the prompt, so no findings, statuses, or claims can be reported from the repository text alone.",
+      "title": "The supplied prompt contains no files or excerpts from the UUL repository; please provide them.",
       "needs": []
     }
   ],

@@ -2,10 +2,10 @@
   "schema": "clickbytes-findings/1",
   "title": "AVED",
   "repository": "https://github.com/clickbytes/AVED",
-  "version": "0.8.0",
+  "version": "0.10.0",
   "state": "released",
   "released": {
-    "version": "0.8.0",
+    "version": "0.10.0",
     "date": "2026-12-09"
   },
   "hypothesis": "**Draft, not adopted.** It becomes the formulation only when the author approves the pull request of `version/0.1` (Q-0001, T-0001, D-0003). Three independent meters, the top-quark mass (through the threshold δ that makes the flattest valley of the potential just touch zero, FOUNDATION read as V2), the axion mass (through the Peccei-Quinn scale v_σ) and the cosmic microwave background (through λ_σ in HHSI inflation, given ξ_σ), pin one resident of the class \"scalar with a vacuum value\", the SMASH field σ, to one place on the Compton line between m_t and M_Pl. If no allowed combination closes, that resident is excluded as the filler of the desert at that axion mass (D-0004). Unknowns: v_σ, λ_σ, λ_Hσ (negative), ξ_σ (Q-0006). Conditions: V2, the amplitude A_s, the axion abundance; one parameter stays free, ξ_σ, read through r. Derived: the resident's mass M_σ and the threshold δ = λ_Hσ²/λ_σ, in the forms printed by SMASH (C-0004), not in recalled ones. Every prediction is shown under both renormalisation prescriptions of inflation until Q-0008 is closed.",
@@ -15,21 +15,21 @@
       "reported": 0,
       "checked": 0,
       "reproduced": 1,
-      "computed": 35,
+      "computed": 37,
       "derived": 2,
       "open": 0,
       "refuted": 3,
       "withdrawn": 2
     },
     "questions_open": 8,
-    "questions": 16,
-    "decisions_in_force": 7,
-    "iterations_closed": 8,
+    "questions": 18,
+    "decisions_in_force": 8,
+    "iterations_closed": 10,
     "sources": 30,
     "changes": {
-      "for": 14,
-      "against": 22,
-      "neutral": 21
+      "for": 15,
+      "against": 24,
+      "neutral": 24
     }
   },
   "claims": [
@@ -571,6 +571,28 @@
       "statement_check": "not compared",
       "introduced": "0.8.0",
       "statement": "With one-loop terms of the KSVZ quark added to the engine's three-loop running above the quark mass (strong coupling +2/3; hypercharge +4/15 for charge -1/3), central inputs, f_A = 7 x 10^10 GeV, and the V2 root, the resident mass and the numerical model otherwise unchanged: the Standard Model's Higgs quartic at 10^15 GeV rises by 0.00115, 0.00037, 0.00010 for a quark at 10^6, 10^8, 10^10 GeV (th…"
+    },
+    {
+      "id": "C-0050",
+      "path": "claims/C-0050.md",
+      "title": "When alpha_s or the KSVZ quark change the running, n_s and r at the Jordan scale follow mu* alone; along the neutrino Yukawas the constant of the tilt falls and changes sign, and the forward model's two numbers no longer give the sky",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "0.9.0",
+      "statement": "The forward model of C-0034 (the sky from mu* and the constant c0 of the tilt d ln f/dL = 2/L - c0) evaluated on profiles rebuilt from the recorded solutions of I-0007 and I-0008, Jordan scale, xi = 0.1 and 1. (1) With alpha_s moved by one standard error either way, or the KSVZ quark at 10^6, 10^8, 10^10 GeV, the model with the fixed c0 = 0.0204 and the case's own mu* gives the numerical n_s with…"
+    },
+    {
+      "id": "C-0051",
+      "path": "claims/C-0051.md",
+      "title": "The 1.6-decade gap between the dessert engine's Standard Model instability scale (1.5e11 GeV) and SMASH's 6.5e12 GeV is not a difference of definition: both use lambda = 0, and the lambda_eff = 0 scale closes only 0.79 decades",
+      "type": "computation",
+      "status": "computed",
+      "novelty": "unknown",
+      "statement_check": "found in part",
+      "introduced": "0.10.0",
+      "statement": "SMASH (1610.01639 section 5, figure 5) defines its instability scale as the scale where the Standard Model quartic crosses zero, from the tree-level potential with two-loop running: the definition the engine uses in C-0011. With the engine (three loops, Buttazzo et al. matching) at SMASH's inputs (M_t 172.38, M_h 125.09 GeV, alpha_s 0.1185, M_W 80.385 GeV), lambda = 0 is at 10^11.171 GeV and the…"
     }
   ],
   "overturned": [
@@ -581,13 +603,13 @@
     "C-0045"
   ],
   "last_iteration": {
-    "id": "I-0008",
-    "path": "iterations/I-0008.md",
-    "title": "Does the KSVZ quark, through the running of the strong coupling, move the V2 predictions for n_s and r by more than the measured inputs do?",
-    "question": "Q-0016",
+    "id": "I-0010",
+    "path": "iterations/I-0010.md",
+    "title": "The instability scale at SMASH's inputs: lambda = 0 against lambda_eff = 0",
+    "question": "Q-0018",
     "closed": "2026-12-09",
-    "decision": "The hypothesis is unchanged.",
-    "direction": "neutral"
+    "decision": "C-0051 recorded; Q-0018 answered (no).",
+    "direction": "against"
   },
   "open_questions": [
     {
@@ -649,13 +671,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "16c507a059dd8bf2dd3acba8920a290eb918794f",
+    "sha": "87c6217d439fa41ccdf6283bb88c5ffd71f7088d",
     "generator": 3,
     "name": "AVED",
     "url": "https://github.com/clickbytes/AVED",
     "description": "AVED — Axion, Vacuum, Early universe, Desert: three meters (top mass, axion mass, CMB) for one scalar resident of the desert",
     "pushed": "2026-12-09",
     "stale": false,
-    "read_sha": "16c507a059dd8bf2dd3acba8920a290eb918794f"
+    "read_sha": "87c6217d439fa41ccdf6283bb88c5ffd71f7088d"
   }
 }
