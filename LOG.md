@@ -171,3 +171,8 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 
 - `physics/ALIGNMENT.md` §6: what to fill in, by repository (AVED A1 to A8, dessert D1 to D5, SEED S1 to S3, THEORY-OF-OBJECTIVITY T1 to T3, workspace W1 to W3, MATTER M1 to M3), with what blocks what.
 - Correction in §5: AVED's y4 is ΣY⁴/(16π² λ_σ), so its bracket does not coincide with L11's y_N = 0.27; the remark of the previous entry is withdrawn.
+
+## 2026-12-09: lab/PLAN.md, the lab plan
+
+- `lab/PLAN.md`: a sweep of the 31 repositories (releases, pull requests, issues, CI), AVED at 0.8.0 and MATTER at 0.32.0. Eighteen ordered actions and thirteen decisions for the author. First: the instability scale, AVED's CI, the boilerplate's release fault, five out-of-date issues of 2026-12-08 (time-will-tell's band among them), and a plain registry of shared facts in the workspace, which MATTER's six ties recommend.
+- From AVED 0.7 and 0.8: ALIGNMENT §6 items A4, A6 and A8 are done or closed (V2 bounds the Yukawas; the KSVZ quark is negligible; the hashes are published).
