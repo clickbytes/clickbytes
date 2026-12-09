@@ -244,3 +244,7 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 ## 2026-12-09: the run, round five (dessert)
 
 - dessert, as a patch (`physics/dessert/suppl/dessert-yt-4loop-2026-12-09/`): the engine uses a four-loop QCD term (−0.00105) for the critical mass but not for Λ; with it Λ moves +0.3 decade, with Buttazzo et al.'s estimate +0.7 to +0.9. P10's window moves 0.4σ to 1.1σ. CONCLUSIONS node I and `facts.toml` updated; report in `lab/runs/2026-12-09/round5-dessert.md`.
+
+## 2026-12-09: the run, round six
+
+- Read-only (`lab/runs/2026-12-09/round6-4loop.md`): the exact four-loop QCD shift of y_t(M_t) is −0.00118 ± 0.00003 (Marquard et al.); Buttazzo et al.'s −0.00244 is an older estimate, the engine's −0.00104 is 12 % low. Four-loop QCD explains about 0.4 of the engine–SMASH offset. CONCLUSIONS node I, `facts.toml` and ALIGNMENT unchanged in status (disputed); AVED issue 12 informed; dessert's `dyt4` fix is the owner's.
