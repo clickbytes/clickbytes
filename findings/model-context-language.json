@@ -1,0 +1,184 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Model Context Language",
+  "repository": "https://github.com/clickbytes/model-context-language",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "Model Context Language studies whether a metaprompt can carry a person's or an agent's intent in fewer tokens while preserving the answer. It starts with an ordinary English instruction, expresses the same job with operators or a small program, and compares what the model returns. It measures instruction fidelity, context footprint and transfer across model families.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "G1",
+      "path": "README.md",
+      "title": "Taught ASCII operators failed to switch to the authorized Table B",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On eight G1 development tasks with GPT-6 Luna at xhigh, plain English met 7/8 targets, taught names 6/8 and taught ASCII 6/8. When L0 was changed from Table A to Table B, the ASCII answer still returned contradicted citing Table A, while the named prompt returned supported citing Table B."
+    },
+    {
+      "id": "S27",
+      "path": "README.md",
+      "title": "Compact gate metaprompt missed half the S27 transfer graphs",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Full English solved 6/6 new S27 transfer graphs on both Luna profiles at 251.5 input tokens per job; the shorter gate solved 3/6 at 175.5. Exact stop codes scored 3/6 and 3/6, and compact patch lists 6/6 on GPT-6 Luna and 5/6 on GPT-5.6 Luna."
+    },
+    {
+      "id": "S15",
+      "path": "README.md",
+      "title": "Bundled LAST queries preserved 12/12 answers and cut input from 109.83 to 66.50 tokens per job",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On 12 reserved histories, split and bundled prompts returned both values correctly in 12/12 jobs on each of two Luna profiles. Bundling reduced mean L0 + L1 input from 109.83 to 66.50 tokens per job, a 39.5% saving."
+    },
+    {
+      "id": "S28",
+      "path": "README.md",
+      "title": "Reviewing only revisions with a new owner note gave 10/10 decisions on both profiles",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In S28, asking a reviewer only when a revision carried a new owner note gave 10/10 correct decisions on both profiles, using six reviewer calls across ten revisions."
+    },
+    {
+      "id": "S20",
+      "path": "results/complexity-series.pl.md",
+      "title": "SUBSETS/BEST improved portfolio exactness at higher input cost",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In S20 the syntax variant scored 10/10 on GPT-6 Luna and 10/10 on GPT-5.6 Luna versus English at 8/10 and 9/10; mean input rose from 315.50 to 355.50 tokens per job."
+    },
+    {
+      "id": "M0",
+      "path": "results/m0.md",
+      "title": "The first MCL candidate failed the size gate",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Measured with tiktoken 0.12.0 and o200k_base, concise English L0 used 67 tokens, English with evidence operators and legend 97 tokens, and the MCL candidate with legend 98 tokens. The first MCL candidate therefore used 46.3% more L0 tokens than English and failed the size gate; M0 excluded user data and made no participant model calls."
+    },
+    {
+      "id": "M1s",
+      "path": "results/m1s.md",
+      "title": "A 35-token compact program passed all eight inventory first attempts",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The compact program and terse English both passed 8/8 first attempts on GPT-6 Luna xhigh, as did the original 67-token English control. Compact L0 used 35 tokens, 47.8% shorter than the original and 12.5% shorter than terse English under o200k_base."
+    },
+    {
+      "id": "R3",
+      "path": "results/dual-read-retention.pl.md",
+      "title": "The last row plus the last OK-status row sufficed for all 341 histories",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Across all 341 histories of length zero to four events, the last row plus the last OK-status row was sufficient for both reads in 341/341 cases. The full history also achieved 341/341 but at 19.36 mean L1 tokens versus 5.99 for the last full row and 2.00 for the last value alone, which supplied the last confirmation in only 1 case."
+    },
+    {
+      "id": "H1b/H1c",
+      "path": "results/h1-vocabulary.md",
+      "title": "Teaching IDs on the receiver fixed history and English-summary reads; teaching both stages fixed structured reads",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In H1b, a receiver taught the IDs moved full shift log from 0/4 to 4/4 and English summary from 0/4 to 4/4, but JSON and MCL stayed at 0/4. In H1c, teaching sender and receiver moved JSON and MCL to 4/4; across 16 pairs, eight changed wrong to right, eight failed both exact keys, and none changed right to wrong."
+    },
+    {
+      "id": "H2c/H2d",
+      "path": "results/h2.md",
+      "title": "Both structured encodings erased a proposal difference that full history and English summary retained",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Two K17 logs shared confirmed time 13:20 and open carrier booking but proposed 14:45 versus 15:10. Full history and English summaries recovered 2/2 historical answers; JSON and MCL recovered 0/2, with both structured encodings producing identical bytes across the twins."
+    },
+    {
+      "id": "F-11",
+      "path": "README.md",
+      "title": "Evidence availability rose with source-specific and alias retrieval but reconciliation still failed",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Across four histories and two source choices the joint experiment defines 180 conditions and 1,440 prepared message sets. In local search, a generic query returned the required signed record in 4/8 cases, adding the source name raised it to 6/8, and looking up and using the active alias gave 8/8; the last route still answered 0/8 reconciliation questions because retrieval stopped after one document. These counts measure evidence availability; model answers await the pilot."
+    },
+    {
+      "id": "H10",
+      "path": "results/h10.md",
+      "title": "Second-family transport was not completed",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The frozen receiver-only H10 pilot scheduled 16 H7 messages for Claude Haiku, but the first call exited with a client error, zero input and output tokens, no resolved model identifier and zero reported cost; the stopping rule closed the run after one attempted request, zero task answers and 15 unsent assignments. A neutral transport check reported the account's weekly usage limit, and a Gemini check failed during account eligibility setup; no H7 assignments were sent to Gemini."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Whether listing the stop codes, costing eight input tokens, recovers the S27 answers remains open.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Answer accuracy, provider billing and cache effects for the operator batch token savings remain open.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Model answers in the 1,440-message joint matrix await the pilot.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "M1 behavioral quality, cost per usable answer and cross-family transfer remain unmeasured.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "A second-family replication awaits provider access; a model comparison for S29 needs an audited continuation transport.",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "4eace5550b8cf783a4eea761fe4341e77b710fec",
+    "generator": 3,
+    "name": "model-context-language",
+    "url": "https://github.com/clickbytes/model-context-language",
+    "description": "Experimental metaprompt language for measuring instruction fidelity, context footprint and transfer across model families.",
+    "pushed": "2026-12-10",
+    "stale": false,
+    "read_sha": "4eace5550b8cf783a4eea761fe4341e77b710fec"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy",
+  "repository": "https://github.com/clickbytes/TRUTH",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "TRUTH proposes two primary development tracks: H, a calibrated spatially resolved instrument intended to reduce error in predefined line fluxes, wavelengths and regional quantities at matched resources, and M, computational discovery of atomic, isotopic, molecular or condensed-matter states that improve named measurements. A gated F subtrack examines field-sensitive matter and causal limits, with the long-range holy grail of detecting fresh information earlier than a vacuum light signal. The repository states that no result is claimed and that under standard relativistic local quantum field theory the holy-grail capability is not possible.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "I-0002",
+      "path": "README.md",
+      "title": "The H track reports 414 configurations and 13,248 synthetic trials.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README reports 414 configurations and 13,248 synthetic trials for the existing-hardware track; stronger calibrated estimators, real detector effects, independent spectra and a final evaluation split remain open."
+    },
+    {
+      "id": "I-0003",
+      "path": "README.md",
+      "title": "A CO rotational isotope shift is derived from two measured ¹³CO hyperfine components and a ¹²CO line.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The M track reports a CO rotational isotope shift from two measured ¹³CO hyperfine components and a ¹²CO line; the fit-derived catalogue comparison is recorded separately, while empirical uncertainty of the ¹²CO input, independent replication and response of a usable material remain open."
+    },
+    {
+      "id": "I-0004",
+      "path": "README.md",
+      "title": "The F track reports 36 deterministic receiver traces with a sham, a delayed signal and a causal reshaping filter.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The F track reports 36 deterministic receiver traces using a sham, a delayed signal and a causal reshaping filter; independent physical timing, source choices and detector calibration remain open."
+    },
+    {
+      "id": "H-F02",
+      "path": "HYPOTHESIS.md",
+      "title": "No candidate is established for detecting fresh information outside the vacuum-light cone.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H-F02 proposes that a specified alternative causal model could permit decoding fresh, freely chosen information outside the ordinary vacuum-light cone, but the repository states that no candidate is established and that this is the holy grail, not a premise or expected deliverable."
+    },
+    {
+      "id": "F-05",
+      "path": "analysis/Truth.Profile/README.md",
+      "title": "A local microprofile measured 1,656 timed runs at 152.610 ms wall time.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Measured on 2026-12-10 in .NET 10 Release: wall 152.610 ms over four serial repeats per configuration (1,656 timed Run calls after 10 warmups), with generation 0.361 ms, observation 65.917 ms, fit 85.600 ms and scoring 0.432 ms; the repository calls this a local microprofile, not instrument runtime or scientific performance."
+    },
+    {
+      "id": "I-0005",
+      "path": "README.md",
+      "title": "The CPU/GPU comparison includes paired CPU timings and an isolated GPU pixel benchmark.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The H track's CPU/GPU comparison includes paired end-to-end CPU timings and an isolated GPU pixel benchmark; the acceleration experiment does not run the full Poisson observation/calibration/score pipeline and does not establish a full-model GPU speedup."
+    },
+    {
+      "id": "F-07",
+      "path": "analysis/Truth.Acceleration/README.md",
+      "title": "The isolated GPU experiment covers 1,656 trials but profiles only pixel kernels.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The experiment builds 414 distinct configurations × 4 input realizations (1,656 trials; 138 configurations per arm) with 2 spatial channels × 241 spectral bins per trial, but it profiles only expected-count spectral-cube and line-window kernels and does not establish a full-model GPU speedup."
+    },
+    {
+      "id": "P-0005",
+      "path": "analysis/Truth.CentroidBaseline/README.md",
+      "title": "P-0005 uses a frozen 512/512 seed split and six OLS models; no evaluation outcome is in the provided text.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The frozen P-0005 synthetic development study fits exactly six OLS affine prior-aware centroid models on 512 training seeds, freezes the coefficients with hashes, and evaluates them on a disjoint 512-seed split; no evaluation outcome is reported in the provided text."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Q-0006: Is there a consistent specified alternative causal model with an operational fresh-information prediction?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0007: Which architecture is Pareto-optimal at matched resources, and can an independent group reproduce it?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0003: Can measured isotope shifts and molecular spectra be predicted with calibrated uncertainty on held-out families?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0001: At fixed total photon/time budget, which extra reference channel improves held-out line estimation?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0005: Can a specific hypothesized field be coupled to a measurable differential clock or spectral observable without violating current bounds?",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "9f0f1611bb5bc85c3d0f594fb66f0404d213b392",
+    "generator": 3,
+    "name": "TRUTH",
+    "url": "https://github.com/clickbytes/TRUTH",
+    "description": "",
+    "pushed": "2026-12-10",
+    "stale": false,
+    "read_sha": "9f0f1611bb5bc85c3d0f594fb66f0404d213b392"
+  }
+}

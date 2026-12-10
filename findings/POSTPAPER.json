@@ -1,0 +1,189 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "POSTPAPER",
+  "repository": "https://github.com/clickbytes/POSTPAPER",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "Official documents should not have to become paper by default. POSTPAPER proposes two complementary layers—trusted digital documents (ODDF) and an optional personal e-paper reader (EIRENE ONE)—with a phone or computer able to provide the same core service. EIRENE is a hypothetical corporation that could supply and coordinate technology, not an operating postal authority or trust provider.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "F-01",
+      "path": "README.md",
+      "title": "Concept v0.2 is not implemented and claims no registration, products, partners, accreditation, standard or measured pilots",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository labels POSTPAPER “Concept v0.2 · 9 December 2026 · Not implemented” and states there is no claimed corporation registration, products, partners, accreditation, formal standard or measured pilot results."
+    },
+    {
+      "id": "F-02",
+      "path": "README.md",
+      "title": "The proposal combines ODDF trusted digital documents with an optional EIRENE ONE e-paper reader",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "POSTPAPER proposes two complementary layers: trusted digital documents (ODDF) and an optional personal e-paper reader (EIRENE ONE). A phone or computer can provide the same core service, and EIRENE is described as a hypothetical corporation, not an operating postal authority or trust provider."
+    },
+    {
+      "id": "F-03",
+      "path": "README.md",
+      "title": "The reality map classifies 30 scenarios across five readiness classes",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Of the 30 scenarios, 6 are classified as available today, 9 as buildable integration, 7 as plausible/pilot, 4 as research/evidence and 4 as not supported as stated."
+    },
+    {
+      "id": "F-04",
+      "path": "README.md",
+      "title": "Replacing physical letters with encrypted packages could lower paper load, but route weight, frequency and staffing effects are not guaranteed",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Postal workers could continue face-to-face delivery, assistance and parcel service; where eligible, the physical letter is replaced by an encrypted document package. A lower paper load is plausible, but total route weight, route frequency and staffing effects are not guaranteed."
+    },
+    {
+      "id": "F-05",
+      "path": "README.md",
+      "title": "NFC or QR initiates a session, not a legal receipt; offline receipts are provisional",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "NFC (or QR) initiates a session rather than a legal receipt; authentication, complete document transfer and explicit acknowledgment are distinct. An offline receipt is provisional until the required provider validates it, and existing mobile NFC APIs are not universal peer-to-peer file-transfer APIs."
+    },
+    {
+      "id": "F-06",
+      "path": "README.md",
+      "title": "The Poland last-mile concept is a proposed study, not a current PUH feature or legal equivalent",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Poland already has registered electronic delivery and a public hybrid service (PUH) that prints electronic input for physical delivery. POSTPAPER proposes studying a different last mile with the designated operator and appropriate authorities; it is not a current feature of PUH, and a private NFC acknowledgment must not be presented as legally equivalent to registered delivery."
+    },
+    {
+      "id": "F-07",
+      "path": "README.md",
+      "title": "MAC addresses and optional phone-number aliases are not proof of identity",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "MAC addresses are local network identifiers, and phone numbers are optional, replaceable aliases; neither is proof of identity. Scoped issuer admission is proposed to protect official status without ranking citizens by reputation."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "A general-purpose archive still needs energy despite bistable e-paper screens",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Bistable screens retain an image without display power, but the repository states that a general-purpose archive still needs energy. Documents can remain accessible offline after sync, subject to power, storage and verification freshness."
+    },
+    {
+      "id": "F-09",
+      "path": "README.md",
+      "title": "No claim is made that all already exported documents can be erased",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Retention and deletion remain policy-driven, including legal holds, backups, display clearing and device sanitization. The repository explicitly does not claim that all already exported documents can be erased."
+    },
+    {
+      "id": "F-10",
+      "path": "README.md",
+      "title": "The concept rules out a compulsory device and premature removal of paper",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states no compulsory device and no premature removal of paper. It preserves accessible interfaces, offline reading, personal assistance, existing legally valid channels, independent verification, portable archives and repairable devices, and rules out mandatory subscription, universal citizen ranking and a new national identity system."
+    },
+    {
+      "id": "F-11",
+      "path": "README.md",
+      "title": "The proposed reader can use home Wi-Fi, a paired phone or an authorized local handover",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The proposed device can connect to home Wi-Fi, receive from a paired phone or accept an authorized local handover. Documents can remain accessible offline after sync, subject to power, storage and verification freshness."
+    },
+    {
+      "id": "F-12",
+      "path": "README.md",
+      "title": "The scenario atlas and component matrix are assessments, not implementation progress",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The scenario atlas distinguishes technical readiness, legal/institutional conditions, economic evidence, next validation and safe fallback for each case. The component matrix remains a separate assessment, and neither matrix is implementation progress; the static showcase runs locally without a server or third-party scripts, and no license, registration, outreach or partner commitment is implied."
+    }
+  ],
+  "overturned": [
+    "F-05",
+    "F-07",
+    "F-08",
+    "F-09"
+  ],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Whether a different last mile in Poland with the designated operator and appropriate authorities is viable.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What total route weight, route frequency and staffing effects would follow from replacing physical letters.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What worker outcomes and lifecycle effects the proposed transition would produce.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What the A4 hardware economics would be.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "How power-loss confidentiality would be maintained.",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "e76375630c4515b3feea2026bf7e5c8fb20e348a",
+    "generator": 3,
+    "name": "POSTPAPER",
+    "url": "https://github.com/clickbytes/POSTPAPER",
+    "description": "",
+    "pushed": "2026-12-09",
+    "stale": false,
+    "read_sha": "e76375630c4515b3feea2026bf7e5c8fb20e348a"
+  }
+}

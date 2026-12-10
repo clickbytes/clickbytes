@@ -129,14 +129,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ## Most interesting findings
 
-- A harmonic oscillator reading its own Jacobi time with nominal energy (1 + eps) times its true energy undercounts each period by the fraction (2/pi) arctan(sqrt(eps)), or (2/pi) sqrt(eps) to leading order, and for eps < 0 its reading does not exist near turning points. [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
-- With the stated forward model and central inputs, the running of the spectral index is -0.00064 to -0.00037 over the 121 points of the seal's wedge, while the Jordan and Einstein readings differ by at most 0.00024 at the same xi, so the running tests the whole chain and does not decide between them. [C-0059](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0059.md)
-- Every finite Dudenhefner CM2 program and configuration has an effective, step-preserving translation into a valid REL counter-source program and configuration, though the theorem does not assert unbounded physical execution by JavaScript. [C-0002](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0002.md)
-- Across six lab projects, 504 parameters map onto the balance equation, of which 48 are measured and 347 assumed. [C-0004](https://github.com/clickbytes/FORMULA-OF-LIFE/blob/HEAD/claims/C-0004.md)
-- For emitters with fixed sky positions, velocities and amplitudes, observed without attenuation and with a state that does not change with the time of emission, the PPV image does not depend on the emitters' coordinates along the line of sight. [C-0024](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0024.md)
-- The second half of prediction R2, that no chain and no body is marked as found on Earth or beyond it, is refuted. [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md)
-- Matter in the Hubble volume has ticked about 1.1e121 times since the Big Bang, 84 percent of it dark, against a de Sitter count of 3.3e122. [C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md)
-- The claim that the central black hole of a galaxy grew from the remnant of one first-generation star, and that the galaxy gathered around it, is refuted. [C-0009](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0009.md)
+- For eps >= 0, a harmonic oscillator that reads its own Jacobi time with a nominal energy (1 + eps) times its true energy undercounts each period by (2/pi) arctan(sqrt(eps)), which is (2/pi) sqrt(eps) to leading order, while a body in free motion undercounts by eps/2 to leading order [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
+- Across the 121 points of the seal's wedge, the running of the spectral index is -0.00064 to -0.00037, and the Jordan and Einstein readings differ by at most 0.00024 at the same xi, so the running tests the whole chain and does not decide between them [C-0059](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0059.md)
+- Across six lab projects, 504 parameters map onto the balance equation, with 48 measured and 347 assumed; 46 concern production by existing material (β), of which 6 are measured [C-0004](https://github.com/clickbytes/FORMULA-OF-LIFE/blob/HEAD/claims/C-0004.md)
+- Correcting one calibration point changed the polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md)
+- For emitters with fixed sky positions, velocities and amplitudes, observed without attenuation and with a state that does not change with the time of emission, the position-position-velocity image does not depend on the coordinates of the emitters along the line of sight [C-0024](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0024.md)
+- The prediction R2 that no chain and no body is marked as found on the Earth or beyond it was refuted, with the stated failure condition being an abstract reporting a chain or a body formed in nature with no living thing making it [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md)
+- Matter in a Hubble volume has ticked 1.08e121 times since the Big Bang, with dark matter carrying 0.843 of those ticks, against a de Sitter entropy of 3.31e122 [C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md)
+- The universal claim that cosmic age equals mean matter age, or is uniquely recoverable from tracer ages alone, is refuted by I-0003 counterexamples [F-10](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md)
 
 | Finding | Project | Status | Novelty |
 | --- | --- | --- | --- |
@@ -149,28 +149,31 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md) No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration) | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | refuted | – |
 | [C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md) Matter in the Hubble volume has ticked about 1.1e121 times since the Big Bang, 84 percent of it dark, against a de Sitter count of 3.3e122 | [Mass Confusion](https://github.com/clickbytes/mass-confusion) | computed | reformulation |
 | [C-0033](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0033.md) For H = J sigma1.sigma2 / 4 the singlet and the m=0 triplet have energies -3J/4 and J/4 and the same one-spin state I/2, and any single value is at least J/2 f… | [MATTER](https://github.com/clickbytes/MATTER) | derived | known |
-| [C-0009](https://github.com/clickbytes/BABE/blob/HEAD/claims/C-0009.md) The central black hole of a galaxy grew from the remnant of one first-generation star | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | refuted | – |
+| [F-10](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md) Universal recoverability of cosmic age from tracer ages is refuted | [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | refuted | – |
 
 ## Projects
 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
+| [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | – | 11 | 1 | 2026-12-10 | summary |
 | [AVED](https://github.com/clickbytes/AVED) | 0.14.0 | 54 | 5 | 2026-12-09 | project |
 | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-09 | project |
 | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | 0.13.0 | 31 | 6 | 2026-12-09 | project |
 | [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | 0.30.0 | 78 | 0 | 2026-12-09 | project |
-| [LAMB](https://github.com/clickbytes/LAMB) | – | 0 | 0 | 2026-12-09 | summary |
+| [LAMB](https://github.com/clickbytes/LAMB) | 0.1.0 (in progress) | 0 | 0 | 2026-12-10 | project |
 | [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ) | – | 12 | 0 | 2026-12-09 | summary |
 | [MATTER](https://github.com/clickbytes/MATTER) | 0.33.0 | 84 | 2 | 2026-12-09 | project |
 | [MOSAIC](https://github.com/clickbytes/MOSAIC) | – | 8 | 0 | 2026-12-09 | summary |
 | [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL) | 0.3.0 | 3 | 0 | 2026-12-09 | project |
 | [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | 0.2.0 | 13 | 0 | 2026-12-09 | project |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | – | 11 | 1 | 2026-12-09 | summary |
+| [POSTPAPER](https://github.com/clickbytes/POSTPAPER) | – | 8 | 4 | 2026-12-09 | summary |
 | [RELIVE](https://github.com/clickbytes/RELIVE) | – | 12 | 0 | 2026-12-09 | summary |
 | [SEED and FOUNDATION](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-09 | summary |
 | [SENSILICA](https://github.com/clickbytes/SENSILICA) | 0.32.0 | 55 | 1 | 2026-12-09 | project |
 | [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 12 | 0 | 2026-12-09 | summary |
-| [UUL](https://github.com/clickbytes/UUL) | – | 0 | 0 | 2026-12-06 | summary |
+| [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH) | – | 8 | 0 | 2026-12-10 | summary |
+| [Windows AOT: a Windows composed ahead of time](https://github.com/clickbytes/UUL) | – | 12 | 0 | 2026-12-10 | summary |
 | [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | – | 4 | 0 | 2026-12-09 | summary |
 | [DESSERT](https://github.com/clickbytes/dessert) | – | 10 | 2 | 2026-12-08 | summary |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.2.0 | 76 | 3 | 2026-12-09 | project |
@@ -178,9 +181,10 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | – | 12 | 0 | 2026-12-09 | summary |
 | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-09 | project |
 | [Mass Confusion](https://github.com/clickbytes/mass-confusion) | 0.1.0 (in progress) | 12 | 0 | 2026-12-09 | project |
+| [Model Context Language](https://github.com/clickbytes/model-context-language) | – | 12 | 0 | 2026-12-10 | summary |
 | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.8.0 | 16 | 0 | 2026-12-09 | project |
 | [powershellx](https://github.com/clickbytes/powershellx) | – | 6 | 0 | 2026-12-09 | summary |
-| [Prompt Syntax Operators](https://github.com/clickbytes/prompt-syntax-operators) | – | 10 | 0 | 2026-12-09 | summary |
+| [Prompt Syntax Operators](https://github.com/clickbytes/prompt-syntax-operators) | – | 11 | 0 | 2026-12-10 | summary |
 | [From singularity to silence: are quasars the final stage of a black hole's life?](https://github.com/clickbytes/quasars) | – | 9 | 2 | 2026-12-09 | summary |
 | [Reasoning Trail](https://github.com/clickbytes/reasoning-trail) | – | 10 | 0 | 2026-12-09 | summary |
 | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.208 | 106 | 0 | 2026-12-09 | project |
@@ -188,6 +192,18 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.66 | 246 | 2 | 2026-12-09 | project |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | 0.3.0 | 6 | 0 | 2026-12-09 | project |
 | [Time Will Tell](https://github.com/clickbytes/time-will-tell) | 0.1.0 (in progress) | 0 | 0 | 2026-12-09 | project |
+
+### [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP)
+
+> ASAP proposes that, given the cosmological redshift of an observed region, one can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations. It tests this against a null of fixed dimensionless nuclear observables at matched state and environment, with cosmic-epoch dependence (H2) and preparation-age dependence (H3) as separate candidates. The repository states that the statistical redshift–enrichment–stellar-population relation is established prior art and that the…
+
+- [F-10](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md) · refuted · Universal recoverability of cosmic age from tracer ages is refuted
+- [F-01](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · Image-guided field selection reduced fresh-sample gas-mixing error by 45.1%
+- [F-02](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · SDSS far-minus-near oxygen contrast changes sign after class standardization
+- [F-03](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · Held-out spectral-reduction disagreement fell from 0.03129 to 0.01256 dex
+- [F-04](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · Summed-flux oxygen estimates are lower than Hα-weighted regional means
+- **Overturned:** [F-10](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md) Universal recoverability of cosmic age from tracer ages is refuted
+- *This entry is a machine summary of the repository, not computed from records.*
 
 ### [AVED](https://github.com/clickbytes/AVED)
 
@@ -238,9 +254,8 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [LAMB](https://github.com/clickbytes/LAMB)
 
-> LAMB is proposed as an alternative language to PYTHON.
+> For tasks with a fixed capability catalog, LAMB Sentence with typed binding and repair diagnostics may reduce tokens per accepted task relative to Python with MCP execution and the same discovery mechanism, while meeting a preregistered correctness threshold.
 
-- *This entry is a machine summary of the repository, not computed from records.*
 
 ### [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ)
 
@@ -305,6 +320,18 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - **Overturned:** [X-H2, X-H3, X-H4 (X10)](https://github.com/clickbytes/NOVA-X/blob/HEAD/HYPOTHESIS.md) Cross-domain coverage, parity and specialization targets were not met
 - *This entry is a machine summary of the repository, not computed from records.*
 
+### [POSTPAPER](https://github.com/clickbytes/POSTPAPER)
+
+> Official documents should not have to become paper by default. POSTPAPER proposes two complementary layers—trusted digital documents (ODDF) and an optional personal e-paper reader (EIRENE ONE)—with a phone or computer able to provide the same core service. EIRENE is a hypothetical corporation that could supply and coordinate technology, not an operating postal authority or trust provider.
+
+- [F-05](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) · refuted · NFC or QR initiates a session, not a legal receipt; offline receipts are provisional
+- [F-07](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) · refuted · MAC addresses and optional phone-number aliases are not proof of identity
+- [F-08](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) · refuted · A general-purpose archive still needs energy despite bistable e-paper screens
+- [F-09](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) · refuted · No claim is made that all already exported documents can be erased
+- [F-01](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) · reported · Concept v0.2 is not implemented and claims no registration, products, partners, accreditation, standard or measured pilots
+- **Overturned:** [F-05](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) NFC or QR initiates a session, not a legal receipt; offline receipts are provisional; [F-07](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) MAC addresses and optional phone-number aliases are not proof of identity; [F-08](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) A general-purpose archive still needs energy despite bistable e-paper screens; [F-09](https://github.com/clickbytes/POSTPAPER/blob/HEAD/README.md) No claim is made that all already exported documents can be erased
+- *This entry is a machine summary of the repository, not computed from records.*
+
 ### [RELIVE](https://github.com/clickbytes/RELIVE)
 
 > RELIVE proposes an optional, motherboard-resident UEFI maintenance path for a supported subset of consumer PCs: identify the exact platform, discover or import a compatible authorized BIOS/UEFI package, obtain owner approval, stage it through a supported platform update engine, and verify activation across a reboot with a documented independent recovery path. It requires no new operating system, mandatory network or arbitrary SPI writes. A wider optional hardware-independence standard, including lifecycle counters and class interfaces, is retained for later expansion.
@@ -351,10 +378,26 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [P1, P2, E3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking with ∫(−T)d⁴x = Σmτ = ħΦ
 - *This entry is a machine summary of the repository, not computed from records.*
 
-### [UUL](https://github.com/clickbytes/UUL)
+### [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH)
 
-> Not stated in the provided text; no repository files or proposal were included.
+> TRUTH proposes two primary development tracks: H, a calibrated spatially resolved instrument intended to reduce error in predefined line fluxes, wavelengths and regional quantities at matched resources, and M, computational discovery of atomic, isotopic, molecular or condensed-matter states that improve named measurements. A gated F subtrack examines field-sensitive matter and causal limits, with the long-range holy grail of detecting fresh information earlier than a vacuum light signal. The repository states that no result is claimed and that under standard relativistic local quantum field theory the holy-grail capability is not possible.
 
+- [F-05](https://github.com/clickbytes/TRUTH/blob/HEAD/analysis/Truth.Profile/README.md) · supported · A local microprofile measured 1,656 timed runs at 152.610 ms wall time.
+- [I-0002](https://github.com/clickbytes/TRUTH/blob/HEAD/README.md) · reported · The H track reports 414 configurations and 13,248 synthetic trials.
+- [I-0003](https://github.com/clickbytes/TRUTH/blob/HEAD/README.md) · reported · A CO rotational isotope shift is derived from two measured ¹³CO hyperfine components and a ¹²CO line.
+- [I-0004](https://github.com/clickbytes/TRUTH/blob/HEAD/README.md) · reported · The F track reports 36 deterministic receiver traces with a sham, a delayed signal and a causal reshaping filter.
+- [H-F02](https://github.com/clickbytes/TRUTH/blob/HEAD/HYPOTHESIS.md) · open · No candidate is established for detecting fresh information outside the vacuum-light cone.
+- *This entry is a machine summary of the repository, not computed from records.*
+
+### [Windows AOT: a Windows composed ahead of time](https://github.com/clickbytes/UUL)
+
+> The project takes Windows 10 IoT Enterprise LTSC as a baseline and asks what Windows would look like if every edition were composed ahead of time: one small base plus packages, assembled for the device and the person. It answers with a capability map that rates each capability's difficulty on the baseline, from D0 inbox to D4 impossible, and the strength of its evidence. Five research tracks feed the map: editions, a Unified User Layer, unified settings, the developer layer, and trust.
+
+- [dev.boundary](https://github.com/clickbytes/UUL/blob/HEAD/research/capabilities/dev.boundary.md) · supported · Crossing the Windows/Linux boundary was 14–47 times slower than NTFS and 194–585 times slower than ext4
+- [settings.one-place](https://github.com/clickbytes/UUL/blob/HEAD/research/capabilities/settings.one-place.md) · supported · 30 common settings have 97 entry points across 2.33 interfaces on average
+- [ull.core](https://github.com/clickbytes/UUL/blob/HEAD/research/capabilities/ull.core.md) · supported · The ULL prototype answered in under 0.1 ms p95 using about 10 MB RAM
+- [dev.virtiofs](https://github.com/clickbytes/UUL/blob/HEAD/research/capabilities/dev.virtiofs.md) · supported · Experimental virtiofs took 38–41% of paired 9P time in four matched trials
+- [diagnostics.telemetry](https://github.com/clickbytes/UUL/blob/HEAD/research/capabilities/diagnostics.telemetry.md) · supported · DiagTrack was present on the Windows 10 IoT LTSC baseline
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io)
@@ -431,6 +474,17 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [C-0003](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0003.md) · computed · A three-energy model of a cold sphere, with no fitted parameter, peaks at Jupiter's size and collapses near the Chandrasekhar mass
 - [C-0009](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0009.md) · computed · The dark-energy scale of 2.24 meV misses v²/M_Pl by a factor 451, or 90 with the reduced Planck mass: no relation between the Higgs scale and Λ by numerology
 
+### [Model Context Language](https://github.com/clickbytes/model-context-language)
+
+> Model Context Language studies whether a metaprompt can carry a person's or an agent's intent in fewer tokens while preserving the answer. It starts with an ordinary English instruction, expresses the same job with operators or a small program, and compares what the model returns. It measures instruction fidelity, context footprint and transfer across model families.
+
+- [G1](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Taught ASCII operators failed to switch to the authorized Table B
+- [S27](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Compact gate metaprompt missed half the S27 transfer graphs
+- [S15](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Bundled LAST queries preserved 12/12 answers and cut input from 109.83 to 66.50 tokens per job
+- [S28](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Reviewing only revisions with a new owner note gave 10/10 decisions on both profiles
+- [S20](https://github.com/clickbytes/model-context-language/blob/HEAD/results/complexity-series.pl.md) · supported · SUBSETS/BEST improved portfolio exactness at higher input cost
+- *This entry is a machine summary of the repository, not computed from records.*
+
 ### [Origins of Organization](https://github.com/clickbytes/origins-of-organization)
 
 > Adopted by D-0007 (4 December 2026), in part; revised on review before release (5 December 2026). Natural compartments such as microgels, vesicles, coacervates and mineral pores can hold many chemical species at once; whether these interact as networks is part of H1. Two senses of a new start are kept apart, in the words of the shared vocabulary (D-0006): - **Sense A**: `new:to-nature` with non-biological `origin:provenance`, that is, nothing in the system was made by a living thing. - **Sense B**: `new:unit-from-existing`, "a new unit of propagation formed from pre-existing, possibly biological, material". (`new:unit-from-existing` is a sense of *new*, not of *origin*.) A result in sense B…
@@ -455,13 +509,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [Prompt Syntax Operators](https://github.com/clickbytes/prompt-syntax-operators)
 
-> In a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied. The formulation is a draft for author review.
+> An instruction can end with readable names, compact ASCII aliases, or both, and the parser normalizes them into the same representation. In a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied.
 
-- [C-0001](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/claims/C-0001.md) · open · Taught brevity is conjectured to reduce output length while preserving essential content
-- [I-0001](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/iterations/I-0001.md) · open · Brevity pilot across four task families is planned, with results pending
-- [Q-0002](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/questions/Q-0002.md) · open · Whether taught brevity compresses complete answers remains unobserved
-- [F-04](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/PROTOCOL.md) · reported · No model or human trials have been conducted; the brevity pilot schedules 144 responses
-- [Q-0009](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/SMALL_AGENTS.md) · open · Small-agent alias pilot schedules 64 assignments and says collection is pending
+- [G1](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/G1-CLIENT-RESULTS.md) · supported · In G1, human and canonical English each met 7 of 8 targets, while taught names and taught ASCII each met 6 of 8.
+- [G1 (2)](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/G1-CLIENT-RESULTS.md) · supported · The G1 conditions that tied on total target passes failed different items.
+- [G11](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/G11-HANDOFF-RESULTS.md) · supported · All 15 G11 coordination plans passed in all three instruction spellings.
+- [G1-TEACHING-COST](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/G1-TEACHING-COST.md) · supported · Taught ASCII versus untaught ASCII gained two G1 target passes but used more uncached input and fewer cached input tokens.
+- [F-05](https://github.com/clickbytes/prompt-syntax-operators/blob/HEAD/research/ARCHITECTURE-STATUS.md) · supported · Four selected overlong G1 answers became usable after one repair, and all eight G2 answers passed immediately.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [From singularity to silence: are quasars the final stage of a black hole's life?](https://github.com/clickbytes/quasars)

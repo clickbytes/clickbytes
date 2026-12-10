@@ -12,7 +12,7 @@ Back to [all domains](../STATUS.md).
 | [SENSILICA](https://github.com/clickbytes/SENSILICA) | `systems/SENSILICA` | 0.32.0 | 55 | 1 | 0 | 0 | 2026-12-09 |
 | [RELIVE](https://github.com/clickbytes/RELIVE) | `systems/RELIVE` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
 | [powershellx](https://github.com/clickbytes/powershellx) | `systems/powershellx` | – | 6 | 0 | 0 | 0 | 2026-12-09 |
-| [UUL](https://github.com/clickbytes/UUL) | `systems/UUL` | – | 0 | 0 | 0 | 0 | 2026-12-06 |
+| [UUL](https://github.com/clickbytes/UUL) | `systems/UUL` | – | 12 | 0 | 0 | 0 | 2026-12-10 |
 
 ## [MOSAIC](https://github.com/clickbytes/MOSAIC)
 
@@ -51,9 +51,9 @@ Back to [all domains](../STATUS.md).
 
 *Unified User Layer of Windows AOT (empty).*
 
-> Not stated in the provided text; no repository files or proposal were included.
+> The project takes Windows 10 IoT Enterprise LTSC as a baseline and asks what Windows would look like if every edition were composed ahead of time: one small base plus packages, assembled for the device and the person. It answers with a capability map that rates each capability's difficulty on the baseline, from D0 inbox to D4 impossible, and the strength of its evidence. Five research tracks feed the map: editions, a Unified User Layer, unified settings, the developer layer, and trust.
 
-- **Open questions (1):** No repository content was provided, so no findings or open questions can be reported from it.
+- **Open questions (5):** Do clean-image, Windows 11 and participant comparisons confirm the current findings?; Will installed LocalSystem guardian testing with a separate standard child account be completed?; Will a browser extension and native messaging host be built and tested as a third ULL client?; …
 
 ## Notes
 

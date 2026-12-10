@@ -1,31 +1,184 @@
 {
   "schema": "clickbytes-findings/1",
-  "title": "UUL",
+  "title": "Windows AOT: a Windows composed ahead of time",
   "repository": "https://github.com/clickbytes/UUL",
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "Not stated in the provided text; no repository files or proposal were included.",
+  "hypothesis": "The project takes Windows 10 IoT Enterprise LTSC as a baseline and asks what Windows would look like if every edition were composed ahead of time: one small base plus packages, assembled for the device and the person. It answers with a capability map that rates each capability's difficulty on the baseline, from D0 inbox to D4 impossible, and the strength of its evidence. Five research tracks feed the map: editions, a Unified User Layer, unified settings, the developer layer, and trust.",
   "counts": null,
-  "claims": [],
+  "claims": [
+    {
+      "id": "dev.boundary",
+      "path": "research/capabilities/dev.boundary.md",
+      "title": "Crossing the Windows/Linux boundary was 14–47 times slower than NTFS and 194–585 times slower than ext4",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For two small-file workloads on one machine, crossing the WSL boundary took 14–47 times the Windows NTFS time and 194–585 times the WSL ext4 time. Tested configuration changes did not remove the gap."
+    },
+    {
+      "id": "settings.one-place",
+      "path": "research/capabilities/settings.one-place.md",
+      "title": "30 common settings have 97 entry points across 2.33 interfaces on average",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The settings audit found 30 common settings with 97 entry points, an average of 2.33 interfaces each. Eight already redirect and 6 settings have no Settings page."
+    },
+    {
+      "id": "ull.core",
+      "path": "research/capabilities/ull.core.md",
+      "title": "The ULL prototype answered in under 0.1 ms p95 using about 10 MB RAM",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The SELF broker prototype reported p95 under 0.1 ms and about 10 MB RAM in results from one machine and one run. It runs without elevation as a 3 MB Native AOT executable."
+    },
+    {
+      "id": "dev.virtiofs",
+      "path": "research/capabilities/dev.virtiofs.md",
+      "title": "Experimental virtiofs took 38–41% of paired 9P time in four matched trials",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On one workstation, experimental virtiofs took 38–41% of paired 9P time in four matched small-file trials on C:."
+    },
+    {
+      "id": "diagnostics.telemetry",
+      "path": "research/capabilities/diagnostics.telemetry.md",
+      "title": "DiagTrack was present on the Windows 10 IoT LTSC baseline",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Both the baseline and card checks found the DiagTrack service on the baseline. Removal and post-update absence remain untested."
+    },
+    {
+      "id": "gaming.optional",
+      "path": "research/capabilities/gaming.optional.md",
+      "title": "XblAuthManager was detected on the LTSC workstation",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "XblAuthManager was detected on the LTSC workstation. The archived service check did not record startup mode."
+    },
+    {
+      "id": "H1",
+      "path": "research/appendices/c-ull-hypotheses.md",
+      "title": "Two independent native apps received the same language and theme decisions",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Two independent AOT executables got the same language and theme, and a change made once was seen by both continuously running demos in the December 9 replication. The browser as a third client was not tested because no extension or native host exists."
+    },
+    {
+      "id": "ull.guardian",
+      "path": "research/capabilities/ull.guardian.md",
+      "title": "Guardian mode remains untested with an installed LocalSystem service and a separate standard account",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Real-pipe tests exercised guardian decisions using the current user as a stand-in. Installed LocalSystem and separate standard-account testing remains open."
+    },
+    {
+      "id": "cloud.store",
+      "path": "research/capabilities/cloud.store.md",
+      "title": "The baseline probe found none of the named Store/Appx registrations or OneDrive file indicators in its scope",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The baseline probe found none of the named Appx registrations or OneDrive file indicators in its search scope. Testing supported removal and continued operation requires a clean image and a documented servicing procedure."
+    },
+    {
+      "id": "dev.wsl",
+      "path": "research/capabilities/dev.wsl.md",
+      "title": "WSL 2 is an inbox optional component on the baseline",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "WSL is an inbox optional component on the baseline; WSL 3.0.1 with kernel 6.18 runs on the test machine."
+    },
+    {
+      "id": "trust.not-installed",
+      "path": "research/capabilities/trust.not-installed.md",
+      "title": "Image-wide verifiable absence is not available; only one-machine package detection exists",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "`aot editions check` detects packages on one machine, but Windows images publish no per-component bill of materials. The card is a hypothesis needing a signed component list (SBOM) per edition from Microsoft."
+    },
+    {
+      "id": "base.servicing",
+      "path": "research/capabilities/base.servicing.md",
+      "title": "Windows 10 IoT Enterprise LTSC 2021 is listed for support through 2032-01-13",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Microsoft release health lists 2027-01-12 for mainstream support and 2032-01-13 for extended support of Windows 10 IoT Enterprise LTSC 2021."
+    }
+  ],
   "overturned": [],
   "last_iteration": null,
   "open_questions": [
     {
       "id": "",
-      "title": "No repository content was provided, so no findings or open questions can be reported from it.",
+      "title": "Do clean-image, Windows 11 and participant comparisons confirm the current findings?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Will installed LocalSystem guardian testing with a separate standard child account be completed?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Will a browser extension and native messaging host be built and tested as a third ULL client?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Can telemetry be removed and remain absent after updates?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Can image-wide not-installed be verified from a complete manifest and checks after servicing?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "",
+    "sha": "8332586d8eab664e60289144a8ec1fe22afe3488",
     "generator": 3,
     "name": "UUL",
     "url": "https://github.com/clickbytes/UUL",
     "description": "",
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-10",
     "stale": false,
-    "read_sha": ""
+    "read_sha": "8332586d8eab664e60289144a8ec1fe22afe3488"
   }
 }

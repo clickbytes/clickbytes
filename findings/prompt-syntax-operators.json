@@ -5,118 +5,129 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "In a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied. The formulation is a draft for author review.",
+  "hypothesis": "An instruction can end with readable names, compact ASCII aliases, or both, and the parser normalizes them into the same representation. In a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied.",
   "counts": null,
   "claims": [
     {
+      "id": "G1",
+      "path": "research/G1-CLIENT-RESULTS.md",
+      "title": "In G1, human and canonical English each met 7 of 8 targets, while taught names and taught ASCII each met 6 of 8.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The completed development series had eight paired tasks in six conditions on GPT-6 Luna at xhigh through Codex CLI 0.174.0, with all 48 attempts returning answers and no recorded tool activity. Quality passes were A 8/8, B 7/8, C 6/8, D 6/8, D0 4/8 and E 7/8; target passes were A 3/8, B 7/8, C 6/8, D 6/8, D0 4/8 and E 7/8. Two independent Luna reviewers agreed on both ratings for 46 of 48 answers, and the coordinator adjudicated the remaining two using the stored rubrics."
+    },
+    {
+      "id": "G1 (2)",
+      "path": "research/G1-CLIENT-RESULTS.md",
+      "title": "The G1 conditions that tied on total target passes failed different items.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Taught names (C) and taught ASCII (D) each scored 6/8 target passes but missed different items: C missed cap and priority, while D missed the reversed source and cap. A missed priority, cap, pending evidence, the reversed source and options; B and E each missed only priority."
+    },
+    {
+      "id": "G11",
+      "path": "research/G11-HANDOFF-RESULTS.md",
+      "title": "All 15 G11 coordination plans passed in all three instruction spellings.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On 2026-12-09 all 15 plans passed on GPT-6 Luna at xhigh through Codex CLI 0.174.0. All 30 workers returned the designated source, verdict and required facts, and all 15 coordinators received both workers' actual returned fields and produced the specified route and decision. The five incoming-report cases passed under English, named plus legend, and ASCII plus legend, and the 45 capture records each contain one agent-message item."
+    },
+    {
+      "id": "G1-TEACHING-COST",
+      "path": "research/G1-TEACHING-COST.md",
+      "title": "Taught ASCII versus untaught ASCII gained two G1 target passes but used more uncached input and fewer cached input tokens.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Across the eight matched tasks, D minus D0 was +6,491 uncached input tokens, −7,296 cached input tokens, +721 output tokens and +2 target passes. D minus B was +5,364, −7,296, +845 and −1; C minus B was −15,401, +14,592, +27 and −1; E minus B was +6,232, −7,296, −10 and 0. The raw client input total fell by 805 tokens across the eight D versus D0 requests, and the repository states that these data cannot isolate a token price for the legend itself."
+    },
+    {
+      "id": "F-05",
+      "path": "research/ARCHITECTURE-STATUS.md",
+      "title": "Four selected overlong G1 answers became usable after one repair, and all eight G2 answers passed immediately.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The architecture status records that four selected overlong G1 answers became usable after one repair, while all eight G2 answers passed immediately. It treats a conditional repair for explicit word ceilings as a candidate and says a prospective set with enough actual first-pass failures is still needed."
+    },
+    {
+      "id": "G3",
+      "path": "research/ARCHITECTURE-STATUS.md",
+      "title": "On one G3 tradeoff, English chose correctly in all cells at each placement, while taught ASCII missed one in the instruction-file placement.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "English chose correctly in 8 of 8 cells at each placement on one G3 tradeoff. Taught ASCII scored 7 of 8 in the instruction file and 8 of 8 inline."
+    },
+    {
+      "id": "G3 (2)",
+      "path": "research/G3-PRIORITY.md",
+      "title": "Five of six G1 responses chose speed over reliability, including English arms that ranked reliability highest.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The G1 headline packet always listed speed before reliability; five of six responses chose speed, including the English arms that gave reliability highest priority. Only taught ASCII chose reliability, and the repository says that single packet cannot distinguish order sensitivity from sensitivity to the priority mark."
+    },
+    {
+      "id": "G2",
+      "path": "research/G2-WORD-BUDGETS.md",
+      "title": "Two G2 development items produced overlong answers under several arms.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the 2026-12-09 client pilot, the twelve-word release item produced 11, 14, 15, 27 and 12 whitespace-delimited words under B, C, D, D0 and E. The twenty-word unresolved item produced 19, 20, 18, 25 and 17 words; the repository says these are counts of the visible answers for two development items, that they motivate a repair candidate, and that quality scoring and cost comparisons remain separate."
+    },
+    {
       "id": "C-0001",
       "path": "research/claims/C-0001.md",
-      "title": "Taught brevity is conjectured to reduce output length while preserving essential content",
+      "title": "The central conjecture remains open with no evidence recorded.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The joint prediction is that the study protocol's conditions hold on held-out tasks within a tested profile. The claim is recorded as a conjecture with status open and with evidence 'Awaiting the trial.' The repository states the alternative that English achieves the same compression or the suffix removes essential details."
+      "statement": "C-0001 is a conjecture that the joint prediction in the study protocol holds on held-out tasks within a tested profile. Its evidence section says 'Awaiting the trial,' and its alternative explanation is that English achieves the same compression or the suffix removes essential details."
     },
     {
-      "id": "I-0001",
-      "path": "research/iterations/I-0001.md",
-      "title": "Brevity pilot across four task families is planned, with results pending",
+      "id": "G12",
+      "path": "research/G12-PLAN-TRANSFER.md",
+      "title": "G12 is a small planner-only development trial and does not validate unrestricted planning.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The iteration asks whether taught brevity compresses complete answers and predicts that, on tasks with room for compression, taught brevity will reduce output length against baseline while retaining essential content; the English control may match it. Status is planned, the result is 'Pending collection,' and the decision is 'Pending blinded scoring.' Its method follows PROTOCOL.md's fixed task keys and schedule."
+      "statement": "The default design has five graph types, each shown in two paired variants, for ten cells. The repository states that the trial tests planning only, scores a proposed graph before any task is executed, and does not validate unrestricted planning or establish an empirical advantage for planning."
     },
     {
-      "id": "Q-0002",
-      "path": "research/questions/Q-0002.md",
-      "title": "Whether taught brevity compresses complete answers remains unobserved",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The question asks whether taught brevity compresses complete answers. The repository says 'Protocol design only. No observations collected.' It would be closed by comparing baseline, plain English, taught and untaught suffixes within each task and profile."
-    },
-    {
-      "id": "F-04",
+      "id": "F-11",
       "path": "research/PROTOCOL.md",
-      "title": "No model or human trials have been conducted; the brevity pilot schedules 144 responses",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The protocol states that no model or human trials have been conducted. Its pilot design schedules 144 responses: three fixed profiles each receive twelve tasks in four fresh sessions per task. Collection and scoring are prepared, but no outcomes are reported."
-    },
-    {
-      "id": "Q-0009",
-      "path": "research/SMALL_AGENTS.md",
-      "title": "Small-agent alias pilot schedules 64 assignments and says collection is pending",
+      "title": "The original brevity protocol states that no model or human trials had been conducted and its schedules await collection.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The pilot crosses eight keyed items with two requested profiles, Luna at low effort and Terra at medium effort, and four arms, English, taught names, taught ASCII and untaught ASCII, for 64 seeded assignments. It predicts that taught aliases preserve the named form's deliverable while token savings may disappear after legend cost or corrections, and names worse comprehension, especially for [?=], as an equally plausible outcome. The document says collection is pending."
-    },
-    {
-      "id": "Q-0005",
-      "path": "research/PRIORITY.md",
-      "title": "Priority diagnostic plans 48 assignments to test whether priority binds to the intended line",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The diagnostic develops Q-0005 and generates a 48-row manifest. Each task asks for a prediction, varies the higher-ranked criterion against preference-line order, English versus taught punctuation, and Luna/low versus Terra/medium, then scores preference selection and mandatory content separately. No collected results are reported."
-    },
-    {
-      "id": "F-07",
-      "path": "OPERATOR_TREE.md",
-      "title": "The Python registry recognizes 23 operator families: five controls and eighteen task or workflow names",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The candidate map states that the Python registry recognizes five controls and eighteen task or workflow names. Readable controls take an optional strength from 2 to 3, and omitting strength selects level 1."
-    },
-    {
-      "id": "F-08",
-      "path": "README.md",
-      "title": "The reader is implemented, but agent effectiveness and token savings remain open",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The README states that the reader is implemented while agent effectiveness and token savings remain open questions. It reports that no participant responses have been collected and that the three prepared designs study 48, 64 and 144 assignments respectively."
-    },
-    {
-      "id": "F-09",
-      "path": "research/VERSIONS.md",
-      "title": "No version has been released; version 0.1.0 is in progress on branch version/0.1",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository states that no version has been released yet. Version 0.1.0 is in progress on branch version/0.1 and is not released."
-    },
-    {
-      "id": "F-10",
-      "path": "CREDITS.md",
-      "title": "No sources are recorded: references.bib has no entries and sources/ holds no source records",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The credits file states that no external works are cited or copied yet: research/references.bib has no entries and research/sources/ holds no source records."
+      "statement": "The protocol states that no model or human trials have been conducted for the first iteration. The README says the three original schedules await collection, including the 144-assignment brevity study listed as the first planned compendium iteration."
     }
   ],
   "overturned": [],
@@ -124,39 +135,39 @@
   "open_questions": [
     {
       "id": "",
-      "title": "What is the hypothesis, stated so that an observation could refute it?",
+      "title": "Q-0001: What is the hypothesis, stated so that an observation could refute it? (proposed, needs author)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does taught brevity compress complete answers?",
+      "title": "Q-0002: Does taught brevity compress complete answers? (proposed, needs data)",
       "needs": []
     },
     {
       "id": "",
-      "title": "When does shorthand recover its teaching cost?",
+      "title": "Q-0003: When does shorthand recover its teaching cost? (proposed, needs data)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does priority bind to the intended line?",
+      "title": "Whether agent effectiveness and token savings improve with the operators remains open.",
       "needs": []
     },
     {
       "id": "",
-      "title": "Do smaller agents interpret named and ASCII forms equivalently?",
+      "title": "Does the G5 hybrid add incremental benefit beyond raw or expanded instructions, given that a perfect result in every arm would leave it unresolved?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "6091c8bbdb9c68bdbdaee76f43c7e3f1caaad0c1",
+    "sha": "a4f0e3195452689faf69ee22f029cf0d0566fcb9",
     "generator": 3,
     "name": "prompt-syntax-operators",
     "url": "https://github.com/clickbytes/prompt-syntax-operators",
     "description": "An experimental prompt micro-language, reference parser, and research protocols for evaluating LLM agents.",
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "stale": false,
-    "read_sha": "6091c8bbdb9c68bdbdaee76f43c7e3f1caaad0c1"
+    "read_sha": "a4f0e3195452689faf69ee22f029cf0d0566fcb9"
   }
 }
