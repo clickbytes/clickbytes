@@ -72,6 +72,55 @@ W katalogu bezpośrednich oznaczeń metodą temperatury elektronowej Izotova i i
 
 Do takiego testu znalazłem **401 galaktyk AAOmega z EW Hβ ≤2,399 Å** poza próbą par SDSS, w tym 222 przy niższym z i 179 przy wyższym z. Lista zawiera publiczne identyfikatory CATAID. W pełnym katalogu MaNGA DR17 po ograniczeniu do drp3qual = 0, zgodności pozycji do 3″ i |Δz| < 0,001 żadna z tych 401 nie miała dopasowania. Oddzielnie, wśród 2 212 galaktyk porównanych na tych samych ekspozycjach SDSS znalazłem 10 dopasowań MaNGA, w tym jedno w grupie słabego Hβ. Można na nim sprawdzić wpływ apertury przed zaplanowaniem większej replikacji. [Identyfikatory celów i obserwacji MaNGA](kandydaci.json) · [Katalog MaNGA DRPall](https://www.sdss4.org/dr17/manga/manga-tutorials/drpall/)
 
+## Pomysł na późniejszy etap: jakie ślady pozostawiają układy przedbiologiczne?
+
+**Otwarte pytanie badawcze.** Czy obserwacja pozwala rozróżnić dwie historie materii, które doprowadziły do podobnego składu? Punktem wyjścia jest zestawienie 16 przypadków w *Steps towards life*. Autorzy podają, jaki etap rzeczywiście zaobserwowano, co było jednostką pomiaru i czy materiał pochodził ze znanej biosfery. Te informacje powinny przejść do katalogu śladów razem z każdym przypadkiem. [Klasyfikacja źródłowa](https://github.com/clickbytes/recurrent-abiogenesis/blob/4d637283051de654c8c49683b509cd9db6d7e199/build/companion.md)
+
+| Przypadek startowy | Co zmierzono lub opisano | Co warto zapisać jako ślad |
+|---|---|---|
+| Morskie mikrożele ENT-023 | Polimery pochodzące z biosfery tworzą żel bez żelu macierzystego. | Zmianę rozkładu rozmiarów cząstek w próbce. Przypisanie mikrożelowi emisji konkretnego gazu wymagałoby osobnego pomiaru. [Karta ENT-023](https://github.com/clickbytes/recurrent-abiogenesis/blob/4d637283051de654c8c49683b509cd9db6d7e199/entities/ENT-023.md) |
+| Cząstki mineralno-organiczne ENT-041 | W naturalnej wodzie obserwowano powstawanie cząstek opisywanych jako nieożywione. | To kontrola dla mikrożeli. Sam wzrost liczby cząstek w próbce jest zgodny z obiema historiami. [Karta ENT-041](https://github.com/clickbytes/recurrent-abiogenesis/blob/4d637283051de654c8c49683b509cd9db6d7e199/entities/ENT-041.md) |
+| Fotogranula ze znanymi mikroorganizmami | W całej, nienaruszonej granuli zmierzono profil O₂ i oszacowano lokalną produkcję tlenu. | To biologiczny punkt odniesienia. Taki sam późny odczyt O₂ może oznaczać, że fragment zachował aktywność albo ją odzyskał. Wczesny odczyt tego samego fragmentu mógłby rozdzielić te historie. [Pomiar i brakująca obserwacja](https://github.com/clickbytes/recurrent-abiogenesis-supplement/blob/53d6c6b6d9b0011d456dcea05cc93923dbc8b74a/manuscript/granule-history.md) |
+
+**Jak ograniczyć liczbę kombinacji.** Dla każdego przypadku zapisać proces, środowisko, substancję uwalnianą lub pochłanianą, jednostkę obserwacji i konkurencyjne wyjaśnienie. Przy wielkości mierzonej podać metodę, jednostkę, niepewność i źródło. Rozróżnić pomiar, górne ograniczenie, przewidywanie modelu i brak danych. Lokalna produkcja gazu, jego strumień do atmosfery i wykrywalne pasmo w widmie to trzy osobne wielkości. Przejście między nimi wymaga uwzględnienia zużycia, transportu i czułości instrumentu.
+
+**Pierwszy test.** Zacząć od tych trzech kart. Dla wybranej pary historii sprawdzić, czy przewidywany odczyt różni się bardziej niż niepewność pomiaru i zmienność tła. Historie dające ten sam odczyt przy dostępnej rozdzielczości zachować jako jedną grupę dla tego pomiaru. Dopiero wtedy dodać obserwację, która może je rozdzielić. Gdy pojawi się kilka takich decyzji o znanym koszcie, można porównać stałą kolejność pomiarów z wyborem zależnym od poprzedniego wyniku. Widma galaktyk SDSS/GAMA z obecnego pilota służą jako przykład kontroli instrumentu. Walidacja hipotezy o przedżyciu wymaga danych z właściwej próbki lub środowiska planetarnego.
+
+### Jak pozwolić obserwacjom kierować poszukiwaniem
+
+Trzy karty są punktami startowymi. Przy każdej zapisujemy jedną konkretną obserwację i pytanie, które z niej wynikło. Nowa gałąź może wyrosnąć z różnicy, której dotychczasowe wyjaśnienia nie przewidziały, także z zaniku sygnału albo z podobnego wyniku w próbce kontrolnej. Przy gałęzi zachowujemy źródło, wcześniejsze pytanie i przewidywanie, po którym będzie można odróżnić ją od konkurencyjnej historii. Jeśli dostępne dane jednakowo pasują do kilku historii, zapisujemy, czego brakuje do ich rozróżnienia, i możemy przejść do innego przypadku.
+
+Przykład pochodzi z cząstek materii organicznej w wodzie jeziornej. Po dodaniu wapnia badacze zaobserwowali ponowne składanie się cząstek. W projekcie zwrócono uwagę, że odczyt dotyczył średniej wielkości cząstek w próbce. Nasuwa się więc pytanie, czy do odbudowy posłużyły fragmenty wcześniejszych cząstek, czy nowe cząstki złożyły się z rozpuszczonej materii. Zarejestrowanie losu rozpoznawalnego fragmentu w czasie mogłoby rozdzielić te możliwości. Pytanie o pochodzenie materiału pojawia się tu przed pytaniem o emisję gazu. [Badanie źródłowe](https://link.springer.com/article/10.1007/s10533-025-01284-x) · [Ponowna analiza w projekcie](https://github.com/clickbytes/recurrent-abiogenesis/blob/4d637283051de654c8c49683b509cd9db6d7e199/analysis/lake_particles.py)
+
+Ten sam sposób pracy można przenieść na widma. Powtarzalna reszta po dopasowaniu znanych linii otwiera pytanie o jej pochodzenie. Gdy w widmach obiektów o różnym redshifcie reszta wypada przy stałej długości fali obserwatora, warto sprawdzić atmosferę i instrument. Gdy przesuwa się wraz z obiektem, można szukać drugiej linii przewidywanej przez tę samą interpretację. To kryterium wyboru dalszego pomiaru. Jeśli w przyszłości obserwacje będzie wybierał agent, część budżetu powinna pozostać na sprawdzenie powtarzalnych sygnałów, których żadna z zapisanych hipotez nie przewidziała.
+
+### Wykonane 100 permutacji obserwacji wody z jeziora Hummingbird
+
+**Pytanie.** Czy z dwóch odczytów wielkości cząstek da się odtworzyć znaną historię chemiczną próbki? Wybrałem jeden przypadek z projektu o przedżyciu, w którym odpowiedź można porównać z rzeczywistą etykietą. Pięć historii zapisanych w suplemencie Reche i in. to dwa warianty z wapniem, dwa z żelazem i jeden z oboma jonami. Dla każdej historii arkusz zawiera dwa powtórzenia i pięć zbliżonych terminów. Opis artykułu koncentruje się na kontroli oraz jednym wariancie każdego jonu. Dodatkowe stężenia i mieszanina pochodzą z arkusza. [Publikacja i suplementy](https://link.springer.com/article/10.1007/s10533-025-01284-x) · [Pochodzenie i sumy kontrolne arkuszy](https://github.com/clickbytes/recurrent-abiogenesis/blob/4d637283051de654c8c49683b509cd9db6d7e199/analysis/lake-particles/README.md)
+
+**Co oznacza budżet 100.** Jedna permutacja to kolejność ujawniania pięciu zarchiwizowanych pomiarów. Spośród 120 możliwych wykonano 100 różnych kolejności. Dołączono kolejność chronologiczną i odwrotną. Pozostałe wybrano deterministycznie w grupach cyklicznych z użyciem sumy kontrolnej, bez dostępu do wyników pomiaru. Każdy termin występuje dokładnie 20 razy na każdej pozycji. Po dwóch odczytach pozostaje 10 różnych par terminów. Wszystkie zestawienia poniżej pochodzą z tych samych dwóch powtórzeń. Kolejność ujawniania zapisów w archiwum może być dowolna. Nowe próbki trzeba obserwować chronologicznie.
+
+**Sposób rozpoznania.** Pierwsze powtórzenie dostarcza pięciu wzorców, po jednym na historię. W drugim etykieta jest ukryta. Dla każdego terminu bierzemy medianę pięciu odczytów technicznych w obrębie powtórzenia. Wybieramy wzorzec o najmniejszej średniej bezwzględnej różnicy logarytmów średnic. Następnie zamieniamy powtórzenia rolami jako kontrolę wrażliwości. Klasyfikator zna numer terminu i rozmiar cząstek. Dokładna godzina i nazwa ramienia pozostają poza cechami. T1–T5 oznaczają kolejno 140–144, 169–173, 215–221, 239–244 i 287–293 godzin od początku doświadczenia. Próba kontrolna z EDTA ma inną siatkę czasu. Jej ostatni odczyt zachowano w wynikach jako odniesienie opisowe.
+
+| Pierwsza para ujawnionych terminów | Liczba kolejności | Trafienia na powtórzeniu 2, z 5 | Trafienia po zamianie powtórzeń, z 5 |
+|---|---:|---:|---:|
+| T1 + T2 | 11 | 4 | 3 |
+| T1 + T3 | 10 | 3 | 2 |
+| T1 + T4 | 10 | 3 | 4 |
+| T1 + T5 | 9 | 2 | 2 |
+| T2 + T3 | 10 | 0 | 1 |
+| T2 + T4 | 9 | 1 | 1 |
+| T2 + T5 | 10 | 1 | 1 |
+| T3 + T4 | 10 | 1 | 2 |
+| T3 + T5 | 10 | 1 | 1 |
+| T4 + T5 | 11 | 0 | 1 |
+
+Najwcześniejszy odczyt jest wspólny dla obu najmocniejszych par. Na pierwszym powtórzeniu reguła maksymalizująca odległość dwóch najbliższych wzorców wybrała T1 + T3. Na drugim trafiła 3/5 wobec 4/5 dla T1 + T2. Przy zamianie powtórzeń reguła wybrała T1 + T5 i trafiła 2/5 wobec 3/5 dla T1 + T2. Użycie wszystkich pięciu terminów dało 2/5 w obu kierunkach przy tej samej wadze każdego terminu. Szczegóły wartości bezwzględnych zależą od klasyfikatora i dwóch dostępnych powtórzeń. Pięć odczytów technicznych w jednym powtórzeniu nie zwiększa liczby niezależnych próbek.
+
+Sprawdzono także możliwość wcześniejszego zakończenia. Po co najmniej dwóch odczytach dopuszczamy historie, dla których każda ujawniona mediana mieści się w zakresie pięciu odczytów technicznych wzorca. Pozostawienie jednej pasującej historii to decyzja, pusty zbiór to brak dopasowania. W głównym kierunku wśród 500 decyzji lub wstrzymań (100 kolejności × te same 5 przypadków) uzyskano 35 trafień, 169 błędnych rozpoznań i 296 wstrzymań. Taki zakres techniczny okazał się zawodnym sposobem oceny pewności dla innego powtórzenia. [Wszystkie kolejności, predykcje i wstrzymania](permutacje-jezioro.json) · [Skrypt odtworzeniowy](permutacje_jezioro.py)
+
+**Plan po tym wyniku.** W nowych niezależnych próbkach porównać przy budżecie dwóch odczytów pary T1 + T2, T1 + T4 oraz późną T4 + T5. Zrównać terminy między wariantami względem chwili dodania jonów i włączyć kontrolę bez dodatku na tej samej osi czasu. Ustalić regułę wyboru przed oceną nowych próbek. Jeśli wczesny odczyt ponownie pomoże, sprawdzić, czy wnosi informację o pochodzeniu materiału. Do tego potrzebna jest osobna obserwacja ciągłości fragmentu albo wymiany materiału. Ten sam rozmiar końcowy może wynikać zarówno z zachowania fragmentu, jak i z ponownego złożenia cząstki. Brak przewagi wczesnych odczytów w replikacji osłabi tę gałąź poszukiwań. Na razie prosta kolejność chronologiczna pozostaje punktem odniesienia dla uczenia ze wzmocnieniem.
+
 ## Odtworzenie
 
 Dołączony raport P21 pochodzi z pliku `studies/P16-witness-matrix/REPORT.md` w repozytorium `clickbytes/dessert`, z lokalnej rewizji `483d74c38e9974794bd3c5a07f824d6439d0e983`. Identyfikator Git blob kopii to `efdc943e918a2f489123c638a544f0bd89857d7c`. [Raport P21](zrodla/dessert-P21.md)
@@ -93,6 +142,7 @@ python sensitivity.py
 python uncertainty.py
 python candidates.py
 python figure.py
+python permutacje_jezioro.py
 ```
 
 [Graf repozytoriów i wyników](../graf-wiedzy.html#w-pilot) · [Plik GraphML](../graf-wiedzy.graphml) · [Wersje bibliotek](requirements.txt)
