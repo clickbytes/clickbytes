@@ -7,20 +7,76 @@
     "max_nodes": 500
   },
   "roots": [
-    null,
-    null,
-    null,
-    "https://github.com/clickbytes/NICEIL@9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
-    null,
-    "https://github.com/clickbytes/SEED@69425004d1baec92c87928e0598b3451e6bcff36",
-    null,
-    "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY@c9946cb371c8ea8a7d79e251bcbbe72737149b00",
-    null,
-    "https://github.com/clickbytes/dessert@531ad8e064572b3763bff2b9efa262b9f31e762a",
-    "https://github.com/clickbytes/mass-confusion@02534cb51fda9150e8c7dae99a30a82f09aadac7",
-    "https://github.com/clickbytes/time-matters@d5a13735bbb0a6959e480645c4eba931214e0908",
-    "https://github.com/clickbytes/time-matters-paradox-studies@4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
-    "https://github.com/clickbytes/time-will-tell@20898983deef264bc65042683a1efd1ddfb96b86"
+    {
+      "project": "ASAP",
+      "path": "physics/ASAP",
+      "id": "https://github.com/clickbytes/ASAP@6d6c13436f10b9c886d2e9b2012d045adb5c9be1"
+    },
+    {
+      "project": "ASAP-SPACE-FINGERPRINTS",
+      "path": "physics/ASAP-FINGERPRINT",
+      "id": "https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS@59f710fd39d5f9e0dfd48a2e9a5038e94164fb97"
+    },
+    {
+      "project": "AVED",
+      "path": "physics/AVED",
+      "id": "https://github.com/clickbytes/AVED@d17643a4955079bcaeb43b0497193840912726e8"
+    },
+    {
+      "project": "NICEIL",
+      "path": "physics/NICEIL",
+      "id": "https://github.com/clickbytes/NICEIL@9c36a171e9bdcb4d3d167e66fa99bc1882358a37"
+    },
+    {
+      "project": "PRISM",
+      "path": "physics/PRISM",
+      "id": "https://github.com/clickbytes/PRISM@c7ac51bfdee837bb7955cf5224f8c1ef1527cf30"
+    },
+    {
+      "project": "SEED",
+      "path": "physics/SEED",
+      "id": "https://github.com/clickbytes/SEED@69425004d1baec92c87928e0598b3451e6bcff36"
+    },
+    {
+      "project": "SEED-G",
+      "path": "physics/SEED-G",
+      "id": "https://github.com/clickbytes/SEED-G@9abe0a040759998020603ea1e21ef4f871fb4132"
+    },
+    {
+      "project": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "path": "physics/THEORY-OF-OBJECTIVITY",
+      "id": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY@c9946cb371c8ea8a7d79e251bcbbe72737149b00"
+    },
+    {
+      "project": "TRUTH",
+      "path": "physics/TRUTH",
+      "id": "https://github.com/clickbytes/TRUTH@50643db7d8650d2089e5938e7fe93232dffb29ef"
+    },
+    {
+      "project": "dessert",
+      "path": "physics/dessert",
+      "id": "https://github.com/clickbytes/dessert@531ad8e064572b3763bff2b9efa262b9f31e762a"
+    },
+    {
+      "project": "mass-confusion",
+      "path": "physics/mass-confusion",
+      "id": "https://github.com/clickbytes/mass-confusion@02534cb51fda9150e8c7dae99a30a82f09aadac7"
+    },
+    {
+      "project": "time-matters",
+      "path": "physics/time-matters",
+      "id": "https://github.com/clickbytes/time-matters@d5a13735bbb0a6959e480645c4eba931214e0908"
+    },
+    {
+      "project": "time-matters-paradox-studies",
+      "path": "physics/time-matters-paradox-studies",
+      "id": "https://github.com/clickbytes/time-matters-paradox-studies@4fc33a7f4332376b82e36e2fd82d855c9dd0b64c"
+    },
+    {
+      "project": "time-will-tell",
+      "path": "physics/time-will-tell",
+      "id": "https://github.com/clickbytes/time-will-tell@20898983deef264bc65042683a1efd1ddfb96b86"
+    }
   ],
   "nodes": [
     {
@@ -52,6 +108,12 @@
       "repository": "https://github.com/clickbytes/MATTER",
       "revision": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
       "depth": 1
+    },
+    {
+      "id": "https://github.com/clickbytes/NOVA@5e6eeb9bd3b2f26028be299f1eb59fb1355a8975",
+      "repository": "https://github.com/clickbytes/NOVA",
+      "revision": "5e6eeb9bd3b2f26028be299f1eb59fb1355a8975",
+      "depth": 2
     },
     {
       "id": "https://github.com/clickbytes/NICEIL@9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
@@ -249,13 +311,13 @@
       "id": "https://github.com/clickbytes/SEED-G@c0584e7f0e127f667127c2bdbb1712d8582d86e6",
       "repository": "https://github.com/clickbytes/SEED-G",
       "revision": "c0584e7f0e127f667127c2bdbb1712d8582d86e6",
-      "depth": 1
+      "depth": 2
     },
     {
       "id": "https://github.com/clickbytes/TRUTH@fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
       "repository": "https://github.com/clickbytes/TRUTH",
       "revision": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
-      "depth": 1
+      "depth": 2
     },
     {
       "id": "https://github.com/clickbytes/research-boilerplate@6a4b5c47813bae2562486289996d2f348b4a77fe",
@@ -299,6 +361,12 @@
       "from": "https://github.com/clickbytes/ASAP@6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
       "to": "https://github.com/clickbytes/MATTER@4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
       "path": "related/MATTER",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/MATTER@4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "to": "https://github.com/clickbytes/NOVA@5e6eeb9bd3b2f26028be299f1eb59fb1355a8975",
+      "path": "vendor/NOVA",
       "kind": "submodule-reference"
     },
     {
@@ -602,6 +670,90 @@
       "kind": "submodule-reference"
     },
     {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/ASAP@6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+      "path": "related/ASAP",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/AVED@d17643a4955079bcaeb43b0497193840912726e8",
+      "path": "related/AVED",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/BABE@c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+      "path": "related/BABE",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/MATTER@4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "path": "related/MATTER",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/NICEIL@9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+      "path": "related/NICEIL",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/SEED@69425004d1baec92c87928e0598b3451e6bcff36",
+      "path": "related/SEED",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/SEED-G@c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+      "path": "related/SEED-G",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/SEED-G@c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+      "to": "https://github.com/clickbytes/AVED@d17643a4955079bcaeb43b0497193840912726e8",
+      "path": "related/AVED",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/SEED-G@c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+      "to": "https://github.com/clickbytes/SEED@69425004d1baec92c87928e0598b3451e6bcff36",
+      "path": "related/SEED",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY@c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+      "path": "related/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/TRUTH@fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
+      "path": "related/TRUTH",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/dessert@531ad8e064572b3763bff2b9efa262b9f31e762a",
+      "path": "related/dessert",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/mass-confusion@02534cb51fda9150e8c7dae99a30a82f09aadac7",
+      "path": "related/mass-confusion",
+      "kind": "submodule-reference"
+    },
+    {
+      "from": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
+      "to": "https://github.com/clickbytes/time-matters@d5a13735bbb0a6959e480645c4eba931214e0908",
+      "path": "related/time-matters",
+      "kind": "submodule-reference"
+    },
+    {
       "from": "https://github.com/clickbytes/PRISM@c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
       "to": "https://github.com/clickbytes/MATTER@4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
       "path": "submodules/MATTER",
@@ -629,18 +781,6 @@
       "from": "https://github.com/clickbytes/PRISM@c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
       "to": "https://github.com/clickbytes/SEED-G@c0584e7f0e127f667127c2bdbb1712d8582d86e6",
       "path": "submodules/SEED-G",
-      "kind": "submodule-reference"
-    },
-    {
-      "from": "https://github.com/clickbytes/SEED-G@c0584e7f0e127f667127c2bdbb1712d8582d86e6",
-      "to": "https://github.com/clickbytes/AVED@d17643a4955079bcaeb43b0497193840912726e8",
-      "path": "related/AVED",
-      "kind": "submodule-reference"
-    },
-    {
-      "from": "https://github.com/clickbytes/SEED-G@c0584e7f0e127f667127c2bdbb1712d8582d86e6",
-      "to": "https://github.com/clickbytes/SEED@69425004d1baec92c87928e0598b3451e6bcff36",
-      "path": "related/SEED",
       "kind": "submodule-reference"
     },
     {
@@ -683,27 +823,31 @@
   "duplicate_references": [
     {
       "node": "https://github.com/clickbytes/ASAP@6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
-      "references": 2
-    },
-    {
-      "node": "https://github.com/clickbytes/AVED@d17643a4955079bcaeb43b0497193840912726e8",
-      "references": 4
-    },
-    {
-      "node": "https://github.com/clickbytes/BABE@c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
-      "references": 2
-    },
-    {
-      "node": "https://github.com/clickbytes/MATTER@4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
-      "references": 2
-    },
-    {
-      "node": "https://github.com/clickbytes/NICEIL@9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
       "references": 3
     },
     {
-      "node": "https://github.com/clickbytes/SEED@69425004d1baec92c87928e0598b3451e6bcff36",
+      "node": "https://github.com/clickbytes/AVED@d17643a4955079bcaeb43b0497193840912726e8",
       "references": 5
+    },
+    {
+      "node": "https://github.com/clickbytes/BABE@c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+      "references": 3
+    },
+    {
+      "node": "https://github.com/clickbytes/MATTER@4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "references": 3
+    },
+    {
+      "node": "https://github.com/clickbytes/NICEIL@9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+      "references": 4
+    },
+    {
+      "node": "https://github.com/clickbytes/SEED-G@c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+      "references": 2
+    },
+    {
+      "node": "https://github.com/clickbytes/SEED@69425004d1baec92c87928e0598b3451e6bcff36",
+      "references": 6
     },
     {
       "node": "https://github.com/clickbytes/SEED@b99c7def539b2debf4b8f06317c2ac0a571b9d4a",
@@ -711,11 +855,15 @@
     },
     {
       "node": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY@c9946cb371c8ea8a7d79e251bcbbe72737149b00",
-      "references": 3
+      "references": 4
+    },
+    {
+      "node": "https://github.com/clickbytes/TRUTH@fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
+      "references": 2
     },
     {
       "node": "https://github.com/clickbytes/dessert@531ad8e064572b3763bff2b9efa262b9f31e762a",
-      "references": 3
+      "references": 4
     },
     {
       "node": "https://github.com/clickbytes/dessert@bb764656afad0dc371c54f4f5f4050f5734440a2",
@@ -723,7 +871,7 @@
     },
     {
       "node": "https://github.com/clickbytes/mass-confusion@02534cb51fda9150e8c7dae99a30a82f09aadac7",
-      "references": 3
+      "references": 4
     },
     {
       "node": "https://github.com/clickbytes/mass-confusion@9cdc54145b6ad0dd11b09acd8c9b7e990b848f1f",
@@ -755,7 +903,7 @@
     },
     {
       "node": "https://github.com/clickbytes/time-matters@d5a13735bbb0a6959e480645c4eba931214e0908",
-      "references": 3
+      "references": 4
     },
     {
       "node": "https://github.com/clickbytes/time-will-tell@20898983deef264bc65042683a1efd1ddfb96b86",
@@ -765,43 +913,11 @@
   "cycles": [],
   "unresolved": [
     {
-      "node": "https://github.com/clickbytes/FORMULA-OF-LIFE@64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
-      "reason": "commit-not-present-in-local-clone"
-    },
-    {
-      "node": "https://github.com/clickbytes/MATTER@4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
-      "reason": "commit-not-present-in-local-clone"
-    },
-    {
-      "node": "https://github.com/clickbytes/NOVA@bbbd836535425d0eae35e9b9288137d500b7ef91",
-      "reason": "commit-not-present-in-local-clone"
-    },
-    {
-      "node": "https://github.com/clickbytes/research-boilerplate@46b32b1e66b7038e2e21b73ff17499fa5d5053d6",
-      "reason": "commit-not-present-in-local-clone"
-    },
-    {
       "node": "https://github.com/clickbytes/seed@6f871eefe59802416fb88b389c1fd57117f31ccb",
       "reason": "commit-not-present-in-local-clone"
     },
     {
       "node": "https://github.com/clickbytes/seed@95e242640f50af8d0573c8c22ec9e717e33ae705",
-      "reason": "commit-not-present-in-local-clone"
-    },
-    {
-      "node": "https://github.com/clickbytes/fate-of-carbon@112cec555a2523753485e613dda26c601eee5651",
-      "reason": "commit-not-present-in-local-clone"
-    },
-    {
-      "node": "https://github.com/clickbytes/half-life-3@dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
-      "reason": "commit-not-present-in-local-clone"
-    },
-    {
-      "node": "https://github.com/clickbytes/FRACTALS@609adf5b286ded622f355f9f67ca3a590a3a39c6",
-      "reason": "commit-not-present-in-local-clone"
-    },
-    {
-      "node": "https://github.com/clickbytes/research-boilerplate@6a4b5c47813bae2562486289996d2f348b4a77fe",
       "reason": "commit-not-present-in-local-clone"
     }
   ],

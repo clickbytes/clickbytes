@@ -11,6 +11,8 @@ Back to [all domains](../STATUS.md).
 | [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-09 |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
 | [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.33.0 | 84 | 2 | 0 | 17 | 2026-12-09 |
+| [FRACTALS](https://github.com/clickbytes/FRACTALS) | `computation/FRACTALS` | – | – | – | 0 | 0 | 2026-12-11 |
+| [LAMB](https://github.com/clickbytes/LAMB) | `computation/LAMB` | 0.1.0 (in progress) | 0 | 0 | 0 | 0 | 2026-12-11 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)
 
@@ -41,6 +43,21 @@ Back to [all domains](../STATUS.md).
 - **Open questions (8):** Which existing formalisms already keep unknown, absent, inapplicable and contradictory apart, and what is left that they do not do?; What is the smallest description of the hydrogen atom that carries its observables and states what it leaves out?; Can the atom and the molecule be connected by a reduction that states its loss?; …
 - **Relations:** depends on NOVA; sibling of NOVA-X
 - **Git submodules:** NOVA
+
+## [FRACTALS](https://github.com/clickbytes/FRACTALS)
+
+*multiscale CPU/CUDA simulation engine.*
+
+- **Git submodules:** BABE, MATTER, NICEIL, TRUTH, SEED, SEED-G, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, AVED, dessert, ASAP, mass-confusion
+- *Not read by the index yet.*
+
+## [LAMB](https://github.com/clickbytes/LAMB)
+
+*executable language for AI agents.*
+
+> For tasks with a fixed capability catalog, LAMB Sentence with typed binding and repair diagnostics may reduce tokens per accepted task relative to Python with MCP execution and the same discovery mechanism, while meeting a preregistered correctness threshold.
+
+- **Open questions (1):** Can MATTER and SQLite identify what a temperature measurement refers to?
 
 ## Notes
 

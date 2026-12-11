@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "source": "Master Unification Plan supplied 2026-12-11",
+  "experiments": [
+    {"id": "X01", "repositories": ["SEED", "dessert", "AVED", "PRISM"], "question": "Can a shared model reduce the number of independent parameters without reducing predictive ability?"},
+    {"id": "X02", "repositories": ["time-matters", "SPECIAL-THEORY-OF-OBJECTIVITY", "MATTER"], "question": "Can the relations among time, mass, energy and invariants be independently validated?"},
+    {"id": "X03", "repositories": ["NICEIL", "BABE", "FRACTALS"], "question": "Can isotope transformations be simulated while controlling physical conservation and convergence?"},
+    {"id": "X04", "repositories": ["FRACTALS", "GERG", "ASAP", "TRUTH"], "question": "Can an initial state be reconstructed after generating synthetic observations and applying measurement distortion?"},
+    {"id": "X05", "repositories": ["fate-of-carbon", "half-life-3", "origins-of-organization", "FORMULA-OF-LIFE"], "question": "Can a quantitative model assess persistence of matter organization?"},
+    {"id": "X06", "repositories": ["NOVA", "NOVA-X", "MOSAIC", "FRACTALS"], "question": "How do classical and experimental architectures compare on identical simulation tasks?"},
+    {"id": "X07", "repositories": ["SENSILICA", "TRUTH", "MOSAIC"], "question": "Can spectroscopic data processing be optimized while preserving measurement quality?"},
+    {"id": "X08", "repositories": ["LAMB", "model-context-language", "prompt-syntax-operators", "md-squared"], "question": "How does total execution cost compare for identical language-model tasks?"},
+    {"id": "X09", "repositories": ["MATTER", "LINKZ", "research-boilerplate"], "question": "Can knowledge be exchanged without losing context, assumptions or evidence provenance?"},
+    {"id": "X10", "repositories": ["LINKZ", "clickbytes"], "question": "Does coordination reduce duplicated research compared with independently working agents?"},
+    {"id": "X11", "repositories": ["UUL", "powershellx", "RELIVE"], "question": "Can typed management demonstrate hardware inventory and configuration workflows?"},
+    {"id": "X12", "repositories": ["POSTPAPER", "md-squared"], "question": "Can documents interoperate while preserving content and provenance?"}
+  ],
+  "protocol_requirements": ["independent-baseline", "frozen-success-criteria", "negative-results-allowed"]
+}

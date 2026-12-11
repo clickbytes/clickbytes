@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clickbytes/clickbytes/blob/main/contracts/knowledge.schema.json",
+  "title": "Clickbytes knowledge record",
+  "description": "A portable reference to a locally identified claim, result, definition or model.",
+  "type": "object",
+  "required": ["schema_version", "id", "type", "owner", "status", "source", "scope", "evidence", "consumers", "supersedes"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+/.+$"},
+    "type": {"type": "string", "minLength": 1},
+    "owner": {"type": "string", "minLength": 1},
+    "status": {"type": "string", "enum": ["proposed", "derived", "supported", "refuted", "superseded", "withdrawn"]},
+    "review_status": {"type": "string", "enum": ["unreviewed", "internally-reviewed", "independently-reviewed"]},
+    "source": {"$ref": "#/$defs/source"},
+    "scope": {"type": "object", "required": ["assumptions", "exclusions"], "properties": {"model": {"type": "string"}, "assumptions": {"type": "array", "items": {"type": "string"}}, "exclusions": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "consumers": {"type": "array", "items": {"type": "string"}},
+    "supersedes": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false,
+  "$defs": {"source": {"type": "object", "required": ["repository", "revision"], "properties": {"repository": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+$"}, "revision": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"}, "path": {"type": "string"}}, "additionalProperties": false}}
+}

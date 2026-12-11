@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "id": "U00",
+      "name": "Inventory",
+      "owner": "clickbytes",
+      "status": "complete",
+      "deliverable": "Complete public repository, revision, path and dependency inventory."
+    },
+    {
+      "id": "U01",
+      "name": "Ownership",
+      "owner": "clickbytes",
+      "status": "complete",
+      "deliverable": "One primary responsibility per project and one owner per shared mechanism."
+    },
+    {
+      "id": "U02",
+      "name": "Contracts",
+      "owner": "research-boilerplate",
+      "status": "in_progress",
+      "deliverable": "Versioned interoperability schemas and validators adopted by projects."
+    },
+    {
+      "id": "U03",
+      "name": "Knowledge Graph",
+      "owner": "MATTER / SEED-G",
+      "status": "not_started",
+      "deliverable": "Common vocabulary and project exports of knowledge relations."
+    },
+    {
+      "id": "U04",
+      "name": "Evidence Graph",
+      "owner": "LINKZ",
+      "status": "not_started",
+      "deliverable": "Trace shared sources and evidence independence."
+    },
+    {
+      "id": "U05",
+      "name": "Physics Alignment",
+      "owner": "SEED / PRISM / SPECIAL-THEORY-OF-OBJECTIVITY",
+      "status": "not_started",
+      "deliverable": "Align definitions, parameters and assumptions."
+    },
+    {
+      "id": "U06",
+      "name": "Simulation Alignment",
+      "owner": "BABE / FRACTALS / NICEIL",
+      "status": "not_started",
+      "deliverable": "Align physical models and reference tests."
+    },
+    {
+      "id": "U07",
+      "name": "Observation Alignment",
+      "owner": "ASAP / GERG / TRUTH",
+      "status": "not_started",
+      "deliverable": "Align data and measurement-model contracts."
+    },
+    {
+      "id": "U08",
+      "name": "Agent Coordination",
+      "owner": "LINKZ",
+      "status": "not_started",
+      "deliverable": "Transfer tasks, results and constraints between agents."
+    },
+    {
+      "id": "U09",
+      "name": "Toolchain Alignment",
+      "owner": "model-context-language / LAMB / md-squared / NOVA",
+      "status": "not_started",
+      "deliverable": "Benchmark toolchains and optional adapters."
+    },
+    {
+      "id": "U10",
+      "name": "Cross-project Experiments",
+      "owner": "All programmes",
+      "status": "not_started",
+      "deliverable": "Run twelve frozen integration experiments with independent baselines."
+    },
+    {
+      "id": "U11",
+      "name": "Independent Validation",
+      "owner": "clickbytes",
+      "status": "not_started",
+      "deliverable": "Audit reproducibility, provenance and acceptance criteria."
+    }
+  ]
+}

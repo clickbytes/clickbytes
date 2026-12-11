@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "source": "Master Unification Plan supplied 2026-12-11",
+  "responsibilities": [
+    {
+      "repository": "SEED",
+      "programme": "P01",
+      "responsibility": "Search for fundamental physical parameters."
+    },
+    {
+      "repository": "SEED-G",
+      "programme": "P01",
+      "responsibility": "Genealogy of formulas, constants and dependencies."
+    },
+    {
+      "repository": "dessert",
+      "programme": "P01",
+      "responsibility": "Unknown physics between the top-quark and Planck scales."
+    },
+    {
+      "repository": "AVED",
+      "programme": "P01",
+      "responsibility": "Scalar-field models, vacuum and the early universe."
+    },
+    {
+      "repository": "PRISM",
+      "programme": "P01",
+      "responsibility": "Parameter identifiability and experiment design."
+    },
+    {
+      "repository": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "programme": "P01",
+      "responsibility": "Invariants and formal synthesis."
+    },
+    {
+      "repository": "time-matters",
+      "programme": "P01",
+      "responsibility": "Relational description of time and matter."
+    },
+    {
+      "repository": "mass-confusion",
+      "programme": "P01",
+      "responsibility": "Applying time and mass models to physical anomalies."
+    },
+    {
+      "repository": "time-matters-paradox-studies",
+      "programme": "P01",
+      "responsibility": "Analysis of specific paradoxes and time measurements."
+    },
+    {
+      "repository": "time-will-tell",
+      "programme": "P01",
+      "responsibility": "Hypotheses about the source of quantum randomness."
+    },
+    {
+      "repository": "NICEIL",
+      "programme": "P02",
+      "responsibility": "Structure, stability and transformations of atomic nuclei."
+    },
+    {
+      "repository": "BABE",
+      "programme": "P02",
+      "responsibility": "Physical models of matter-population evolution."
+    },
+    {
+      "repository": "FRACTALS",
+      "programme": "P02",
+      "responsibility": "Multiscale CPU/CUDA simulation engine."
+    },
+    {
+      "repository": "quasars",
+      "programme": "P02",
+      "responsibility": "Black-hole evolution, accretion and quasars."
+    },
+    {
+      "repository": "ASAP",
+      "programme": "P03",
+      "responsibility": "Information distortion in measurements."
+    },
+    {
+      "repository": "GERG",
+      "programme": "P03",
+      "responsibility": "Reconstruction of galactic environments."
+    },
+    {
+      "repository": "TRUTH",
+      "programme": "P03",
+      "responsibility": "Design of instruments, detectors and measurement materials."
+    },
+    {
+      "repository": "recurrent-abiogenesis",
+      "programme": "P04",
+      "responsibility": "Umbrella hypothesis of recurrent abiogenesis."
+    },
+    {
+      "repository": "recurrent-abiogenesis-supplement",
+      "programme": "P04",
+      "responsibility": "Supplementary publications and materials."
+    },
+    {
+      "repository": "lifeform-wannabies",
+      "programme": "P04",
+      "responsibility": "Catalogue and analysis of natural structures."
+    },
+    {
+      "repository": "fate-of-carbon",
+      "programme": "P04",
+      "responsibility": "Chemical transformation pathways of carbon."
+    },
+    {
+      "repository": "half-life-3",
+      "programme": "P04",
+      "responsibility": "Isotopic dating and the origin of matter."
+    },
+    {
+      "repository": "half-life-3-demo",
+      "programme": "P04",
+      "responsibility": "Visualization of isotope data."
+    },
+    {
+      "repository": "origins-of-organization",
+      "programme": "P04",
+      "responsibility": "Mechanisms of organization, transport and inheritance."
+    },
+    {
+      "repository": "FORMULA-OF-LIFE",
+      "programme": "P04",
+      "responsibility": "Mathematical synthesis of organization mechanisms."
+    },
+    {
+      "repository": "reasoning-trail",
+      "programme": "P04",
+      "responsibility": "Visualization of the research reasoning process."
+    },
+    {
+      "repository": "NOVA",
+      "programme": "P05",
+      "responsibility": "REL, semantics, instructions and execution machine."
+    },
+    {
+      "repository": "NOVA-X",
+      "programme": "P05",
+      "responsibility": "Experimental computing architectures."
+    },
+    {
+      "repository": "MATTER",
+      "programme": "P05",
+      "responsibility": "Representation of relations, context and knowledge."
+    },
+    {
+      "repository": "MOSAIC",
+      "programme": "P05",
+      "responsibility": "Optimization of modular hardware boundaries."
+    },
+    {
+      "repository": "SENSILICA",
+      "programme": "P05",
+      "responsibility": "Sensory-processing architectures."
+    },
+    {
+      "repository": "LAMB",
+      "programme": "P06",
+      "responsibility": "Executable language for AI agents."
+    },
+    {
+      "repository": "model-context-language",
+      "programme": "P06",
+      "responsibility": "Optimized context representation for language models."
+    },
+    {
+      "repository": "prompt-syntax-operators",
+      "programme": "P06",
+      "responsibility": "Syntax for instruction operators."
+    },
+    {
+      "repository": "md-squared",
+      "programme": "P06",
+      "responsibility": "Umbrella specification for the MD² format."
+    },
+    {
+      "repository": "md2-commonmark-spec",
+      "programme": "P06",
+      "responsibility": "MD² syntax specification and conformance tests."
+    },
+    {
+      "repository": "md2-markdown-rs",
+      "programme": "P06",
+      "responsibility": "MD² parser."
+    },
+    {
+      "repository": "md2-repomix",
+      "programme": "P06",
+      "responsibility": "Preparation of repository context."
+    },
+    {
+      "repository": "md2-llms-txt",
+      "programme": "P06",
+      "responsibility": "Documentation view for language models."
+    },
+    {
+      "repository": "RELIVE",
+      "programme": "P07",
+      "responsibility": "Hardware initialization, updating and lifecycle."
+    },
+    {
+      "repository": "UUL",
+      "programme": "P07",
+      "responsibility": "Operating-system architecture and user layer."
+    },
+    {
+      "repository": "powershellx",
+      "programme": "P07",
+      "responsibility": "Typed system-management interface."
+    },
+    {
+      "repository": "POSTPAPER",
+      "programme": "P07",
+      "responsibility": "Digital ecosystem for official documents."
+    },
+    {
+      "repository": "clickbytes",
+      "programme": "P08",
+      "responsibility": "Project registry and top-level laboratory coordination."
+    },
+    {
+      "repository": "LINKZ",
+      "programme": "P08",
+      "responsibility": "Knowledge exchange and collaboration among projects."
+    },
+    {
+      "repository": "research-boilerplate",
+      "programme": "P08",
+      "responsibility": "Shared standard for research documentation, experiments and validation."
+    },
+    {
+      "repository": "clickbytes.github.io",
+      "programme": "P08",
+      "responsibility": "Publication infrastructure."
+    },
+    {
+      "repository": "ASAP-SPACE-FINGERPRINTS",
+      "programme": "P03",
+      "responsibility": "Spectral fingerprint reference data and visualisation."
+    }
+  ]
+}

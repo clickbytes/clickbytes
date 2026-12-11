@@ -13,6 +13,7 @@ Back to [all domains](../STATUS.md).
 | [md2-llms-txt](https://github.com/clickbytes/md2-llms-txt) | `tooling/md2-llms-txt` | – | – | – | 0 | 0 | 2026-12-03 |
 | [md2-markdown-rs](https://github.com/clickbytes/md2-markdown-rs) | `tooling/md2-markdown-rs` | – | – | – | 0 | 0 | 2025-04-23 |
 | [md2-repomix](https://github.com/clickbytes/md2-repomix) | `tooling/md2-repomix` | – | – | – | 0 | 0 | 2026-12-06 |
+| [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | `tooling/clickbytes.github.io` | – | 4 | 0 | 0 | 0 | 2026-12-09 |
 
 ## [md-squared](https://github.com/clickbytes/md-squared)
 
@@ -48,6 +49,13 @@ Back to [all domains](../STATUS.md).
 
 - **Relations:** part of md-squared (proposed)
 - *Not read by the index yet.*
+
+## [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io)
+
+*publication infrastructure for the laboratory.*
+
+> The project states that it contains only redirects: THEORY-OBJECTIVITY was renamed SPECIAL-THEORY-OBJECTIVITY on 2026-12-09, and old addresses are sent to the new site because GitHub Pages does not follow repository renames.
+
 
 ## Notes
 

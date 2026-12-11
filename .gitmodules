@@ -170,3 +170,23 @@
 	path = tooling/prompt-operators
 	url = https://github.com/clickbytes/prompt-syntax-operators.git
 	ignore = dirty
+
+[submodule "computation/FRACTALS"]
+	path = computation/FRACTALS
+	url = https://github.com/clickbytes/FRACTALS.git
+	ignore = dirty
+
+[submodule "lab/LINKZ"]
+	path = lab/LINKZ
+	url = https://github.com/clickbytes/LINKZ.git
+	ignore = dirty
+
+[submodule "systems/POSTPAPER"]
+	path = systems/POSTPAPER
+	url = https://github.com/clickbytes/POSTPAPER.git
+	ignore = dirty
+
+[submodule "tooling/clickbytes.github.io"]
+	path = tooling/clickbytes.github.io
+	url = https://github.com/clickbytes/clickbytes.github.io.git
+	ignore = dirty

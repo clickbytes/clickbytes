@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "ownership": [
+    {
+      "mechanism": "Formula genealogy",
+      "owner": "SEED-G",
+      "consumers": [
+        "SEED",
+        "PRISM",
+        "AVED",
+        "SPECIAL-THEORY-OF-OBJECTIVITY"
+      ]
+    },
+    {
+      "mechanism": "Parameter identifiability",
+      "owner": "PRISM",
+      "consumers": [
+        "SEED-G",
+        "GERG",
+        "ASAP",
+        "TRUTH"
+      ]
+    },
+    {
+      "mechanism": "Relational computation",
+      "owner": "NOVA",
+      "consumers": [
+        "MATTER",
+        "NOVA-X"
+      ]
+    },
+    {
+      "mechanism": "Contextual relations",
+      "owner": "MATTER",
+      "consumers": [
+        "LINKZ",
+        "SEED-G",
+        "FRACTALS"
+      ]
+    },
+    {
+      "mechanism": "Nuclear models",
+      "owner": "NICEIL",
+      "consumers": [
+        "BABE",
+        "FRACTALS",
+        "TRUTH"
+      ]
+    },
+    {
+      "mechanism": "Matter population evolution",
+      "owner": "BABE",
+      "consumers": [
+        "FRACTALS"
+      ]
+    },
+    {
+      "mechanism": "Multiscale simulation",
+      "owner": "FRACTALS",
+      "consumers": [
+        "BABE",
+        "GERG",
+        "origins-of-organization"
+      ]
+    },
+    {
+      "mechanism": "Measurement distortion",
+      "owner": "ASAP",
+      "consumers": [
+        "GERG",
+        "TRUTH"
+      ]
+    },
+    {
+      "mechanism": "Galaxy reconstruction",
+      "owner": "GERG",
+      "consumers": [
+        "TRUTH",
+        "ASAP"
+      ]
+    },
+    {
+      "mechanism": "Instrument models",
+      "owner": "TRUTH",
+      "consumers": [
+        "GERG",
+        "ASAP",
+        "SENSILICA"
+      ]
+    },
+    {
+      "mechanism": "Isotope data for matter organization",
+      "owner": "half-life-3",
+      "consumers": [
+        "fate-of-carbon",
+        "FORMULA-OF-LIFE"
+      ]
+    },
+    {
+      "mechanism": "LLM instruction syntax",
+      "owner": "prompt-syntax-operators",
+      "consumers": [
+        "model-context-language",
+        "LAMB"
+      ]
+    },
+    {
+      "mechanism": "LLM context benchmarks",
+      "owner": "model-context-language",
+      "consumers": [
+        "LAMB",
+        "md-squared"
+      ]
+    },
+    {
+      "mechanism": "Architecture optimization",
+      "owner": "MOSAIC",
+      "consumers": [
+        "NOVA-X",
+        "SENSILICA"
+      ]
+    },
+    {
+      "mechanism": "Research result exchange",
+      "owner": "LINKZ",
+      "consumers": [
+        "all programmes"
+      ]
+    },
+    {
+      "mechanism": "Research record format",
+      "owner": "research-boilerplate",
+      "consumers": [
+        "all programmes"
+      ]
+    }
+  ],
+  "research_experiments": {
+    "nodes": [
+      {
+        "id": "X01",
+        "question": "Can a shared model reduce the number of independent parameters without reducing predictive ability?"
+      },
+      {
+        "id": "X02",
+        "question": "Can the relations among time, mass, energy and invariants be independently validated?"
+      },
+      {
+        "id": "X03",
+        "question": "Can isotope transformations be simulated while controlling physical conservation and convergence?"
+      },
+      {
+        "id": "X04",
+        "question": "Can an initial state be reconstructed after generating synthetic observations and applying measurement distortion?"
+      },
+      {
+        "id": "X05",
+        "question": "Can a quantitative model assess persistence of matter organization?"
+      },
+      {
+        "id": "X06",
+        "question": "How do classical and experimental architectures compare on identical simulation tasks?"
+      },
+      {
+        "id": "X07",
+        "question": "Can spectroscopic data processing be optimized while preserving measurement quality?"
+      },
+      {
+        "id": "X08",
+        "question": "How does total execution cost compare for identical language-model tasks?"
+      },
+      {
+        "id": "X09",
+        "question": "Can knowledge be exchanged without losing context, assumptions or evidence provenance?"
+      },
+      {
+        "id": "X10",
+        "question": "Does coordination reduce duplicated research compared with independently working agents?"
+      },
+      {
+        "id": "X11",
+        "question": "Can typed management demonstrate hardware inventory and configuration workflows?"
+      },
+      {
+        "id": "X12",
+        "question": "Can documents interoperate while preserving content and provenance?"
+      }
+    ],
+    "edges": [
+      {
+        "from": "X01",
+        "to": "SEED",
+        "kind": "participant"
+      },
+      {
+        "from": "X01",
+        "to": "dessert",
+        "kind": "participant"
+      },
+      {
+        "from": "X01",
+        "to": "AVED",
+        "kind": "participant"
+      },
+      {
+        "from": "X01",
+        "to": "PRISM",
+        "kind": "participant"
+      },
+      {
+        "from": "X02",
+        "to": "time-matters",
+        "kind": "participant"
+      },
+      {
+        "from": "X02",
+        "to": "SPECIAL-THEORY-OF-OBJECTIVITY",
+        "kind": "participant"
+      },
+      {
+        "from": "X02",
+        "to": "MATTER",
+        "kind": "participant"
+      },
+      {
+        "from": "X03",
+        "to": "NICEIL",
+        "kind": "participant"
+      },
+      {
+        "from": "X03",
+        "to": "BABE",
+        "kind": "participant"
+      },
+      {
+        "from": "X03",
+        "to": "FRACTALS",
+        "kind": "participant"
+      },
+      {
+        "from": "X04",
+        "to": "FRACTALS",
+        "kind": "participant"
+      },
+      {
+        "from": "X04",
+        "to": "GERG",
+        "kind": "participant"
+      },
+      {
+        "from": "X04",
+        "to": "ASAP",
+        "kind": "participant"
+      },
+      {
+        "from": "X04",
+        "to": "TRUTH",
+        "kind": "participant"
+      },
+      {
+        "from": "X05",
+        "to": "fate-of-carbon",
+        "kind": "participant"
+      },
+      {
+        "from": "X05",
+        "to": "half-life-3",
+        "kind": "participant"
+      },
+      {
+        "from": "X05",
+        "to": "origins-of-organization",
+        "kind": "participant"
+      },
+      {
+        "from": "X05",
+        "to": "FORMULA-OF-LIFE",
+        "kind": "participant"
+      },
+      {
+        "from": "X06",
+        "to": "NOVA",
+        "kind": "participant"
+      },
+      {
+        "from": "X06",
+        "to": "NOVA-X",
+        "kind": "participant"
+      },
+      {
+        "from": "X06",
+        "to": "MOSAIC",
+        "kind": "participant"
+      },
+      {
+        "from": "X06",
+        "to": "FRACTALS",
+        "kind": "participant"
+      },
+      {
+        "from": "X07",
+        "to": "SENSILICA",
+        "kind": "participant"
+      },
+      {
+        "from": "X07",
+        "to": "TRUTH",
+        "kind": "participant"
+      },
+      {
+        "from": "X07",
+        "to": "MOSAIC",
+        "kind": "participant"
+      },
+      {
+        "from": "X08",
+        "to": "LAMB",
+        "kind": "participant"
+      },
+      {
+        "from": "X08",
+        "to": "model-context-language",
+        "kind": "participant"
+      },
+      {
+        "from": "X08",
+        "to": "prompt-syntax-operators",
+        "kind": "participant"
+      },
+      {
+        "from": "X08",
+        "to": "md-squared",
+        "kind": "participant"
+      },
+      {
+        "from": "X09",
+        "to": "MATTER",
+        "kind": "participant"
+      },
+      {
+        "from": "X09",
+        "to": "LINKZ",
+        "kind": "participant"
+      },
+      {
+        "from": "X09",
+        "to": "research-boilerplate",
+        "kind": "participant"
+      },
+      {
+        "from": "X10",
+        "to": "LINKZ",
+        "kind": "participant"
+      },
+      {
+        "from": "X10",
+        "to": "clickbytes",
+        "kind": "participant"
+      },
+      {
+        "from": "X11",
+        "to": "UUL",
+        "kind": "participant"
+      },
+      {
+        "from": "X11",
+        "to": "powershellx",
+        "kind": "participant"
+      },
+      {
+        "from": "X11",
+        "to": "RELIVE",
+        "kind": "participant"
+      },
+      {
+        "from": "X12",
+        "to": "POSTPAPER",
+        "kind": "participant"
+      },
+      {
+        "from": "X12",
+        "to": "md-squared",
+        "kind": "participant"
+      }
+    ]
+  }
+}

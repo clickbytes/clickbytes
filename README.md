@@ -30,6 +30,11 @@ The inputs of the Standard Model, the desert up to the Planck scale, time carrie
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | is quantum randomness ignorance of a phase | imports dessert (proposed); imports quasars (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed); imports time-matters (proposed) | – |
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | clock rates assigned to matter, and the standing paradoxes of physics | imports dessert; imports SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; imports time-matters; sibling of quasars (proposed) | – |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | nuclear interactions: separation-energy landscape of mass models | – | – |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | genealogy of formulas, constants and dependencies | – | SEED, AVED |
+| [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | parameter identifiability and experiment design | – | FRACTALS, SEED, SEED-G, MATTER, BABE, NICEIL, TRUTH, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, mass-confusion, dessert, AVED, ASAP, research-boilerplate |
+| [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | measurement distortion and information recovery | – | NICEIL, BABE, SEED, SPECIAL-THEORY-OF-OBJECTIVITY, MATTER, time-matters, mass-confusion, GERG, half-life-3, fate-of-carbon, FORMULA-OF-LIFE, dessert, time-will-tell, NOVA, quasars, time-matters-paradox-studies |
+| [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | instruments, detectors and measurement materials | – | – |
+| [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS) | `physics/ASAP-FINGERPRINT` | interactive oxygen atlas for spectral fingerprints | – | – |
 
 ### [Astrophysics and cosmic structure](astrophysics/STATUS.md)
 
@@ -66,6 +71,8 @@ Relational languages and cores, computability, computing only what an observable
 | [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | REL, the relational emergence language; computability theorems | dependency of MATTER; continued by NOVA-X | – |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | observable-directed relational computation, experimental | sibling of MATTER; continues NOVA | – |
 | [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | one small relational core for knowledge in context (not physics, despite the name) | depends on NOVA; sibling of NOVA-X | NOVA |
+| [FRACTALS](https://github.com/clickbytes/FRACTALS) | `computation/FRACTALS` | multiscale CPU/CUDA simulation engine | – | BABE, MATTER, NICEIL, TRUTH, SEED, SEED-G, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, AVED, dessert, ASAP, mass-confusion |
+| [LAMB](https://github.com/clickbytes/LAMB) | `computation/LAMB` | executable language for AI agents | – | – |
 
 ### [Hardware and systems](systems/STATUS.md)
 
@@ -78,6 +85,7 @@ Computer architecture design spaces, sensory hardware, firmware life cycle, the 
 | [RELIVE](https://github.com/clickbytes/RELIVE) | `systems/RELIVE` | BIOS/UEFI update and hardware maintenance life cycle | – | – |
 | [powershellx](https://github.com/clickbytes/powershellx) | `systems/powershellx` | R6 of the Windows AOT paper: the shell and the management surface | – | – |
 | [UUL](https://github.com/clickbytes/UUL) | `systems/UUL` | Unified User Layer of Windows AOT (empty) | – | – |
+| [POSTPAPER](https://github.com/clickbytes/POSTPAPER) | `systems/POSTPAPER` | digital ecosystem for official documents | – | – |
 
 ### [Documents and AI tooling](tooling/STATUS.md)
 
@@ -90,6 +98,7 @@ MD2, the document format for humans and AI context, and its forks.
 | [md2-llms-txt](https://github.com/clickbytes/md2-llms-txt) | `tooling/md2-llms-txt` | llms.txt as an MD2 view | part of md-squared (proposed) | – |
 | [md2-markdown-rs](https://github.com/clickbytes/md2-markdown-rs) | `tooling/md2-markdown-rs` | parser with MD2 annotations | part of md-squared (proposed) | – |
 | [md2-repomix](https://github.com/clickbytes/md2-repomix) | `tooling/md2-repomix` | repository to AI-context chunks in MD2 | part of md-squared (proposed) | – |
+| [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | `tooling/clickbytes.github.io` | publication infrastructure for the laboratory | – | – |
 
 ### [Lab infrastructure](lab/STATUS.md)
 
@@ -98,6 +107,9 @@ The template every research compendium starts from. The index itself is this rep
 | Project | Folder | What it asks | Relations | Submodules |
 | --- | --- | --- | --- | --- |
 | [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | the template of a research compendium | – | – |
+| [model-context-language](https://github.com/clickbytes/model-context-language) | `lab/model-context-language` | context representation for language models | – | prompt-syntax-operators |
+| [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators) | `tooling/prompt-operators` | syntax for instruction operators | – | – |
+| [LINKZ](https://github.com/clickbytes/LINKZ) | `lab/LINKZ` | knowledge exchange and project coordination | – | LAMB, omnithreads, MATTER |
 
 <!-- domains:end -->
 

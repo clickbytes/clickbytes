@@ -52,29 +52,29 @@
           "role": "nuclear interactions: separation-energy landscape of mass models"
         },
         {
+          "name": "SEED-G",
+          "path": "physics/SEED-G",
+          "role": "genealogy of formulas, constants and dependencies"
+        },
+        {
+          "name": "PRISM",
+          "path": "physics/PRISM",
+          "role": "parameter identifiability and experiment design"
+        },
+        {
           "name": "ASAP",
           "path": "physics/ASAP",
-          "role": "age-dependent stability of atomic populations from galaxy spectra"
+          "role": "measurement distortion and information recovery"
+        },
+        {
+          "name": "TRUTH",
+          "path": "physics/TRUTH",
+          "role": "instruments, detectors and measurement materials"
         },
         {
           "name": "ASAP-SPACE-FINGERPRINTS",
           "path": "physics/ASAP-FINGERPRINT",
           "role": "interactive oxygen atlas for spectral fingerprints"
-        },
-        {
-          "name": "TRUTH",
-          "path": "physics/TRUTH",
-          "role": "tracer reconstruction using tunable hyperspectroscopy"
-        },
-        {
-          "name": "SEED-G",
-          "path": "physics/SEED-G",
-          "role": "generative genealogy of physical laws"
-        },
-        {
-          "name": "PRISM",
-          "path": "physics/PRISM",
-          "role": "spectroscopic inference and instrument response"
         }
       ]
     },
@@ -173,9 +173,14 @@
           "role": "one small relational core for knowledge in context (not physics, despite the name)"
         },
         {
+          "name": "FRACTALS",
+          "path": "computation/FRACTALS",
+          "role": "multiscale CPU/CUDA simulation engine"
+        },
+        {
           "name": "LAMB",
           "path": "computation/LAMB",
-          "role": "relational algebra and computation"
+          "role": "executable language for AI agents"
         }
       ]
     },
@@ -208,6 +213,11 @@
           "name": "UUL",
           "path": "systems/UUL",
           "role": "Unified User Layer of Windows AOT (empty)"
+        },
+        {
+          "name": "POSTPAPER",
+          "path": "systems/POSTPAPER",
+          "role": "digital ecosystem for official documents"
         }
       ]
     },
@@ -242,9 +252,9 @@
           "role": "repository to AI-context chunks in MD2"
         },
         {
-          "name": "prompt-syntax-operators",
-          "path": "tooling/prompt-operators",
-          "role": "syntax operators for structured prompts"
+          "name": "clickbytes.github.io",
+          "path": "tooling/clickbytes.github.io",
+          "role": "publication infrastructure for the laboratory"
         }
       ]
     },
@@ -261,7 +271,17 @@
         {
           "name": "model-context-language",
           "path": "lab/model-context-language",
-          "role": "language for representing model context and constraints"
+          "role": "context representation for language models"
+        },
+        {
+          "name": "prompt-syntax-operators",
+          "path": "tooling/prompt-operators",
+          "role": "syntax for instruction operators"
+        },
+        {
+          "name": "LINKZ",
+          "path": "lab/LINKZ",
+          "role": "knowledge exchange and project coordination"
         }
       ]
     }

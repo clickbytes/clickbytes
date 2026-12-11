@@ -21,6 +21,11 @@
 !/domains.json
 !/index.json
 !/highlights.cache.json
+!/UNIFICATION.md
+!/registry/
+!/contracts/
+!/graph/
+!/audits/
 !/findings/
 !/scripts/
 !/physics/
@@ -31,7 +36,3 @@
 !/tooling/
 !/lab/
 __pycache__/
-# UUL has no commit yet, so it cannot be a submodule; remove this line once it has one.
-/systems/UUL/
-
-!/audits/

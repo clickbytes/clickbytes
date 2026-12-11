@@ -9,12 +9,41 @@ Back to [all domains](../STATUS.md).
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | – | – | – | 0 | 0 | 2026-12-09 |
+| [model-context-language](https://github.com/clickbytes/model-context-language) | `lab/model-context-language` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
+| [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators) | `tooling/prompt-operators` | – | 11 | 0 | 0 | 0 | 2026-12-10 |
+| [LINKZ](https://github.com/clickbytes/LINKZ) | `lab/LINKZ` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
 
 ## [research-boilerplate](https://github.com/clickbytes/research-boilerplate)
 
 *the template of a research compendium.*
 
 - *Not read by the index yet.*
+
+## [model-context-language](https://github.com/clickbytes/model-context-language)
+
+*context representation for language models.*
+
+> Model Context Language studies whether a metaprompt can carry a person's or an agent's intent in fewer tokens while preserving the answer. It starts with an ordinary English instruction, expresses the same job with operators or a small program, and compares what the model returns. It measures instruction fidelity, context footprint and transfer across model families.
+
+- **Open questions (5):** Whether listing the stop codes, costing eight input tokens, recovers the S27 answers remains open.; Answer accuracy, provider billing and cache effects for the operator batch token savings remain open.; Model answers in the 1,440-message joint matrix await the pilot.; …
+- **Git submodules:** prompt-syntax-operators
+
+## [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators)
+
+*syntax for instruction operators.*
+
+> An instruction can end with readable names, compact ASCII aliases, or both, and the parser normalizes them into the same representation. In a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied.
+
+- **Open questions (5):** Q-0001: What is the hypothesis, stated so that an observation could refute it? (proposed, needs author); Q-0002: Does taught brevity compress complete answers? (proposed, needs data); Q-0003: When does shorthand recover its teaching cost? (proposed, needs data); …
+
+## [LINKZ](https://github.com/clickbytes/LINKZ)
+
+*knowledge exchange and project coordination.*
+
+> LINKZ — Linked Intelligence & Knowledge Zones proposes to study whether a laboratory can coordinate the evolution of its projects through scoped, typed, evidence-linked knowledge exchange rather than isolated agents or shared text alone. It proposes Research Cells, typed Ports, versioned Links, immutable Tubes and policy-enforcing Valves, with a Governor proposing cross-project actions and an Arbiter and owners enforcing permissions. HYPOTHESIS.md lists H1–H7 covering portfolio benefit, LAMB re…
+
+- **Open questions (5):** Q-0001: Does a deterministic reference engine correctly route and revise scoped research events?; Q-0002: What is the smallest sufficient Tube?; Q-0003: Does LAMB improve expressiveness or cost?; …
+- **Git submodules:** LAMB, omnithreads, MATTER
 
 ## Notes
 

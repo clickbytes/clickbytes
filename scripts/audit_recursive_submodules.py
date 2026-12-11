@@ -119,13 +119,18 @@ def audit():
                 cycles.append((ancestry + [key])[ (ancestry + [key]).index(child_key): ] + [child_key])
                 continue
             visit(child_url, child_revision, child_path, depth + 1, ancestry + [key])
+        return key
     
     root_ids = []
     for path, name in sorted(root_names.items()):
         revision = pins.get(path)
         url = modules.get(path)
         if revision and url:
-            root_ids.append(visit(canonical_url(url), revision, ROOT / path, 0, []))
+            root_ids.append({
+                "project": name,
+                "path": path,
+                "id": visit(canonical_url(url), revision, ROOT / path, 0, []),
+            })
 
     duplicates = [
         {"node": key, "references": count}

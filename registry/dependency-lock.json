@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "source": "Generated from .gitmodules, the parent index and current submodule checkouts.",
+  "root": {
+    "repository": "clickbytes/clickbytes",
+    "revision": "575ceef897ce54460c8b76a6c458eaf0535a840c"
+  },
+  "submodules": [
+    {
+      "path": "astrophysics/BABE",
+      "url": "https://github.com/clickbytes/BABE.git",
+      "parent_pin": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+      "checked_out_revision": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "missing_status"
+    },
+    {
+      "path": "astrophysics/GERG",
+      "url": "https://github.com/clickbytes/GERG.git",
+      "parent_pin": "fb958865da5adeff6cd497fa44f8e31014bd3939",
+      "checked_out_revision": "fb958865da5adeff6cd497fa44f8e31014bd3939",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "astrophysics/quasars",
+      "url": "https://github.com/clickbytes/quasars.git",
+      "parent_pin": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+      "checked_out_revision": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "computation/FRACTALS",
+      "url": "https://github.com/clickbytes/FRACTALS.git",
+      "parent_pin": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+      "checked_out_revision": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "computation/LAMB",
+      "url": "https://github.com/clickbytes/LAMB.git",
+      "parent_pin": "a7215a81d4ee4fee7157271aa063ae729ce6606b",
+      "checked_out_revision": "a7215a81d4ee4fee7157271aa063ae729ce6606b",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "computation/MATTER",
+      "url": "https://github.com/clickbytes/MATTER.git",
+      "parent_pin": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "checked_out_revision": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "computation/NOVA",
+      "url": "https://github.com/clickbytes/NOVA.git",
+      "parent_pin": "bbbd836535425d0eae35e9b9288137d500b7ef91",
+      "checked_out_revision": "bbbd836535425d0eae35e9b9288137d500b7ef91",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "computation/NOVA-X",
+      "url": "https://github.com/clickbytes/NOVA-X.git",
+      "parent_pin": "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac",
+      "checked_out_revision": "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "lab/LINKZ",
+      "url": "https://github.com/clickbytes/LINKZ.git",
+      "parent_pin": "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+      "checked_out_revision": "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "lab/model-context-language",
+      "url": "https://github.com/clickbytes/model-context-language.git",
+      "parent_pin": "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
+      "checked_out_revision": "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "lab/research-boilerplate",
+      "url": "https://github.com/clickbytes/research-boilerplate.git",
+      "parent_pin": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+      "checked_out_revision": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/FORMULA-OF-LIFE",
+      "url": "https://github.com/clickbytes/FORMULA-OF-LIFE.git",
+      "parent_pin": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
+      "checked_out_revision": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/fate-of-carbon",
+      "url": "https://github.com/clickbytes/fate-of-carbon.git",
+      "parent_pin": "112cec555a2523753485e613dda26c601eee5651",
+      "checked_out_revision": "112cec555a2523753485e613dda26c601eee5651",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/half-life-3",
+      "url": "https://github.com/clickbytes/half-life-3.git",
+      "parent_pin": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
+      "checked_out_revision": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/half-life-3-demo",
+      "url": "https://github.com/clickbytes/half-life-3-demo.git",
+      "parent_pin": "a1233e4ffbfcebc3c3e8551c81e50b0c34d5917d",
+      "checked_out_revision": "a1233e4ffbfcebc3c3e8551c81e50b0c34d5917d",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/lifeform-wannabies",
+      "url": "https://github.com/clickbytes/lifeform-wannabies.git",
+      "parent_pin": "2f436f2a38fcc695bba410653a48744425a57473",
+      "checked_out_revision": "2f436f2a38fcc695bba410653a48744425a57473",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/origins-of-organization",
+      "url": "https://github.com/clickbytes/origins-of-organization.git",
+      "parent_pin": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+      "checked_out_revision": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/reasoning-trail",
+      "url": "https://github.com/clickbytes/reasoning-trail.git",
+      "parent_pin": "e0613ab2c57e59143d9c1d988b708fefcaaaba7f",
+      "checked_out_revision": "e0613ab2c57e59143d9c1d988b708fefcaaaba7f",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/recurrent-abiogenesis",
+      "url": "https://github.com/clickbytes/recurrent-abiogenesis.git",
+      "parent_pin": "4d637283051de654c8c49683b509cd9db6d7e199",
+      "checked_out_revision": "4d637283051de654c8c49683b509cd9db6d7e199",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "origins/recurrent-abiogenesis-supplement",
+      "url": "https://github.com/clickbytes/recurrent-abiogenesis-supplement.git",
+      "parent_pin": "53d6c6b6d9b0011d456dcea05cc93923dbc8b74a",
+      "checked_out_revision": "53d6c6b6d9b0011d456dcea05cc93923dbc8b74a",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/ASAP",
+      "url": "https://github.com/clickbytes/ASAP.git",
+      "parent_pin": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+      "checked_out_revision": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/ASAP-FINGERPRINT",
+      "url": "https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS.git",
+      "parent_pin": "59f710fd39d5f9e0dfd48a2e9a5038e94164fb97",
+      "checked_out_revision": "59f710fd39d5f9e0dfd48a2e9a5038e94164fb97",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/AVED",
+      "url": "https://github.com/clickbytes/AVED.git",
+      "parent_pin": "d17643a4955079bcaeb43b0497193840912726e8",
+      "checked_out_revision": "d17643a4955079bcaeb43b0497193840912726e8",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/NICEIL",
+      "url": "https://github.com/clickbytes/NICEIL.git",
+      "parent_pin": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+      "checked_out_revision": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/PRISM",
+      "url": "https://github.com/clickbytes/PRISM.git",
+      "parent_pin": "c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
+      "checked_out_revision": "c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/SEED",
+      "url": "https://github.com/clickbytes/SEED.git",
+      "parent_pin": "69425004d1baec92c87928e0598b3451e6bcff36",
+      "checked_out_revision": "69425004d1baec92c87928e0598b3451e6bcff36",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/SEED-G",
+      "url": "https://github.com/clickbytes/SEED-G.git",
+      "parent_pin": "9abe0a040759998020603ea1e21ef4f871fb4132",
+      "checked_out_revision": "9abe0a040759998020603ea1e21ef4f871fb4132",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/THEORY-OF-OBJECTIVITY",
+      "url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git",
+      "parent_pin": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+      "checked_out_revision": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/TRUTH",
+      "url": "https://github.com/clickbytes/TRUTH.git",
+      "parent_pin": "50643db7d8650d2089e5938e7fe93232dffb29ef",
+      "checked_out_revision": "50643db7d8650d2089e5938e7fe93232dffb29ef",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/dessert",
+      "url": "https://github.com/clickbytes/dessert.git",
+      "parent_pin": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+      "checked_out_revision": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/mass-confusion",
+      "url": "https://github.com/clickbytes/mass-confusion.git",
+      "parent_pin": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+      "checked_out_revision": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/time-matters",
+      "url": "https://github.com/clickbytes/time-matters.git",
+      "parent_pin": "d5a13735bbb0a6959e480645c4eba931214e0908",
+      "checked_out_revision": "d5a13735bbb0a6959e480645c4eba931214e0908",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/time-matters-paradox-studies",
+      "url": "https://github.com/clickbytes/time-matters-paradox-studies.git",
+      "parent_pin": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
+      "checked_out_revision": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "physics/time-will-tell",
+      "url": "https://github.com/clickbytes/time-will-tell.git",
+      "parent_pin": "20898983deef264bc65042683a1efd1ddfb96b86",
+      "checked_out_revision": "20898983deef264bc65042683a1efd1ddfb96b86",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "systems/MOSAIC",
+      "url": "https://github.com/clickbytes/MOSAIC.git",
+      "parent_pin": "f60a9ca472b1fc8933517e81327eaaad5b92ad79",
+      "checked_out_revision": "f60a9ca472b1fc8933517e81327eaaad5b92ad79",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "systems/POSTPAPER",
+      "url": "https://github.com/clickbytes/POSTPAPER.git",
+      "parent_pin": "e76375630c4515b3feea2026bf7e5c8fb20e348a",
+      "checked_out_revision": "e76375630c4515b3feea2026bf7e5c8fb20e348a",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "systems/RELIVE",
+      "url": "https://github.com/clickbytes/RELIVE.git",
+      "parent_pin": "7e87dc6c23cd08654e363a2ece202f935cfdff03",
+      "checked_out_revision": "7e87dc6c23cd08654e363a2ece202f935cfdff03",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "systems/SENSILICA",
+      "url": "https://github.com/clickbytes/SENSILICA.git",
+      "parent_pin": "d18de46ca23df6b5f97f47e65cc36a4e580f3ede",
+      "checked_out_revision": "d18de46ca23df6b5f97f47e65cc36a4e580f3ede",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "systems/UUL",
+      "url": "https://github.com/clickbytes/UUL.git",
+      "parent_pin": "8332586d8eab664e60289144a8ec1fe22afe3488",
+      "checked_out_revision": "8332586d8eab664e60289144a8ec1fe22afe3488",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "systems/powershellx",
+      "url": "https://github.com/clickbytes/powershellx.git",
+      "parent_pin": "e95c4ec0812d2182de29de6ea61a4a34fe6afad7",
+      "checked_out_revision": "e95c4ec0812d2182de29de6ea61a4a34fe6afad7",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "tooling/clickbytes.github.io",
+      "url": "https://github.com/clickbytes/clickbytes.github.io.git",
+      "parent_pin": "5c3bbf6e294bbb59554253e9df318b919eed8aaf",
+      "checked_out_revision": "5c3bbf6e294bbb59554253e9df318b919eed8aaf",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "tooling/md-squared",
+      "url": "https://github.com/clickbytes/md-squared.git",
+      "parent_pin": "57c1d3e52260a4ea702e3f2dce9f1da4d902e13f",
+      "checked_out_revision": "57c1d3e52260a4ea702e3f2dce9f1da4d902e13f",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "tooling/md2-commonmark-spec",
+      "url": "https://github.com/clickbytes/md2-commonmark-spec.git",
+      "parent_pin": "8a5f7646e9f67c3004f023d262b3e6b596afc2ed",
+      "checked_out_revision": "8a5f7646e9f67c3004f023d262b3e6b596afc2ed",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "tooling/md2-llms-txt",
+      "url": "https://github.com/clickbytes/md2-llms-txt.git",
+      "parent_pin": "005066e8407ace48dc533f188e85133ae4623242",
+      "checked_out_revision": "005066e8407ace48dc533f188e85133ae4623242",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "tooling/md2-markdown-rs",
+      "url": "https://github.com/clickbytes/md2-markdown-rs.git",
+      "parent_pin": "1506572f9b406431402928f3a8b3df0b4ae2d8f5",
+      "checked_out_revision": "1506572f9b406431402928f3a8b3df0b4ae2d8f5",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "tooling/md2-repomix",
+      "url": "https://github.com/clickbytes/md2-repomix.git",
+      "parent_pin": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+      "checked_out_revision": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    },
+    {
+      "path": "tooling/prompt-operators",
+      "url": "https://github.com/clickbytes/prompt-syntax-operators.git",
+      "parent_pin": "a4f0e3195452689faf69ee22f029cf0d0566fcb9",
+      "checked_out_revision": "a4f0e3195452689faf69ee22f029cf0d0566fcb9",
+      "checked_out_branch": "detached",
+      "checkout_state": "matches_parent_pin",
+      "submodule_status": "matched"
+    }
+  ]
+}

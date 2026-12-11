@@ -10,7 +10,7 @@ Back to [all domains](../STATUS.md).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 2 | 0 | 0 | 2026-12-09 |
 | [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 0 | 0 | 2026-12-09 |
-| [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-09 |
+| [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-11 |
 
 ## [quasars](https://github.com/clickbytes/quasars)
 
