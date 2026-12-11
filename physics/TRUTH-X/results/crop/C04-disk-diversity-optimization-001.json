@@ -1,0 +1,2538 @@
+{
+  "status": "simulated_broadband_disk_phase_diversity_optimization",
+  "model": {
+    "source": "incoherent uniform-brightness angular disk; point source is radius zero",
+    "radii_lambda_ref_over_D": [
+      0.0,
+      0.4,
+      1.0
+    ],
+    "reference_wavelength_nm": 550.0,
+    "spectrum": "flat AB F_nu over 500-600 nm; photon weights proportional to 1/lambda",
+    "detector": "RoiFourier finite square crop, fixed physical pitch 0.5 lambda_ref/D, four subpixel samples/axis",
+    "actuator": "fixed physical edge-path diversity W=lambda_ref*diversity; wavelength-dependent waves W/lambda",
+    "diversity_grid_lambda_ref": [
+      0.125,
+      0.25,
+      0.375,
+      0.475,
+      0.575,
+      0.7
+    ],
+    "observation": "single +diversity or balanced +/- with equal photons; one incident photon total",
+    "nuisance": "unknown shared centroid x/y and log brightness; focus and disk radius known",
+    "likelihood": "broadband intensities summed before Poisson Fisher; wavelength untagged"
+  },
+  "development": {
+    "grid": {
+      "offsets": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "radii": [
+        0.0,
+        0.4,
+        1.0
+      ],
+      "widths_px": [
+        10,
+        16
+      ]
+    },
+    "cases": [
+      {
+        "split": "development",
+        "side": 10,
+        "radius": 0.0,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.5837716368220236,
+              "fraction_of_point_source_qfi_reference": 0.19634310037823094,
+              "captured_flux_fraction": 0.9238041327227243,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.5855111579131673,
+              "fraction_of_point_source_qfi_reference": 0.19647528813017506,
+              "captured_flux_fraction": 0.9238041327227243,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.935389084915619,
+              "fraction_of_point_source_qfi_reference": 0.37504459786434363,
+              "captured_flux_fraction": 0.9157786742272167,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.944430397350273,
+              "fraction_of_point_source_qfi_reference": 0.3757316552225131,
+              "captured_flux_fraction": 0.9157786742272167,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.878866916564518,
+              "fraction_of_point_source_qfi_reference": 0.44674031584657314,
+              "captured_flux_fraction": 0.9001941714469344,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.908190660519956,
+              "fraction_of_point_source_qfi_reference": 0.44896865318136553,
+              "captured_flux_fraction": 0.9001941714469344,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.036590649733152,
+              "fraction_of_point_source_qfi_reference": 0.45872588234642386,
+              "captured_flux_fraction": 0.8802736111161882,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.101463277917052,
+              "fraction_of_point_source_qfi_reference": 0.46365561095161034,
+              "captured_flux_fraction": 0.8802736111161882,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.855678207382322,
+              "fraction_of_point_source_qfi_reference": 0.4449781852504646,
+              "captured_flux_fraction": 0.8518068480711384,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.985969818331059,
+              "fraction_of_point_source_qfi_reference": 0.45487916043045934,
+              "captured_flux_fraction": 0.8518068480711384,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.270766042860277,
+              "fraction_of_point_source_qfi_reference": 0.40053019062333306,
+              "captured_flux_fraction": 0.8017873919488218,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.545880970186097,
+              "fraction_of_point_source_qfi_reference": 0.42143641817907895,
+              "captured_flux_fraction": 0.8017873919488218,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "development",
+        "side": 10,
+        "radius": 0.4,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.7346408222408143,
+              "fraction_of_point_source_qfi_reference": 0.131816895977818,
+              "captured_flux_fraction": 0.9236338837300492,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.7365340005035415,
+              "fraction_of_point_source_qfi_reference": 0.1319607602746371,
+              "captured_flux_fraction": 0.9236338837300492,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.9403362143389873,
+              "fraction_of_point_source_qfi_reference": 0.29942964688919593,
+              "captured_flux_fraction": 0.9152406810098545,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.9502662540910567,
+              "fraction_of_point_source_qfi_reference": 0.30018423942516725,
+              "captured_flux_fraction": 0.9152406810098546,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.012473854114765,
+              "fraction_of_point_source_qfi_reference": 0.380902337906384,
+              "captured_flux_fraction": 0.8988995360026921,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.044748541857038,
+              "fraction_of_point_source_qfi_reference": 0.3833549200791845,
+              "captured_flux_fraction": 0.8988995360026921,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.249233030332221,
+              "fraction_of_point_source_qfi_reference": 0.3988938778857872,
+              "captured_flux_fraction": 0.8780518809688347,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.320160993317589,
+              "fraction_of_point_source_qfi_reference": 0.4042837567580502,
+              "captured_flux_fraction": 0.8780518809688347,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.112877460981835,
+              "fraction_of_point_source_qfi_reference": 0.38853209712368264,
+              "captured_flux_fraction": 0.8484307113182828,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.253472509227217,
+              "fraction_of_point_source_qfi_reference": 0.3992160396505379,
+              "captured_flux_fraction": 0.8484307113182827,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.542157198072764,
+              "fraction_of_point_source_qfi_reference": 0.34516255769872267,
+              "captured_flux_fraction": 0.7968944910334921,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.832565100483295,
+              "fraction_of_point_source_qfi_reference": 0.36723091200721536,
+              "captured_flux_fraction": 0.7968944910334921,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "development",
+        "side": 10,
+        "radius": 1.0,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8378149606053225,
+              "fraction_of_point_source_qfi_reference": 0.0636663026113424,
+              "captured_flux_fraction": 0.9204254175305615,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8406744145524492,
+              "fraction_of_point_source_qfi_reference": 0.06388359505521263,
+              "captured_flux_fraction": 0.9204254175305615,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.093230551953848,
+              "fraction_of_point_source_qfi_reference": 0.15906644787020094,
+              "captured_flux_fraction": 0.9101376680186416,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.1081728867862695,
+              "fraction_of_point_source_qfi_reference": 0.16020192915890172,
+              "captured_flux_fraction": 0.9101376680186416,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.780821278606535,
+              "fraction_of_point_source_qfi_reference": 0.21131707758465995,
+              "captured_flux_fraction": 0.8902916435499842,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.828094682146154,
+              "fraction_of_point_source_qfi_reference": 0.214909425485737,
+              "captured_flux_fraction": 0.8902916435499842,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.9233001278019763,
+              "fraction_of_point_source_qfi_reference": 0.22214417181802015,
+              "captured_flux_fraction": 0.8654735800966512,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.022894775814397,
+              "fraction_of_point_source_qfi_reference": 0.2297124575338155,
+              "captured_flux_fraction": 0.8654735800966513,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.7999263177378446,
+              "fraction_of_point_source_qfi_reference": 0.21276888646839806,
+              "captured_flux_fraction": 0.8311844605469731,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.98628369608294,
+              "fraction_of_point_source_qfi_reference": 0.22693034908420406,
+              "captured_flux_fraction": 0.8311844605469731,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.38345611881149,
+              "fraction_of_point_source_qfi_reference": 0.18112094633816447,
+              "captured_flux_fraction": 0.7738754000794658,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.7366157473890924,
+              "fraction_of_point_source_qfi_reference": 0.20795786002479275,
+              "captured_flux_fraction": 0.7738754000794658,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "development",
+        "side": 16,
+        "radius": 0.0,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.6184312330567647,
+              "fraction_of_point_source_qfi_reference": 0.19897691386453303,
+              "captured_flux_fraction": 0.9541905673640511,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.6185275875499285,
+              "fraction_of_point_source_qfi_reference": 0.19898423592800552,
+              "captured_flux_fraction": 0.9541905673640511,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.087833216031858,
+              "fraction_of_point_source_qfi_reference": 0.3866289627173624,
+              "captured_flux_fraction": 0.952326178478246,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.08827941314204,
+              "fraction_of_point_source_qfi_reference": 0.38666286963186847,
+              "captured_flux_fraction": 0.952326178478246,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.254402371546515,
+              "fraction_of_point_source_qfi_reference": 0.475277588445403,
+              "captured_flux_fraction": 0.9489041483721409,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.255682474429061,
+              "fraction_of_point_source_qfi_reference": 0.47537486459983563,
+              "captured_flux_fraction": 0.948904148372141,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.666154978937409,
+              "fraction_of_point_source_qfi_reference": 0.5065670346069011,
+              "captured_flux_fraction": 0.9446899147242163,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.66881754711032,
+              "fraction_of_point_source_qfi_reference": 0.5067693655260069,
+              "captured_flux_fraction": 0.9446899147242163,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.7877982544764075,
+              "fraction_of_point_source_qfi_reference": 0.5158108151017079,
+              "captured_flux_fraction": 0.9387013816384726,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.793112359553334,
+              "fraction_of_point_source_qfi_reference": 0.5162146386640033,
+              "captured_flux_fraction": 0.9387013816384726,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.601684074564678,
+              "fraction_of_point_source_qfi_reference": 0.5016678333507483,
+              "captured_flux_fraction": 0.9277764286412851,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.6138650677243485,
+              "fraction_of_point_source_qfi_reference": 0.5025934778344061,
+              "captured_flux_fraction": 0.9277764286412851,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "development",
+        "side": 16,
+        "radius": 0.4,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.7729259771860972,
+              "fraction_of_point_source_qfi_reference": 0.13472621888905778,
+              "captured_flux_fraction": 0.9539672230941272,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.7730257021190317,
+              "fraction_of_point_source_qfi_reference": 0.13473379707524047,
+              "captured_flux_fraction": 0.9539672230941271,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.108552068951399,
+              "fraction_of_point_source_qfi_reference": 0.3122125190117486,
+              "captured_flux_fraction": 0.9520697760847633,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.109014786332907,
+              "fraction_of_point_source_qfi_reference": 0.31224768131633834,
+              "captured_flux_fraction": 0.9520697760847634,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.420652885972002,
+              "fraction_of_point_source_qfi_reference": 0.41192022489070307,
+              "captured_flux_fraction": 0.9485830439781371,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.421983865385051,
+              "fraction_of_point_source_qfi_reference": 0.41202136719785337,
+              "captured_flux_fraction": 0.9485830439781371,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.920450801174891,
+              "fraction_of_point_source_qfi_reference": 0.44990031215345017,
+              "captured_flux_fraction": 0.9442845107745067,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.923224252161858,
+              "fraction_of_point_source_qfi_reference": 0.45011106915603033,
+              "captured_flux_fraction": 0.9442845107745067,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.086023799256299,
+              "fraction_of_point_source_qfi_reference": 0.46248235126206433,
+              "captured_flux_fraction": 0.9381723297092954,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.091564089778497,
+              "fraction_of_point_source_qfi_reference": 0.4629033628571379,
+              "captured_flux_fraction": 0.9381723297092954,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.89793383767703,
+              "fraction_of_point_source_qfi_reference": 0.44818922810822426,
+              "captured_flux_fraction": 0.9270228307620572,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.910621045349445,
+              "fraction_of_point_source_qfi_reference": 0.4491533402820882,
+              "captured_flux_fraction": 0.9270228307620572,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "development",
+        "side": 16,
+        "radius": 1.0,
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8963563998305218,
+              "fraction_of_point_source_qfi_reference": 0.06811491854715979,
+              "captured_flux_fraction": 0.9530154860378232,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8964765798352766,
+              "fraction_of_point_source_qfi_reference": 0.0681240511324087,
+              "captured_flux_fraction": 0.9530154860378232,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.3352989262287123,
+              "fraction_of_point_source_qfi_reference": 0.17746143852313018,
+              "captured_flux_fraction": 0.95092605082314,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.335864474647255,
+              "fraction_of_point_source_qfi_reference": 0.17750441504951053,
+              "captured_flux_fraction": 0.9509260508231401,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.3223767246852236,
+              "fraction_of_point_source_qfi_reference": 0.25247035668814516,
+              "captured_flux_fraction": 0.9470543586766287,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.324034585827214,
+              "fraction_of_point_source_qfi_reference": 0.252596339028061,
+              "captured_flux_fraction": 0.9470543586766287,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.752576274226765,
+              "fraction_of_point_source_qfi_reference": 0.2851616023596073,
+              "captured_flux_fraction": 0.9422434528877098,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.756077689475746,
+              "fraction_of_point_source_qfi_reference": 0.28542767801269486,
+              "captured_flux_fraction": 0.9422434528877097,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.9182055174141914,
+              "fraction_of_point_source_qfi_reference": 0.2977479155837583,
+              "captured_flux_fraction": 0.9353694162032697,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.9252496094478966,
+              "fraction_of_point_source_qfi_reference": 0.2982832023906637,
+              "captured_flux_fraction": 0.9353694162032697,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.8105418108995095,
+              "fraction_of_point_source_qfi_reference": 0.2895664549492167,
+              "captured_flux_fraction": 0.922829023635108,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.826592586989457,
+              "fraction_of_point_source_qfi_reference": 0.29078616767307536,
+              "captured_flux_fraction": 0.922829023635108,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "holdout": {
+    "grid": {
+      "offsets": [
+        [
+          0.25,
+          0.0
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "radii": [
+        0.0,
+        0.4,
+        1.0
+      ],
+      "widths_px": [
+        10,
+        16
+      ]
+    },
+    "cases": [
+      {
+        "split": "holdout",
+        "side": 10,
+        "radius": 0.0,
+        "offset": [
+          0.25,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.510999130851392,
+              "fraction_of_point_source_qfi_reference": 0.1908130530470583,
+              "captured_flux_fraction": 0.9237786812849359,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.513409977378762,
+              "fraction_of_point_source_qfi_reference": 0.19099625541485818,
+              "captured_flux_fraction": 0.9237786812849359,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.887853621711232,
+              "fraction_of_point_source_qfi_reference": 0.3714323358167021,
+              "captured_flux_fraction": 0.9156782093279842,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.897072979707861,
+              "fraction_of_point_source_qfi_reference": 0.3721329230151828,
+              "captured_flux_fraction": 0.915678209327984,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.864805559550418,
+              "fraction_of_point_source_qfi_reference": 0.4456717808443586,
+              "captured_flux_fraction": 0.8999393882709174,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.89564717026279,
+              "fraction_of_point_source_qfi_reference": 0.4480154622214689,
+              "captured_flux_fraction": 0.8999393882709174,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.042208854431855,
+              "fraction_of_point_source_qfi_reference": 0.459152814708937,
+              "captured_flux_fraction": 0.879829745736232,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.110229265453334,
+              "fraction_of_point_source_qfi_reference": 0.4643217461263379,
+              "captured_flux_fraction": 0.8798297457362321,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.8674087028674595,
+              "fraction_of_point_source_qfi_reference": 0.4458695960159135,
+              "captured_flux_fraction": 0.8511275004400805,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.001940273677899,
+              "fraction_of_point_source_qfi_reference": 0.4560927695097461,
+              "captured_flux_fraction": 0.8511275004400805,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.265019125402912,
+              "fraction_of_point_source_qfi_reference": 0.4000934772640268,
+              "captured_flux_fraction": 0.800798479178317,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.54596556034953,
+              "fraction_of_point_source_qfi_reference": 0.4214428462606916,
+              "captured_flux_fraction": 0.800798479178317,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 10,
+        "radius": 0.0,
+        "offset": [
+          0.5,
+          0.5
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.1552516595676896,
+              "fraction_of_point_source_qfi_reference": 0.16377948689588334,
+              "captured_flux_fraction": 0.9235511235725267,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.157236596715742,
+              "fraction_of_point_source_qfi_reference": 0.16393032403185556,
+              "captured_flux_fraction": 0.9235511235725267,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.687310161086002,
+              "fraction_of_point_source_qfi_reference": 0.356192860214993,
+              "captured_flux_fraction": 0.9149452934816075,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.6978090378979465,
+              "fraction_of_point_source_qfi_reference": 0.356990679184119,
+              "captured_flux_fraction": 0.9149452934816075,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.829198068572894,
+              "fraction_of_point_source_qfi_reference": 0.4429659359950761,
+              "captured_flux_fraction": 0.8981658496266164,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.8639202516121935,
+              "fraction_of_point_source_qfi_reference": 0.44560450550821695,
+              "captured_flux_fraction": 0.8981658496266164,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.045084094901616,
+              "fraction_of_point_source_qfi_reference": 0.45937130678467636,
+              "captured_flux_fraction": 0.8767804542613213,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.123075074340857,
+              "fraction_of_point_source_qfi_reference": 0.46529791054733327,
+              "captured_flux_fraction": 0.8767804542613213,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.855492365165176,
+              "fraction_of_point_source_qfi_reference": 0.4449640629354057,
+              "captured_flux_fraction": 0.846489026322374,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.014216126999166,
+              "fraction_of_point_source_qfi_reference": 0.45702562250129397,
+              "captured_flux_fraction": 0.846489026322374,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.188391732399901,
+              "fraction_of_point_source_qfi_reference": 0.39427049364515804,
+              "captured_flux_fraction": 0.7940710686484302,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.523902978276867,
+              "fraction_of_point_source_qfi_reference": 0.41976629106333524,
+              "captured_flux_fraction": 0.7940710686484302,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 10,
+        "radius": 0.4,
+        "offset": [
+          0.25,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.7170047904139527,
+              "fraction_of_point_source_qfi_reference": 0.13047671826322935,
+              "captured_flux_fraction": 0.9235737948783168,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.7191161144805858,
+              "fraction_of_point_source_qfi_reference": 0.1306371596533422,
+              "captured_flux_fraction": 0.9235737948783167,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.9154147831750574,
+              "fraction_of_point_source_qfi_reference": 0.2975358452115031,
+              "captured_flux_fraction": 0.9151147475708257,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.925539295535015,
+              "fraction_of_point_source_qfi_reference": 0.2983052158935874,
+              "captured_flux_fraction": 0.9151147475708257,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.996754439480736,
+              "fraction_of_point_source_qfi_reference": 0.3797078056337207,
+              "captured_flux_fraction": 0.8986398590510309,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.0297558371215585,
+              "fraction_of_point_source_qfi_reference": 0.38221561113683533,
+              "captured_flux_fraction": 0.8986398590510309,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.241487299604727,
+              "fraction_of_point_source_qfi_reference": 0.3983052729316737,
+              "captured_flux_fraction": 0.8776298011012176,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.314408811640948,
+              "fraction_of_point_source_qfi_reference": 0.40384664336604786,
+              "captured_flux_fraction": 0.8776298011012177,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.108027294608367,
+              "fraction_of_point_source_qfi_reference": 0.3881635286753161,
+              "captured_flux_fraction": 0.8478077441232735,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.252508118502694,
+              "fraction_of_point_source_qfi_reference": 0.3991427547432611,
+              "captured_flux_fraction": 0.8478077441232734,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.530448669711377,
+              "fraction_of_point_source_qfi_reference": 0.34427281623450845,
+              "captured_flux_fraction": 0.7960095625117078,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.828247021709464,
+              "fraction_of_point_source_qfi_reference": 0.3669027773678962,
+              "captured_flux_fraction": 0.7960095625117078,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 10,
+        "radius": 0.4,
+        "offset": [
+          0.5,
+          0.5
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.6522718826575629,
+              "fraction_of_point_source_qfi_reference": 0.12555760713736358,
+              "captured_flux_fraction": 0.9230778929613808,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.6544090240510119,
+              "fraction_of_point_source_qfi_reference": 0.12572001040906003,
+              "captured_flux_fraction": 0.9230778929613808,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.809671005450538,
+              "fraction_of_point_source_qfi_reference": 0.28950028167010766,
+              "captured_flux_fraction": 0.9141583719480161,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.821076399555074,
+              "fraction_of_point_source_qfi_reference": 0.29036698769304187,
+              "captured_flux_fraction": 0.9141583719480161,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.921442887343772,
+              "fraction_of_point_source_qfi_reference": 0.3739848139303765,
+              "captured_flux_fraction": 0.8967598822148786,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.959305025905925,
+              "fraction_of_point_source_qfi_reference": 0.3768619914511372,
+              "captured_flux_fraction": 0.8967598822148786,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.18713393580624,
+              "fraction_of_point_source_qfi_reference": 0.39417491256541975,
+              "captured_flux_fraction": 0.8746380863062427,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.271783888876374,
+              "fraction_of_point_source_qfi_reference": 0.40060753764567053,
+              "captured_flux_fraction": 0.8746380863062427,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.053149507171112,
+              "fraction_of_point_source_qfi_reference": 0.38399331689120464,
+              "captured_flux_fraction": 0.8434492499888532,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.223610750044278,
+              "fraction_of_point_source_qfi_reference": 0.3969468180609945,
+              "captured_flux_fraction": 0.8434492499888532,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.446889362860958,
+              "fraction_of_point_source_qfi_reference": 0.3379230703286951,
+              "captured_flux_fraction": 0.7898798185376522,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.80056320632046,
+              "fraction_of_point_source_qfi_reference": 0.3647990596606839,
+              "captured_flux_fraction": 0.7898798185376522,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 10,
+        "radius": 1.0,
+        "offset": [
+          0.25,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.834177470088408,
+              "fraction_of_point_source_qfi_reference": 0.06338988647784624,
+              "captured_flux_fraction": 0.9201864837323267,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8371158443972018,
+              "fraction_of_point_source_qfi_reference": 0.06361317615005965,
+              "captured_flux_fraction": 0.9201864837323267,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.0866725061717704,
+              "fraction_of_point_source_qfi_reference": 0.15856809614943537,
+              "captured_flux_fraction": 0.9097893425223113,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.102090747793556,
+              "fraction_of_point_source_qfi_reference": 0.15973974201753752,
+              "captured_flux_fraction": 0.9097893425223113,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.774863520403686,
+              "fraction_of_point_source_qfi_reference": 0.2108643422499343,
+              "captured_flux_fraction": 0.8897831844944517,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.823668988918234,
+              "fraction_of_point_source_qfi_reference": 0.21457311312851896,
+              "captured_flux_fraction": 0.8897831844944517,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.91772373873339,
+              "fraction_of_point_source_qfi_reference": 0.22172041706236062,
+              "captured_flux_fraction": 0.8648219872811594,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.0202936087112393,
+              "fraction_of_point_source_qfi_reference": 0.22951479253650792,
+              "captured_flux_fraction": 0.8648219872811594,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.794167497157414,
+              "fraction_of_point_source_qfi_reference": 0.21233126858020326,
+              "captured_flux_fraction": 0.8303989663142229,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.9854846086234006,
+              "fraction_of_point_source_qfi_reference": 0.22686962571877836,
+              "captured_flux_fraction": 0.8303989663142229,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.376871931797497,
+              "fraction_of_point_source_qfi_reference": 0.18062060812197925,
+              "captured_flux_fraction": 0.7729694144399012,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.737896825284544,
+              "fraction_of_point_source_qfi_reference": 0.20805521027132165,
+              "captured_flux_fraction": 0.7729694144399012,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 10,
+        "radius": 1.0,
+        "offset": [
+          0.5,
+          0.5
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8169712925955277,
+              "fraction_of_point_source_qfi_reference": 0.062082373775692146,
+              "captured_flux_fraction": 0.9185480847928065,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8206937542805358,
+              "fraction_of_point_source_qfi_reference": 0.06236524694368335,
+              "captured_flux_fraction": 0.9185480847928065,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.04998712354318,
+              "fraction_of_point_source_qfi_reference": 0.15578034135670973,
+              "captured_flux_fraction": 0.9073641803665106,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.069265059187737,
+              "fraction_of_point_source_qfi_reference": 0.15724528879997524,
+              "captured_flux_fraction": 0.9073641803665106,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.73438801751578,
+              "fraction_of_point_source_qfi_reference": 0.2077885728540932,
+              "captured_flux_fraction": 0.8862129962769494,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.7942101365225924,
+              "fraction_of_point_source_qfi_reference": 0.21233450878341548,
+              "captured_flux_fraction": 0.8862129962769494,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.8774021517204456,
+              "fraction_of_point_source_qfi_reference": 0.21865634387049385,
+              "captured_flux_fraction": 0.8602357639441681,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.0009153730170213,
+              "fraction_of_point_source_qfi_reference": 0.22804222320342912,
+              "captured_flux_fraction": 0.8602357639441682,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.7524061714248917,
+              "fraction_of_point_source_qfi_reference": 0.20915778836493396,
+              "captured_flux_fraction": 0.8248702943413243,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.9785537114039187,
+              "fraction_of_point_source_qfi_reference": 0.2263429406862924,
+              "captured_flux_fraction": 0.8248702943413243,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.3296216371116536,
+              "fraction_of_point_source_qfi_reference": 0.17703001628321507,
+              "captured_flux_fraction": 0.7666047991167237,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.7458224228383026,
+              "fraction_of_point_source_qfi_reference": 0.20865748346523638,
+              "captured_flux_fraction": 0.7666047991167237,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 16,
+        "radius": 0.0,
+        "offset": [
+          0.25,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.546501936531792,
+              "fraction_of_point_source_qfi_reference": 0.19351094276767983,
+              "captured_flux_fraction": 0.954146317299436,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.547250813360496,
+              "fraction_of_point_source_qfi_reference": 0.1935678505826948,
+              "captured_flux_fraction": 0.954146317299436,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.043894202997412,
+              "fraction_of_point_source_qfi_reference": 0.38328999811081776,
+              "captured_flux_fraction": 0.9522756981044818,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.044351953156197,
+              "fraction_of_point_source_qfi_reference": 0.3833247829517432,
+              "captured_flux_fraction": 0.9522756981044818,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.248070182323231,
+              "fraction_of_point_source_qfi_reference": 0.47479639976504023,
+              "captured_flux_fraction": 0.9488415162842736,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.2498074788963605,
+              "fraction_of_point_source_qfi_reference": 0.47492841847388567,
+              "captured_flux_fraction": 0.9488415162842736,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.682318564080098,
+              "fraction_of_point_source_qfi_reference": 0.5077953197908218,
+              "captured_flux_fraction": 0.944611493596144,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.685561591353392,
+              "fraction_of_point_source_qfi_reference": 0.5080417603122578,
+              "captured_flux_fraction": 0.944611493596144,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.810836603059397,
+              "fraction_of_point_source_qfi_reference": 0.5175615196624028,
+              "captured_flux_fraction": 0.9385998287930107,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.816298775012628,
+              "fraction_of_point_source_qfi_reference": 0.5179765949580724,
+              "captured_flux_fraction": 0.9385998287930108,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.605333986677742,
+              "fraction_of_point_source_qfi_reference": 0.501945193412363,
+              "captured_flux_fraction": 0.9276328333959545,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.617635804975581,
+              "fraction_of_point_source_qfi_reference": 0.5028800195055305,
+              "captured_flux_fraction": 0.9276328333959545,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 16,
+        "radius": 0.0,
+        "offset": [
+          0.5,
+          0.5
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.197482070760289,
+              "fraction_of_point_source_qfi_reference": 0.16698861333168596,
+              "captured_flux_fraction": 0.9538398790389985,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.1975840844939336,
+              "fraction_of_point_source_qfi_reference": 0.16699636544586643,
+              "captured_flux_fraction": 0.9538398790389984,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.870633608980403,
+              "fraction_of_point_source_qfi_reference": 0.37012377176253436,
+              "captured_flux_fraction": 0.9519242506926012,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.871108518498949,
+              "fraction_of_point_source_qfi_reference": 0.3701598605584409,
+              "captured_flux_fraction": 0.9519242506926013,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.2654784323954775,
+              "fraction_of_point_source_qfi_reference": 0.4761192681418866,
+              "captured_flux_fraction": 0.9484020352775981,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.266853240485734,
+              "fraction_of_point_source_qfi_reference": 0.47622374102912596,
+              "captured_flux_fraction": 0.9484020352775981,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.752739626558547,
+              "fraction_of_point_source_qfi_reference": 0.5131466788435725,
+              "captured_flux_fraction": 0.9440573828084022,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.755629715485806,
+              "fraction_of_point_source_qfi_reference": 0.5133662992667786,
+              "captured_flux_fraction": 0.9440573828084022,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.8738219876430104,
+              "fraction_of_point_source_qfi_reference": 0.5223478349510375,
+              "captured_flux_fraction": 0.9378776453801597,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.879674515405125,
+              "fraction_of_point_source_qfi_reference": 0.5227925737311554,
+              "captured_flux_fraction": 0.9378776453801597,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.607531140017421,
+              "fraction_of_point_source_qfi_reference": 0.5021121570451279,
+              "captured_flux_fraction": 0.9266054654740881,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.621210074646712,
+              "fraction_of_point_source_qfi_reference": 0.5031516314308324,
+              "captured_flux_fraction": 0.9266054654740881,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 16,
+        "radius": 0.4,
+        "offset": [
+          0.25,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.75613070654082,
+              "fraction_of_point_source_qfi_reference": 0.1334499313630281,
+              "captured_flux_fraction": 0.9539261773591985,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.7564374863652008,
+              "fraction_of_point_source_qfi_reference": 0.133473243834221,
+              "captured_flux_fraction": 0.9539261773591985,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.087030343531022,
+              "fraction_of_point_source_qfi_reference": 0.3105770639915351,
+              "captured_flux_fraction": 0.952021811018597,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.087573408352549,
+              "fraction_of_point_source_qfi_reference": 0.31061833196941885,
+              "captured_flux_fraction": 0.952021811018597,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.411702106736338,
+              "fraction_of_point_source_qfi_reference": 0.411240047230694,
+              "captured_flux_fraction": 0.9485214071322603,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.413054961977418,
+              "fraction_of_point_source_qfi_reference": 0.41134285190143627,
+              "captured_flux_fraction": 0.9485214071322603,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.921594225099026,
+              "fraction_of_point_source_qfi_reference": 0.44998720195249897,
+              "captured_flux_fraction": 0.9442049181118373,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.924459074147218,
+              "fraction_of_point_source_qfi_reference": 0.4502049043748885,
+              "captured_flux_fraction": 0.9442049181118373,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.0910105615943815,
+              "fraction_of_point_source_qfi_reference": 0.46286129975904244,
+              "captured_flux_fraction": 0.9380662824109078,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.0966461840557855,
+              "fraction_of_point_source_qfi_reference": 0.46328955571280556,
+              "captured_flux_fraction": 0.9380662824109078,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.8961141790217635,
+              "fraction_of_point_source_qfi_reference": 0.4480509506316418,
+              "captured_flux_fraction": 0.9268687298076237,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.908954358723151,
+              "fraction_of_point_source_qfi_reference": 0.4490266872857855,
+              "captured_flux_fraction": 0.9268687298076237,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 16,
+        "radius": 0.4,
+        "offset": [
+          0.5,
+          0.5
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.6975505145882803,
+              "fraction_of_point_source_qfi_reference": 0.1289983705730581,
+              "captured_flux_fraction": 0.9536468858207676,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 1.697656444233203,
+              "fraction_of_point_source_qfi_reference": 0.12900642026081288,
+              "captured_flux_fraction": 0.9536468858207676,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.0054127815221525,
+              "fraction_of_point_source_qfi_reference": 0.30437487299997973,
+              "captured_flux_fraction": 0.9516937318245804,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 4.005907321531365,
+              "fraction_of_point_source_qfi_reference": 0.30441245353429863,
+              "captured_flux_fraction": 0.9516937318245804,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.382305919549905,
+              "fraction_of_point_source_qfi_reference": 0.40900620487046824,
+              "captured_flux_fraction": 0.9480966377948361,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.383744085151335,
+              "fraction_of_point_source_qfi_reference": 0.40911549235122613,
+              "captured_flux_fraction": 0.9480966377948361,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.925661843294798,
+              "fraction_of_point_source_qfi_reference": 0.4502963038701495,
+              "captured_flux_fraction": 0.9436528083808324,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.928699017708041,
+              "fraction_of_point_source_qfi_reference": 0.450527101450008,
+              "captured_flux_fraction": 0.9436528083808324,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.101689559301872,
+              "fraction_of_point_source_qfi_reference": 0.46367280627491997,
+              "captured_flux_fraction": 0.9373261974074089,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 6.107871234279803,
+              "fraction_of_point_source_qfi_reference": 0.46414255724416215,
+              "captured_flux_fraction": 0.9373261974074089,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.883663675822345,
+              "fraction_of_point_source_qfi_reference": 0.44710482584081096,
+              "captured_flux_fraction": 0.9257868304542645,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 5.89818104815199,
+              "fraction_of_point_source_qfi_reference": 0.4482080138516731,
+              "captured_flux_fraction": 0.9257868304542645,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 16,
+        "radius": 1.0,
+        "offset": [
+          0.25,
+          0.0
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8941838997703105,
+              "fraction_of_point_source_qfi_reference": 0.06794982833898704,
+              "captured_flux_fraction": 0.9529879117697608,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8943110380619552,
+              "fraction_of_point_source_qfi_reference": 0.06795948969063381,
+              "captured_flux_fraction": 0.9529879117697608,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.3325055852308165,
+              "fraction_of_point_source_qfi_reference": 0.17724917006096258,
+              "captured_flux_fraction": 0.9508909378761474,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.3330763619639923,
+              "fraction_of_point_source_qfi_reference": 0.17729254389161322,
+              "captured_flux_fraction": 0.9508909378761474,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.3211730502397874,
+              "fraction_of_point_source_qfi_reference": 0.2523788883984964,
+              "captured_flux_fraction": 0.9470038617527552,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.322847432879195,
+              "fraction_of_point_source_qfi_reference": 0.2525061262216677,
+              "captured_flux_fraction": 0.9470038617527552,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.751697022236131,
+              "fraction_of_point_source_qfi_reference": 0.28509478722029913,
+              "captured_flux_fraction": 0.9421722097486835,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.755242642828939,
+              "fraction_of_point_source_qfi_reference": 0.2853642220767066,
+              "captured_flux_fraction": 0.9421722097486835,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.9169160174902906,
+              "fraction_of_point_source_qfi_reference": 0.29764992533981105,
+              "captured_flux_fraction": 0.9352671361032976,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.9240669628826086,
+              "fraction_of_point_source_qfi_reference": 0.29819333202829457,
+              "captured_flux_fraction": 0.9352671361032976,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.808489521742938,
+              "fraction_of_point_source_qfi_reference": 0.2894104996743265,
+              "captured_flux_fraction": 0.9226701585836397,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.8248430687744115,
+              "fraction_of_point_source_qfi_reference": 0.2906532202308112,
+              "captured_flux_fraction": 0.9226701585836397,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      },
+      {
+        "split": "holdout",
+        "side": 16,
+        "radius": 1.0,
+        "offset": [
+          0.5,
+          0.5
+        ],
+        "choices": [
+          {
+            "diversity_lambda_ref": 0.125,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8883256948007506,
+              "fraction_of_point_source_qfi_reference": 0.06750465814283561,
+              "captured_flux_fraction": 0.9527876180011021,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 0.8884532966231123,
+              "fraction_of_point_source_qfi_reference": 0.06751435471859307,
+              "captured_flux_fraction": 0.9527876180011021,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.25,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.324160878729281,
+              "fraction_of_point_source_qfi_reference": 0.17661504840604994,
+              "captured_flux_fraction": 0.950636989996565,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 2.3247660667446826,
+              "fraction_of_point_source_qfi_reference": 0.17666103718058493,
+              "captured_flux_fraction": 0.950636989996565,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.375,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.3155803205649823,
+              "fraction_of_point_source_qfi_reference": 0.2519538919056643,
+              "captured_flux_fraction": 0.946640754050392,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.3173790456858088,
+              "fraction_of_point_source_qfi_reference": 0.2520905786243813,
+              "captured_flux_fraction": 0.946640754050392,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.475,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.7454786549154973,
+              "fraction_of_point_source_qfi_reference": 0.284622247967362,
+              "captured_flux_fraction": 0.9416624616678808,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.7493393782577433,
+              "fraction_of_point_source_qfi_reference": 0.284915627761426,
+              "captured_flux_fraction": 0.9416624616678808,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.575,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.907520503315908,
+              "fraction_of_point_source_qfi_reference": 0.29693595187700345,
+              "captured_flux_fraction": 0.9345388812051798,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.915449087672282,
+              "fraction_of_point_source_qfi_reference": 0.2975384520407004,
+              "captured_flux_fraction": 0.9345388812051798,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          },
+          {
+            "diversity_lambda_ref": 0.7,
+            "single_plus": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.7940260685844294,
+              "fraction_of_point_source_qfi_reference": 0.2883114090291448,
+              "captured_flux_fraction": 0.9215453248830717,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            },
+            "balanced_pm_equal_photons": {
+              "profiled_fisher_h550_waves_per_incident_photon": 3.8125908065704768,
+              "fraction_of_point_source_qfi_reference": 0.28972215994921197,
+              "captured_flux_fraction": 0.9215453248830717,
+              "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "frozen_vs_oracle": {
+    "single_plus": {
+      "development_mean_fraction_of_point_source_qfi_reference_by_setting": {
+        "0.125": 0.13227405837802367,
+        "0.25": 0.2849739354793303,
+        "0.375": 0.3631046502269781,
+        "0.475": 0.3868988135283649,
+        "0.575": 0.3870533751316793,
+        "0.7": 0.3610395351780682
+      },
+      "development_frozen_common_setting_lambda_ref": 0.575,
+      "holdout_ratio_of_summed_fixed_to_oracle_fisher": 0.9858031239430216,
+      "holdout_mean_fixed_over_oracle": 0.9835522877016257,
+      "holdout_worst_fixed_over_oracle": 0.9565594332301389,
+      "holdout_cases": [
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 0.0,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 5.8674087028674595,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 6.042208854431855,
+          "fixed_over_oracle": 0.9710701573256306
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 0.0,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 5.855492365165176,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 6.045084094901616,
+          "fixed_over_oracle": 0.9686370401536119
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 0.4,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 5.108027294608367,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 5.241487299604727,
+          "fixed_over_oracle": 0.9745377604928234
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 0.4,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 5.053149507171112,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 5.18713393580624,
+          "fixed_over_oracle": 0.9741698536622994
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 1.0,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 2.794167497157414,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 2.91772373873339,
+          "fixed_over_oracle": 0.9576532075550056
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 1.0,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 2.7524061714248917,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 2.8774021517204456,
+          "fixed_over_oracle": 0.9565594332301389
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 0.0,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.810836603059397,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 6.810836603059397,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 0.0,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.8738219876430104,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 6.8738219876430104,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 0.4,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.0910105615943815,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 6.0910105615943815,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 0.4,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.101689559301872,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 6.101689559301872,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 1.0,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 3.9169160174902906,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 3.9169160174902906,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 1.0,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 3.907520503315908,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 3.907520503315908,
+          "fixed_over_oracle": 1.0
+        }
+      ]
+    },
+    "balanced_pm_equal_photons": {
+      "development_mean_fraction_of_point_source_qfi_reference_by_setting": {
+        "0.125": 0.13236028793261326,
+        "0.25": 0.28542213163404995,
+        "0.375": 0.3645375949286729,
+        "0.475": 0.3899933229897013,
+        "0.575": 0.39307112551283435,
+        "0.7": 0.3731930293334427
+      },
+      "development_frozen_common_setting_lambda_ref": 0.575,
+      "holdout_ratio_of_summed_fixed_to_oracle_fisher": 0.9938576533295258,
+      "holdout_mean_fixed_over_oracle": 0.9937280555910831,
+      "holdout_worst_fixed_over_oracle": 0.9822215233326353,
+      "holdout_cases": [
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 0.0,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.001940273677899,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 6.110229265453334,
+          "fixed_over_oracle": 0.9822774257608154
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 0.0,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.014216126999166,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 6.123075074340857,
+          "fixed_over_oracle": 0.9822215233326353
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 0.4,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 5.252508118502694,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 5.314408811640948,
+          "fixed_over_oracle": 0.9883522899099024
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 0.4,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 5.223610750044278,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 5.271783888876374,
+          "fixed_over_oracle": 0.9908620801141445
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 1.0,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 2.9854846086234006,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 3.0202936087112393,
+          "fixed_over_oracle": 0.9884749615112116
+        },
+        {
+          "side_pixels": 10,
+          "radius_lambda_ref_over_D": 1.0,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 2.9785537114039187,
+          "oracle_setting_lambda_ref": 0.475,
+          "oracle_information": 3.0009153730170213,
+          "fixed_over_oracle": 0.9925483864642871
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 0.0,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.816298775012628,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 6.816298775012628,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 0.0,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.879674515405125,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 6.879674515405125,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 0.4,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.0966461840557855,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 6.0966461840557855,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 0.4,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 6.107871234279803,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 6.107871234279803,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 1.0,
+          "offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 3.9240669628826086,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 3.9240669628826086,
+          "fixed_over_oracle": 1.0
+        },
+        {
+          "side_pixels": 16,
+          "radius_lambda_ref_over_D": 1.0,
+          "offset_pixels_xy": [
+            0.5,
+            0.5
+          ],
+          "fixed_setting_lambda_ref": 0.575,
+          "fixed_information": 3.915449087672282,
+          "oracle_setting_lambda_ref": 0.575,
+          "oracle_information": 3.915449087672282,
+          "fixed_over_oracle": 1.0
+        }
+      ]
+    }
+  },
+  "quadrature_refinement": [
+    {
+      "side": 10,
+      "radius": 0.0,
+      "diversity": 0.575,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "coarse_spectral_disk": {
+        "spectral": 3,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "coarse": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.014216126999166,
+        "fraction_of_point_source_qfi_reference": 0.45702562250129397,
+        "captured_flux_fraction": 0.846489026322374,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "spectral_fine": {
+        "spectral": 9,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "spectral_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.0142295628016305,
+        "fraction_of_point_source_qfi_reference": 0.4570266434998506,
+        "captured_flux_fraction": 0.8464889865708749,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "disk_fine": {
+        "spectral": 3,
+        "disk": [
+          8,
+          16
+        ]
+      },
+      "disk_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.014216126999166,
+        "fraction_of_point_source_qfi_reference": 0.45702562250129397,
+        "captured_flux_fraction": 0.846489026322374,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      }
+    },
+    {
+      "side": 16,
+      "radius": 0.0,
+      "diversity": 0.575,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "coarse_spectral_disk": {
+        "spectral": 3,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "coarse": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.879674515405125,
+        "fraction_of_point_source_qfi_reference": 0.5227925737311554,
+        "captured_flux_fraction": 0.9378776453801597,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "spectral_fine": {
+        "spectral": 9,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "spectral_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.879663565420164,
+        "fraction_of_point_source_qfi_reference": 0.5227917416320775,
+        "captured_flux_fraction": 0.9378781752921066,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "disk_fine": {
+        "spectral": 3,
+        "disk": [
+          8,
+          16
+        ]
+      },
+      "disk_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.879674515405125,
+        "fraction_of_point_source_qfi_reference": 0.5227925737311554,
+        "captured_flux_fraction": 0.9378776453801597,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      }
+    },
+    {
+      "side": 10,
+      "radius": 0.4,
+      "diversity": 0.575,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "coarse_spectral_disk": {
+        "spectral": 3,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "coarse": {
+        "profiled_fisher_h550_waves_per_incident_photon": 5.223610750044278,
+        "fraction_of_point_source_qfi_reference": 0.3969468180609945,
+        "captured_flux_fraction": 0.8434492499888532,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "spectral_fine": {
+        "spectral": 9,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "spectral_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 5.223612411086052,
+        "fraction_of_point_source_qfi_reference": 0.39694694428503347,
+        "captured_flux_fraction": 0.8434492229356522,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "disk_fine": {
+        "spectral": 3,
+        "disk": [
+          8,
+          16
+        ]
+      },
+      "disk_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 5.223610116649346,
+        "fraction_of_point_source_qfi_reference": 0.3969467699287514,
+        "captured_flux_fraction": 0.8434492501305061,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      }
+    },
+    {
+      "side": 16,
+      "radius": 0.4,
+      "diversity": 0.575,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "coarse_spectral_disk": {
+        "spectral": 3,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "coarse": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.107871234279803,
+        "fraction_of_point_source_qfi_reference": 0.46414255724416215,
+        "captured_flux_fraction": 0.9373261974074089,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "spectral_fine": {
+        "spectral": 9,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "spectral_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.107866817950127,
+        "fraction_of_point_source_qfi_reference": 0.46414222164334956,
+        "captured_flux_fraction": 0.9373264313730438,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "disk_fine": {
+        "spectral": 3,
+        "disk": [
+          8,
+          16
+        ]
+      },
+      "disk_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 6.107870320137553,
+        "fraction_of_point_source_qfi_reference": 0.4641424877776811,
+        "captured_flux_fraction": 0.9373261974166729,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      }
+    },
+    {
+      "side": 10,
+      "radius": 1.0,
+      "diversity": 0.575,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "coarse_spectral_disk": {
+        "spectral": 3,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "coarse": {
+        "profiled_fisher_h550_waves_per_incident_photon": 2.9785537114039187,
+        "fraction_of_point_source_qfi_reference": 0.2263429406862924,
+        "captured_flux_fraction": 0.8248702943413243,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "spectral_fine": {
+        "spectral": 9,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "spectral_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 2.9785539094869575,
+        "fraction_of_point_source_qfi_reference": 0.22634295573879837,
+        "captured_flux_fraction": 0.8248703152174433,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "disk_fine": {
+        "spectral": 3,
+        "disk": [
+          8,
+          16
+        ]
+      },
+      "disk_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 2.978050343647229,
+        "fraction_of_point_source_qfi_reference": 0.226304689323606,
+        "captured_flux_fraction": 0.8248702606441526,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      }
+    },
+    {
+      "side": 16,
+      "radius": 1.0,
+      "diversity": 0.575,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "coarse_spectral_disk": {
+        "spectral": 3,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "coarse": {
+        "profiled_fisher_h550_waves_per_incident_photon": 3.915449087672282,
+        "fraction_of_point_source_qfi_reference": 0.2975384520407004,
+        "captured_flux_fraction": 0.9345388812051798,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "spectral_fine": {
+        "spectral": 9,
+        "disk": [
+          2,
+          8
+        ]
+      },
+      "spectral_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 3.9154491569598378,
+        "fraction_of_point_source_qfi_reference": 0.29753845730592327,
+        "captured_flux_fraction": 0.9345388346013914,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      },
+      "disk_fine": {
+        "spectral": 3,
+        "disk": [
+          8,
+          16
+        ]
+      },
+      "disk_result": {
+        "profiled_fisher_h550_waves_per_incident_photon": 3.9152111682628776,
+        "fraction_of_point_source_qfi_reference": 0.29752037233357115,
+        "captured_flux_fraction": 0.9345387085030379,
+        "point_source_qfi_reference_h550_waves_per_incident_photon": 13.159472534785811
+      }
+    }
+  ],
+  "limitations": [
+    "Known disk radius, focus reference, and monochromatic pupil response at each spectral node.",
+    "Point-source pure-state QFI is only a shared normalization reference, not the exact quantum bound for an incoherent extended disk.",
+    "Local Fisher precision only; no finite-count estimator or coverage.",
+    "Uniform disk is not a limb-darkened or variable stellar atmosphere.",
+    "No read noise, detector background, aberration, material loss, or physical actuator limits."
+  ],
+  "script_sha256": "693ed2620959474b7e02f969f0a57c7e943dae54c121cb10985a3eab5e77c98f",
+  "dependencies_sha256": {
+    "crop_roi_fourier.py": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87",
+    "crop_roi_spectral_reference.py": "4ecd2c5a24f0d082fcffd199e3a1211bf09dc9b07258d7851946af5af15b0b31"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "CROP-ObservationRoster-v0",
+  "manifest_id": "CROP-C01-seed-smoke-roster-001",
+  "targets": [
+    {
+      "target_id": "crop-dev-9f9428ebe67a5f63",
+      "scene_role": "geometry_smoke_test_only",
+      "observation_data_available": false,
+      "synthetic_scene_available": false
+    },
+    {
+      "target_id": "crop-dev-6a7c623a51526cf1",
+      "scene_role": "geometry_smoke_test_only",
+      "observation_data_available": false,
+      "synthetic_scene_available": false
+    },
+    {
+      "target_id": "crop-dev-44eda8f7cb914a67",
+      "scene_role": "geometry_smoke_test_only",
+      "observation_data_available": false,
+      "synthetic_scene_available": false
+    },
+    {
+      "target_id": "crop-dev-fcbf121481064326",
+      "scene_role": "geometry_smoke_test_only",
+      "observation_data_available": false,
+      "synthetic_scene_available": false
+    },
+    {
+      "target_id": "crop-dev-555219f8ee0d360f",
+      "scene_role": "geometry_smoke_test_only",
+      "observation_data_available": false,
+      "synthetic_scene_available": false
+    },
+    {
+      "target_id": "crop-dev-70289d194991a053",
+      "scene_role": "geometry_smoke_test_only",
+      "observation_data_available": false,
+      "synthetic_scene_available": false
+    },
+    {
+      "target_id": "crop-dev-67607d7aa85cd311",
+      "scene_role": "geometry_smoke_test_only",
+      "observation_data_available": false,
+      "synthetic_scene_available": false
+    },
+    {
+      "target_id": "crop-dev-c2988f73ed97e015",
+      "scene_role": "geometry_smoke_test_only",
+      "observation_data_available": false,
+      "synthetic_scene_available": false
+    }
+  ],
+  "note": "Contains no source names, distances, or observations; not a blind benchmark by itself."
+}

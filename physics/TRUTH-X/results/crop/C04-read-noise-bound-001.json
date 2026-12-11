@@ -1,0 +1,395 @@
+{
+  "status": "analytical_mean_information_lower_bound_simulated_pixels",
+  "rows": [
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 2.5665314819944296
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 1.6443365104739134
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 0.6423092423918036
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 2.5665314819944296
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 0.17215811801652758
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 0.026950412296160416
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 2.5665314819944296
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 2.547125702471714
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 2.4129003306078114
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 2.5665314819944296
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 1.6443365104739134
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 0.6423092423918036
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 5.89157867804733
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 5.020914052041666
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 3.268493233923415
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 5.89157867804733
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 0.8533645218501815
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 0.11660749065829626
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 5.89157867804733
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 5.875303252775403
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 5.758443537932887
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 5.89157867804733
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 5.020914052041666
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 3.268493233923415
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 2.635336513583757
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 1.6546597353175483
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 0.6436963071815227
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 2.635336513583757
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 0.1722865827425349
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 0.026964716804087723
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 2.635336513583757
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 2.610730768441319
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 2.4556304572887684
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 2.635336513583757
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 1.6546597353175483
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 0.6436963071815227
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 6.683042128918138
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 5.274896262499136
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 3.313473771786423
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 6.683042128918138
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 0.8577029489592185
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 0.11709198061745685
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 6.683042128918138
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 6.6397148421058985
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 1,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 6.382751846753919
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 0,
+      "information_lower_bound_per_incident_photon": 6.683042128918138
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 1,
+      "information_lower_bound_per_incident_photon": 5.274896262499136
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000.0,
+      "reads_per_plane": 100,
+      "read_noise_e_rms": 3,
+      "information_lower_bound_per_incident_photon": 3.313473771786423
+    }
+  ],
+  "model": "conditional on known focus and zero background; shared unknown centroid and brightness; balanced diversity; matched point source; independent additive zero-mean read noise at known variance; sum reads per plane. Report mean-score information lower bound from projected Jacobian weighted by count variance. This is not an exact Poisson-Gaussian likelihood or CRLB.",
+  "script_sha256": "5eff5c19621f99b85a76fdb255ef02e089f5a044addc4b6013f53431019932b2",
+  "dependencies_sha256": {
+    "crop_roi_fourier.py": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87",
+    "crop_roi_spectral_reference.py": "4ecd2c5a24f0d082fcffd199e3a1211bf09dc9b07258d7851946af5af15b0b31"
+  }
+}

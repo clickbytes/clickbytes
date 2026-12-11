@@ -1,0 +1,919 @@
+{
+  "run_id": "C03-point-source-run-001",
+  "protocol": "CROP-P-0001-draft",
+  "status": "simulated",
+  "evidence_class": "simulated_cpu_reference_point_and_uniform_disk",
+  "started_utc": "2026-12-11T13:17:40.766127+00:00",
+  "finished_utc": "2026-12-11T13:18:54.120994+00:00",
+  "command": [
+    "C:\\Users\\ppotepa\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "D:\\Git\\physics\\TRUTH-X\\analysis\\crop_c03_point_source.py"
+  ],
+  "working_directory": "D:\\Git\\physics\\TRUTH-X",
+  "python": "3.14.7",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "repository_revision": null,
+  "revision_note": "This workspace is an isolated directory; no project revision is asserted.",
+  "inputs": {
+    "crop_c03_point_source.py_sha256": "e11cc979e611911780e93366f60f09cbff7f4d0524857770919a18fb1002afe8",
+    "record_c03_run.py_sha256": "e1e15666c84bfb714dfcde90b0dc56ef3f2133120e34a3e4665dfeb3b8f3b0f7",
+    "CROP-P-0001-draft.md_sha256": "7f3f07c6cf1280d52d1a96a20c81f9ce7b53f7cd996e2e5d93184370a8894607"
+  },
+  "return_code": 0,
+  "stdout_json": {
+    "status": "simulated_cpu_reference_point_and_uniform_disk",
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "model": {
+      "propagation": "Fraunhofer FFT of scalar pupil field",
+      "wavelength_nm": 550.0,
+      "source": "on-axis point source, pure spatial mode",
+      "pupil": "unobstructed circular aperture, uniform amplitude",
+      "phase_parameter": "edge optical path h multiplying u=4*rho^2/D^2",
+      "phase_diversity_edge_waves": 0.125,
+      "focal_oversampling_factor": 4,
+      "detector_pixel": "2x2 integrated fine samples, nominal width lambda*f/(2D), Nyquist pitch",
+      "pixel_pitch_sweep": "bin widths 1, 2, 4 correspond to lambda/(4D), lambda/(2D), lambda/D; registration sweep offsets grid boundaries by zero or one fine sample (half a detector pitch)",
+      "extended_source": "uniform-brightness angular disk integrated incoherently with 4x8 Gauss-Legendre/polar quadrature",
+      "fine_grid": "zero-padded focal plane; comparison grid is not a detector",
+      "q_relation": "h = D^2*q/8; D omitted from this scale-free edge-path comparison"
+    },
+    "rows": [
+      {
+        "pupil_grid_size": 64,
+        "in_focus": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 3228.0,
+          "focal_flux_relative_error": 0.0,
+          "one_fine_sample_boundary_probability_mass": 5.4130461702328616e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 2.6207539758235127e-17,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 2.6207539758235127e-17,
+            "2": 4.943944245761397e-18,
+            "4": 1.7548130976760546e-18
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 4.943944245761397e-18,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 4.943944245761397e-18,
+            "1e-14": 4.943944245761397e-18,
+            "1e-12": 4.943944245761397e-18
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 4.943944245761397e-18,
+            "fine_shift_1_0": 4.7927655918382894e-18,
+            "fine_shift_1_1": 4.960633368701391e-18
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43796357209884.266,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 5.983954243646645e-31,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 1.1288482788805124e-31
+        },
+        "diversity_plus_lambda_over_8": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 3228.0,
+          "focal_flux_relative_error": 0.0,
+          "one_fine_sample_boundary_probability_mass": 5.4156334868571445e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 12981359588612.074,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12981359588612.074,
+            "2": 8843174803024.441,
+            "4": 6402405962218.814
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8843174803024.441,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8843174803024.441,
+            "1e-14": 8843174803024.441,
+            "1e-12": 8843174803024.441
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8843174803024.441,
+            "fine_shift_1_0": 8843174803024.441,
+            "fine_shift_1_1": 8843174803024.441
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43796357209884.266,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 0.2964027242357579,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 0.20191576118181473
+        },
+        "diversity_minus_lambda_over_8": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 3228.0,
+          "focal_flux_relative_error": 0.0,
+          "one_fine_sample_boundary_probability_mass": 5.4156334868571425e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 12981359588612.074,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12981359588612.074,
+            "2": 8843174803024.441,
+            "4": 6402405962218.8125
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8843174803024.441,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8843174803024.441,
+            "1e-14": 8843174803024.441,
+            "1e-12": 8843174803024.441
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8843174803024.441,
+            "fine_shift_1_0": 8843174803024.441,
+            "fine_shift_1_1": 8843174803024.441
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43796357209884.266,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 0.2964027242357579,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 0.20191576118181473
+        },
+        "equal_photon_two_plane_average_fisher_per_photon_inv_m2": 8843174803024.441,
+        "equal_photon_two_plane_fine_grid_fisher_per_photon_inv_m2": 12981359588612.074,
+        "equal_photon_two_plane_qfi_fraction": 0.20191576118181473
+      },
+      {
+        "pupil_grid_size": 128,
+        "in_focus": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 2.8218886185942543e-16,
+          "one_fine_sample_boundary_probability_mass": 1.3536192338076132e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 3.361460391045523e-17,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 3.361460391045523e-17,
+            "2": 6.992662658076129e-18,
+            "4": 2.858601274775428e-18
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 6.992662658076129e-18,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 6.992662658076129e-18,
+            "1e-14": 6.992662658076129e-18,
+            "1e-12": 6.992662658076129e-18
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 6.992662658076129e-18,
+            "fine_shift_1_0": 7.112228550011882e-18,
+            "fine_shift_1_1": 6.865785746625291e-18
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43661795972887.46,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 7.6988596463894415e-31,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 1.601551769061067e-31
+        },
+        "diversity_plus_lambda_over_8": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 1.4109443092971272e-16,
+          "one_fine_sample_boundary_probability_mass": 1.3537805818949676e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 12947446245683.63,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12947446245683.63,
+            "2": 8801732280211.828,
+            "4": 6378298448653.055
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8801732280211.828,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8801732280211.828,
+            "1e-14": 8801732280211.828,
+            "1e-12": 8801732280211.828
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8801732280211.828,
+            "fine_shift_1_0": 8801732280211.83,
+            "fine_shift_1_1": 8801732280211.83
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43661795972887.46,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 0.2965394793591076,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 0.20158887384470886
+        },
+        "diversity_minus_lambda_over_8": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 0.0,
+          "one_fine_sample_boundary_probability_mass": 1.353780581894969e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 12947446245683.635,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12947446245683.635,
+            "2": 8801732280211.832,
+            "4": 6378298448653.057
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8801732280211.832,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8801732280211.832,
+            "1e-14": 8801732280211.832,
+            "1e-12": 8801732280211.832
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8801732280211.832,
+            "fine_shift_1_0": 8801732280211.832,
+            "fine_shift_1_1": 8801732280211.832
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43661795972887.46,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 0.29653947935910774,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 0.20158887384470897
+        },
+        "equal_photon_two_plane_average_fisher_per_photon_inv_m2": 8801732280211.83,
+        "equal_photon_two_plane_fine_grid_fisher_per_photon_inv_m2": 12947446245683.633,
+        "equal_photon_two_plane_qfi_fraction": 0.20158887384470892
+      },
+      {
+        "pupil_grid_size": 256,
+        "in_focus": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 1.4136857103799304e-16,
+          "one_fine_sample_boundary_probability_mass": 3.3814727346817486e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 6.583077165029468e-17,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 6.583077165029468e-17,
+            "2": 6.963914643908712e-18,
+            "4": 2.5831537009618185e-18
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 6.963914643908712e-18,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 6.963914643908712e-18,
+            "1e-14": 6.963914643908712e-18,
+            "1e-12": 6.963914643908712e-18
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 6.963914643908712e-18,
+            "fine_shift_1_0": 7.295856899195362e-18,
+            "fine_shift_1_1": 7.303370473473902e-18
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43495739715509.445,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 1.5134993008710954e-30,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 1.6010567217518918e-31
+        },
+        "diversity_plus_lambda_over_8": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 0.0,
+          "one_fine_sample_boundary_probability_mass": 3.38157332758799e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 12904660056782.102,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12904660056782.102,
+            "2": 8750271179122.314,
+            "4": 6344337345222.492
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8750271179122.314,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8750271179122.314,
+            "1e-14": 8750271179122.314,
+            "1e-12": 8750271179122.314
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8750271179122.314,
+            "fine_shift_1_0": 8750271179122.314,
+            "fine_shift_1_1": 8750271179122.314
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43495739715509.445,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 0.2966879087742158,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 0.20117536191716257
+        },
+        "diversity_minus_lambda_over_8": {
+          "source_disk_radius_lambda_over_D": 0.0,
+          "source_quadrature_nodes": 1,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 0.0,
+          "one_fine_sample_boundary_probability_mass": 3.381573327587988e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 12904660056782.102,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12904660056782.102,
+            "2": 8750271179122.313,
+            "4": 6344337345222.492
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8750271179122.313,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8750271179122.313,
+            "1e-14": 8750271179122.313,
+            "1e-12": 8750271179122.313
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8750271179122.313,
+            "fine_shift_1_0": 8750271179122.314,
+            "fine_shift_1_1": 8750271179122.313
+          },
+          "discrete_pupil_pure_state_qfi_per_photon_inv_m2": 43495739715509.445,
+          "continuum_pupil_qfi_limit_per_photon_inv_m2": 43502388544746.48,
+          "fine_to_discrete_quantum_information_ratio": 0.2966879087742158,
+          "pixel_integrated_to_discrete_quantum_information_ratio": 0.20117536191716254
+        },
+        "equal_photon_two_plane_average_fisher_per_photon_inv_m2": 8750271179122.314,
+        "equal_photon_two_plane_fine_grid_fisher_per_photon_inv_m2": 12904660056782.102,
+        "equal_photon_two_plane_qfi_fraction": 0.20117536191716257
+      }
+    ],
+    "extended_disk_phase_diversity_rows": [
+      {
+        "pupil_grid_size": 128,
+        "source_radius_lambda_over_D": 0.01,
+        "plus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.01,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 1.4109443092971272e-16,
+          "one_fine_sample_boundary_probability_mass": 1.354531210411417e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 12934957116966.018,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12934957116966.018,
+            "2": 8798079939500.031,
+            "4": 6377280039852.225
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8798079939500.031,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8798079939500.031,
+            "1e-14": 8798079939500.031,
+            "1e-12": 8798079939500.031
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8798079939500.031,
+            "fine_shift_1_0": 8798079939500.031,
+            "fine_shift_1_1": 8798079939500.031
+          }
+        },
+        "minus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.01,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 1.4109443092971272e-16,
+          "one_fine_sample_boundary_probability_mass": 1.3545312104114191e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 12934957116966.02,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12934957116966.02,
+            "2": 8798079939500.031,
+            "4": 6377280039852.224
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8798079939500.031,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8798079939500.031,
+            "1e-14": 8798079939500.031,
+            "1e-12": 8798079939500.031
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8798079939500.031,
+            "fine_shift_1_0": 8798079939500.031,
+            "fine_shift_1_1": 8798079939500.031
+          }
+        },
+        "equal_photon_two_plane_pixel_integrated_fisher_per_photon_inv_m2": 8798079939500.031
+      },
+      {
+        "pupil_grid_size": 128,
+        "source_radius_lambda_over_D": 0.1,
+        "plus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.1,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 2.8218886185942543e-16,
+          "one_fine_sample_boundary_probability_mass": 1.4279138554063491e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 11904550411351.031,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 11904550411351.031,
+            "2": 8458794677812.878,
+            "4": 6277928110855.786
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8458794677812.878,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8458794677812.878,
+            "1e-14": 8458794677812.878,
+            "1e-12": 8458794677812.878
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8458794677812.878,
+            "fine_shift_1_0": 8458794677812.879,
+            "fine_shift_1_1": 8458794677812.88
+          }
+        },
+        "minus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.1,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 2.8218886185942543e-16,
+          "one_fine_sample_boundary_probability_mass": 1.4279138554063517e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 11904550411351.033,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 11904550411351.033,
+            "2": 8458794677812.879,
+            "4": 6277928110855.785
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8458794677812.879,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8458794677812.879,
+            "1e-14": 8458794677812.879,
+            "1e-12": 8458794677812.879
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8458794677812.879,
+            "fine_shift_1_0": 8458794677812.879,
+            "fine_shift_1_1": 8458794677812.88
+          }
+        },
+        "equal_photon_two_plane_pixel_integrated_fisher_per_photon_inv_m2": 8458794677812.879
+      },
+      {
+        "pupil_grid_size": 128,
+        "source_radius_lambda_over_D": 0.5,
+        "plus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.5,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 2.8218886185942543e-16,
+          "one_fine_sample_boundary_probability_mass": 2.7308795364511526e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 5715147214924.088,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 5715147214924.088,
+            "2": 5187804337612.053,
+            "4": 4484642625715.06
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 5187804337612.053,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 5187804337612.053,
+            "1e-14": 5187804337612.053,
+            "1e-12": 5187804337612.053
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 5187804337612.053,
+            "fine_shift_1_0": 5187804337612.053,
+            "fine_shift_1_1": 5187804337612.054
+          }
+        },
+        "minus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.5,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 1.4109443092971272e-16,
+          "one_fine_sample_boundary_probability_mass": 2.730879536451154e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 5715147214924.089,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 5715147214924.089,
+            "2": 5187804337612.055,
+            "4": 4484642625715.061
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 5187804337612.055,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 5187804337612.055,
+            "1e-14": 5187804337612.055,
+            "1e-12": 5187804337612.055
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 5187804337612.055,
+            "fine_shift_1_0": 5187804337612.054,
+            "fine_shift_1_1": 5187804337612.053
+          }
+        },
+        "equal_photon_two_plane_pixel_integrated_fisher_per_photon_inv_m2": 5187804337612.054
+      },
+      {
+        "pupil_grid_size": 128,
+        "source_radius_lambda_over_D": 1.0,
+        "plus_diversity": {
+          "source_disk_radius_lambda_over_D": 1.0,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 2.8218886185942543e-16,
+          "one_fine_sample_boundary_probability_mass": 3.746555056538971e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 3215683528821.9854,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 3215683528821.9854,
+            "2": 2992793207647.8843,
+            "4": 2261160370811.812
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 2992793207647.8843,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 2992793207647.8843,
+            "1e-14": 2992793207647.8843,
+            "1e-12": 2992793207647.8843
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 2992793207647.8843,
+            "fine_shift_1_0": 2992793207647.8843,
+            "fine_shift_1_1": 2992793207647.8843
+          }
+        },
+        "minus_diversity": {
+          "source_disk_radius_lambda_over_D": 1.0,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 12892.0,
+          "focal_flux_relative_error": 2.8218886185942543e-16,
+          "one_fine_sample_boundary_probability_mass": 3.7465550565389714e-05,
+          "fine_sampled_fisher_per_photon_inv_m2": 3215683528821.985,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 3215683528821.985,
+            "2": 2992793207647.884,
+            "4": 2261160370811.812
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 2992793207647.884,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 2992793207647.884,
+            "1e-14": 2992793207647.884,
+            "1e-12": 2992793207647.884
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 2992793207647.884,
+            "fine_shift_1_0": 2992793207647.884,
+            "fine_shift_1_1": 2992793207647.884
+          }
+        },
+        "equal_photon_two_plane_pixel_integrated_fisher_per_photon_inv_m2": 2992793207647.884
+      },
+      {
+        "pupil_grid_size": 256,
+        "source_radius_lambda_over_D": 0.01,
+        "plus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.01,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 2.827371420759861e-16,
+          "one_fine_sample_boundary_probability_mass": 3.3834496269212562e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 12891962024671.55,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12891962024671.55,
+            "2": 8746641801074.608,
+            "4": 6343320438555.746
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8746641801074.608,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8746641801074.608,
+            "1e-14": 8746641801074.608,
+            "1e-12": 8746641801074.608
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8746641801074.608,
+            "fine_shift_1_0": 8746641801074.607,
+            "fine_shift_1_1": 8746641801074.605
+          }
+        },
+        "minus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.01,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 2.827371420759861e-16,
+          "one_fine_sample_boundary_probability_mass": 3.3834496269212613e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 12891962024671.55,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 12891962024671.55,
+            "2": 8746641801074.609,
+            "4": 6343320438555.746
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8746641801074.609,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8746641801074.609,
+            "1e-14": 8746641801074.609,
+            "1e-12": 8746641801074.609
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8746641801074.609,
+            "fine_shift_1_0": 8746641801074.609,
+            "fine_shift_1_1": 8746641801074.605
+          }
+        },
+        "equal_photon_two_plane_pixel_integrated_fisher_per_photon_inv_m2": 8746641801074.609
+      },
+      {
+        "pupil_grid_size": 256,
+        "source_radius_lambda_over_D": 0.1,
+        "plus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.1,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 2.827371420759861e-16,
+          "one_fine_sample_boundary_probability_mass": 3.566883630107977e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 11855244871461.955,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 11855244871461.955,
+            "2": 8409461990581.893,
+            "4": 6244125094624.555
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8409461990581.893,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8409461990581.893,
+            "1e-14": 8409461990581.893,
+            "1e-12": 8409461990581.893
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8409461990581.893,
+            "fine_shift_1_0": 8409461990581.893,
+            "fine_shift_1_1": 8409461990581.891
+          }
+        },
+        "minus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.1,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 2.827371420759861e-16,
+          "one_fine_sample_boundary_probability_mass": 3.56688363010798e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 11855244871461.955,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 11855244871461.955,
+            "2": 8409461990581.893,
+            "4": 6244125094624.554
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 8409461990581.893,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 8409461990581.893,
+            "1e-14": 8409461990581.893,
+            "1e-12": 8409461990581.893
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 8409461990581.893,
+            "fine_shift_1_0": 8409461990581.893,
+            "fine_shift_1_1": 8409461990581.893
+          }
+        },
+        "equal_photon_two_plane_pixel_integrated_fisher_per_photon_inv_m2": 8409461990581.893
+      },
+      {
+        "pupil_grid_size": 256,
+        "source_radius_lambda_over_D": 0.5,
+        "plus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.5,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 2.827371420759861e-16,
+          "one_fine_sample_boundary_probability_mass": 6.8256584476058906e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 5680621371390.176,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 5680621371390.176,
+            "2": 5156544596250.843,
+            "4": 4456714448089.809
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 5156544596250.843,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 5156544596250.843,
+            "1e-14": 5156544596250.843,
+            "1e-12": 5156544596250.843
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 5156544596250.843,
+            "fine_shift_1_0": 5156544596250.843,
+            "fine_shift_1_1": 5156544596250.842
+          }
+        },
+        "minus_diversity": {
+          "source_disk_radius_lambda_over_D": 0.5,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 2.827371420759861e-16,
+          "one_fine_sample_boundary_probability_mass": 6.825658447605894e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 5680621371390.177,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 5680621371390.177,
+            "2": 5156544596250.842,
+            "4": 4456714448089.808
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 5156544596250.842,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 5156544596250.842,
+            "1e-14": 5156544596250.842,
+            "1e-12": 5156544596250.842
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 5156544596250.842,
+            "fine_shift_1_0": 5156544596250.843,
+            "fine_shift_1_1": 5156544596250.843
+          }
+        },
+        "equal_photon_two_plane_pixel_integrated_fisher_per_photon_inv_m2": 5156544596250.842
+      },
+      {
+        "pupil_grid_size": 256,
+        "source_radius_lambda_over_D": 1.0,
+        "plus_diversity": {
+          "source_disk_radius_lambda_over_D": 1.0,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 0.0,
+          "one_fine_sample_boundary_probability_mass": 9.373821819225302e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 3196871530343.073,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 3196871530343.073,
+            "2": 2975451399572.948,
+            "4": 2248443102346.885
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 2975451399572.948,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 2975451399572.948,
+            "1e-14": 2975451399572.948,
+            "1e-12": 2975451399572.948
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 2975451399572.948,
+            "fine_shift_1_0": 2975451399572.9487,
+            "fine_shift_1_1": 2975451399572.9487
+          }
+        },
+        "minus_diversity": {
+          "source_disk_radius_lambda_over_D": 1.0,
+          "source_quadrature_nodes": 32,
+          "pupil_flux_samples": 51468.0,
+          "focal_flux_relative_error": 2.827371420759861e-16,
+          "one_fine_sample_boundary_probability_mass": 9.373821819225302e-06,
+          "fine_sampled_fisher_per_photon_inv_m2": 3196871530343.0728,
+          "pixel_integrated_fisher_by_bin_width_inv_m2": {
+            "1": 3196871530343.0728,
+            "2": 2975451399572.9478,
+            "4": 2248443102346.884
+          },
+          "nyquist_pixel_integrated_fisher_per_photon_inv_m2": 2975451399572.9478,
+          "nyquist_pixel_fisher_probability_threshold_sensitivity_inv_m2": {
+            "1e-16": 2975451399572.9478,
+            "1e-14": 2975451399572.9478,
+            "1e-12": 2975451399572.9478
+          },
+          "pixel_pitch_lambda_over_D_by_bin_width": {
+            "1": 0.25,
+            "2": 0.5,
+            "4": 1.0
+          },
+          "nyquist_pixel_registration_fisher_per_photon_inv_m2": {
+            "fine_shift_0_0": 2975451399572.9478,
+            "fine_shift_1_0": 2975451399572.948,
+            "fine_shift_1_1": 2975451399572.9478
+          }
+        },
+        "equal_photon_two_plane_pixel_integrated_fisher_per_photon_inv_m2": 2975451399572.948
+      }
+    ],
+    "extended_disk_quadrature_refinement": [
+      {
+        "pupil_grid_size": 256,
+        "source_radius_lambda_over_D": 0.5,
+        "coarse_radial_x_azimuthal_nodes": [
+          4,
+          8
+        ],
+        "refined_radial_x_azimuthal_nodes": [
+          8,
+          16
+        ],
+        "coarse_fisher_per_photon_inv_m2": 5156544596250.843,
+        "refined_fisher_per_photon_inv_m2": 5156544309896.434,
+        "relative_change": -5.553223088379488e-08
+      },
+      {
+        "pupil_grid_size": 256,
+        "source_radius_lambda_over_D": 1.0,
+        "coarse_radial_x_azimuthal_nodes": [
+          4,
+          8
+        ],
+        "refined_radial_x_azimuthal_nodes": [
+          8,
+          16
+        ],
+        "coarse_fisher_per_photon_inv_m2": 2975451399572.948,
+        "refined_fisher_per_photon_inv_m2": 2974077057502.553,
+        "relative_change": -0.00046210708190227843
+      }
+    ],
+    "monochromatic_550nm_with_band_photon_count_reference_scenario": {
+      "aperture_diameter_m": 10.0,
+      "distance_ly": 1000.0,
+      "magnitude_ab": 10.0,
+      "exposure_s": 3600.0,
+      "throughput": 0.5,
+      "photons_from_500_600nm_band_model": 141244201076.9905,
+      "edge_curvature_path_m": 1.3212510425307692e-18,
+      "phase_diversity_pixel_fisher_per_photon_inv_m2": 8750271179122.314,
+      "predicted_pixel_measurement_snr_q": 1.468863409759875e-06,
+      "ideal_point_source_qfi_snr_from_c02": 3.2751199292055338e-06,
+      "pixel_snr_over_qfi_snr": 0.4484914877960473,
+      "warning": "Combines band-integrated photon count with monochromatic 550 nm Fisher; indicative scale only, not a broadband result."
+    },
+    "limitations": [
+      "The extended disk is a uniform-brightness incoherent angular model, not a realistic stellar atmosphere or thermal photon-statistics model.",
+      "The registration sweep is limited to a centered symmetric point/disk scene and discrete half-pixel offsets; it does not cover off-axis sources, asymmetric aberrations, finite crop clipping, or subpixel centering errors.",
+      "The in-focus null and phase-diversity values require convergence with pupil sampling.",
+      "A defocus offset with the same pupil mode as source curvature remains degenerate without independent calibration.",
+      "No Monte Carlo reconstruction, real observation, hardware, CUDA, or material model is included."
+    ]
+  },
+  "stderr": ""
+}

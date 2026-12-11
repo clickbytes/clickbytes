@@ -1,15 +1,15 @@
 # Aligning SEED, dessert, AVED and SPECIAL-THEORY-OF-OBJECTIVITY
 
-Coordination note of the physics domain, 2026-12-09. It holds no result of its own. It lists the facts that several repositories use, says which repository owns each, marks where the repositories disagree or are out of date, and gives the order in which to update them.
+Coordination note of the physics domain, synchronized 2026-12-11. It holds no result of its own. It lists the facts that several repositories use, says which repository owns each, marks where the repositories disagree or are out of date, and gives the order in which to update them. Sections 5 to 8 record the earlier 2026-12-09 state; section 9 is the current AVED and lab update.
 
-**What was read on 2026-12-09:**
+**What was read for this update (2026-12-11):**
 
 | Repository | What was read |
 |---|---|
 | SEED (`master`) | `docs/foundation.md`, `docs/predictions.md`, `docs/leads.md` |
 | dessert (`main`) | `CHARTER.md`, `README.md`, the P3 and P5 reports |
 | dessert (patches, not on `main`) | P14 and P15 in `physics/foundation/dessert-P14-P15.zip`. P16 to P20 are not in the workspace |
-| AVED (`main`, v0.1.0; since then 0.2.0 to 0.8.0, see section 7) | `HYPOTHESIS.md`, `README.md`, C-0011, the open questions |
+| AVED (`main`, v0.14.0) | `HYPOTHESIS.md`, `README.md`, `CHANGELOG.md`, C-0051, C-0059, Q-0005, I-0014, and the December seal addenda |
 | SPECIAL-THEORY-OF-OBJECTIVITY | `README.md`, the archived `seed_lambda` handover |
 | workspace notes | DESERT.md, JUNCTION.md, BETS.md, MODELS-ABC.md |
 
@@ -22,12 +22,12 @@ Coordination note of the physics domain, 2026-12-09. It holds no result of its o
 | **FOUNDATION, its forms** | SEED | SEED `foundation.md`: F1 and F2 *at* M_Pl = 1.22 × 10¹⁹ GeV (end point). dessert P14/P15 (patches): tangency, min_μ λ = 0, invariant under the end scale. AVED C-0006: tangency of the flattest valley (V2); C-0001 (F1) withdrawn. ToO L7/L11: F1 and F2 at the end point. JUNCTION.md (exploratory): F1 moves M_t by 0.03 GeV across M_Pl, M_Pl/√2 and M_Pl/√(8π), F2 by a factor 1.9 | **conflict**: the owner states the end-point form, two users use tangency |
 | **"Empty desert"** | dessert | CHARTER: \|D\| < B = 0.0019 (by the meter). AVED: the same. Outside analyses sometimes read it as "no particles at all" | consistent in the records; the literal reading must be named when it is used (section 3) |
 | **Top-mass inputs** | dessert P7 | SEED iteration 134: 172.57 GeV (PDG 2024). dessert row A: 172.60 (PDG 2026). AVED: row A, and SMASH's 172.38 for its gate | consistent if the two instruments are never put in one table (rule 13 of the master prompt) |
-| **Instability scale Λ_I** | dessert | dessert row A: 4.04 × 10¹⁰ GeV. SEED map: 3.8 × 10¹⁰. **AVED C-0011:** at SMASH's inputs (m_t 172.38) the dessert engine gives 1.48 × 10¹¹, and SMASH prints 6.5 × 10¹²: **−1.64 decades**. AVED's gate G1 failed | **open conflict, highest priority.** Λ_I bounds the residents' window (P14, P15), the P20 inflation test, the PQ window (m_ρ ≤ 4.4 × 10¹⁰ in ToO `pq_window.py`) and DESERT.md |
+| **Instability scale Lambda_I** | dessert | AVED C-0051 confirms both engine and SMASH define the scale by lambda = 0; lambda_eff = 0 closes 0.79 of the original 1.64-decade gap, leaving 0.85 decades. Later lab review finds the engine sound against Buttazzo et al.; the residual origin remains unresolved, and SMASH publishes neither code nor its y_t input. The lab reported a 0.61-0.69 GeV equivalent top-mass shift when matching curves; this is not proof of a specific matching cause. | **Unresolved; do not assign the origin.** Keep dependent windows conditional on the adopted engine pending owner review of dessert patches or further SMASH evidence. |
 | **Seesaw visible to the meter** | dessert P5 | \|D\| > B above M_N = 10^13.79 GeV (one N) or 10^13.48 (three). Below that the seesaw is invisible | consistent. ToO L11's M_N = 4.5 × 10¹³ (10^13.65) sits in the visible band by construction, and is conditional on the end-point F2 (JUNCTION) |
 | **Axion window** | AVED | DESERT.md fork (a): 0.02–0.3 µeV (from F2 with two residents). AVED and SMASH-V2: 50–200 µeV. AVED C-0003: m_A ≈ 57 µeV × (10¹¹ GeV / f_A) | DESERT.md is **out of date** |
 | **E15 (Σm_ν = 0.059 eV)** | dessert (sealed), SEED (pointer) | its premise, lightest neutrino below 10⁻⁵ eV, is cited from the νMSM (P5, L3) | consistent, but **E15 tests only the literal empty desert (νMSM)**, not every empty desert. A note is owed; the seal is not changed |
 | **Studies P14 to P20** | dessert | only patches; the owner works on dessert locally | every citation of them (AVED, JUNCTION, master prompt) is to unlanded work |
-| **Three candidate worlds** | AVED (its Q-0005, "which future measurement decides") | A: literally empty (νMSM, Higgs inflation). B: empty by the meter (seesaw below 10¹³ GeV). C: populated (SMASH-V2) | no home yet |
+| **Three candidate worlds** | AVED (Q-0005, still proposed) | A: literally empty (nuMSM, Higgs inflation). B: empty by the meter (seesaw below about 10^13 GeV). C: populated (SMASH-V2). SEED has a proposal for a joint row that can single out B, but it is not sealed. I-0014 finds alpha_run tests the chain and does not decide between the inflationary readings; r remains the branch decider. | The measurement table is incomplete: the axion-side and LiteBIRD rows remain open. |
 
 ## 2. What to update, where, and how
 
@@ -170,3 +170,11 @@ Order inside each repository is the order of work. "Blocked by" names what must 
 | T3 | proposal merged (#6, #8); the decision on O4 is the author's |
 | W1, W2 | done |
 | M1 to M3 | done (issues commented; MATTER 0.29 to 0.33 released) |
+
+## 9. Synchronization after AVED 0.14.0 and the lab review (2026-12-11)
+
+AVED I-0014/C-0059 reports alpha_run = -0.00064 to -0.00037 across the wedge; at a fixed xi the two frame branches differ by at most 0.00024. ACT DR6 is 1.26 to 1.32 sigma above the predictions. The running is a consistency check on the chain, not a practical discriminator between the readings; r remains the branch discriminator. The second sealed addendum records its falsifier. Q-0005 remains proposed because its axion-side and LiteBIRD table is still unwritten. See AVED iterations/I-0014.md, claims/C-0059.md, questions/Q-0005.md, and sealed/ADDENDUM-2026-12-b.md.
+
+For the instability-scale comparison, AVED C-0051 settles the definition question but not the residual: lambda_eff = 0 leaves about 0.85 decades at the SMASH inputs. The lab later corrected the 1.6 GeV equivalent-top estimate to 0.61-0.69 GeV as a curve comparison and did not locate the physical source of the remaining offset. Do not treat the early slope extrapolation in C-0051 as a diagnosis of a matching error. Lab node I still calls for the source code or further SMASH evidence; the engine result remains the lab value.
+
+Checklist snapshot: A1 definition gate closed, residual origin open; A2 CI dependency done; A3 seal caveat open; A5 world table partial (r and neutrino rows recorded, axion/LiteBIRD open, B row proposed but unsealed); A7 S0/S0b runs open. A4, A6, A8 remain done as recorded in section 8. This snapshot supersedes the AVED version references in sections 1, 6, and 7; those sections retain their original dated history.

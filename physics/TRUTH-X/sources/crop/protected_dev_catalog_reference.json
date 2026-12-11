@@ -1,0 +1,100 @@
+{
+  "schema": "CROP-ProtectedCatalogReference-v0",
+  "manifest_id": "CROP-C01-seed-smoke-roster-001",
+  "targets": [
+    {
+      "target_id": "crop-dev-9f9428ebe67a5f63",
+      "host_name": "Proxima Cen",
+      "member_planet_ids": [
+        "nasa-exoplanet-archive:Proxima Cen b",
+        "nasa-exoplanet-archive:Proxima Cen d"
+      ],
+      "catalog_distance_pc": 1.30119,
+      "catalog_distance_ly_approx": 4.243914171212492,
+      "reference_kind": "catalog_estimate_without_uncertainty_in_seed_schema",
+      "evidence_class": "catalog_reference"
+    },
+    {
+      "target_id": "crop-dev-6a7c623a51526cf1",
+      "host_name": "Barnard's star",
+      "member_planet_ids": [
+        "nasa-exoplanet-archive:Barnard b",
+        "nasa-exoplanet-archive:Barnard c",
+        "nasa-exoplanet-archive:Barnard d",
+        "nasa-exoplanet-archive:Barnard e"
+      ],
+      "catalog_distance_pc": 1.82655,
+      "catalog_distance_ly_approx": 5.957409317185175,
+      "reference_kind": "catalog_estimate_without_uncertainty_in_seed_schema",
+      "evidence_class": "catalog_reference"
+    },
+    {
+      "target_id": "crop-dev-44eda8f7cb914a67",
+      "host_name": "eps Eri",
+      "member_planet_ids": [
+        "nasa-exoplanet-archive:eps Eri b"
+      ],
+      "catalog_distance_pc": 3.2026,
+      "catalog_distance_ly_approx": 10.445484152756421,
+      "reference_kind": "catalog_estimate_without_uncertainty_in_seed_schema",
+      "evidence_class": "catalog_reference"
+    },
+    {
+      "target_id": "crop-dev-fcbf121481064326",
+      "host_name": "GJ 3323",
+      "member_planet_ids": [
+        "nasa-exoplanet-archive:GJ 3323 b",
+        "nasa-exoplanet-archive:GJ 3323 c"
+      ],
+      "catalog_distance_pc": 5.37484,
+      "catalog_distance_ly_approx": 17.530383452070605,
+      "reference_kind": "catalog_estimate_without_uncertainty_in_seed_schema",
+      "evidence_class": "catalog_reference"
+    },
+    {
+      "target_id": "crop-dev-555219f8ee0d360f",
+      "host_name": "GJ 514",
+      "member_planet_ids": [
+        "nasa-exoplanet-archive:GJ 514 b"
+      ],
+      "catalog_distance_pc": 7.61778,
+      "catalog_distance_ly_approx": 24.84587531043053,
+      "reference_kind": "catalog_estimate_without_uncertainty_in_seed_schema",
+      "evidence_class": "catalog_reference"
+    },
+    {
+      "target_id": "crop-dev-70289d194991a053",
+      "host_name": "GJ 3378",
+      "member_planet_ids": [
+        "nasa-exoplanet-archive:GJ 3378 b"
+      ],
+      "catalog_distance_pc": 7.72274,
+      "catalog_distance_ly_approx": 25.188209044482022,
+      "reference_kind": "catalog_estimate_without_uncertainty_in_seed_schema",
+      "evidence_class": "catalog_reference"
+    },
+    {
+      "target_id": "crop-dev-67607d7aa85cd311",
+      "host_name": "GJ 1289",
+      "member_planet_ids": [
+        "nasa-exoplanet-archive:GJ 1289 b"
+      ],
+      "catalog_distance_pc": 8.35147,
+      "catalog_distance_ly_approx": 27.238852038100507,
+      "reference_kind": "catalog_estimate_without_uncertainty_in_seed_schema",
+      "evidence_class": "catalog_reference"
+    },
+    {
+      "target_id": "crop-dev-c2988f73ed97e015",
+      "host_name": "LHS 1140",
+      "member_planet_ids": [
+        "nasa-exoplanet-archive:LHS 1140 b"
+      ],
+      "catalog_distance_pc": 14.9861,
+      "catalog_distance_ly_approx": 48.87812092100887,
+      "reference_kind": "catalog_estimate_without_uncertainty_in_seed_schema",
+      "evidence_class": "catalog_reference"
+    }
+  ],
+  "access": "evaluation/reference only; never provide to blind estimator"
+}

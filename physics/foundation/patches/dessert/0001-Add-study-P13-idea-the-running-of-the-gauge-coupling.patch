@@ -1,0 +1,159 @@
+From 102f2efc6a0254de86bf00593899182e01d6dfcd Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Tue, 8 Dec 2026 18:56:09 +0100
+Subject: [PATCH] Add study P13 (idea): the running of the gauge couplings as a
+ second meter (decision 0014)
+
+Proposed in conversation with the owner on 2026-12-08.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01FvHF8eSDfjxNKn4okK8y9R
+---
+ OWNER.md                                |  8 ++++++
+ STATUS.md                               |  4 +++
+ decisions/0014-study-p13-gauge-meter.md | 15 +++++++++++
+ decisions/README.md                     |  1 +
+ studies/P13-gauge-meter/README.md       | 34 +++++++++++++++++++++++++
+ studies/P13-gauge-meter/study.toml      | 13 ++++++++++
+ 6 files changed, 75 insertions(+)
+ create mode 100644 decisions/0014-study-p13-gauge-meter.md
+ create mode 100644 studies/P13-gauge-meter/README.md
+ create mode 100644 studies/P13-gauge-meter/study.toml
+
+diff --git a/OWNER.md b/OWNER.md
+index 4d6d88c..bbc0678 100644
+--- a/OWNER.md
++++ b/OWNER.md
+@@ -99,3 +99,11 @@ The list of possible residents of the desert had one empty line, the scalaron, a
+ Our calculator was checked against a second published singlet calculation, by the GAMBIT collaboration. After matching how the two groups write the coupling, where the singlet starts, and the order of the calculation, the size of the singlet's effect agrees to 1.5 percent. The energy at which the effect is weakest stays a factor 2.6 off, against an allowed 2; that quantity is extremely sensitive and no other study uses it.
+ 
+ **Next step:** Closed with gate 3 failed (decision 0013): the singlet effect agrees with GAMBIT to 1.5 %, the scale of the flat minimum is a factor 2.6 off. Validates nothing; P2 remains the validation.
++
++## P13: Is the running of the gauge couplings a second meter of the desert?
++
++**State:** idea (a question, not yet read).
++
++The top-quark mass is today the only meter of what lives in the desert, and it says how much but not where. A particle in the desert that feels the strong or electromagnetic force would also change how those forces grow or weaken with energy, and so the strength of electricity and the proton's mass at low energy. This study asks whether that change is big enough to be measured, which would give a second, independent reading of the same unknown.
++
++**Next step:** Read first: the running of alpha_s and alpha above a heavy coloured or charged threshold (one and two loops), and the SMASH vector-like quark. Then decide whether a plan is worth freezing or the study closes by citation.
+diff --git a/STATUS.md b/STATUS.md
+index 9d45ed5..d71093a 100644
+--- a/STATUS.md
++++ b/STATUS.md
+@@ -18,6 +18,7 @@ Every study, its state and its gates. Source of truth: `studies/*/study.toml`. R
+ | P10 | [Can a Peccei-Quinn field with right-handed neutrinos (SMASH) meet the conditions of the project at once?](studies/P10-pq-seesaw/README.md) | **closed** | P2, P3 | 2 of 2 | 2026-12-07 |
+ | P11 | [Ledger version 2: what does the scalaron of R^2 inflation transfer?](studies/P11-ledger-v2/README.md) | **closed** | P1 | — | 2026-12-07 |
+ | P12 | [Does the instrument reproduce GAMBIT's singlet once the conventions agree?](studies/P12-gambit-check/README.md) | **closed** | P2 | 2 of 3 | 2026-12-08 |
++| P13 | [Is the running of the gauge couplings a second meter of the desert?](studies/P13-gauge-meter/README.md) | **idea** | P2, P3 | — | — |
+ 
+ States: **idea**: a question, not yet read; **reading**: the literature is being read; **planned**: the plan is frozen; nothing run; **validated**: the instrument passed its gates; **run**: run; report and review to write; **closed**: done.
+ 
+@@ -37,6 +38,7 @@ flowchart LR
+   P10["P10 PQ + neutrinos<br/>closed"]:::closed
+   P11["P11 ledger-v2<br/>closed"]:::closed
+   P12["P12 gambit-check<br/>closed"]:::closed
++  P13["P13 gauge-meter<br/>idea"]:::idea
+   P2 --> P3
+   P3 --> P4
+   P3 --> P5
+@@ -54,6 +56,8 @@ flowchart LR
+   P3 --> P10
+   P1 --> P11
+   P2 --> P12
++  P2 --> P13
++  P3 --> P13
+   classDef idea fill:#ffffff,color:#1f2328,stroke:#8c959f,stroke-dasharray:4 3
+   classDef reading fill:#fff3c4,color:#1f2328,stroke:#b58900
+   classDef planned fill:#ffe0c2,color:#1f2328,stroke:#d9480f
+diff --git a/decisions/0014-study-p13-gauge-meter.md b/decisions/0014-study-p13-gauge-meter.md
+new file mode 100644
+index 0000000..fbfd093
+--- /dev/null
++++ b/decisions/0014-study-p13-gauge-meter.md
+@@ -0,0 +1,15 @@
++# 0014: a second meter, the running of the gauge couplings (study P13)
++
++Date: 2026-12-08. Proposed by the owner in conversation (a generator of the quantum world, and where it should be referenced); written up by the assistant. It takes effect when the owner merges the pull request that adds it.
++
++## Choice
++
++Study P13 is added at the state `idea`. It asks whether residents of the desert shift α_s, α and m_e/m_p enough to be read as a second meter next to the top mass of P7. It depends on P2 (the instrument) and P3 (the map). Nothing is computed by this decision.
++
++## Why now
++
++P9 and P10 found that one meter with two unknowns predicts no mass. A second meter is the only route to "where". It is registered before any reading or run, so that it cannot be chosen after seeing a result (RULES.md section 2).
++
++## Limits
++
++The physics is prior art: threshold effects on the gauge running are textbook. What would be new is reading them as a meter of the desert, across the ledger, with the gates of this project. If the reading of the first step shows that the answer is already published, the study closes by citation.
+diff --git a/decisions/README.md b/decisions/README.md
+index bb35fd6..7666dc8 100644
+--- a/decisions/README.md
++++ b/decisions/README.md
+@@ -17,3 +17,4 @@ Choices that are not physics: scope, names, method, the owner's rulings. One fil
+ | [0011](0011-second-attempt-of-p12.md) | a second attempt at P12: the singlet's couplings given at m_Z (approved by the owner, 2026-12-08) |
+ | [0012](0012-third-attempt-of-p12.md) | a third attempt at P12: two-loop singlet running from PyR@TE 3 (validated against sm.beta and 1407.6015), off by default; minimum located by golden section |
+ | [0013](0013-closing-with-a-failed-gate.md) | a study may close with a failed gate when that failure is its finding; P12 closes this way |
++| [0014](0014-study-p13-gauge-meter.md) | study P13: the running of the gauge couplings as a second meter of the desert |
+diff --git a/studies/P13-gauge-meter/README.md b/studies/P13-gauge-meter/README.md
+new file mode 100644
+index 0000000..f5cdd9d
+--- /dev/null
++++ b/studies/P13-gauge-meter/README.md
+@@ -0,0 +1,34 @@
++# P13: Is the running of the gauge couplings a second meter of the desert?
++
++Work package P13, added by [decision 0014](../../decisions/0014-study-p13-gauge-meter.md). State: [`STATUS.md`](../../STATUS.md).
++
++## Question
++
++The top-quark mass reads the transfer D to the Higgs quartic (P7): how much lives in the desert, not where. A resident that carries colour or hypercharge also changes the running of α_s and α above its mass. Through dimensional transmutation that moves Λ_QCD and hence the proton mass (m_p = C Λ_QCD), and through vacuum polarisation it moves α(0). For each resident of the ledger: how large are the shifts of α_s(M_Z), α(0) and β = m_e/m_p that it implies, and is any of them large enough to be read against measurement as a second meter?
++
++## Why it matters
++
++One meter and two unknowns (the size and the place of a resident) fix nothing (P9, P10). A second meter that responds differently to the place of a resident would turn the ledger into a system that can be solved or refuted. The low-energy world of atoms depends only on α and β; if the desert moves them, precision atomic measurements and clock comparisons become instruments of this project.
++
++The framing comes from the owner's question of 2026-12-08 about a generator of the quantum world: the outputs α and β follow from five inputs at the Planck scale (g₂, g_Y, α_s, y_e, v/M_Pl) once the content of the desert is fixed, so the content of the desert is a parameter of that generator. The derivation is proposed for SEED's `docs/seed-function.md`; this study is its computational half.
++
++## Instrument
++
++The validated instrument of P2, extended only if a reading shows that the gauge running above a threshold is not already in it. No new code before the reading of the next step.
++
++## Gates
++
++To be fixed in `PLAN.md` from sources read at L3: at least one published shift of α_s or of the unification point from a heavy coloured state, reproduced before anything new is read.
++
++## Pointers, not results
++
++- **Expected size [memory].** Residents with no gauge charge (the real singlet, the radial mode of σ) do not change the gauge running at one loop; for them this meter reads nothing, and that is itself a result for the ledger. The SMASH vector-like quark is coloured and is the first case to compute.
++- **The HRCM lattice [memory, from time-matters D1-098].** The bounds on the lattice step of time-matters convert to lengths whose Compton masses lie inside the desert (about 10⁴ and 10⁹ GeV, depending on whether an atom is one carrier). Whether such a lattice is a resident at all needs a model of how it couples to the Higgs field and to the gauge fields; that belongs to time-matters, and is recorded here only so that the ledger does not forget it.
++
++## What it will not decide
++
++It cannot show what a resident is. It can say, for each ledger entry, whether the gauge running gives a second reading, and how large it would have to be to be seen.
++
++## Sources
++
++None read yet for this study.
+diff --git a/studies/P13-gauge-meter/study.toml b/studies/P13-gauge-meter/study.toml
+new file mode 100644
+index 0000000..54d96c3
+--- /dev/null
++++ b/studies/P13-gauge-meter/study.toml
+@@ -0,0 +1,13 @@
++id = "P13"
++title = "Is the running of the gauge couplings a second meter of the desert?"
++short = "gauge-meter"
++status = "idea"
++question = "For each resident of the ledger, how much does it shift alpha_s, alpha and the ratio of the electron to the proton mass, and is any shift large enough to be read against measurement as a second meter next to the top mass?"
++plain = "The top-quark mass is today the only meter of what lives in the desert, and it says how much but not where. A particle in the desert that feels the strong or electromagnetic force would also change how those forces grow or weaken with energy, and so the strength of electricity and the proton's mass at low energy. This study asks whether that change is big enough to be measured, which would give a second, independent reading of the same unknown."
++next = "Read first: the running of alpha_s and alpha above a heavy coloured or charged threshold (one and two loops), and the SMASH vector-like quark. Then decide whether a plan is worth freezing or the study closes by citation."
++depends = ["P2", "P3"]
++
++[plan]
++sha256 = ""
++frozen = ""
++history = []
+-- 
+2.43.0
+

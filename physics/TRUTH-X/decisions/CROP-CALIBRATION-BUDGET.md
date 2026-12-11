@@ -1,0 +1,9 @@
+# Focus and pointing calibration budget
+
+The usable curvature error has separate contributions from photon noise, a common focus calibration error, and bias from an incorrect scene or instrument model. In the ideal additive focus model with independent Gaussian calibration, the first two variances add. With information J per incident photon, N photons, and calibration standard uncertainty s, the local variance is 1/(NJ) + s². A fixed systematic bias belongs in the error budget even as N grows.
+
+For a 10 m filled aperture and a source at 1000 ly, the ideal spherical edge path is about 1.32 × 10⁻¹⁸ m. A 1% curvature error would allow only 1.32 × 10⁻²⁰ m of **combined equivalent edge-path error**. This is not a requirement for literal actuator travel. At the present 10 m reference, photon noise is already far above that budget, so a tighter focus reference alone will not make the stellar case feasible.
+
+For a controlled bench injection, choose the injected signal and expected photon count first. If calibration is allowed to raise the ideal statistical standard uncertainty by at most 5%, require s ≤ 0.320 times the shot-noise uncertainty. This keeps focus calibration observable in the test while preserving sensitivity to differences between readouts. Set the bench injection scale from measured dynamic range and reference stability and record the scale factor relative to the stellar case.
+
+Pointing error has a different signature: the camera can estimate it from spatial structure, while a two-port mode channel may lose identifiability off axis. Budget direction, latency, and drift in the independent alignment report. Compare fitting versus fixing pointing before assigning a tolerance from a simulation. An uncertain common focus and an incorrect fixed pointing require separate controls.

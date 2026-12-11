@@ -1,0 +1,65 @@
+{
+  "run_id": "C03-poisson-mle-run-001",
+  "protocol": "CROP-P-0001-draft",
+  "status": "simulated",
+  "evidence_class": "simulated_poisson_mle_debug_case",
+  "started_utc": "2026-12-11T13:13:43.637645+00:00",
+  "finished_utc": "2026-12-11T13:13:45.532479+00:00",
+  "command": [
+    "C:\\Users\\ppotepa\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "D:\\Git\\physics\\TRUTH-X\\analysis\\crop_c03_poisson_mle_demo.py"
+  ],
+  "working_directory": "D:\\Git\\physics\\TRUTH-X",
+  "python": "3.14.7",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "repository_revision": null,
+  "revision_note": "This workspace is an isolated directory; no project revision is asserted.",
+  "inputs": {
+    "crop_c03_poisson_mle_demo.py_sha256": "8c2fbefa7f7a7b716d04b382f3626b5b7362ea6bdba21f5568db379becabcf0e",
+    "record_c03_mle_run.py_sha256": "1de5e2f0a5fa90dc5fbf21a34eec05e76f5a5dfedeed303c47f54693eea58780",
+    "CROP-P-0001-draft.md_sha256": "7f3f07c6cf1280d52d1a96a20c81f9ce7b53f7cd996e2e5d93184370a8894607"
+  },
+  "return_code": 0,
+  "stdout_json": {
+    "status": "simulated_poisson_mle_debug_case",
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "model": {
+      "source": "on-axis point source, pure spatial mode",
+      "pupil_grid": [
+        64,
+        64
+      ],
+      "focal_oversampling": 4,
+      "detector_pitch": "lambda/(2D), 2x2 sub-sample integration",
+      "diversity_edge_path_m": 6.875e-08,
+      "true_edge_path_m": 6.7650000000000005e-09,
+      "true_edge_path_waves": 0.0123,
+      "total_photons_fixed_across_two_planes": 200000,
+      "photons_per_plane": [
+        100000,
+        100000
+      ],
+      "replicates": 200,
+      "seed": 20261211,
+      "estimator": "grid Poisson multinomial log likelihood plus local parabolic interpolation; known focus calibration"
+    },
+    "results": {
+      "fisher_per_photon_inv_m2": 8821907990144.674,
+      "local_crlb_sigma_m": 7.528418274146736e-10,
+      "mean_estimate_m": 6.842598522659018e-09,
+      "bias_m": 7.759852265901708e-11,
+      "rmse_m": 7.4390286361409e-10,
+      "empirical_std_m": 7.417011139851521e-10,
+      "rmse_over_crlb": 0.9881263720012997,
+      "fraction_within_one_crlb_of_truth": 0.655
+    },
+    "limitations": [
+      "The injected path signal is many orders above the 10 m, 1000 ly stellar-curvature scale.",
+      "Estimator and generator share the same ideal model; this does not test model mismatch or calibration recovery.",
+      "No extended source, background, read noise, detector QE, finite crop loss, or physical detector is included.",
+      "The point-source QFI and CRLB are local bounds, not guaranteed interval coverage."
+    ]
+  },
+  "stderr": ""
+}

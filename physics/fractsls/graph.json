@@ -1,0 +1,647 @@
+{
+  "version": "0.1.0",
+  "max_depth": 6,
+  "note": "Implementation dependencies and planned research paths are separate DAGs. Neither is a physical derivation. Research nodes are planned; no automatic mutation engine is implemented.",
+  "implementation_graph": [
+    {
+      "id": "D0",
+      "depth": 0,
+      "parents": [],
+      "title": "Reference contracts",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D1A",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Exact clock & dispersion baseline",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D1B",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Dimensionless scale-flow model",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D1C",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Recursive geometry and seed",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D2A",
+      "depth": 2,
+      "parents": [
+        "D1B"
+      ],
+      "title": "Eight coupled observables",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D2B",
+      "depth": 2,
+      "parents": [
+        "D1C"
+      ],
+      "title": "Hierarchy and projection",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D2C",
+      "depth": 2,
+      "parents": [
+        "D1A"
+      ],
+      "title": "Integrate t and tau",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D3A",
+      "depth": 3,
+      "parents": [
+        "D2A"
+      ],
+      "title": "Coupling matrix, scale chart, state projection",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D3B",
+      "depth": 3,
+      "parents": [
+        "D2B"
+      ],
+      "title": "Camera and node selection",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D3C",
+      "depth": 3,
+      "parents": [
+        "D2C"
+      ],
+      "title": "Clock comparison and phase",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D4A",
+      "depth": 4,
+      "parents": [
+        "D3A",
+        "D3B",
+        "D3C"
+      ],
+      "title": "Independent synthetic time evolution",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D5A",
+      "depth": 5,
+      "parents": [
+        "D4A"
+      ],
+      "title": "Objectivity representation control",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D5B",
+      "depth": 5,
+      "parents": [
+        "D4A"
+      ],
+      "title": "Relativity invariant controls",
+      "status": "prototype_implemented"
+    },
+    {
+      "id": "D6",
+      "depth": 6,
+      "parents": [
+        "D5A",
+        "D5B"
+      ],
+      "title": "Instrument tests and limitations",
+      "status": "prototype_implemented"
+    }
+  ],
+  "research_graph": [
+    {
+      "id": "D0",
+      "depth": 0,
+      "parents": [],
+      "title": "Reference literature and existing project results",
+      "status": "planned"
+    },
+    {
+      "id": "A1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Free phase",
+      "status": "planned"
+    },
+    {
+      "id": "A2",
+      "depth": 2,
+      "parents": [
+        "A1"
+      ],
+      "title": "Internal energy",
+      "status": "planned"
+    },
+    {
+      "id": "A3",
+      "depth": 3,
+      "parents": [
+        "A2"
+      ],
+      "title": "Coupling mutants",
+      "status": "planned"
+    },
+    {
+      "id": "A4",
+      "depth": 4,
+      "parents": [
+        "A3"
+      ],
+      "title": "Bound clocks",
+      "status": "planned"
+    },
+    {
+      "id": "A5",
+      "depth": 5,
+      "parents": [
+        "A4"
+      ],
+      "title": "Cross-species",
+      "status": "planned"
+    },
+    {
+      "id": "A6",
+      "depth": 6,
+      "parents": [
+        "A5"
+      ],
+      "title": "Held-out clock data",
+      "status": "planned"
+    },
+    {
+      "id": "B1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Free dispersion",
+      "status": "planned"
+    },
+    {
+      "id": "B2",
+      "depth": 2,
+      "parents": [
+        "B1"
+      ],
+      "title": "Published RG",
+      "status": "planned"
+    },
+    {
+      "id": "B3",
+      "depth": 3,
+      "parents": [
+        "B2"
+      ],
+      "title": "Interaction network",
+      "status": "planned"
+    },
+    {
+      "id": "B4",
+      "depth": 4,
+      "parents": [
+        "B3"
+      ],
+      "title": "Threshold/matching",
+      "status": "planned"
+    },
+    {
+      "id": "B5",
+      "depth": 5,
+      "parents": [
+        "B4"
+      ],
+      "title": "Common cone",
+      "status": "planned"
+    },
+    {
+      "id": "B6",
+      "depth": 6,
+      "parents": [
+        "B5"
+      ],
+      "title": "Sector constraints",
+      "status": "planned"
+    },
+    {
+      "id": "C1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Energy budget",
+      "status": "planned"
+    },
+    {
+      "id": "C2",
+      "depth": 2,
+      "parents": [
+        "C1"
+      ],
+      "title": "Nuclear/atomic inputs",
+      "status": "planned"
+    },
+    {
+      "id": "C3",
+      "depth": 3,
+      "parents": [
+        "C2"
+      ],
+      "title": "Inertial coupling",
+      "status": "planned"
+    },
+    {
+      "id": "C4",
+      "depth": 4,
+      "parents": [
+        "C3"
+      ],
+      "title": "Stress-energy",
+      "status": "planned"
+    },
+    {
+      "id": "C5",
+      "depth": 5,
+      "parents": [
+        "C4"
+      ],
+      "title": "Multiscale checks",
+      "status": "planned"
+    },
+    {
+      "id": "C6",
+      "depth": 6,
+      "parents": [
+        "C5"
+      ],
+      "title": "Composition prediction",
+      "status": "planned"
+    },
+    {
+      "id": "D1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Causal order",
+      "status": "planned"
+    },
+    {
+      "id": "D2",
+      "depth": 2,
+      "parents": [
+        "D1"
+      ],
+      "title": "Relation graph",
+      "status": "planned"
+    },
+    {
+      "id": "D3",
+      "depth": 3,
+      "parents": [
+        "D2"
+      ],
+      "title": "Topology",
+      "status": "planned"
+    },
+    {
+      "id": "D4",
+      "depth": 4,
+      "parents": [
+        "D3"
+      ],
+      "title": "Reconstruct metric",
+      "status": "planned"
+    },
+    {
+      "id": "D5",
+      "depth": 5,
+      "parents": [
+        "D4"
+      ],
+      "title": "Continuum limit",
+      "status": "planned"
+    },
+    {
+      "id": "D6",
+      "depth": 6,
+      "parents": [
+        "D5"
+      ],
+      "title": "Independent geometry test",
+      "status": "planned"
+    },
+    {
+      "id": "E1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Domain mapping",
+      "status": "planned"
+    },
+    {
+      "id": "E2",
+      "depth": 2,
+      "parents": [
+        "E1"
+      ],
+      "title": "Reference solvers",
+      "status": "planned"
+    },
+    {
+      "id": "E3",
+      "depth": 3,
+      "parents": [
+        "E2"
+      ],
+      "title": "Perturbations",
+      "status": "planned"
+    },
+    {
+      "id": "E4",
+      "depth": 4,
+      "parents": [
+        "E3"
+      ],
+      "title": "Reductions",
+      "status": "planned"
+    },
+    {
+      "id": "E5",
+      "depth": 5,
+      "parents": [
+        "E4"
+      ],
+      "title": "Scale-law tests",
+      "status": "planned"
+    },
+    {
+      "id": "E6",
+      "depth": 6,
+      "parents": [
+        "E5"
+      ],
+      "title": "Held-out regime",
+      "status": "planned"
+    },
+    {
+      "id": "F1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Causal null",
+      "status": "planned"
+    },
+    {
+      "id": "F2",
+      "depth": 2,
+      "parents": [
+        "F1"
+      ],
+      "title": "Measured bounds",
+      "status": "planned"
+    },
+    {
+      "id": "F3",
+      "depth": 3,
+      "parents": [
+        "F2"
+      ],
+      "title": "Detector model",
+      "status": "planned"
+    },
+    {
+      "id": "F4",
+      "depth": 4,
+      "parents": [
+        "F3"
+      ],
+      "title": "Nuisance audit",
+      "status": "planned"
+    },
+    {
+      "id": "F5",
+      "depth": 5,
+      "parents": [
+        "F4"
+      ],
+      "title": "Blind test plan",
+      "status": "planned"
+    },
+    {
+      "id": "F6",
+      "depth": 6,
+      "parents": [
+        "F5"
+      ],
+      "title": "Verdict",
+      "status": "planned"
+    },
+    {
+      "id": "G1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Audit F1/F2/TAN/V2",
+      "status": "planned"
+    },
+    {
+      "id": "G2",
+      "depth": 2,
+      "parents": [
+        "G1"
+      ],
+      "title": "Competing fixed points",
+      "status": "planned"
+    },
+    {
+      "id": "G3",
+      "depth": 3,
+      "parents": [
+        "G2"
+      ],
+      "title": "Field hypotheses",
+      "status": "planned"
+    },
+    {
+      "id": "G4",
+      "depth": 4,
+      "parents": [
+        "G3"
+      ],
+      "title": "RG matching",
+      "status": "planned"
+    },
+    {
+      "id": "G5",
+      "depth": 5,
+      "parents": [
+        "G4"
+      ],
+      "title": "Parameter count",
+      "status": "planned"
+    },
+    {
+      "id": "G6",
+      "depth": 6,
+      "parents": [
+        "G5"
+      ],
+      "title": "Predictive test",
+      "status": "planned"
+    },
+    {
+      "id": "H1",
+      "depth": 1,
+      "parents": [
+        "D0"
+      ],
+      "title": "Transformation rules",
+      "status": "planned"
+    },
+    {
+      "id": "H2",
+      "depth": 2,
+      "parents": [
+        "H1"
+      ],
+      "title": "Counterexamples",
+      "status": "planned"
+    },
+    {
+      "id": "H3",
+      "depth": 3,
+      "parents": [
+        "H2"
+      ],
+      "title": "New structures",
+      "status": "planned"
+    },
+    {
+      "id": "H4",
+      "depth": 4,
+      "parents": [
+        "H3"
+      ],
+      "title": "Mapping proof",
+      "status": "planned"
+    },
+    {
+      "id": "H5",
+      "depth": 5,
+      "parents": [
+        "H4"
+      ],
+      "title": "Distinguishability",
+      "status": "planned"
+    },
+    {
+      "id": "H6",
+      "depth": 6,
+      "parents": [
+        "H5"
+      ],
+      "title": "Verdict",
+      "status": "planned"
+    },
+    {
+      "id": "X1",
+      "depth": 3,
+      "parents": [
+        "A2",
+        "C2"
+      ],
+      "title": "Clock response to full internal energy",
+      "status": "planned"
+    },
+    {
+      "id": "X2",
+      "depth": 4,
+      "parents": [
+        "B3",
+        "D3"
+      ],
+      "title": "Common causal structure",
+      "status": "planned"
+    },
+    {
+      "id": "X3",
+      "depth": 5,
+      "parents": [
+        "C4",
+        "E4"
+      ],
+      "title": "Propagate binding energy across scales",
+      "status": "planned"
+    },
+    {
+      "id": "X4",
+      "depth": 5,
+      "parents": [
+        "B4",
+        "G4"
+      ],
+      "title": "Conditional common criticality",
+      "status": "planned"
+    },
+    {
+      "id": "X5",
+      "depth": 6,
+      "parents": [
+        "F5",
+        "H5"
+      ],
+      "title": "Empirical distinguishability",
+      "status": "planned"
+    },
+    {
+      "id": "X6",
+      "depth": 6,
+      "parents": [
+        "A5",
+        "C5",
+        "E5"
+      ],
+      "title": "Universality across forms of matter",
+      "status": "planned"
+    },
+    {
+      "id": "X7",
+      "depth": 6,
+      "parents": [
+        "X2",
+        "X4"
+      ],
+      "title": "Candidate common effective structure",
+      "status": "planned"
+    }
+  ],
+  "structural_validation": "pass"
+}

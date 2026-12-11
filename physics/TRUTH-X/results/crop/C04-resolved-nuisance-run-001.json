@@ -1,0 +1,404 @@
+{
+  "status": "simulated_cpu_local_fisher_uniform_disk",
+  "grid": 64,
+  "model": {
+    "wavelength_nm": 550,
+    "defocus_edge_waves": 0.125,
+    "Nyquist_pitch_lambda_over_D": 0.5,
+    "likelihood": "unconditioned Poisson pixel counts with one expected incident photon; brightness profiled",
+    "parameters": [
+      "edge_path/lambda",
+      "centroid_x/pixel",
+      "centroid_y/pixel",
+      "log_brightness"
+    ],
+    "focus": "known exactly in this control",
+    "pointing_derivative_step_pixel": 0.005
+  },
+  "results": [
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.9060470056957681,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.5257407175382904,
+      "profiled_fisher_fraction_matched_full_frame": 0.9461289226426483,
+      "profiled_sigma_ratio_vs_full_frame": 1.0280750998323502
+    },
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.9232013095460706,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.6254477222903563,
+      "profiled_fisher_fraction_matched_full_frame": 0.9834786317125253,
+      "profiled_sigma_ratio_vs_full_frame": 1.0083644724275491
+    },
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9541708201482404,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.6647923213884464,
+      "profiled_fisher_fraction_matched_full_frame": 0.9982169074579328,
+      "profiled_sigma_ratio_vs_full_frame": 1.0008927403275567
+    },
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.9044893077080833,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.408044626847407,
+      "profiled_fisher_fraction_matched_full_frame": 0.9441556827950678,
+      "profiled_sigma_ratio_vs_full_frame": 1.0291488527933907
+    },
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.9232751842734258,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.503142634790496,
+      "profiled_fisher_fraction_matched_full_frame": 0.981442086718365,
+      "profiled_sigma_ratio_vs_full_frame": 1.009410135451522
+    },
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9539605841225558,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.545708801516132,
+      "profiled_fisher_fraction_matched_full_frame": 0.9981315981006463,
+      "profiled_sigma_ratio_vs_full_frame": 1.0009355120884025
+    },
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.8976471087744637,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.5019033424512402,
+      "profiled_fisher_fraction_matched_full_frame": 0.9371995698182929,
+      "profiled_sigma_ratio_vs_full_frame": 1.032961083016413
+    },
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.9231879836843241,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.6051263933854556,
+      "profiled_fisher_fraction_matched_full_frame": 0.9758663709250442,
+      "profiled_sigma_ratio_vs_full_frame": 1.0122897139370404
+    },
+    {
+      "disk_radius_lambda_over_D": 0.0,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9531305453197949,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 2.664304967542796,
+      "profiled_fisher_fraction_matched_full_frame": 0.9980343473219183,
+      "profiled_sigma_ratio_vs_full_frame": 1.000984277637946
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.9034190283334598,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.6545378559855088,
+      "profiled_fisher_fraction_matched_full_frame": 0.9268830060660654,
+      "profiled_sigma_ratio_vs_full_frame": 1.0386938020573038
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.9231881877208845,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.7411101920256347,
+      "profiled_fisher_fraction_matched_full_frame": 0.9753813990044596,
+      "profiled_sigma_ratio_vs_full_frame": 1.012541344262377
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9538527485976132,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.7810332931272292,
+      "profiled_fisher_fraction_matched_full_frame": 0.9977465832319818,
+      "profiled_sigma_ratio_vs_full_frame": 1.0011286161745592
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.9019464996088349,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.621405619247295,
+      "profiled_fisher_fraction_matched_full_frame": 0.9212574133233691,
+      "profiled_sigma_ratio_vs_full_frame": 1.0418603302107199
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.9230543697828282,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.7132043595323097,
+      "profiled_fisher_fraction_matched_full_frame": 0.9734160274402835,
+      "profiled_sigma_ratio_vs_full_frame": 1.0135630125095059
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9536967382219326,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.7558906754892674,
+      "profiled_fisher_fraction_matched_full_frame": 0.9976697271659986,
+      "profiled_sigma_ratio_vs_full_frame": 1.0011671766936925
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.8958052941826966,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.599285126409547,
+      "profiled_fisher_fraction_matched_full_frame": 0.8959300629844346,
+      "profiled_sigma_ratio_vs_full_frame": 1.0564840509906617
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.922136251305649,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.725262509696309,
+      "profiled_fisher_fraction_matched_full_frame": 0.9665034229681626,
+      "profiled_sigma_ratio_vs_full_frame": 1.0171811461673563
+    },
+    {
+      "disk_radius_lambda_over_D": 0.4,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9530796882272127,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 1.7804894743080426,
+      "profiled_fisher_fraction_matched_full_frame": 0.997441932347108,
+      "profiled_sigma_ratio_vs_full_frame": 1.001281492960492
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.8921608633557798,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.662318542906859,
+      "profiled_fisher_fraction_matched_full_frame": 0.7282173043965131,
+      "profiled_sigma_ratio_vs_full_frame": 1.1718431956988542
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.9198736558255306,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.8441333770327267,
+      "profiled_fisher_fraction_matched_full_frame": 0.9281221837395303,
+      "profiled_sigma_ratio_vs_full_frame": 1.0380001670469092
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9528302120609777,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.9047814574274188,
+      "profiled_fisher_fraction_matched_full_frame": 0.9948045710814418,
+      "profiled_sigma_ratio_vs_full_frame": 1.0026078806642829
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.891131879780556,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.637918263085915,
+      "profiled_fisher_fraction_matched_full_frame": 0.7030995854468749,
+      "profiled_sigma_ratio_vs_full_frame": 1.1925911413828614
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.9191417850426393,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.8369879396770878,
+      "profiled_fisher_fraction_matched_full_frame": 0.9225098378030555,
+      "profiled_sigma_ratio_vs_full_frame": 1.041152861030008
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9527535453938871,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.9024455222072258,
+      "profiled_fisher_fraction_matched_full_frame": 0.9946557564959276,
+      "profiled_sigma_ratio_vs_full_frame": 1.0026828800270922
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "captured_flux_fraction": 0.8860001588711143,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.5602559341084513,
+      "profiled_fisher_fraction_matched_full_frame": 0.6159997639775908,
+      "profiled_sigma_ratio_vs_full_frame": 1.2741182226853636
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "captured_flux_fraction": 0.9161064789115384,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.814797124640558,
+      "profiled_fisher_fraction_matched_full_frame": 0.8958670598766837,
+      "profiled_sigma_ratio_vs_full_frame": 1.0565211996990254
+    },
+    {
+      "disk_radius_lambda_over_D": 1.0,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "captured_flux_fraction": 0.9523865498019407,
+      "profiled_fisher_h_over_lambda_per_incident_photon_per_wave2": 0.904103221231911,
+      "profiled_fisher_fraction_matched_full_frame": 0.9940588523644798,
+      "profiled_sigma_ratio_vs_full_frame": 1.0029838761566279
+    }
+  ],
+  "quadrature_refinement_radius_0p4_width8_centered": [
+    {
+      "radial_azimuth_nodes": [
+        2,
+        4
+      ],
+      "flux": 0.9538656999661161,
+      "profiled_fisher": 1.7831346564852133
+    },
+    {
+      "radial_azimuth_nodes": [
+        4,
+        8
+      ],
+      "flux": 0.9538527485976132,
+      "profiled_fisher": 1.7810332931272292
+    },
+    {
+      "radial_azimuth_nodes": [
+        8,
+        16
+      ],
+      "flux": 0.9538527490636488,
+      "profiled_fisher": 1.7810333402461418
+    }
+  ],
+  "limitations": [
+    "Uniform disk brightness and ideal Poisson camera only.",
+    "Local Fisher approximation; one incident photon normalization.",
+    "Finite crop uses 2 focal samples per Nyquist pixel.",
+    "No calibration uncertainty, backgrounds, detector noise, binaries, or broadband response."
+  ],
+  "script_sha256": "4cae2164659a9ab687181332a80ab4cd3d68a13491a28da6c2dbcc5cab0a0e9b"
+}
