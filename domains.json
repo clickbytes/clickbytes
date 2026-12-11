@@ -260,6 +260,11 @@
           "name": "prompt-syntax-operators",
           "path": "tooling/prompt-operators",
           "role": "syntax for instruction operators"
+        },
+        {
+          "name": "model-context-language",
+          "path": "tooling/model-context-language",
+          "role": "context representation and benchmarking for language models"
         }
       ]
     },
@@ -272,11 +277,6 @@
           "name": "research-boilerplate",
           "path": "lab/research-boilerplate",
           "role": "the template of a research compendium"
-        },
-        {
-          "name": "model-context-language",
-          "path": "lab/model-context-language",
-          "role": "context representation for language models"
         },
         {
           "name": "LINKZ",

@@ -163,7 +163,7 @@
 	url = https://github.com/clickbytes/LAMB.git
 	ignore = dirty
 [submodule "lab/model-context-language"]
-	path = lab/model-context-language
+	path = tooling/model-context-language
 	url = https://github.com/clickbytes/model-context-language.git
 	ignore = dirty
 [submodule "tooling/prompt-operators"]

@@ -88,7 +88,7 @@
       "submodule_status": "matched"
     },
     {
-      "path": "lab/model-context-language",
+      "path": "tooling/model-context-language",
       "url": "https://github.com/clickbytes/model-context-language.git",
       "parent_pin": "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
       "checked_out_revision": "ae08369681fa5c73a3a38e933371fa1dd8eba28e",

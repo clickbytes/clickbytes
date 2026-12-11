@@ -89,7 +89,7 @@ Computer architecture design spaces, sensory hardware, firmware life cycle, the 
 
 ### [Documents and AI tooling](tooling/STATUS.md)
 
-MD2, the document format for humans and AI context, and its forks.
+Document formats and tooling for human and AI context, including MD2, parsers, context preparation, instruction syntax, and publication.
 
 | Project | Folder | What it asks | Relations | Submodules |
 | --- | --- | --- | --- | --- |
@@ -99,6 +99,8 @@ MD2, the document format for humans and AI context, and its forks.
 | [md2-markdown-rs](https://github.com/clickbytes/md2-markdown-rs) | `tooling/md2-markdown-rs` | parser with MD2 annotations | part of md-squared (proposed) | – |
 | [md2-repomix](https://github.com/clickbytes/md2-repomix) | `tooling/md2-repomix` | repository to AI-context chunks in MD2 | part of md-squared (proposed) | – |
 | [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | `tooling/clickbytes.github.io` | publication infrastructure for the laboratory | – | – |
+| [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators) | `tooling/prompt-operators` | syntax for instruction operators | – | – |
+| [model-context-language](https://github.com/clickbytes/model-context-language) | `tooling/model-context-language` | context representation and benchmarking for language models | – | prompt-syntax-operators |
 
 ### [Lab infrastructure](lab/STATUS.md)
 
@@ -107,8 +109,6 @@ The template every research compendium starts from. The index itself is this rep
 | Project | Folder | What it asks | Relations | Submodules |
 | --- | --- | --- | --- | --- |
 | [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | the template of a research compendium | – | – |
-| [model-context-language](https://github.com/clickbytes/model-context-language) | `lab/model-context-language` | context representation for language models | – | prompt-syntax-operators |
-| [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators) | `tooling/prompt-operators` | syntax for instruction operators | – | – |
 | [LINKZ](https://github.com/clickbytes/LINKZ) | `lab/LINKZ` | knowledge exchange and project coordination | – | LAMB, omnithreads, MATTER |
 
 <!-- domains:end -->

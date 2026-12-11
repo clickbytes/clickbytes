@@ -321,18 +321,18 @@
           "primary_programme": "P06"
         },
         {
+          "id": "model-context-language",
+          "path": "tooling/model-context-language",
+          "domain": "tooling",
+          "responsibility": "Optimized context representation for language models.",
+          "primary_programme": "P06"
+        },
+        {
           "id": "research-boilerplate",
           "path": "lab/research-boilerplate",
           "domain": "lab",
           "responsibility": "Shared standard for research documentation, experiments and validation.",
           "primary_programme": "P08"
-        },
-        {
-          "id": "model-context-language",
-          "path": "lab/model-context-language",
-          "domain": "lab",
-          "responsibility": "Optimized context representation for language models.",
-          "primary_programme": "P06"
         },
         {
           "id": "LINKZ",

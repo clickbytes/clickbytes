@@ -427,7 +427,7 @@
                         "Z":  "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
                     },
     "audit_updated_utc":  "2026-12-11T19:43:23.5127496Z",
-    "root_head":  "9015f28d9b81b3e55e1d8ada72837a98f37aa2ef",
+    "root_head":  "cc6f5de60931590ee5364b3b21881974592c0a8a",
     "workspace_risk_policy":  {
                                   "source":  "_work/audits/submodule-pin-audit.json",
                                   "source_root_head":  "ec9962edb646bb758d191507ebf500780c55de87",
@@ -941,7 +941,7 @@
                                   },
                                   {
                                       "path":  "lab/research-boilerplate",
-                                      "domain":  "lab",
+                                      "domain":  "tooling",
                                       "pin":  "6a4b5c47813bae2562486289996d2f348b4a77fe",
                                       "head":  "6a4b5c47813bae2562486289996d2f348b4a77fe",
                                       "branch":  "main",
@@ -1045,7 +1045,7 @@
                                       "reason":  "clean checkout at parent pin"
                                   },
                                   {
-                                      "path":  "lab/model-context-language",
+                                      "path":  "tooling/model-context-language",
                                       "domain":  "lab",
                                       "pin":  "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
                                       "head":  "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
