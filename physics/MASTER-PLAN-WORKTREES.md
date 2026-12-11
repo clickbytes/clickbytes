@@ -5,20 +5,22 @@ Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po
 ## Stan wykonania (2026-12-11)
 
 - Zarchiwizowano i zweryfikowano SHA-256 dla 1 083 ignorowanych plików (162 911 544 bajty). Manifest: `physics/_worktree-archive-20261211/manifest.json`. Archiwum pozostaje lokalne.
-- Usunięto 24 worktree z grup clean/runs/sources po weryfikacji kopii oraz czyste checkouty opisane w dzienniku wcześniejszego wykonania. Nie usuwano gałęzi.
+- Usunięto 24 kandydackie worktree TRUTH z grup clean/runs/sources oraz dwa dodatkowe checkouty: `physics/SEED/out/seed-flavour-rl` i `_archive/physics-integration-20261211`. Łącznie 26 ścieżek z historycznego grafu jest nieobecnych. Nie usuwano gałęzi.
 - Inwentarz TRUTH ma cztery zarejestrowane worktree. Wszystkie są zmienione; dwa są na gałęziach `work/hwr-integration` i `work/hwr-source-capture`, dwa mają detached HEAD. Zostają zachowane do czasu osobnego przeglądu zmian i danych.
 - PR #45 (`integration/projects-20261211`) dodaje osiem istniejących projektów jako submoduły. Poprzedni commit przeszedł CI `compile`; po dodaniu planu i grafu nowy przebieg jest w kolejce. PR jest otwarty i mergeable. Nie scalać bez osobnej dyspozycji.
 - W czystym checkoutcie PR potwierdzono zgodność 43/43 ścieżek `domains.json` ↔ `.gitmodules` i odtworzono wszystkie 43 bezpośrednie submoduły do przypiętych SHA. Pełne `--recursive` wchodziło w powtarzające się, wielopoziomowe zależności; przy równoległych próbach pojawiła się blokada `.git/modules`, więc zatrzymałem klonowanie. Nie uznawać rekurencyjnego grafu zależności za zweryfikowany.
 - PR #42 (`integration/lab-physics-20261211`) pozostaje osobnym wątkiem integracyjnym. Przed kolejną zmianą należy odświeżyć status obu PR i gałęzi bazowej.
 - Root `D:/Git` ma niezapisane zmiany gitlinków oraz nowe katalogi projektów. Nie wolno ich nadpisywać przez checkout, reset ani czyszczenie. Repo bez opublikowanego celu (w tym MIDDLE-GROUND-FEVER, GLITCHES, big-unknown i lab/aipu) zachować lokalnie; nie tworzyć repozytoriów.
+- W TRUTH są dwa różne, lokalnie spójne snapshoty astro: `TRUTH` (11 tracked zmian, 119 untracked; pakiet HWR i 48 manifestów źródeł zgodnych z hashami) oraz `TRUTH-astro` (3 tracked zmian, 10 untracked; manifest własnego freeze zgodny). Różnią się kodem i wynikami, więc nie scalać ich częściowo. `truth-hwr-sources` ma nieaktualny staged snapshot (48 staged, 7 z dalszymi zmianami, 56 untracked), bez zdalnej gałęzi; nie publikować indeksu. `truth-next-controls` ma 9 lokalnych plików P-0034 objętych zakazem redystrybucji; zostają lokalne.
 
 ### Następne kroki i blokady
 
-1. Dla każdego z czterech worktree TRUTH sporządzić osobny spis staged/unstaged/untracked/ignored oraz zweryfikować kopie. Nie usuwać ani nie publikować niekompletnych danych źródłowych.
-2. Bezpiecznie zweryfikować pełny graf zależności rekurencyjnych, ograniczając powtórzenia repo/commitów i wykrywając cykle. Bez nieograniczonego `git submodule update --recursive`. PR pozostaje otwarty do przeglądu.
-3. Uzgodnić rozbieżności dokumentacji i pinów (ALIGNMENT, CONCLUSIONS, AVED, SMASH, SEED/SEED-G/dessert) ze źródłami i autorami zmian. Nie przypinać automatycznie ruchomych gałęzi do ich najnowszego SHA.
-4. Dopiero po przeglądzie właściciela można rozszerzyć listę usuwania. Dotychczasowe archiwum i SHA nie są zgodą na usunięcie żadnego z czterech aktywnych worktree.
-5. Na końcu porównać wszystkie worktree-listy repozytoriów z inwentarzem, wykonać próbne odczytanie pliku z archiwum i opisać każdy pozostawiony katalog.
+1. Rozstrzygnąć, który z dwóch spójnych snapshotów astro jest kanoniczny, a potem złożyć i zweryfikować jeden kompletny pakiet TRUTH. Nie publikować mieszanego podzbioru; P-0034 zostaje lokalne.
+2. Bezpiecznie zweryfikować pełny graf zależności rekurencyjnych, ograniczając powtórzenia repo/commitów i wykrywając cykle. Bez nieograniczonego `git submodule update --recursive`. PR #45 pozostaje otwarty do przeglądu.
+3. Rozdzielić walidację PR #45 (43 piny, 8 nowych projektów) od PR #42 (lab/physics). PR #45 ma zgodne 43/43 ścieżki domen, modułów i gitlinków; wszystkie osiem nowych pinów jest osiągalnych. Pin PRISM wskazuje gałąź `research/R02-source-audit`, nie `main`. PR #42 ma osobny CI i nie należy używać go jako dowodu dla #45.
+4. Uzgodnić rozbieżności dokumentacji i pinów (ALIGNMENT, CONCLUSIONS, AVED, SMASH, SEED/SEED-G/dessert) ze źródłami i autorami zmian. Nie przypinać automatycznie ruchomych gałęzi do ich najnowszego SHA.
+5. Dopiero po przeglądzie właściciela można rozszerzyć listę usuwania. Dotychczasowe archiwum i SHA nie są zgodą na usunięcie żadnego z czterech aktywnych worktree.
+6. Na końcu porównać wszystkie worktree-listy repozytoriów z inwentarzem, wykonać próbne odczytanie pliku z archiwum i opisać każdy pozostawiony katalog.
 
 **Aktualny wynik:** sprzątanie historycznych worktree i PR integracyjny są wykonane; pełna spójność projektów nie jest jeszcze potwierdzona. Blokują ją cztery zmienione worktree TRUTH, niezapisany stan root `D:/Git` oraz przegląd zgodności dokumentacji i wszystkich zależności.
 
@@ -118,9 +120,9 @@ Warunek zakończenia: Każda rozbieżność ma źródło i decyzję: świadome p
 
 ### V · integrator
 
-Zakres: osobny checkout integracyjny.
+Zakres: osobny checkout integracyjny; PR #45 jest integracją pinów, PR #42 pozostaje osobnym torem lab/physics.
 
-Sprawdź aktualny stan PR #42 i CI. Odtwórz submoduły dla wybranego SHA w niezależnym checkoutcie. Wprowadź tylko uzgodnione poprawki. Przed commitem lub pushem wykonaj kontrolę tożsamości repozytorium.
+Sprawdź stan i CI PR #45 oraz PR #42 oddzielnie. Odtwórz 43 bezpośrednie submoduły dla wybranego SHA w niezależnym checkoutcie. Zgłoś ograniczenia rekurencyjnych zależności. Wprowadź tylko uzgodnione poprawki. Przed commitem lub pushem wykonaj kontrolę tożsamości repozytorium.
 
 Warunek zakończenia: Raport dla dokładnego SHA z wynikiem checkoutu, testów i listą otwartych blokad.
 

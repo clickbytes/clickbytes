@@ -7,37 +7,56 @@
       "manifest": "physics/_worktree-archive-20261211/manifest.json",
       "files_sha256_verified": 1083,
       "bytes": 162911544,
-      "status": "verified-local"
+      "status": "verified-local",
+      "manifest_entries_verified": 1083,
+      "total_bytes_verified": 162911544,
+      "missing_files": 0,
+      "hash_or_size_mismatches": 0
     },
     "pruned_worktrees": {
       "status": "historical-clean-runs-sources-removed",
       "count": 24,
-      "branches_deleted": false
+      "branches_deleted": false,
+      "additional_checkout_paths": 2,
+      "removed_candidate_paths_verified_absent": 26
     },
     "active_truth_worktrees": [
       {
         "path": "physics/TRUTH",
         "head": "50643db7d8650d2089e5938e7fe93232dffb29ef",
         "branch": "work/hwr-integration",
-        "status": "dirty-preserve"
+        "tracked_changes": 11,
+        "untracked": 119,
+        "staged": 0,
+        "remote_head_matches": true,
+        "status": "preserve; package hashes consistent; conflicts with alternate astro snapshot"
       },
       {
         "path": "physics/TRUTH-astro",
         "head": "9ba532e740af546a7ff101d69bacc2f96a7a132f",
-        "branch": null,
-        "status": "dirty-detached-preserve"
+        "branch": "work/hwr-astro-propagation",
+        "tracked_changes": 3,
+        "untracked": 10,
+        "remote_head_matches": true,
+        "status": "preserve; local freeze hashes consistent; differs from TRUTH"
       },
       {
         "path": "physics/truth-hwr-sources",
         "head": "fd136de",
         "branch": "work/hwr-source-capture",
-        "status": "dirty-preserve"
+        "staged": 48,
+        "staged_and_modified": 7,
+        "untracked": 56,
+        "remote_branch_exists": false,
+        "status": "preserve; stale partial index; do not publish"
       },
       {
         "path": "physics/truth-next-controls",
         "head": "4495a5a",
         "branch": null,
-        "status": "dirty-detached-preserve"
+        "untracked": 9,
+        "ancestor_of_origin_main": true,
+        "status": "preserve-local; source terms prohibit redistribution"
       }
     ],
     "integration": {
@@ -177,7 +196,8 @@
       "owner": "agent dokumentacji",
       "scope": "physics/ALIGNMENT.md, lab/CONCLUSIONS.md, AVED i PR #42",
       "action": "Zweryfikuj wersję AVED, aktualny wynik porównania SMASH i status otwartych pytań. Porównaj opublikowane gałęzie SEED, SEED-G i dessert z wersjami przypiętymi w integracji.",
-      "done_when": "Każda rozbieżność ma źródło i decyzję: świadome przypięcie, poprawka albo otwarte pytanie."
+      "done_when": "Każda rozbieżność ma źródło i decyzję: świadome przypięcie, poprawka albo otwarte pytanie.",
+      "status": "separate PR #42 analysis from PR #45 pin review"
     },
     {
       "id": "V",
@@ -187,8 +207,8 @@
         "A"
       ],
       "owner": "integrator",
-      "scope": "osobny checkout integracyjny",
-      "action": "Sprawdź aktualny stan PR #42 i CI. Odtwórz submoduły dla wybranego SHA w niezależnym checkoutcie. Wprowadź tylko uzgodnione poprawki. Przed commitem lub pushem wykonaj kontrolę tożsamości repozytorium.",
+      "scope": "independent integration checkout; PR #45 for project pins, PR #42 separately for lab/physics",
+      "action": "Check status and CI for PR #45 and PR #42 separately. Reproduce 43 direct submodules at pinned SHAs. Report nested-recursion limits. Apply only agreed fixes. Run repository identity guard before commit or push.",
       "done_when": "Raport dla dokładnego SHA z wynikiem checkoutu, testów i listą otwartych blokad."
     },
     {
@@ -224,5 +244,18 @@
       "action": "Porównaj rejestr z inwentarzem początkowym. Sprawdź submoduły oraz odtworzenie przykładowego wyniku z archiwum.",
       "done_when": "Raport końcowy podaje usunięte i zachowane ścieżki, przyczyny blokad, zdalne SHA i lokalizacje manifestów."
     }
-  ]
+  ],
+  "task_status": {
+    "I": "partial; current worktrees inventoried, historical paths verified absent",
+    "C": "done for the 26 listed paths; status snapshots preserved",
+    "R": "verified; all 1083 archived files match size and SHA-256",
+    "S": "partial; source snapshots present but no publishable complete package from source worktree",
+    "H": "blocked; two divergent valid astro snapshots need owner selection; restricted P-0034 remains local",
+    "P": "43/43 direct pins and domains mapping verified; recursive graph incomplete",
+    "A": "partial; PR42 separated from PR45; documentation consistency review remains",
+    "V": "partial; PR45 updated and open; PR42 separate; recursive graph incomplete",
+    "Q": "blocked for remaining active worktrees",
+    "D": "historical cleanup complete for 24 TRUTH + 2 auxiliary paths",
+    "Z": "partial; archive integrity and direct submodules verified; active snapshots unresolved"
+  }
 }
