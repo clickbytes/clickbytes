@@ -302,9 +302,9 @@
 
                                      ],
                       "owner":  "koordynator",
-                      "scope":  "lab, physics i powiÃ„â€¦zane katalogi robocze",
-                      "action":  "OdÃ…â€ºwieÃ…Â¼ inwentarz. Grupuj po git-common-dir, takÃ…Â¼e dla zagnieÃ…Â¼dÃ…Â¼onych repozytoriÃƒÂ³w i submoduÃ…â€šÃƒÂ³w. Dla kaÃ…Â¼dej Ã…â€ºcieÃ…Â¼ki zapisz HEAD, gaÃ…â€šÃ„â€¦Ã…Âº, blokadÃ„â„¢, status, ignorowane pliki i potwierdzony zdalny ref zawierajÃ„â€¦cy HEAD.",
-                      "done_when":  "KaÃ…Â¼dy zarejestrowany worktree ma dokÃ…â€šadnie jeden wpis. Nowe katalogi otrzymujÃ„â€¦ osobny przydziaÃ…â€š."
+                      "scope":  "lab, physics i powiÃƒâ€žÃ¢â‚¬Â¦zane katalogi robocze",
+                      "action":  "OdÃƒâ€¦Ã¢â‚¬ÂºwieÃƒâ€¦Ã‚Â¼ inwentarz. Grupuj po git-common-dir, takÃƒâ€¦Ã‚Â¼e dla zagnieÃƒâ€¦Ã‚Â¼dÃƒâ€¦Ã‚Â¼onych repozytoriÃƒÆ’Ã‚Â³w i submoduÃƒâ€¦Ã¢â‚¬Å¡ÃƒÆ’Ã‚Â³w. Dla kaÃƒâ€¦Ã‚Â¼dej Ãƒâ€¦Ã¢â‚¬ÂºcieÃƒâ€¦Ã‚Â¼ki zapisz HEAD, gaÃƒâ€¦Ã¢â‚¬Å¡Ãƒâ€žÃ¢â‚¬Â¦Ãƒâ€¦Ã‚Âº, blokadÃƒâ€žÃ¢â€žÂ¢, status, ignorowane pliki i potwierdzony zdalny ref zawierajÃƒâ€žÃ¢â‚¬Â¦cy HEAD.",
+                      "done_when":  "KaÃƒâ€¦Ã‚Â¼dy zarejestrowany worktree ma dokÃƒâ€¦Ã¢â‚¬Å¡adnie jeden wpis. Nowe katalogi otrzymujÃƒâ€žÃ¢â‚¬Â¦ osobny przydziaÃƒâ€¦Ã¢â‚¬Å¡."
                   },
                   {
                       "id":  "C",
@@ -314,7 +314,7 @@
                       "owner":  "agent Git",
                       "scope":  "clean",
                       "action":  "Review any remaining candidate checkout. Identify active processes and separate caches from research data. The historical PR #42 checkout is no longer needed for integration; preserve any current local work.",
-                      "done_when":  "Lista kandydatÃƒÂ³w zawiera SHA, dowÃƒÂ³d publikacji i spis wszystkiego, co zniknie."
+                      "done_when":  "Lista kandydatÃƒÆ’Ã‚Â³w zawiera SHA, dowÃƒÆ’Ã‚Â³d publikacji i spis wszystkiego, co zniknie."
                   },
                   {
                       "id":  "R",
@@ -323,18 +323,18 @@
                                      ],
                       "owner":  "agent danych",
                       "scope":  "runs",
-                      "action":  "Dla jednego worktree policz bajty i SHA-256 kaÃ…Â¼dego ignorowanego wyniku. ZnajdÃ…Âº drugÃ„â€¦ kopiÃ„â„¢ lub skopiuj do lokalnego archiwum poza usuwanym drzewem. Zachowaj Ã…â€ºcieÃ…Â¼ki wzglÃ„â„¢dne. PorÃƒÂ³wnaj manifesty i wykonaj prÃƒÂ³bÃ„â„¢ odczytu.",
-                      "done_when":  "KaÃ…Â¼dy wynik ma zweryfikowanÃ„â€¦ kopiÃ„â„¢. Zmienny lub nieczytelny plik blokuje tylko ten katalog."
+                      "action":  "Dla jednego worktree policz bajty i SHA-256 kaÃƒâ€¦Ã‚Â¼dego ignorowanego wyniku. ZnajdÃƒâ€¦Ã‚Âº drugÃƒâ€žÃ¢â‚¬Â¦ kopiÃƒâ€žÃ¢â€žÂ¢ lub skopiuj do lokalnego archiwum poza usuwanym drzewem. Zachowaj Ãƒâ€¦Ã¢â‚¬ÂºcieÃƒâ€¦Ã‚Â¼ki wzglÃƒâ€žÃ¢â€žÂ¢dne. PorÃƒÆ’Ã‚Â³wnaj manifesty i wykonaj prÃƒÆ’Ã‚Â³bÃƒâ€žÃ¢â€žÂ¢ odczytu.",
+                      "done_when":  "KaÃƒâ€¦Ã‚Â¼dy wynik ma zweryfikowanÃƒâ€žÃ¢â‚¬Â¦ kopiÃƒâ€žÃ¢â€žÂ¢. Zmienny lub nieczytelny plik blokuje tylko ten katalog."
                   },
                   {
                       "id":  "S",
                       "depends_on":  [
                                          "I"
                                      ],
-                      "owner":  "agent Ã…ÂºrÃƒÂ³deÃ…â€š",
+                      "owner":  "agent Ãƒâ€¦Ã‚ÂºrÃƒÆ’Ã‚Â³deÃƒâ€¦Ã¢â‚¬Å¡",
                       "scope":  "sources",
-                      "action":  "Zabezpiecz odpowiedzi P-0032 i P-0037 wraz z metadanymi. PowiÃ„â€¦Ã…Â¼ pliki z protokoÃ…â€šem i potwierdÃ…Âº zgodnoÃ…â€ºÃ„â€¡ bajtÃƒÂ³w lokalnej kopii.",
-                      "done_when":  "Odtwarzalny lokalny zestaw z manifestem. Dane objÃ„â„¢te ograniczeniami pozostajÃ„â€¦ lokalne."
+                      "action":  "Zabezpiecz odpowiedzi P-0032 i P-0037 wraz z metadanymi. PowiÃƒâ€žÃ¢â‚¬Â¦Ãƒâ€¦Ã‚Â¼ pliki z protokoÃƒâ€¦Ã¢â‚¬Å¡em i potwierdÃƒâ€¦Ã‚Âº zgodnoÃƒâ€¦Ã¢â‚¬ÂºÃƒâ€žÃ¢â‚¬Â¡ bajtÃƒÆ’Ã‚Â³w lokalnej kopii.",
+                      "done_when":  "Odtwarzalny lokalny zestaw z manifestem. Dane objÃƒâ€žÃ¢â€žÂ¢te ograniczeniami pozostajÃƒâ€žÃ¢â‚¬Â¦ lokalne."
                   },
                   {
                       "id":  "H",
@@ -343,18 +343,18 @@
                                      ],
                       "owner":  "agent TRUTH",
                       "scope":  "active",
-                      "action":  "Rozdziel prace astro, Gaia, integracjÃ„â„¢ HWR i P-0034. Dla Gaia wyznacz zakoÃ…â€žczonÃ„â€¦ partiÃ„â„¢ z jej producentem. SprawdÃ…Âº wejÃ…â€ºcia weryfikatora package.json, pilot-input.json i pilot-propagation.json. Uruchom testy na dokÃ…â€šadnym commicie.",
-                      "done_when":  "KaÃ…Â¼da partia ma wynik testÃƒÂ³w i ref albo jawny brak wejÃ…â€ºcia. P-0034 ma lokalnÃ„â€¦ kopiÃ„â„¢ zgodnÃ„â€¦ z zasadami Ã…ÂºrÃƒÂ³dÃ…â€ša."
+                      "action":  "Rozdziel prace astro, Gaia, integracjÃƒâ€žÃ¢â€žÂ¢ HWR i P-0034. Dla Gaia wyznacz zakoÃƒâ€¦Ã¢â‚¬Å¾czonÃƒâ€žÃ¢â‚¬Â¦ partiÃƒâ€žÃ¢â€žÂ¢ z jej producentem. SprawdÃƒâ€¦Ã‚Âº wejÃƒâ€¦Ã¢â‚¬Âºcia weryfikatora package.json, pilot-input.json i pilot-propagation.json. Uruchom testy na dokÃƒâ€¦Ã¢â‚¬Å¡adnym commicie.",
+                      "done_when":  "KaÃƒâ€¦Ã‚Â¼da partia ma wynik testÃƒÆ’Ã‚Â³w i ref albo jawny brak wejÃƒâ€¦Ã¢â‚¬Âºcia. P-0034 ma lokalnÃƒâ€žÃ¢â‚¬Â¦ kopiÃƒâ€žÃ¢â€žÂ¢ zgodnÃƒâ€žÃ¢â‚¬Â¦ z zasadami Ãƒâ€¦Ã‚ÂºrÃƒÆ’Ã‚Â³dÃƒâ€¦Ã¢â‚¬Å¡a."
                   },
                   {
                       "id":  "P",
                       "depends_on":  [
                                          "I"
                                      ],
-                      "owner":  "agent submoduÃ…â€šÃƒÂ³w",
+                      "owner":  "agent submoduÃƒâ€¦Ã¢â‚¬Å¡ÃƒÆ’Ã‚Â³w",
                       "scope":  "canonical + local oraz domains.json",
                       "action":  "Compare domains.json, .gitmodules and gitlinks on current main. Confirm all 47 SHAs, classify 27 local pin differences, inspect time-will-tell and MIDDLE-GROUND-FEVER dependencies, and preserve local projects.",
-                      "done_when":  "Tabela projekt Ã¢â€ â€™ Ã…â€ºcieÃ…Â¼ka Ã¢â€ â€™ URL Ã¢â€ â€™ SHA Ã¢â€ â€™ wynik. Osobno lista projektÃƒÂ³w lokalnych. Bez tworzenia repozytoriÃƒÂ³w."
+                      "done_when":  "Tabela projekt ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ Ãƒâ€¦Ã¢â‚¬ÂºcieÃƒâ€¦Ã‚Â¼ka ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ URL ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ SHA ÃƒÂ¢Ã¢â‚¬Â Ã¢â‚¬â„¢ wynik. Osobno lista projektÃƒÆ’Ã‚Â³w lokalnych. Bez tworzenia repozytoriÃƒÆ’Ã‚Â³w."
                   },
                   {
                       "id":  "A",
@@ -363,8 +363,8 @@
                                      ],
                       "owner":  "agent dokumentacji",
                       "scope":  "physics/ALIGNMENT.md, lab/CONCLUSIONS.md, AVED and current project pins",
-                      "action":  "Zweryfikuj wersjÃ„â„¢ AVED, aktualny wynik porÃƒÂ³wnania SMASH i status otwartych pytaÃ…â€ž. PorÃƒÂ³wnaj opublikowane gaÃ…â€šÃ„â„¢zie SEED, SEED-G i dessert z wersjami przypiÃ„â„¢tymi w integracji.",
-                      "done_when":  "KaÃ…Â¼da rozbieÃ…Â¼noÃ…â€ºÃ„â€¡ ma Ã…ÂºrÃƒÂ³dÃ…â€šo i decyzjÃ„â„¢: Ã…â€ºwiadome przypiÃ„â„¢cie, poprawka albo otwarte pytanie.",
+                      "action":  "Zweryfikuj wersjÃƒâ€žÃ¢â€žÂ¢ AVED, aktualny wynik porÃƒÆ’Ã‚Â³wnania SMASH i status otwartych pytaÃƒâ€¦Ã¢â‚¬Å¾. PorÃƒÆ’Ã‚Â³wnaj opublikowane gaÃƒâ€¦Ã¢â‚¬Å¡Ãƒâ€žÃ¢â€žÂ¢zie SEED, SEED-G i dessert z wersjami przypiÃƒâ€žÃ¢â€žÂ¢tymi w integracji.",
+                      "done_when":  "KaÃƒâ€¦Ã‚Â¼da rozbieÃƒâ€¦Ã‚Â¼noÃƒâ€¦Ã¢â‚¬ÂºÃƒâ€žÃ¢â‚¬Â¡ ma Ãƒâ€¦Ã‚ÂºrÃƒÆ’Ã‚Â³dÃƒâ€¦Ã¢â‚¬Å¡o i decyzjÃƒâ€žÃ¢â€žÂ¢: Ãƒâ€¦Ã¢â‚¬Âºwiadome przypiÃƒâ€žÃ¢â€žÂ¢cie, poprawka albo otwarte pytanie.",
                       "status":  "partial; review remaining documentary/pin discrepancies"
                   },
                   {
@@ -377,7 +377,7 @@
                       "owner":  "integrator",
                       "scope":  "current main and separate active TRUTH worktrees",
                       "action":  "Confirm remote main and CI. Reproduce 47 direct submodules at the selected SHA. Report recursive dependency limits. Apply only agreed fixes and run repository identity guard before writes.",
-                      "done_when":  "Raport dla dokÃ…â€šadnego SHA z wynikiem checkoutu, testÃƒÂ³w i listÃ„â€¦ otwartych blokad."
+                      "done_when":  "Raport dla dokÃƒâ€¦Ã¢â‚¬Å¡adnego SHA z wynikiem checkoutu, testÃƒÆ’Ã‚Â³w i listÃƒâ€žÃ¢â‚¬Â¦ otwartych blokad."
                   },
                   {
                       "id":  "Q",
@@ -388,9 +388,9 @@
                                          "V"
                                      ],
                       "owner":  "koordynator",
-                      "scope":  "wyÃ…â€šÃ„â€¦cznie lista kandydatÃƒÂ³w",
-                      "action":  "Zbierz wyniki per katalog. Przedstaw wÃ…â€šaÃ…â€ºcicielowi peÃ…â€šne Ã…â€ºcieÃ…Â¼ki, odzyskiwalny SHA i miejsce kopii danych. Oznacz zachowaj, gotowy lub zablokowany.",
-                      "done_when":  "Zatwierdzona imienna lista katalogÃƒÂ³w do usuniÃ„â„¢cia. Brak decyzji oznacza pozostawienie katalogu."
+                      "scope":  "wyÃƒâ€¦Ã¢â‚¬Å¡Ãƒâ€žÃ¢â‚¬Â¦cznie lista kandydatÃƒÆ’Ã‚Â³w",
+                      "action":  "Zbierz wyniki per katalog. Przedstaw wÃƒâ€¦Ã¢â‚¬Å¡aÃƒâ€¦Ã¢â‚¬Âºcicielowi peÃƒâ€¦Ã¢â‚¬Å¡ne Ãƒâ€¦Ã¢â‚¬ÂºcieÃƒâ€¦Ã‚Â¼ki, odzyskiwalny SHA i miejsce kopii danych. Oznacz zachowaj, gotowy lub zablokowany.",
+                      "done_when":  "Zatwierdzona imienna lista katalogÃƒÆ’Ã‚Â³w do usuniÃƒâ€žÃ¢â€žÂ¢cia. Brak decyzji oznacza pozostawienie katalogu."
                   },
                   {
                       "id":  "D",
@@ -398,9 +398,9 @@
                                          "Q"
                                      ],
                       "owner":  "jeden operator Git",
-                      "scope":  "tylko zatwierdzone Ã…â€ºcieÃ…Â¼ki",
-                      "action":  "TuÃ…Â¼ przed operacjÃ„â€¦ powtÃƒÂ³rz kontrolÃ„â„¢ HEAD, statusu, ignorowanych plikÃƒÂ³w i kopii. UsuÃ…â€ž przez git worktree remove z repozytorium wÃ…â€šaÃ…â€ºciciela. Przy odmowie Git lub zmianie stanu zatrzymaj ten element. Bez force, usuwania gaÃ…â€šÃ„â„¢zi i rÃ„â„¢cznego kasowania katalogÃƒÂ³w.",
-                      "done_when":  "Ponowny worktree list potwierdza zakres. Kanoniczne Ã…â€ºcieÃ…Â¼ki i zachowane katalogi nadal dziaÃ…â€šajÃ„â€¦."
+                      "scope":  "tylko zatwierdzone Ãƒâ€¦Ã¢â‚¬ÂºcieÃƒâ€¦Ã‚Â¼ki",
+                      "action":  "TuÃƒâ€¦Ã‚Â¼ przed operacjÃƒâ€žÃ¢â‚¬Â¦ powtÃƒÆ’Ã‚Â³rz kontrolÃƒâ€žÃ¢â€žÂ¢ HEAD, statusu, ignorowanych plikÃƒÆ’Ã‚Â³w i kopii. UsuÃƒâ€¦Ã¢â‚¬Å¾ przez git worktree remove z repozytorium wÃƒâ€¦Ã¢â‚¬Å¡aÃƒâ€¦Ã¢â‚¬Âºciciela. Przy odmowie Git lub zmianie stanu zatrzymaj ten element. Bez force, usuwania gaÃƒâ€¦Ã¢â‚¬Å¡Ãƒâ€žÃ¢â€žÂ¢zi i rÃƒâ€žÃ¢â€žÂ¢cznego kasowania katalogÃƒÆ’Ã‚Â³w.",
+                      "done_when":  "Ponowny worktree list potwierdza zakres. Kanoniczne Ãƒâ€¦Ã¢â‚¬ÂºcieÃƒâ€¦Ã‚Â¼ki i zachowane katalogi nadal dziaÃƒâ€¦Ã¢â‚¬Å¡ajÃƒâ€žÃ¢â‚¬Â¦."
                   },
                   {
                       "id":  "Z",
@@ -409,8 +409,8 @@
                                      ],
                       "owner":  "koordynator",
                       "scope":  "lab i physics",
-                      "action":  "PorÃƒÂ³wnaj rejestr z inwentarzem poczÃ„â€¦tkowym. SprawdÃ…Âº submoduÃ…â€šy oraz odtworzenie przykÃ…â€šadowego wyniku z archiwum.",
-                      "done_when":  "Raport koÃ…â€žcowy podaje usuniÃ„â„¢te i zachowane Ã…â€ºcieÃ…Â¼ki, przyczyny blokad, zdalne SHA i lokalizacje manifestÃƒÂ³w."
+                      "action":  "PorÃƒÆ’Ã‚Â³wnaj rejestr z inwentarzem poczÃƒâ€žÃ¢â‚¬Â¦tkowym. SprawdÃƒâ€¦Ã‚Âº submoduÃƒâ€¦Ã¢â‚¬Å¡y oraz odtworzenie przykÃƒâ€¦Ã¢â‚¬Å¡adowego wyniku z archiwum.",
+                      "done_when":  "Raport koÃƒâ€¦Ã¢â‚¬Å¾cowy podaje usuniÃƒâ€žÃ¢â€žÂ¢te i zachowane Ãƒâ€¦Ã¢â‚¬ÂºcieÃƒâ€¦Ã‚Â¼ki, przyczyny blokad, zdalne SHA i lokalizacje manifestÃƒÆ’Ã‚Â³w."
                   }
               ],
     "task_status":  {
@@ -427,7 +427,7 @@
                         "Z":  "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
                     },
     "audit_updated_utc":  "2026-12-11T19:43:23.5127496Z",
-    "root_head":  "13c8cbbc36d84523d915b64846f5c1af323b0656",
+    "root_head":  "9015f28d9b81b3e55e1d8ada72837a98f37aa2ef",
     "workspace_risk_policy":  {
                                   "source":  "_work/audits/submodule-pin-audit.json",
                                   "source_root_head":  "ec9962edb646bb758d191507ebf500780c55de87",
@@ -1128,5 +1128,91 @@
                                       "depth":  "D1",
                                       "reason":  "clean checkout at parent pin"
                                   }
-                              ]
+                              ],
+    "unmerged_branch_reviews":  [
+                                    {
+                                        "repository":  "physics/SEED",
+                                        "branch":  "test-protocol-todo",
+                                        "base":  "master",
+                                        "branch_head":  "83bb856316002f5ccd5479a1004a2fc154c4afa0",
+                                        "ahead":  1,
+                                        "behind":  9,
+                                        "working_tree":  "clean",
+                                        "pr":  "none",
+                                        "ci":  "no Actions run found",
+                                        "merge_preview":  "clean",
+                                        "blocker":  "one zero-byte experiment-output file",
+                                        "next":  "Review empty artifact; if intentional, open PR against master and run repository checks."
+                                    },
+                                    {
+                                        "repository":  "physics/dessert",
+                                        "branch":  "big-unknown",
+                                        "base":  "main",
+                                        "branch_head":  "81789b50aebfd56a7cdd445c9676792376217fdf",
+                                        "ahead":  21,
+                                        "behind":  2,
+                                        "working_tree":  "clean",
+                                        "pr":  "none",
+                                        "ci":  "no Actions run found",
+                                        "merge_preview":  "conflicts: OWNER.md, STATUS.md, decisions/README.md, P13 README.md and study.toml",
+                                        "blocker":  "conflict resolution plus broad science/data change (111 paths)",
+                                        "next":  "Review each conflict and datasets; then prepare PR with reproducibility checks."
+                                    },
+                                    {
+                                        "repository":  "physics/mass-confusion",
+                                        "branch":  "version/0.1",
+                                        "base":  "main",
+                                        "branch_head":  "d734e64 (remote; checkout 9cdc541 is two commits behind branch)",
+                                        "ahead":  53,
+                                        "behind":  9,
+                                        "working_tree":  "one local permission-only change",
+                                        "pr":  "none",
+                                        "ci":  "no checks for branch SHA; main checks pass",
+                                        "merge_preview":  "not authoritative: cached origin/main was stale",
+                                        "blocker":  "refresh refs; review 45 paths, research provenance and three nested submodule pins",
+                                        "next":  "Refresh local refs, inspect branch diff, run documented python build.py --test, then prepare PR."
+                                    },
+                                    {
+                                        "repository":  "physics/PRISM",
+                                        "branch":  "research/R02-source-audit",
+                                        "base":  "main",
+                                        "branch_head":  "25d95b1",
+                                        "ahead":  9,
+                                        "behind":  4,
+                                        "working_tree":  "clean",
+                                        "pr":  "none",
+                                        "ci":  "no workflow/checks found",
+                                        "merge_preview":  "local clean preview used stale base; recheck after fetch",
+                                        "blocker":  "R02 physical input covariance remains explicitly blocked; 65 paths include frozen raw data",
+                                        "next":  "Review raw data/provenance and preserve blocked scientific status; refresh merge preview before PR."
+                                    },
+                                    {
+                                        "repository":  "origins/recurrent-abiogenesis-supplement",
+                                        "branch":  "version/v0.3",
+                                        "base":  "main",
+                                        "branch_head":  "f04e7422acd7155e80c25ea7332ce6bfac5e29cf",
+                                        "ahead":  8,
+                                        "behind":  9,
+                                        "working_tree":  "206 local entries (15 modified, 191 untracked)",
+                                        "pr":  "none",
+                                        "ci":  "exact branch HEAD passed Dec 2",
+                                        "merge_preview":  "add/add conflicts: AGENTS.md, CLAUDE.md",
+                                        "blocker":  "v0.3 explicitly not release-ready; scientific closure outstanding; local work not in branch",
+                                        "next":  "Preserve local research separately; resolve conflict and complete release/scientific gates before merge."
+                                    },
+                                    {
+                                        "repository":  "origins/fate-of-carbon",
+                                        "branch":  "research/supplement-review",
+                                        "base":  "main",
+                                        "branch_head":  "c3cae0d",
+                                        "ahead":  2,
+                                        "behind":  20,
+                                        "working_tree":  "7 local entries (2 modified, 5 untracked)",
+                                        "pr":  "none",
+                                        "ci":  "exact branch HEAD passed Dec 4",
+                                        "merge_preview":  "conflicts: IDS.txt, README.md, TODO.md, build/BRIEF.md, tasks/T-0023.md",
+                                        "blocker":  "preregistered protocol gates and identity mismatch; local tools/docs excluded from branch CI",
+                                        "next":  "Retain preregistration constraints; review conflicts and local tools separately before PR."
+                                    }
+                                ]
 }

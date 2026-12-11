@@ -23,6 +23,21 @@ Suma i przypisania repozytoriów są zapisane w `workspace_risk_summary` i `work
 
 Graf jest migawką audytu. Odśwież go po zmianie checkoutów, pinów, gałęzi lub stanu lokalnego; nie interpretuj jego daty jako stanu bieżącego bez ponownego odczytu Git.
 
+### Audyt gałęzi wyprzedzających default branch
+
+Sprawdzono gałęzie bez PR wskazane w audycie pinów. Wyniki porównania i blokady są również zapisane w polu `unmerged_branch_reviews` grafu JSON. „Ahead/behind” odnosi się do default branch; w repozytorium SEED jest nim `master`.
+
+| Repozytorium / gałąź | Ahead / behind | Kontrola scalania i pracy | Następny krok |
+| --- | ---: | --- | --- |
+| SEED `test-protocol-todo` | 1 / 9 | Brak konfliktu; brak CI; jeden pusty plik wyniku | Sprawdzić pusty artefakt, potem PR do `master` i kontrole repozytorium. |
+| dessert `big-unknown` | 21 / 2 | Konflikty w 5 plikach rejestrowych/studium; 111 zmienionych ścieżek | Rozwiązać konflikty, przejrzeć dane i odtwarzalność przed PR. |
+| mass-confusion `version/0.1` | 53 / 9 | Zdalna gałąź wyprzedza lokalny checkout o 2 commity; lokalny default był nieaktualny | Odświeżyć refy, audytować 45 ścieżek i zagnieżdżone piny, uruchomić udokumentowane testy. |
+| PRISM `research/R02-source-audit` | 9 / 4 | Brak workflow CI; dane R01 i diagnostyka R02; kowariancja fizyczna nadal zablokowana | Sprawdzić provenance; zachować jawny stan BLOCKED; ponowić próbę scalania na świeżym base. |
+| recurrent-abiogenesis-supplement `version/v0.3` | 8 / 9 | Konflikty `AGENTS.md` i `CLAUDE.md`; 238 ścieżek; checkout ma 206 lokalnych zmian; CI HEAD przeszedł | Oddzielić i zachować pracę lokalną; domknąć kryteria naukowe/release przed scaleniem. |
+| fate-of-carbon `research/supplement-review` | 2 / 20 | Konflikty w 5 plikach; lokalne narzędzia nie należą do branch CI; CI HEAD przeszedł | Zachować prerejestrację, sprawdzić konflikty i lokalne narzędzia osobno. |
+
+W chwili audytu nie było PR dla żadnej z tych gałęzi. Czysty merge-preview nie jest sam w sobie akceptacją naukową; preview oparty na nieaktualnym default ref jest nieważny i trzeba go wykonać ponownie. Nie wykonuj automatycznego merge ani nie publikuj lokalnych, niezatwierdzonych plików w ramach PR z istniejącego branch-head.
+
 Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po usunięciu zbędnych worktree. Początkowy audyt obejmował 7 czystych kandydatów, 19 katalogów z ignorowanymi danymi i aktywne prace TRUTH. Wykonane sprzątanie usunęło te zatwierdzone wcześniej czyste/run/source worktree; pliki ignorowane zebrano w lokalnym archiwum. Aktualny stan wykonania i wyjątki zapisuje sekcja poniżej oraz `WORKTREE-GRAPH.json`. Nie należy traktować historycznych ścieżek jako nadal istniejących.
 
 ## Stan wykonania (2026-12-11, odświeżono po merge)
