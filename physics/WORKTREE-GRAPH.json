@@ -426,8 +426,8 @@
                         "D":  "historical cleanup complete for 24 TRUTH + 2 auxiliary paths; current extra BABE clone remains",
                         "Z":  "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
                     },
-    "audit_updated_utc":  "2026-12-11T20:00:19Z",
-    "root_head":  "d5a218497567d25a2da8944f5a6100e1d1820fd0",
+    "audit_updated_utc":  "2026-12-11T20:10:25Z",
+    "root_head":  "e71fcdc04cb38e30a6e88f658cb465aec455a180",
     "workspace_risk_policy":  {
                                   "source":  "_work/audits/submodule-pin-audit.json",
                                   "source_root_head":  "ec9962edb646bb758d191507ebf500780c55de87",
@@ -1166,15 +1166,17 @@
                                         "repository":  "physics/mass-confusion",
                                         "branch":  "version/0.1",
                                         "base":  "main",
-                                        "branch_head":  "d734e64 (remote; checkout 9cdc541 is two commits behind branch)",
-                                        "ahead":  53,
-                                        "behind":  9,
-                                        "working_tree":  "one local permission-only change",
-                                        "pr":  "none",
-                                        "ci":  "no checks for branch SHA; main checks pass",
-                                        "merge_preview":  "not authoritative: cached origin/main was stale",
-                                        "blocker":  "refresh refs; review 45 paths, research provenance and three nested submodule pins",
-                                        "next":  "Refresh local refs, inspect branch diff, run documented python build.py --test, then prepare PR."
+                                        "branch_head":  "59bc84de35a9c646997f0bd9f4d3a5ad689e907a",
+                                        "ahead":  54,
+                                        "behind":  0,
+                                        "working_tree":  "canonical checkout has one local permission-only change; separate review worktree has the merge commit",
+                                        "review_worktree":  "_work/mass-confusion-review-20261211 at 59bc84d; three nested submodules initialized; no content changes; removal refused while submodules are present",
+                                        "pr":  "#8 draft",
+                                        "status":  "draft-release-gate",
+                                        "ci":  "all CI jobs passed on 59bc84d",
+                                        "merge_preview":  "clean after merging current main into version/0.1; two rename conflicts resolved",
+                                        "blocker":  "Version 0.1 remains Unreleased with zero closed iterations; author decisions are open",
+                                        "next":  "Keep PR draft; close the version under project release rules after its iteration and author gates are complete."
                                     },
                                     {
                                         "repository":  "physics/PRISM",
