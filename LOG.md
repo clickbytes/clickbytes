@@ -2,6 +2,12 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-11: campaign 003 — characteristic rigidity and criticality audit
+
+- [T03 pencil candidate](physics/campaign-2026-12-11/T03-PENCIL-RESULT.md): replace radial analyticity by scaled derivative limits, use finite Hermitian pencil reference and analytic increment obstruction; explicit escape controls. Conditional link to classical property L; no general D1-077 closure.
+- [H01 criticality audit](physics/campaign-2026-12-11/H01-CRITICALITY-RESULT.md): regular free-scale vs fixed-scale rank, active-face Schur curvature and smooth V3 matrix controls. AVED C-0058 already identifies degenerate zeros and local approximation; new control does not refute that scoped claim. No physical RG/matching run.
+- [Frozen protocol](physics/campaign-2026-12-11/CAMPAIGN-003-PROTOCOL.md), 27 executed symbolic/numerical checks archived; [state](physics/campaign-2026-12-11/state.json). All changes lab-side on main; no upstream releases. 0/53 closed, pending full source gates and review.
+
 ## 2026-12-11: campaign 002 — finite-spectrum no-go extension and QCD scenario envelope
 
 - [T03 multiband candidate](physics/campaign-2026-12-11/T03-MULTIBAND-RESULT.md): analytic conical branch rigidity plus finite periodic spectrum obstruction, arbitrary finite number of bands subject to explicit assumptions. [Protocol](physics/campaign-2026-12-11/T03-MULTIBAND-PROTOCOL.md), ten grouped executed controls, code and stdout archived. No independent review, upstream gate, novelty or D1-077 closure asserted.
