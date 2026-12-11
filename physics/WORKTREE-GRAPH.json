@@ -94,7 +94,18 @@
       "local_heads_differ_from_parent_pins": 27,
       "dirty_submodule_checkouts": 6,
       "pin_audit": "_work/audits/submodule-pin-audit.json",
-      "recursive_graph": "incomplete-after-repeated-nested-expansion-and-index-lock; bounded-audit-needed"
+      "recursive_graph": "incomplete-after-repeated-nested-expansion-and-index-lock; bounded-audit-needed",
+      "local_upstream_comparison": {
+        "ahead_of_upstream": 0,
+        "at_upstream_sha": 5,
+        "behind_upstream": 17,
+        "behind_range_commits": [
+          1,
+          69
+        ],
+        "no_tracking_upstream_but_head_reachable_from_cached_remote_ref": 5,
+        "warning": "remote-tracking refs were not fetched during this audit; confirm freshness and default branch before pin changes"
+      }
     },
     "global_root": {
       "head": "eb8a67baed8474fb22b0aaa17bc6fec760f14045",
