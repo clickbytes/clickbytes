@@ -1,0 +1,1622 @@
+{
+  "schema": "clickbytes-master-research-graph/1",
+  "date": "2026-12-11",
+  "purpose": "Coordination DAG for physics and related scientific research; not a model genealogy or physical implication graph.",
+  "status": "proposed",
+  "base_lab_commit": "46b2f9f7583ac8313536c12af0ffa0b21d34ce5d",
+  "mutation_policy": {
+    "max_depth": 6,
+    "actual_model_depth": "1+max(parent depth); evidence/review/scheduling edges do not mutate a model",
+    "reset_forbidden": true
+  },
+  "gates": {
+    "usable_artifact": "A reviewed deliverable suitable for the dependent task; a scoped negative result may be usable if it provides the required control or constraint. Missing, invalid or blocked prerequisites cannot be substituted.",
+    "reviewed_outcome": "A reviewed positive, negative, narrowed, inconclusive or documented blocked outcome; downstream work must adapt scope and cannot claim missing evidence."
+  },
+  "states": [
+    "planned",
+    "ready",
+    "running",
+    "review",
+    "closed_positive",
+    "closed_negative",
+    "closed_inconclusive",
+    "blocked",
+    "parked",
+    "superseded"
+  ],
+  "waves": [
+    {
+      "wave": 0,
+      "title": "Freeze evidence and work ownership"
+    },
+    {
+      "wave": 1,
+      "title": "Parallel baseline and proof reproduction"
+    },
+    {
+      "wave": 2,
+      "title": "First independent verifications"
+    },
+    {
+      "wave": 3,
+      "title": "Bounded domain extensions and interfaces"
+    },
+    {
+      "wave": 4,
+      "title": "Cross-scale and physical consistency"
+    },
+    {
+      "wave": 5,
+      "title": "Cross-programme discriminators"
+    },
+    {
+      "wave": 6,
+      "title": "Independent review and consolidation"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "L00",
+      "wave": 0,
+      "lane": "core",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [],
+      "title": "Freeze the campaign manifest",
+      "task": "Read the lab audit, ALIGNMENT, QUEUE, CONSISTENCY and current upstream records. Pin revisions and identify shared evidence, existing tasks, author decisions and local-only work.",
+      "deliverable": "Versioned inventory of questions, source hashes, evidence owners, duplicate keys and blocked items; reconcile branch state before opening tasks.",
+      "stop": "No silent promotion of old findings; missing or inaccessible sources remain explicitly blocked.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "T01",
+      "wave": 1,
+      "lane": "time",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Reproduce the existing no-go",
+      "task": "AUDIT-A1: inspect D1-074/082/127 and D1-077; independently derive half-trace and analytic premises, replay the existing exact tests.",
+      "deliverable": "Reproduction report with assumptions and minimal proof; classify any discrepancy.",
+      "stop": "Do not generalize if the source proof or model conventions cannot be reproduced.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "T02",
+      "wave": 1,
+      "lane": "time",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Reproduce the two other proof candidates",
+      "task": "AUDIT-A2/A3: reproduce D5-009 Pauli support counting and D1-002 Jacobi integral; distinguish restricted readings and path-based clocks.",
+      "deliverable": "Two separate proof audits, positive and negative controls.",
+      "stop": "Do not treat clock period counting as the Jacobi-time estimator or the selected readings as all tensor factorizations.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "H01",
+      "wave": 1,
+      "lane": "foundation",
+      "owner": "clickbytes/SEED",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Freeze the four criticality formulations",
+      "task": "Reconcile F1-end, F2-end, tangency and AVED V2/V3; classify each sealed row by assumptions and input scheme. Read ALIGNMENT section 8 before repeating old work.",
+      "deliverable": "Definition and prediction ledger with top-mass scheme, matching, α_s, loop order and precise thresholds.",
+      "stop": "No silent changes to sealed rows or adoption of O4. Keep owner's choices separate.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "O01",
+      "wave": 1,
+      "lane": "time",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Audit exact equivalences and physical postulates",
+      "task": "Extract D3/O6, E6 family, O4 and O5; separate transformations of all fields from new physical couplings; distinguish local/global closure and causal structure.",
+      "deliverable": "Invariant/observable table and unresolved assumptions. Author decision packet for O4/O5 if still open.",
+      "stop": "A common scale is not evidence for evolving mass ratios; no arbitrary curvature removal.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "I01",
+      "wave": 1,
+      "lane": "information",
+      "owner": "clickbytes/MATTER",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Freeze provenance and representation contract",
+      "task": "Reuse MATTER's existing ledger and C-0033; coordinate with SEED-G and PRISM on state identity, source IDs, equivalence, loss and covariance; avoid a new core.",
+      "deliverable": "Minimal interchange schema and two verified round-trip fixtures.",
+      "stop": "Do not count duplicate measurements, imported proofs or different names for identical models as new evidence.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "P01",
+      "wave": 1,
+      "lane": "information",
+      "owner": "clickbytes/PRISM",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Finish PRISM R00",
+      "task": "Read AGENTS, ROADMAP, protocol and pinned modules; integrate validated research-boilerplate or record a compatible migration; verify environment and licences.",
+      "deliverable": "Reproducible CPU environment, record validation, source ledger, frozen R01 fixture and data split.",
+      "stop": "Do not claim solver or data validation from documentation. Use actual source covariance or mark unavailable.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "G01",
+      "wave": 1,
+      "lane": "observation",
+      "owner": "clickbytes/GERG",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Freeze M31 reconstruction audit",
+      "task": "Read C-0024, C-0062/64/67/69 and source records; freeze footprint, selection, gas/dust model, line-component rules and external validation split.",
+      "deliverable": "Dataset manifest and baseline reproducing the declared 45-cell comparison.",
+      "stop": "No post hoc component selection presented as blinded evidence.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "R01",
+      "wave": 1,
+      "lane": "observation",
+      "owner": "clickbytes/TRUTH",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Establish acquisition and calibration baselines",
+      "task": "Reproduce archival extraction and synthetic line recovery; separate source, instrument response, noise and processing; match photons, time and aperture.",
+      "deliverable": "Forward observation contract, independent injected fixtures, uncertainty budget and matched-resource benchmark.",
+      "stop": "No FTL claim, no performance gain from a changed resource budget.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "B01",
+      "wave": 1,
+      "lane": "matter",
+      "owner": "clickbytes/BABE",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Align typed matter regimes",
+      "task": "Read BABE 8D+F, NICEIL seven domains and FRACTALS state contract; distinguish particle/state/population and actual scale; define missing/inapplicable values.",
+      "deliverable": "Typed transition and conservation contract for one small nuclear/atomic case.",
+      "stop": "No additional spacetime dimension from the number of descriptors; no exact microscopic recovery from a coarse state.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "C01",
+      "wave": 1,
+      "lane": "observation",
+      "owner": "clickbytes/ASAP",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Freeze the inverse-time question",
+      "task": "Read INVERSE-TIME, RADIAL-TOMOGRAPHY and I-0003/I-0004; identify age, formation, cosmology, transport and selection variables.",
+      "deliverable": "Baseline and explicit equivalent histories; identify independent observables needed.",
+      "stop": "Age-only or redshift-only recovery cannot be assumed.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "F01",
+      "wave": 1,
+      "lane": "matter",
+      "owner": "clickbytes/FRACTALS",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Freeze R00 and engineering P00",
+      "task": "Read MASTER_SPEC, STATE_8D, SCALE_BRIDGES, ENGINE, BENCHMARKS and existing graph; verify CPU build and planned interfaces before CUDA.",
+      "deliverable": "One CPU-only reference work package, unit/conservation tests, explicit error metric and resource cap.",
+      "stop": "No performance or research result before implementation; do not force fractal morphology.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "A01",
+      "wave": 1,
+      "lane": "origins",
+      "owner": "clickbytes/recurrent-abiogenesis",
+      "dependencies": [
+        {
+          "id": "L00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Map the independent origins evidence",
+      "task": "Coordinate fate-of-carbon, half-life-3, lifeform-wannabies and supplement; identify the measured unit, source independence, what is missing and which steps could falsify the hypothesis.",
+      "deliverable": "Pinned evidence table separating a vessel measurement, material provenance, organization and independently arising lineage.",
+      "stop": "No natural independent origin inferred from age, morphology or laboratory analogy alone.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "T03",
+      "wave": 2,
+      "lane": "time",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "T01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Review the proposed analytic generalization",
+      "task": "Read lab UNIVERSAL-CLOCK-NO-GO.md; independent adversary checks entire continuation, identity theorem, complex simple root, normalization and witness. Literature search across walks and periodic dispersions.",
+      "deliverable": "Accept, narrow or reject the exact candidate; reproduce D1-127 as special case and continuum/degenerate escape controls; reserve upstream ID only through normal workflow.",
+      "stop": "No claim of priority from a failed search; D1-077 stays open unless its entire stated class is settled.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "T04",
+      "wave": 2,
+      "lane": "time",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "T02",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Assess publishable scope of D5-009 and D1-002",
+      "task": "Compare subsystem-locality literature and duality counterexamples; derive numerical path-clock sensitivity with endpoint/turning-point controls; separate two manuscript questions.",
+      "deliverable": "Independent verification and literature ledger for each candidate; classify known, reformulation or potentially new.",
+      "stop": "Reject claims extending to all quantum subsystem choices or all physical clocks.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "H02",
+      "wave": 2,
+      "lane": "foundation",
+      "owner": "clickbytes/dessert",
+      "dependencies": [
+        {
+          "id": "H01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Resolve remaining matching and threshold dependencies",
+      "task": "Check ALIGNMENT §8: matching discrepancy explained in kind, four-loop treatment and local patches may remain. Reproduce published benchmark at identical scheme/inputs; inspect owner's local branch only with access.",
+      "deliverable": "Validated transfer/matching artifact with numeric tolerance, loop order and discrepancy budget; or explicitly scoped failure report. Deliver patch to owner rather than overwrite local work.",
+      "stop": "Do not repeat closed P18/P17 searches without new evidence. No unlanded patch silently used as released result.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "V01",
+      "wave": 2,
+      "lane": "foundation",
+      "owner": "clickbytes/AVED",
+      "dependencies": [
+        {
+          "id": "H01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Freeze and reproduce V2 prediction baseline",
+      "task": "Read H-001 v1, C-0059, seals and addenda, lab PLAN and relevant tasks. Independently reproduce a small set of central-input slow-roll points; verify what is shared between solvers.",
+      "deliverable": "Pinned baseline, uncertainty/assumption ledger, independent reference or documented discrepancy; read full relevant sources.",
+      "stop": "A grid is not a global uncertainty envelope. Keep predictions and subsequent addenda immutable.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "P02",
+      "wave": 2,
+      "lane": "information",
+      "owner": "clickbytes/PRISM",
+      "dependencies": [
+        {
+          "id": "P01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Execute R01 QCD nullspace pilot",
+      "task": "Use research/R01-qcd/PROTOCOL.md: analytic and finite-difference Jacobians, SVD, kaon contrast, nonlinear residual, duplicate row, uncertainty controls. Keep toy and physical inputs separate.",
+      "deliverable": "Reproducible matrices, scripts, rank checks, null vector, source uncertainty and verdict; baseline 4→5 rank only as toy result until real inputs.",
+      "stop": "No fake zeros, no empirical identification from measured kaon mass alone, no proof of a new mechanism.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "I02",
+      "wave": 2,
+      "lane": "information",
+      "owner": "clickbytes/SEED-G",
+      "dependencies": [
+        {
+          "id": "I01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Validate typed relation graph Q-0002/3",
+      "task": "Freeze bounded corpus and oracle; reproduce provenance of historical candidate/decoder, reject analogy treated as derivation and shared-source duplication.",
+      "deliverable": "Validated relation classifications, known failure cases and decoder input ledger.",
+      "stop": "Do not infer a single root from graph connectivity or a shorter formula.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "M02",
+      "wave": 2,
+      "lane": "information",
+      "owner": "clickbytes/MATTER",
+      "dependencies": [
+        {
+          "id": "I01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test indistinguishable states and loss",
+      "task": "Reproduce C-0033 and selected lab cases; use declared observations, independent oracle and loss ledger; compare ordinary relational database/graph baseline.",
+      "deliverable": "At least two scoped cross-domain benchmark cases and explicit lower-bound/ambiguity result.",
+      "stop": "Do not label external solver results as operations of MATTER's core.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "G02",
+      "wave": 2,
+      "lane": "observation",
+      "owner": "clickbytes/GERG",
+      "dependencies": [
+        {
+          "id": "G01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test the gas-depth ambiguity",
+      "task": "Freeze alternative component assignment and kinematic models before testing; independent tracer/region where available; compare uncertainty and out-of-sample residuals.",
+      "deliverable": "Per-region identifiable/ambiguous map, quantified sensitivity to component rules, external test or BLOCKED.",
+      "stop": "No unique M31 depth where alternative components remain indistinguishable.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "B02",
+      "wave": 2,
+      "lane": "matter",
+      "owner": "clickbytes/NICEIL",
+      "dependencies": [
+        {
+          "id": "B01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Resolve fit provenance and nuclear response",
+      "task": "Use Q-0006/I-0003 and FRDM2012/HFB-24 sources; audit exact fit membership before predictive tests; select an independent benchmark or retain descriptive result.",
+      "deliverable": "Nuclear sensitivity interface, explicit source/fit membership and validity; conditional error model.",
+      "stop": "Do not relabel descriptive coverage as independent prediction; no invented mass-table membership.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "F02",
+      "wave": 2,
+      "lane": "matter",
+      "owner": "clickbytes/FRACTALS",
+      "dependencies": [
+        {
+          "id": "F01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Implement the smallest CPU control",
+      "task": "Run a local conservation-aware reference with refinement, restriction/prolongation and time-step convergence; record the actual P00/P01 gates.",
+      "deliverable": "CPU FP64 tests, conservation ledger, error vs refinement and benchmark artifacts.",
+      "stop": "No GPU speedup claim or cross-scale extrapolation without parity and error controls.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "C02",
+      "wave": 2,
+      "lane": "observation",
+      "owner": "clickbytes/ASAP",
+      "dependencies": [
+        {
+          "id": "C01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Reproduce age-only counterexamples",
+      "task": "Reproduce source histories and known nulls, distinguish cosmological redshift and peculiar/gravitational shifts; test conditional age recovery with geometry.",
+      "deliverable": "Explicit synthetic counterexamples and model-dependent identifiable observables.",
+      "stop": "No universal center, extent or age estimator from tracer ages alone.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "A02",
+      "wave": 2,
+      "lane": "origins",
+      "owner": "clickbytes/FORMULA-OF-LIFE",
+      "dependencies": [
+        {
+          "id": "A01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test the reproduction threshold",
+      "task": "Use R=r q τ, birth-death controls, founder influx, saturation and closed-setting definitions; coordinate origins-of-organization. Predeclare a measurable unit and drive-cut conditions.",
+      "deliverable": "Independent simulation/reproduction and feasible measurement design; retain near-threshold ambiguity.",
+      "stop": "No assertion of self-maintenance from external supply; no transfer of this threshold to fundamental physics.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "T05",
+      "wave": 3,
+      "lane": "time",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "T03",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "T01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Map the remaining D1-077 escape classes",
+      "task": "Take the reviewed outcome, including negative result; catalogue non-entire mass, multiband, nonconical, discrete masses and approximate laws. Choose one class with justified physics and preregister it.",
+      "deliverable": "One proof/counterexample or bounded failed search; exact versus approximate common-rate test.",
+      "stop": "Do not re-run the excluded class, do not claim all finite-range walks excluded.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "O02",
+      "wave": 3,
+      "lane": "time",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "O01",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "T03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Reconcile clock, energy and causal structure",
+      "task": "Use reviewed clock results only in their scope; compare D3 and O6 with equivalence-principle constraints and photon/vacuum curvature counterexamples.",
+      "deliverable": "Commuting observation diagram, one explicit distinguishable alternative or proof of equivalence within scope.",
+      "stop": "No emergence of causal structure from common scale alone; no adoption of postulates without owner decision.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "H03",
+      "wave": 3,
+      "lane": "foundation",
+      "owner": "clickbytes/AVED",
+      "dependencies": [
+        {
+          "id": "H02",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "V01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test the two-field valley and prescriptions",
+      "task": "Independent two-field effective potential/matching check, V2 conditions, field-dependent scales, higher-order effects, trans-Planckian running sensitivity; read appropriate published references.",
+      "deliverable": "Updated gate report and conditional prediction covariance, without altering seal; state which conclusions fail under matched alternatives.",
+      "stop": "If matching/gates fail, stop the dependent prediction chain, publish discrepancy.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "H04",
+      "wave": 3,
+      "lane": "foundation",
+      "owner": "clickbytes/SEED",
+      "dependencies": [
+        {
+          "id": "H01",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "H02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Re-evaluate independent parameter reduction",
+      "task": "Use matching report if applicable; distinguish independent constraints from redundant endpoint conditions; compare multiple-root/known models; count hidden decoder parameters.",
+      "deliverable": "Scoped parameter count, rank/uncertainty analysis and explicit still-undecided predictions.",
+      "stop": "No independent prediction from two equations that constrain the same combination; no global SEED claim.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "P03",
+      "wave": 3,
+      "lane": "information",
+      "owner": "clickbytes/PRISM",
+      "dependencies": [
+        {
+          "id": "P02",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "B02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Execute R02–R05 by domain",
+      "task": "Fermion RG sensitivities, nuclear binding, clock ratios and composition/EEP response. Use physical inputs only when fit membership, scheme and uncertainties are documented; otherwise stay toy or blocked.",
+      "deliverable": "Separate domain Jacobians, nuisance and covariance manifests, known-rank controls and physically valid scope.",
+      "stop": "Do not assemble a global Fisher matrix from inconsistent schemes or unknown shared covariance.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "G03",
+      "wave": 3,
+      "lane": "observation",
+      "owner": "clickbytes/TRUTH",
+      "dependencies": [
+        {
+          "id": "G02",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "R01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Design a discriminating observation",
+      "task": "GERG identifies ambiguous cells; TRUTH compares independent tracer, resolution, signal/noise and calibration at matched cost. Distinguish proposed instrument from existing archived data.",
+      "deliverable": "A feasible experiment/observation design with predicted contrasts, uncertainties and failure condition; if no independent data, label planned.",
+      "stop": "No new instrument claim from simulations; causal null unchanged.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "B03",
+      "wave": 3,
+      "lane": "matter",
+      "owner": "clickbytes/BABE",
+      "dependencies": [
+        {
+          "id": "B01",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "B02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Test one regime transition",
+      "task": "Use a sourced small case, e.g. carbon decay population or binding benchmark; track energy/charge/baryon bookkeeping and convergence with NICEIL. Use baseline where predictive nuclear inputs are unavailable.",
+      "deliverable": "One independently checked cross-regime interface and loss/validity ledger.",
+      "stop": "Do not infer early galaxy formation from a local Newtonian parcel model.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "F03",
+      "wave": 3,
+      "lane": "matter",
+      "owner": "clickbytes/FRACTALS",
+      "dependencies": [
+        {
+          "id": "F02",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "M02",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "B01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test information-preserving coarse graining",
+      "task": "Compare fine and coarse states with fixed observables, conditional ensemble refinement, conservation and error. Import a verified BABE/NICEIL fixture only if available.",
+      "deliverable": "Scale-bridge benchmark with error vs resolution and ordinary non-fractal controls.",
+      "stop": "A hierarchy or tree data structure is not evidence of physical self-similarity.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "I03",
+      "wave": 3,
+      "lane": "information",
+      "owner": "clickbytes/MATTER",
+      "dependencies": [
+        {
+          "id": "I02",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "M02",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Unify provenance interfaces, not theories",
+      "task": "Bridge SEED-G typed derivations and MATTER observations; test equivariance, source deduplication and exact equivalence vs finite-data blindness; no unnecessary shared core changes.",
+      "deliverable": "Working bounded exchange adapter and negative cases, compared to straightforward baseline.",
+      "stop": "Do not force all projects into one representation when loss or assumptions differ.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "A03",
+      "wave": 3,
+      "lane": "origins",
+      "owner": "clickbytes/origins-of-organization",
+      "dependencies": [
+        {
+          "id": "A02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Choose a controlled organization measurement",
+      "task": "Use candidate threshold and evidence gaps to design a transport/chemistry test with independent carbon or lineage provenance, not a search for a preferred answer.",
+      "deliverable": "Preregistered simulation or feasible experimental packet with independent comparator.",
+      "stop": "No claim of origin without observing the required lineage-level event.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "Q03",
+      "wave": 3,
+      "lane": "observation",
+      "owner": "clickbytes/quasars",
+      "dependencies": [
+        {
+          "id": "C02",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "B02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Constrain early black-hole scenario assumptions",
+      "task": "Compare BABE C-0017 and quasar fuel/lifetime results; specify Eddington, seed mass, duty cycle and selection priors; reproduce known growth controls.",
+      "deliverable": "Scope of excluded and allowed histories; identify data required to distinguish alternatives.",
+      "stop": "No inference of bounce, white hole or information recovery from a luminous phase.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "T06",
+      "wave": 4,
+      "lane": "time",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "T05",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "O02",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "B03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Test composite energy and universal clock rates",
+      "task": "Use D1-073/100-series and D5-012 scope; compare rest/inertial/gravitational internal-energy operators, bound energy and stress with photon countercontrol. Do not equate classical trace with all gravity.",
+      "deliverable": "One scoped composite model, exact calculation or counterexample, independently checked.",
+      "stop": "If the rate is assumed in the model, mark it as input rather than derived universality.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "H05",
+      "wave": 4,
+      "lane": "foundation",
+      "owner": "clickbytes/AVED",
+      "dependencies": [
+        {
+          "id": "H03",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "H04",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Test V3 generalization and predictive robustness",
+      "task": "Compare smooth residents with same tangency but different potentials, quantify c0/μ* and extra dependence; propagate matching and model uncertainties to joint n_s,r,running.",
+      "deliverable": "Independent prediction envelope or counterexample, comparison with sealed assumptions and future measurement.",
+      "stop": "A failure narrows or refutes only the tested V2/V3 claim; do not postdict the data.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "P04",
+      "wave": 4,
+      "lane": "information",
+      "owner": "clickbytes/PRISM",
+      "dependencies": [
+        {
+          "id": "P03",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "I03",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Execute R06–R09 on aligned observables",
+      "task": "Propagate joint covariance, separate physical gauge directions, compare scale-dependent identifiability at fixed metric/budget, design measurements via conditional information gain and null simulations.",
+      "deliverable": "Joint information analysis and held-out selection benchmark; report rank, absolute information, prior sensitivity and cost separately.",
+      "stop": "Fisher entropy rank is not a monotone total-information measure or physical spacetime dimension.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "O04",
+      "wave": 4,
+      "lane": "foundation",
+      "owner": "clickbytes/mass-confusion",
+      "dependencies": [
+        {
+          "id": "O02",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "P03",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "H04",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "C02",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test one relative-scale anomaly",
+      "task": "Select one bounded model (neutron lifetime, recombination or another registered question); compare known alternative explanations, clock/EEP/BBN/CMB and applicable nuisance constraints.",
+      "deliverable": "One falsifiable model with calibrated likelihood or known/out-of-reach verdict; independent data needed explicitly.",
+      "stop": "No simultaneous solution to multiple paradoxes inferred from a freely varying mass function.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "C04",
+      "wave": 4,
+      "lane": "observation",
+      "owner": "clickbytes/ASAP",
+      "dependencies": [
+        {
+          "id": "C02",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "G03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Test conditional reconstruction and spectroscopy",
+      "task": "Combine formation/selection prior and independent tracers; involve ASAP-SPACE-FINGERPRINTS as a synthetic instrument benchmark only after its forward model is validated. Compare redshift-only, environment-only and joint model.",
+      "deliverable": "Held-out reconstruction/calibration result, distinguish archival real data from mock atlas.",
+      "stop": "No claim of oxygen as life detection or unobserved present-state certainty.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "F04",
+      "wave": 4,
+      "lane": "matter",
+      "owner": "clickbytes/FRACTALS",
+      "dependencies": [
+        {
+          "id": "F03",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "P03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Test actual multiscale laws",
+      "task": "Compare ordinary RG/crossovers, finite-size effects, QCD energy correlators and matched observations; use real covariance where available; test log-periodic alternatives with null/search controls.",
+      "deliverable": "Scale-flow baseline, statistically calibrated comparison and explicit regime limits.",
+      "stop": "No fractality of geometry inferred from jet correlation exponents or a visual pattern.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "N04",
+      "wave": 4,
+      "lane": "infrastructure",
+      "owner": "clickbytes/NOVA-X",
+      "dependencies": [
+        {
+          "id": "F03",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "P03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Benchmark only an identified bottleneck",
+      "task": "Optional NOVA/NOVA-X, SENSILICA or other systems support: profile actual CPU baseline, compare task-specific backend at matched fidelity, including adapters, overhead, memory and reproducibility.",
+      "deliverable": "Measured resource/fidelity table; no new backend unless it improves a specified metric.",
+      "stop": "Do not change physical assumptions or divert research for architecture novelty. Skip if no bottleneck.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "T07",
+      "wave": 4,
+      "lane": "time",
+      "owner": "clickbytes/time-will-tell",
+      "dependencies": [
+        {
+          "id": "T04",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "O02",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Scope the quantum-randomness question",
+      "task": "Conditional on owner adoption: distinguish hidden phase models, contextuality, measurement, Bell constraints and selection of single outcomes; use Time Matters results as limited controls.",
+      "deliverable": "Explicit testable model or documented reason to park; no new postulate assumed.",
+      "stop": "Do not claim Bell violation explained or definite outcomes selected by subsystem locality.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "X01",
+      "wave": 5,
+      "lane": "synthesis",
+      "owner": "clickbytes/PRISM",
+      "dependencies": [
+        {
+          "id": "T06",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "O04",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "P04",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Cross-domain clock and scale identifiability",
+      "task": "Compare admissible energy-coupling and relative-scale models with clock, mass ratio and EEP constraints. Use exact quotient only when proved, and separate nuisance blind directions.",
+      "deliverable": "Independent discriminating observable or no-identification theorem/negative result within a declared class.",
+      "stop": "A shared numerical correlation is not a physical common cause.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "X02",
+      "wave": 5,
+      "lane": "synthesis",
+      "owner": "clickbytes/SEED",
+      "dependencies": [
+        {
+          "id": "H05",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "H04",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "P04",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test minimal shared mechanisms R10",
+      "task": "Compare common criticality/flavour mechanism with known FN/modular/portal and independent-sector baselines. Account for all continuous, discrete and decoder choices; reserve validation before selection.",
+      "deliverable": "Independent prediction or negative compression result; record which part of H05 is usable.",
+      "stop": "Do not replace an excluded criticality model by fitted terms without new lineage and cost.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "X03",
+      "wave": 5,
+      "lane": "synthesis",
+      "owner": "clickbytes/TRUTH",
+      "dependencies": [
+        {
+          "id": "G03",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "C04",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "P04",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Cross-domain experiment selection",
+      "task": "Use physical observation maps and uncertainty to choose one feasible discrimination test; compare information gain vs random/cheapest and matched-resource acquisition.",
+      "deliverable": "One frozen proposal with expected contrast, required precision, validation plan and feasible owner; or explicit impossibility.",
+      "stop": "No unverified material or detector provides new information outside the light cone.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "X04",
+      "wave": 5,
+      "lane": "synthesis",
+      "owner": "clickbytes/FRACTALS",
+      "dependencies": [
+        {
+          "id": "F04",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "B03",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test a conservation-aware 8D+F bridge",
+      "task": "Import only validated interfaces and one scale law or a negative control; compare ordinary non-fractal coarse graining to candidate scaling, with fixed observables and loss.",
+      "deliverable": "Scoped CPU benchmark, independent check and rejected/retained model record.",
+      "stop": "Do not claim universal eight-dimensional physics or galaxy-to-quark exact simulation.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "X05",
+      "wave": 5,
+      "lane": "origins",
+      "owner": "clickbytes/FORMULA-OF-LIFE",
+      "dependencies": [
+        {
+          "id": "A03",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "A02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Close a bounded organization question",
+      "task": "Combine validated threshold/control with actual independent evidence if available; otherwise state required experiment and identifiability limits. No proof of abiogenesis from simulation.",
+      "deliverable": "Evidence or negative/blocked verdict, preserved history and one next falsifiable question.",
+      "stop": "Do not treat lack of data as a measured absence or a prediction as detection.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "Z01",
+      "wave": 6,
+      "lane": "review",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "T03",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "T04",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "T05",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "T06",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Independent mathematical manuscript review",
+      "task": "Review AUDIT-A1/A2/A3 independently, include explicit assumptions and counterexamples, verified novelty search and reproducible proofs. Separate manuscripts; author decides publication.",
+      "deliverable": "Submission-ready scoped draft or reject/narrow decision; no claim of journal acceptance.",
+      "stop": "Do not delay a finished proof manuscript for unrelated unification.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "Z02",
+      "wave": 6,
+      "lane": "review",
+      "owner": "clickbytes/AVED",
+      "dependencies": [
+        {
+          "id": "H05",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "X02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Conditional prediction paper decision",
+      "task": "Review AUDIT-A4: align definitions, validate uncertainty and matching, cite seals and addenda, distinguish prediction from measured confirmation; owner approval.",
+      "deliverable": "Reproducible draft or negative report with decisive future observables.",
+      "stop": "Do not claim a discovered axion, solved vacuum energy or confirmed inflation model.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "Z03",
+      "wave": 6,
+      "lane": "review",
+      "owner": "clickbytes/GERG",
+      "dependencies": [
+        {
+          "id": "G03",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "X03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Observation-led paper decision",
+      "task": "Review AUDIT-A5 on independent data, calibrated uncertainty, component ambiguity and selection; document all inaccessible inputs.",
+      "deliverable": "Scoped data-driven draft or clearly limited negative reconstruction result.",
+      "stop": "No unique 3D map from unresolved projections.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    },
+    {
+      "id": "Z04",
+      "wave": 6,
+      "lane": "review",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "X01",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "X02",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "X03",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "X04",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "X05",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Consolidate cross-programme research",
+      "task": "Review AUDIT-A6, dependency/evidence duplicates and failures. Assess each hypothesis independently and queue only the best remaining discriminators. No global proof from aggregate progress.",
+      "deliverable": "Dated campaign report with owner handoffs, resolved and blocked tasks, fixed-roadmap completion and candidate next graph.",
+      "stop": "Do not make the review queue a physical proof. Negative results count; blocked nodes stay visibly blocked.",
+      "stage": "planned",
+      "upstream_claim_status": "unchanged"
+    }
+  ],
+  "edges": [
+    {
+      "from": "L00",
+      "to": "T01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "T02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "H01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "O01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "I01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "P01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "G01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "R01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "B01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "C01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "F01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "L00",
+      "to": "A01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "T01",
+      "to": "T03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "T02",
+      "to": "T04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "H01",
+      "to": "H02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "H01",
+      "to": "V01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "P01",
+      "to": "P02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "I01",
+      "to": "I02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "I01",
+      "to": "M02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "G01",
+      "to": "G02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "B01",
+      "to": "B02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "F01",
+      "to": "F02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "C01",
+      "to": "C02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "A01",
+      "to": "A02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "T03",
+      "to": "T05",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "T01",
+      "to": "T05",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "O01",
+      "to": "O02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "T03",
+      "to": "O02",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "H02",
+      "to": "H03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "V01",
+      "to": "H03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "H01",
+      "to": "H04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "H02",
+      "to": "H04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "P02",
+      "to": "P03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "B02",
+      "to": "P03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "G02",
+      "to": "G03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "R01",
+      "to": "G03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "B01",
+      "to": "B03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "B02",
+      "to": "B03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "F02",
+      "to": "F03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "M02",
+      "to": "F03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "B01",
+      "to": "F03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "I02",
+      "to": "I03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "M02",
+      "to": "I03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "A02",
+      "to": "A03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "C02",
+      "to": "Q03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "B02",
+      "to": "Q03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "T05",
+      "to": "T06",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "O02",
+      "to": "T06",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "B03",
+      "to": "T06",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "H03",
+      "to": "H05",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "H04",
+      "to": "H05",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "P03",
+      "to": "P04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "I03",
+      "to": "P04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "O02",
+      "to": "O04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "P03",
+      "to": "O04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "H04",
+      "to": "O04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "C02",
+      "to": "O04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "C02",
+      "to": "C04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "G03",
+      "to": "C04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "F03",
+      "to": "F04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "P03",
+      "to": "F04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "F03",
+      "to": "N04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "P03",
+      "to": "N04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "T04",
+      "to": "T07",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "O02",
+      "to": "T07",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "T06",
+      "to": "X01",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "O04",
+      "to": "X01",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "P04",
+      "to": "X01",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "H05",
+      "to": "X02",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "H04",
+      "to": "X02",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "P04",
+      "to": "X02",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "G03",
+      "to": "X03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "C04",
+      "to": "X03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "P04",
+      "to": "X03",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "F04",
+      "to": "X04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "B03",
+      "to": "X04",
+      "gate": "usable_artifact"
+    },
+    {
+      "from": "A03",
+      "to": "X05",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "A02",
+      "to": "X05",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "T03",
+      "to": "Z01",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "T04",
+      "to": "Z01",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "T05",
+      "to": "Z01",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "T06",
+      "to": "Z01",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "H05",
+      "to": "Z02",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "X02",
+      "to": "Z02",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "G03",
+      "to": "Z03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "X03",
+      "to": "Z03",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "X01",
+      "to": "Z04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "X02",
+      "to": "Z04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "X03",
+      "to": "Z04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "X04",
+      "to": "Z04",
+      "gate": "reviewed_outcome"
+    },
+    {
+      "from": "X05",
+      "to": "Z04",
+      "gate": "reviewed_outcome"
+    }
+  ]
+}

@@ -135,6 +135,8 @@ Suggested order: A1 first, because it is a bounded proof that can be reviewed wi
 
 ## 9. Action for the next agents
 
+The proposed cross-programme execution queue is recorded in [MASTER_GRAPH_PLAN.md](MASTER_GRAPH_PLAN.md) with its [machine-readable graph](MASTER_GRAPH.json). It does not replace the authoritative upstream records.
+
 Read the exact source records and applicable AGENTS instructions, verify current pins and unresolved issues, and open one bounded task per candidate. Do not change any upstream hypothesis, status, seal or evidence. The no-go candidate must first receive an independent mathematical audit and literature search, then enter the Time Matters registry through its normal process. Avoid treating this lab note as a proof of priority. Do not report a passed test unless it was run; distinguish a repository's recorded test results from a new rerun.
 
 The important result of this audit is not that a grand unified theory has been completed. It is the identification of concrete, falsifiable questions and a possible broader mathematical obstruction already adjacent to a rigorous result. The full programme remains open.
