@@ -224,7 +224,7 @@
     {
       "id": "tooling",
       "title": "Documents and AI tooling",
-      "scope": "MD2, the document format for humans and AI context, and its forks.",
+      "scope": "Document formats and tooling for human and AI context, including MD2, parsers, context preparation, instruction syntax, and publication.",
       "repos": [
         {
           "name": "md-squared",
@@ -255,6 +255,11 @@
           "name": "clickbytes.github.io",
           "path": "tooling/clickbytes.github.io",
           "role": "publication infrastructure for the laboratory"
+        },
+        {
+          "name": "prompt-syntax-operators",
+          "path": "tooling/prompt-operators",
+          "role": "syntax for instruction operators"
         }
       ]
     },
@@ -272,11 +277,6 @@
           "name": "model-context-language",
           "path": "lab/model-context-language",
           "role": "context representation for language models"
-        },
-        {
-          "name": "prompt-syntax-operators",
-          "path": "tooling/prompt-operators",
-          "role": "syntax for instruction operators"
         },
         {
           "name": "LINKZ",
