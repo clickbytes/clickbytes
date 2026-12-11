@@ -5,7 +5,7 @@ Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po
 ## Stan wykonania (2026-12-11, odświeżono po merge)
 
 - PR #45 i PR #42 mają stan `MERGED`; ostatni test stanu PR: #45 scalony 18:33:55 UTC, #42 scalony 18:34:48 UTC. Nie ma już otwartych integracyjnych PR-ów do tych zmian.
-- Główny rejestr obejmuje 47 zainicjalizowanych submodułów, a `domains.json` i `.gitmodules` przechodzą walidację. Migawka pinów na root `main` `ec9962e` wykazała 27 lokalnych HEAD różniących się od gitlinków rodzica i 6 checkoutów ze zmianami plików. Szczegóły: `_work/audits/submodule-pin-audit.json`.
+- Główny rejestr obejmuje 47 zainicjalizowanych submodułów, a `domains.json` i `.gitmodules` przechodzą walidację. Migawka pinów na root `main` `13c8cbb` wykazała 27 lokalnych HEAD różniących się od gitlinków rodzica i 6 checkoutów ze zmianami plików. Szczegóły: `_work/audits/submodule-pin-audit.json`.
 - Po pobraniu origin refs 21 z tych HEAD-ów jest za default branchem; 6 branch-headów wyprzedza default branch i nie ma PR-ów: SEED (1 commit, default `master`), dessert (21), mass-confusion (51), recurrent-abiogenesis-supplement (8), fate-of-carbon (2) i PRISM (9). Trzy mają lokalne zmiany plików. Supplement obejmuje 238 zmienionych ścieżek i ponad 452 tys. dodanych linii, dlatego wymaga osobnego przeglądu.
 - Zarchiwizowano i zweryfikowano SHA-256 dla 1 083 ignorowanych plików (162 911 544 bajty). Manifest: `physics/_worktree-archive-20261211/manifest.json`. Archiwum pozostaje lokalne.
 - Historyczne 24 clean/run/source worktree TRUTH oraz dwa dodatkowe checkouty zostały usunięte z pierwotnych ścieżek; gałęzi nie usuwano. Trzy aktywne drzewa TRUTH przeniesiono jako worktree pod `_work/physics/TRUTH/`; kanoniczne `physics/TRUTH` pozostało na miejscu.
@@ -13,6 +13,7 @@ Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po
 - `truth-next-controls` zawiera 9 lokalnych plików P-0034 objętych ograniczeniami źródłowymi; nie publikować ani nie kopiować ich do zdalnego repo.
 - Root `D:/Git` ma lokalne zmiany gitlinków i dane. Zachowuj je; nie używaj reset/checkout/clean do uzgodnienia pinów. `computation/aipu-fabric` jest lokalnym, świeżym checkoutem bez commita, jeszcze poza rejestrem publicznych submodułów.
 - Dwie kontrolowane poprawki układu opublikowano: `adda358` przenosi workflow FRACTALS z `physics/fractsls` do `computation/FRACTALS-workflow` i poprawia właściciela `prompt-operators`; `1ff91c4` synchronizuje Master Graph; `eb8a67b` zapisuje raporty podobieństwa wątków. Wszystkie trzy są na zdalnym `main`.
+- Po potwierdzeniu czystości i zawartości w default branch usunięto cztery tymczasowe worktree (`merge-lab-42`, `merge-published-dessert`, `merge-published-quasars`, `merge-published-seed`) bez kasowania branchy. Czysty niezależny klon integracyjny `b66b473` przeniesiono do `_archive/merged-integrations/integration-final`; dirty worktree audytu `8b6ab90` pozostał zachowany.
 
 ### Następne kroki i blokady
 

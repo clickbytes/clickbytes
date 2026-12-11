@@ -18,7 +18,14 @@
       "count": 24,
       "branches_deleted": false,
       "additional_checkout_paths": 2,
-      "removed_candidate_paths_verified_absent": 26
+      "removed_candidate_paths_verified_absent": 26,
+      "additional_clean_integration_worktrees_removed": 4,
+      "removed_paths_verified_absent": [
+        "_work/merge-lab-42",
+        "_work/merge-published-dessert",
+        "_work/merge-published-quasars",
+        "_work/merge-published-seed"
+      ]
     },
     "active_truth_worktrees": [
       {
@@ -194,14 +201,22 @@
       "fetch_failures": 0
     },
     "global_root": {
-      "head": "ec9962edb646bb758d191507ebf500780c55de87",
+      "head": "13c8cbbc36d84523d915b64846f5c1af323b0656",
       "branch": "main",
       "status": "dirty-preserve",
       "local_pin_mismatches": 27,
       "dirty_submodules": 6,
       "unregistered_local_repo": "computation/aipu-fabric"
     },
-    "completion": "partial; direct registry verified; six branch-only updates, 27 gitlink differences, local changes, and recursive audit remain"
+    "completion": "partial; direct registry verified; six branch-only updates, 27 gitlink differences, local changes, and recursive audit remain",
+    "archived_integrations": [
+      {
+        "path": "_archive/merged-integrations/integration-final",
+        "head": "b66b473f3730c94a5e84cb686373fdd20350a147",
+        "branch": "integration/projects-20261211",
+        "status": "clean; HEAD is an ancestor of origin/main"
+      }
+    ]
   },
   "groups": {
     "active": [
@@ -254,7 +269,7 @@
       "physics/truth-next-proxy"
     ],
     "integration_checkout": [
-      "_work/integration-final"
+      "_archive/merged-integrations/integration-final"
     ],
     "additional_checkouts": [
       "_work/physics/time-will-tell",
@@ -398,7 +413,7 @@
   ],
   "task_status": {
     "I": "partial; root inventory, direct submodules and current TRUTH worktrees recorded; refresh as state changes",
-    "C": "partial; historical paths checked; physics/BABE relocalization blocked by a Windows file lock",
+    "C": "partial; four clean merged-integration worktrees removed without deleting branches; physics/BABE remains locked; one dirty audit clone preserved",
     "R": "verified; all 1083 archived files match size and SHA-256",
     "S": "partial; TRUTH source and restricted snapshots remain separate and preserved",
     "H": "open; four dirty/distinct worktrees require independent scientific review",
@@ -409,6 +424,6 @@
     "D": "historical cleanup complete for 24 TRUTH + 2 auxiliary paths; current extra BABE clone remains",
     "Z": "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
   },
-  "audit_updated_utc": "2026-12-11T19:31:30.409576+00:00",
-  "root_head": "ec9962edb646bb758d191507ebf500780c55de87"
+  "audit_updated_utc": "2026-12-11T19:36:12.300042+00:00",
+  "root_head": "13c8cbbc36d84523d915b64846f5c1af323b0656"
 }
