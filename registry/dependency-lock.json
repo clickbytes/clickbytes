@@ -225,8 +225,8 @@
     {
       "path": "physics/PRISM",
       "url": "https://github.com/clickbytes/PRISM.git",
-      "parent_pin": "c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
-      "checked_out_revision": "c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
+      "parent_pin": "0e1f9429df6359a77e59238c7598cd3512f067af",
+      "checked_out_revision": "0e1f9429df6359a77e59238c7598cd3512f067af",
       "checked_out_branch": "detached",
       "checkout_state": "matches_parent_pin",
       "submodule_status": "matched"

@@ -426,8 +426,8 @@
                         "D":  "historical cleanup complete for 24 TRUTH + 2 auxiliary paths; current extra BABE clone remains",
                         "Z":  "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
                     },
-    "audit_updated_utc":  "2026-12-11T19:55:47Z",
-    "root_head":  "99996f7d903812c1fc74c6bf518444237a1e9b1b",
+    "audit_updated_utc":  "2026-12-11T20:00:19Z",
+    "root_head":  "d5a218497567d25a2da8944f5a6100e1d1820fd0",
     "workspace_risk_policy":  {
                                   "source":  "_work/audits/submodule-pin-audit.json",
                                   "source_root_head":  "ec9962edb646bb758d191507ebf500780c55de87",
@@ -441,11 +441,11 @@
                               },
     "workspace_risk_summary":  {
                                    "repositories":  47,
-                                   "D1":  19,
+                                   "D1":  20,
                                    "D2":  20,
-                                   "D3":  5,
+                                   "D3":  4,
                                    "D4":  3,
-                                   "pin_mismatches":  26,
+                                   "pin_mismatches":  25,
                                    "dirty":  6
                                },
     "workspace_risk_matrix":  [
@@ -1019,16 +1019,16 @@
                                   {
                                       "path":  "physics/PRISM",
                                       "domain":  "physics",
-                                      "pin":  "c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
-                                      "head":  "25d95b19d1bfacfc1e650570379980110b510920",
-                                      "branch":  "research/R02-source-audit",
+                                      "pin":  "0e1f9429df6359a77e59238c7598cd3512f067af",
+                                      "head":  "0e1f9429df6359a77e59238c7598cd3512f067af",
+                                      "branch":  "detached",
                                       "default_branch":  "main",
-                                      "pin_matches":  false,
-                                      "ahead_of_default":  9,
-                                      "behind_default":  4,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  0,
                                       "status_entries":  0,
-                                      "depth":  "D3",
-                                      "reason":  "branch is ahead of default; review history, diff, and PR state"
+                                      "depth":  "D1",
+                                      "reason":  "PR #1 merged into main and post-merge workflow acceptance passed"
                                   },
                                   {
                                       "path":  "computation/LAMB",
@@ -1154,7 +1154,9 @@
                                         "ahead":  21,
                                         "behind":  2,
                                         "working_tree":  "clean",
-                                        "pr":  "none",
+                                        "pr":  "#1 merged at 0e1f9429df6359a77e59238c7598cd3512f067af",
+                                        "merge_commit":  "0e1f9429df6359a77e59238c7598cd3512f067af",
+                                        "status":  "merged",
                                         "ci":  "no Actions run found",
                                         "merge_preview":  "conflicts: OWNER.md, STATUS.md, decisions/README.md, P13 README.md and study.toml",
                                         "blocker":  "conflict resolution plus broad science/data change (111 paths)",
@@ -1185,8 +1187,8 @@
                                         "pr":  "none",
                                         "ci":  "no workflow/checks found",
                                         "merge_preview":  "local clean preview used stale base; recheck after fetch",
-                                        "blocker":  "R02 physical input covariance remains explicitly blocked; 65 paths include frozen raw data",
-                                        "next":  "Review raw data/provenance and preserve blocked scientific status; refresh merge preview before PR."
+                                        "blocker":  "No merge blocker after workflow acceptance; physical input covariance remains explicitly BLOCKED",
+                                        "next":  "Merged via PR #1; retain the explicit BLOCKED scientific status until physical input data are available."
                                     },
                                     {
                                         "repository":  "origins/recurrent-abiogenesis-supplement",
