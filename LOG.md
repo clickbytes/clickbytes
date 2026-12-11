@@ -2,6 +2,11 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-11: master research graph across the laboratory
+
+- [Master graph plan](physics/MASTER_GRAPH_PLAN.md) and [machine-readable DAG](physics/MASTER_GRAPH.json): 53 proposed work packets, 91 prerequisite edges, seven planning waves. Named owners, deliverables and stop conditions; priority on the independent D1-127 extension audit, matching/criticality and observation-led reconstruction. Actual model mutations retain D6 independently of scheduling.
+- The plan coordinates existing research; it does not supersede upstream questions, the physics queue, author decisions or seals. No experiments or upstream changes made. Structural DAG checks passed at construction.
+
 ## 2026-12-11: cross-programme physics audit and candidate clock no-go extension
 
 - [Research audit](physics/RESEARCH-AUDIT-2026-12-11.md): inspected central findings, key public research records and selected proofs; distinguished established physics, restricted mathematical results, model predictions and unresolved problems. No major open-problem solution asserted.
