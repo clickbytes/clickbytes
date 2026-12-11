@@ -47,6 +47,11 @@
       "ci": "latest head: compile queued; preceding head: success",
       "state": "open-do-not-merge"
     },
+    "submodules": {
+      "domains_gitmodules_paths": "43/43-match",
+      "direct_gitlinks_initialized": "43/43-at-pinned-sha",
+      "recursive_graph": "incomplete-after-repeated-nested-expansion-and-index-lock; bounded-audit-needed"
+    },
     "global_root": "dirty-preserve",
     "completion": "partial-blocked"
   },

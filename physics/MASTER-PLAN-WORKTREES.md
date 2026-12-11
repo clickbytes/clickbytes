@@ -8,13 +8,14 @@ Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po
 - Usunięto 24 worktree z grup clean/runs/sources po weryfikacji kopii oraz czyste checkouty opisane w dzienniku wcześniejszego wykonania. Nie usuwano gałęzi.
 - Inwentarz TRUTH ma cztery zarejestrowane worktree. Wszystkie są zmienione; dwa są na gałęziach `work/hwr-integration` i `work/hwr-source-capture`, dwa mają detached HEAD. Zostają zachowane do czasu osobnego przeglądu zmian i danych.
 - PR #45 (`integration/projects-20261211`) dodaje osiem istniejących projektów jako submoduły. Poprzedni commit przeszedł CI `compile`; po dodaniu planu i grafu nowy przebieg jest w kolejce. PR jest otwarty i mergeable. Nie scalać bez osobnej dyspozycji.
+- W czystym checkoutcie PR potwierdzono zgodność 43/43 ścieżek `domains.json` ↔ `.gitmodules` i odtworzono wszystkie 43 bezpośrednie submoduły do przypiętych SHA. Pełne `--recursive` wchodziło w powtarzające się, wielopoziomowe zależności; przy równoległych próbach pojawiła się blokada `.git/modules`, więc zatrzymałem klonowanie. Nie uznawać rekurencyjnego grafu zależności za zweryfikowany.
 - PR #42 (`integration/lab-physics-20261211`) pozostaje osobnym wątkiem integracyjnym. Przed kolejną zmianą należy odświeżyć status obu PR i gałęzi bazowej.
 - Root `D:/Git` ma niezapisane zmiany gitlinków oraz nowe katalogi projektów. Nie wolno ich nadpisywać przez checkout, reset ani czyszczenie. Repo bez opublikowanego celu (w tym MIDDLE-GROUND-FEVER, GLITCHES, big-unknown i lab/aipu) zachować lokalnie; nie tworzyć repozytoriów.
 
 ### Następne kroki i blokady
 
 1. Dla każdego z czterech worktree TRUTH sporządzić osobny spis staged/unstaged/untracked/ignored oraz zweryfikować kopie. Nie usuwać ani nie publikować niekompletnych danych źródłowych.
-2. Odtworzyć PR #45 w czystym checkoutcie po najnowszym `main`, sprawdzić gitlinki względem zdalnych refów, a potem zaktualizować raport. PR pozostaje otwarty do przeglądu.
+2. Bezpiecznie zweryfikować pełny graf zależności rekurencyjnych, ograniczając powtórzenia repo/commitów i wykrywając cykle. Bez nieograniczonego `git submodule update --recursive`. PR pozostaje otwarty do przeglądu.
 3. Uzgodnić rozbieżności dokumentacji i pinów (ALIGNMENT, CONCLUSIONS, AVED, SMASH, SEED/SEED-G/dessert) ze źródłami i autorami zmian. Nie przypinać automatycznie ruchomych gałęzi do ich najnowszego SHA.
 4. Dopiero po przeglądzie właściciela można rozszerzyć listę usuwania. Dotychczasowe archiwum i SHA nie są zgodą na usunięcie żadnego z czterech aktywnych worktree.
 5. Na końcu porównać wszystkie worktree-listy repozytoriów z inwentarzem, wykonać próbne odczytanie pliku z archiwum i opisać każdy pozostawiony katalog.
