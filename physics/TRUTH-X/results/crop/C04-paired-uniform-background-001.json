@@ -1,0 +1,949 @@
+{
+  "status": "simulated_local_paired_uniform_background_control",
+  "model": "point source, 550 nm, h=0.02 waves, focus known, equal \u00b10.125-wave diversity, unknown shared brightness and pointing, optional uniform shared Poisson background level, one incident source photon in expectation",
+  "script_sha256": "33c67bb8e06f64f0815d3973963b5b9ffda0ee87fe650198aa2153a713d3cea0",
+  "dependencies_sha256": {
+    "crop_roi_fourier.py": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87",
+    "crop_roi_spectral_reference.py": "4ecd2c5a24f0d082fcffd199e3a1211bf09dc9b07258d7851946af5af15b0b31"
+  },
+  "rows": [
+    {
+      "pixels": 9,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.105518936236755,
+      "information_unknown_background": 2.100239066294782
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 1e-05,
+      "expected_background_per_incident_photon": 0.0008100000000000001,
+      "information_known_background": 2.0987584268354813,
+      "information_unknown_background": 2.0934328517336267
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.0001,
+      "expected_background_per_incident_photon": 0.0081,
+      "information_known_background": 2.0429415909594826,
+      "information_unknown_background": 2.037322220740972
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.081,
+      "information_known_background": 1.6877766006959523,
+      "information_unknown_background": 1.6814976472196603
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 0.81,
+      "information_known_background": 0.8222140848014504,
+      "information_unknown_background": 0.8174489333613681
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.5711919388841737,
+      "information_unknown_background": 2.567871171450507
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 1e-05,
+      "expected_background_per_incident_photon": 0.0008100000000000001,
+      "information_known_background": 2.5617384045133544,
+      "information_unknown_background": 2.558366520647783
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.0001,
+      "expected_background_per_incident_photon": 0.0081,
+      "information_known_background": 2.4828498072335066,
+      "information_unknown_background": 2.4791478166450633
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.081,
+      "information_known_background": 1.9697781157497278,
+      "information_unknown_background": 1.9648174799285796
+    },
+    {
+      "pixels": 9,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 0.81,
+      "information_known_background": 0.8464186324541658,
+      "information_unknown_background": 0.8418048498469513
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.6234735811939034,
+      "information_unknown_background": 2.6199870057941634
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 1e-05,
+      "expected_background_per_incident_photon": 0.001,
+      "information_known_background": 2.612658967154216,
+      "information_unknown_background": 2.6091061424359707
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.0001,
+      "expected_background_per_incident_photon": 0.01,
+      "information_known_background": 2.524322858342052,
+      "information_unknown_background": 2.520390569357503
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 1.9848445599059368,
+      "information_unknown_background": 1.9800803723239235
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 0.8485169760476902,
+      "information_unknown_background": 0.8445124229972106
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.1276295712433395,
+      "information_unknown_background": 2.123506438344714
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 1e-05,
+      "expected_background_per_incident_photon": 0.001,
+      "information_known_background": 2.1203806465620842,
+      "information_unknown_background": 2.116171514818315
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.0001,
+      "expected_background_per_incident_photon": 0.01,
+      "information_known_background": 2.0613084285449883,
+      "information_unknown_background": 2.0566270090248984
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 1.6957697112595964,
+      "information_unknown_background": 1.6904015085950932
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 0.8234544997968396,
+      "information_unknown_background": 0.8194435970229007
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.6603933440042336,
+      "information_unknown_background": 2.6590257715987082
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 1e-05,
+      "expected_background_per_incident_photon": 0.00256,
+      "information_known_background": 2.6475629845467124,
+      "information_unknown_background": 2.646119362774877
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.0001,
+      "expected_background_per_incident_photon": 0.0256,
+      "information_known_background": 2.549239914050551,
+      "information_unknown_background": 2.54755168741492
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 1.9930228170483322,
+      "information_unknown_background": 1.9910413333903
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.0,
+        0.0
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 0.8496809259562509,
+      "information_unknown_background": 0.8480175275491967
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.1716549534307115,
+      "information_unknown_background": 2.1702135466594505
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 1e-05,
+      "expected_background_per_incident_photon": 0.00256,
+      "information_known_background": 2.1625333892374705,
+      "information_unknown_background": 2.161003525826679
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.0001,
+      "expected_background_per_incident_photon": 0.0256,
+      "information_known_background": 2.0933707789890605,
+      "information_unknown_background": 2.0915235281573876
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 1.7072234866929945,
+      "information_unknown_background": 1.7050258695493041
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 0.825117135663004,
+      "information_unknown_background": 0.8234324144349577
+    }
+  ],
+  "stronger_diversity": [
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.1276295712433395,
+      "information_unknown_background": 2.123506438344714
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 5.790819473334236,
+      "information_unknown_background": 5.790019512233021
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 6.074939325109494,
+      "information_unknown_background": 6.0723261000999775
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 6.003777647741867,
+      "information_unknown_background": 5.998264025265109
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 1.6957697112595964,
+      "information_unknown_background": 1.6904015085950932
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 5.140786012744399,
+      "information_unknown_background": 5.140572005604898
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 5.500680499581496,
+      "information_unknown_background": 5.499076395509983
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 5.502963620698961,
+      "information_unknown_background": 5.498313650205247
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 0.8234544997968396,
+      "information_unknown_background": 0.8194435970229007
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 3.535460957298709,
+      "information_unknown_background": 3.5351744050473877
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 3.9200762020386777,
+      "information_unknown_background": 3.918040828386583
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 3.8490853479158047,
+      "information_unknown_background": 3.8431979695051828
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.5283719671757012,
+      "information_unknown_background": 2.5255056363242927
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 5.692954797672939,
+      "information_unknown_background": 5.692309012183752
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 5.869251463209382,
+      "information_unknown_background": 5.867332375974652
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 5.7898972530391495,
+      "information_unknown_background": 5.785828101105304
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 1.942170488180946,
+      "information_unknown_background": 1.937924429326579
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 5.0632069160053055,
+      "information_unknown_background": 5.062966374915883
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 5.3253414140245665,
+      "information_unknown_background": 5.324068970409525
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.1,
+      "information_known_background": 5.314233550913782,
+      "information_unknown_background": 5.310714082266858
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 0.8440937764685957,
+      "information_unknown_background": 0.8402940554536724
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 3.4766514802000326,
+      "information_unknown_background": 3.476306976438683
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 3.833543408212887,
+      "information_unknown_background": 3.831615462343933
+    },
+    {
+      "pixels": 10,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 1.0,
+      "information_known_background": 3.7725710883366124,
+      "information_unknown_background": 3.767344861119783
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.1716549534307115,
+      "information_unknown_background": 2.1702135466594505
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 6.205684714516123,
+      "information_unknown_background": 6.205653767885851
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 6.71803076408071,
+      "information_unknown_background": 6.718017951374614
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 6.875307637700753,
+      "information_unknown_background": 6.875136802968918
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 1.7072234866929945,
+      "information_unknown_background": 1.7050258695493041
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 5.291827410178908,
+      "information_unknown_background": 5.291734687346923
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 5.765000954876672,
+      "information_unknown_background": 5.764999962628916
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 5.8994793269757,
+      "information_unknown_background": 5.899404435952533
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 0.825117135663004,
+      "information_unknown_background": 0.8234324144349577
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 3.5617038081576515,
+      "information_unknown_background": 3.561700836110121
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 3.9703540596921454,
+      "information_unknown_background": 3.9701419361596657
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 3.9301532155168526,
+      "information_unknown_background": 3.9293797149723986
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 2.5965961562847197,
+      "information_unknown_background": 2.595326425113288
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 6.237898140604026,
+      "information_unknown_background": 6.237881534816427
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 6.65899550191269,
+      "information_unknown_background": 6.6589769243712915
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0,
+      "expected_background_per_incident_photon": 0,
+      "information_known_background": 6.793514036885417,
+      "information_unknown_background": 6.793344871985881
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 1.9596585658191434,
+      "information_unknown_background": 1.9576877192162236
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 5.286641126321075,
+      "information_unknown_background": 5.286568854768778
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 5.691336715102604,
+      "information_unknown_background": 5.6913364901079895
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0.001,
+      "expected_background_per_incident_photon": 0.256,
+      "information_known_background": 5.818636154433553,
+      "information_unknown_background": 5.818559500844551
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.125,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 0.8465342979554918,
+      "information_unknown_background": 0.8448851441561828
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.375,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 3.517343956917993,
+      "information_unknown_background": 3.5173399786976263
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.475,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 3.909672777394948,
+      "information_unknown_background": 3.9094747807955814
+    },
+    {
+      "pixels": 16,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "diversity_waves": 0.575,
+      "background_per_pixel_per_incident_photon": 0.01,
+      "expected_background_per_incident_photon": 2.56,
+      "information_known_background": 3.8885176275926177,
+      "information_unknown_background": 3.887783777412294
+    }
+  ]
+}

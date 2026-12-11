@@ -138,3 +138,27 @@
 	path = lab/research-boilerplate
 	url = https://github.com/clickbytes/research-boilerplate.git
 	ignore = dirty
+[submodule "physics/ASAP"]
+	path = physics/ASAP
+	url = https://github.com/clickbytes/ASAP.git
+	ignore = dirty
+[submodule "physics/ASAP-FINGERPRINT"]
+	path = physics/ASAP-FINGERPRINT
+	url = https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS.git
+	ignore = dirty
+[submodule "physics/TRUTH"]
+	path = physics/TRUTH
+	url = https://github.com/clickbytes/TRUTH.git
+	ignore = dirty
+[submodule "physics/SEED-G"]
+	path = physics/SEED-G
+	url = https://github.com/clickbytes/SEED-G.git
+	ignore = dirty
+[submodule "lab/model-context-language"]
+	path = lab/model-context-language
+	url = https://github.com/clickbytes/model-context-language.git
+	ignore = dirty
+[submodule "lab/prompt-operators"]
+	path = lab/prompt-operators
+	url = https://github.com/clickbytes/prompt-syntax-operators.git
+	ignore = dirty

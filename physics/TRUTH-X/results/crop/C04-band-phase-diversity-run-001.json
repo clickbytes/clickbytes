@@ -1,0 +1,698 @@
+{
+  "status": "simulated_cpu_finite_band_local_fisher",
+  "model": {
+    "source": "incoherent uniform disk",
+    "disk_radius_lambda_ref_over_D": 0.4,
+    "spectrum": "flat AB F_nu, photon weights proportional to 1/lambda over 500-600 nm",
+    "detector_pitch": "fixed physical pitch equal to 0.5 lambda_ref/D at lambda_ref=550 nm",
+    "actuator": "same physical edge-path diversity \u00b10.125 lambda_ref, same curvature path h across wavelengths",
+    "source_statistic": "sum incoherent intensities across wavelength before Fisher for untagged detector",
+    "noise": "unconditioned ideal Poisson; one incident photon total, known focus, unknown pointing x/y and log brightness",
+    "wavelength_tag": "upper bound with ideal per-photon wavelength labels and shared nuisance parameters",
+    "common_grid_interpolation": "bilinear intensity/derivative interpolation onto fixed angular detector grid; 6 fine samples per pixel"
+  },
+  "results": [
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9231890751287198,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.700651515736998,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.700651515736998,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7432370377653277,
+      "wide_reference_detected_fraction": 0.9897770573042135,
+      "untagged_fisher_fraction_wide_reference": 0.9755710089300761,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9755710089300761
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9231890751287198,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7025724309905914,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7025724309905914,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7432370595939006,
+      "wide_reference_detected_fraction": 0.9897770573042135,
+      "untagged_fisher_fraction_wide_reference": 0.976672921000898,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.976672921000898
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9227786507772601,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6285835078045925,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6285835078045925,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6785826641312096,
+      "wide_reference_detected_fraction": 0.9897706111717628,
+      "untagged_fisher_fraction_wide_reference": 0.9702134679482732,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9702134679482732
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9227786507772601,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.630748631939716,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.630748631939716,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6785826860333073,
+      "wide_reference_detected_fraction": 0.9897706111717629,
+      "untagged_fisher_fraction_wide_reference": 0.9715033078253482,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9715033078253482
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9539334421219745,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7392133346717213,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7392133346717213,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7432370377653277,
+      "wide_reference_detected_fraction": 0.9897770573042135,
+      "untagged_fisher_fraction_wide_reference": 0.9976918210166276,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9976918210166276
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9539334421219745,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7393134131157906,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7393134131157906,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7432370595939006,
+      "wide_reference_detected_fraction": 0.9897770573042135,
+      "untagged_fisher_fraction_wide_reference": 0.9977492180673212,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9977492180673212
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9535150323835219,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6743913951692155,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6743913951692155,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6785826641312096,
+      "wide_reference_detected_fraction": 0.9897706111717628,
+      "untagged_fisher_fraction_wide_reference": 0.9975030905230018,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9975030905230018
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.953515032383522,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6744983668540914,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6744983668540914,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6785826860333073,
+      "wide_reference_detected_fraction": 0.9897706111717629,
+      "untagged_fisher_fraction_wide_reference": 0.9975668048924848,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9975668048924848
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 3,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9236009748500349,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7024892122503912,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7328767435325718,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7447794860235006,
+      "wide_reference_detected_fraction": 0.9898176929571536,
+      "untagged_fisher_fraction_wide_reference": 0.9757618231347432,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9760253596607673
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 3,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9236009748500349,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7043886632893988,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7347761945715792,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7447795076501866,
+      "wide_reference_detected_fraction": 0.9898176929571536,
+      "untagged_fisher_fraction_wide_reference": 0.9768504592221026,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9770951944113975
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 3,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9230019267826454,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6351916744962853,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.669084715058673,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6847553815979794,
+      "wide_reference_detected_fraction": 0.9898115032197168,
+      "untagged_fisher_fraction_wide_reference": 0.970581066163633,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9709113588745433
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 3,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9230019267826454,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6373442451671347,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.671236283571246,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6847554065444021,
+      "wide_reference_detected_fraction": 0.9898115032197169,
+      "untagged_fisher_fraction_wide_reference": 0.9718587272709738,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9721629201541657
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 3,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9539545148737324,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7408688137264845,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7714743478798716,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7447794860235006,
+      "wide_reference_detected_fraction": 0.9898176929571536,
+      "untagged_fisher_fraction_wide_reference": 0.9977586438123887,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9977650712736776
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 3,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9539545148737324,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7409687942363756,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7715743283897627,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7447795076501866,
+      "wide_reference_detected_fraction": 0.9898176929571536,
+      "untagged_fisher_fraction_wide_reference": 0.9978159341068011,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9978213721336681
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 3,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.953638955930864,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6806157917600002,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7148983451366036,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6847553815979794,
+      "wide_reference_detected_fraction": 0.9898115032197168,
+      "untagged_fisher_fraction_wide_reference": 0.9975429134204321,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9975612786974419
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 3,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.953638955930864,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6807220155273992,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7150044745982627,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6847554065444021,
+      "wide_reference_detected_fraction": 0.9898115032197169,
+      "untagged_fisher_fraction_wide_reference": 0.9976059486134692,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9976230019014132
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9236062603583907,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7036156904856266,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.73404193905684,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.745900584566745,
+      "wide_reference_detected_fraction": 0.989817965568923,
+      "untagged_fisher_fraction_wide_reference": 0.9757804685702585,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9760511001615614
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9236062603583908,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.705515076502964,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.735941325074178,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.745900606931531,
+      "wide_reference_detected_fraction": 0.989817965568923,
+      "untagged_fisher_fraction_wide_reference": 0.9768683679539205,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9771202072231451
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9230058027873369,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6355077999187109,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.669361689692087,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6850627548322097,
+      "wide_reference_detected_fraction": 0.9898135634541845,
+      "untagged_fisher_fraction_wide_reference": 0.9705916264712449,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9709139845690679
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9230058027873368,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.637658646817174,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.67151185231059,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6850628309165363,
+      "wide_reference_detected_fraction": 0.9898135634541845,
+      "untagged_fisher_fraction_wide_reference": 0.9718680020533251,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9721644892398745
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9539567766638921,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7419905458073206,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.772627037188524,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.745900584566745,
+      "wide_reference_detected_fraction": 0.989817965568923,
+      "untagged_fisher_fraction_wide_reference": 0.9977604459303193,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9977697371985388
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.953956776663892,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7420905820481547,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7727270734293579,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.745900606931531,
+      "wide_reference_detected_fraction": 0.989817965568923,
+      "untagged_fisher_fraction_wide_reference": 0.9978177309359709,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.997826032665797
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9536429380960243,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6809236858170047,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7151741776555405,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6850627548322097,
+      "wide_reference_detected_fraction": 0.9898135634541845,
+      "untagged_fisher_fraction_wide_reference": 0.9975436707010849,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9975588905269992
+    },
+    {
+      "grid": 64,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9536429380960243,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6810296229616988,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7152800965838273,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6850628309165363,
+      "wide_reference_detected_fraction": 0.9898135634541845,
+      "untagged_fisher_fraction_wide_reference": 0.9976064940245322,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9976204456424567
+    },
+    {
+      "grid": 128,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9230118887420707,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.69484544729392,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.69484544729392,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7353305696391668,
+      "wide_reference_detected_fraction": 0.9887595811833141,
+      "untagged_fisher_fraction_wide_reference": 0.9766700805866256,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9766700805866256
+    },
+    {
+      "grid": 128,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9538996239235911,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7314102316645879,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7314102316645879,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7353305696391668,
+      "wide_reference_detected_fraction": 0.9887595811833141,
+      "untagged_fisher_fraction_wide_reference": 0.9977408696399591,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9977408696399591
+    },
+    {
+      "grid": 128,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9234442285383848,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.697719464773109,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7280172585085678,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7379280061965061,
+      "wide_reference_detected_fraction": 0.9887918701143982,
+      "untagged_fisher_fraction_wide_reference": 0.9768640925976018,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9771155227161133
+    },
+    {
+      "grid": 128,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 5,
+      "crop_width_lambda_ref_over_D": 8,
+      "crop_pixels_per_side": 16,
+      "pointing_pixels": [
+        0.0,
+        0.0
+      ],
+      "diversity_design": "equal_photon_pm_split",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9539023786211573,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7341228646597535,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.7646336856819567,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.7379280061965061,
+      "wide_reference_detected_fraction": 0.9887918701143982,
+      "untagged_fisher_fraction_wide_reference": 0.9978105298244889,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.9978204544529655
+    },
+    {
+      "grid": 128,
+      "source_quadrature_nodes": [
+        2,
+        4
+      ],
+      "n_wavelength_nodes": 1,
+      "crop_width_lambda_ref_over_D": 5,
+      "crop_pixels_per_side": 10,
+      "pointing_pixels": [
+        0.5,
+        0.5
+      ],
+      "diversity_design": "plus_only",
+      "incident_photons_total": 1,
+      "detected_fraction": 0.9226368143150281,
+      "untagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6208867441313004,
+      "wavelength_tagged_profiled_fisher_h_over_lambda_ref_per_photon": 1.6208867441313004,
+      "wide_32_lambda_D_untagged_profiled_fisher": 1.6706747383539025,
+      "wide_reference_detected_fraction": 0.9887516213105619,
+      "untagged_fisher_fraction_wide_reference": 0.970198870504466,
+      "wavelength_tagged_fisher_fraction_wide_reference": 0.970198870504466
+    }
+  ],
+  "quadrature_convergence": {
+    "node_counts": [
+      1,
+      3,
+      5,
+      9
+    ],
+    "criterion": "compare 5 and 9 node untagged FI for 8 lambda/D, centered, equal-photon split"
+  },
+  "limitations": [
+    "Linear interpolation is used on focal-plane intensity, not field; direct mono focal sampling is a cross-check.",
+    "Uniform disk monochromatic morphology with a flat-AB spectral photon weighting; no spectral lines, limb darkening, read noise or background.",
+    "Local Fisher approximation only."
+  ],
+  "script_sha256": "d0b4626e7ff09d133bae97c8a15b1eda75ac6ae39a74105581f96159dcc49ad3"
+}

@@ -1,0 +1,232 @@
+{
+  "status": "simulated_cpu_fisher_imbalance_and_hidden_focus_drift",
+  "grid": 64,
+  "normalization": "equal total incident photon budget across planes; ideal Poisson; known throughput",
+  "shared_parameters": [
+    "curvature h/lambda",
+    "centroid x/y pixels",
+    "log brightness",
+    "disk radius lambda/D"
+  ],
+  "known_parameters": [
+    "focus per plane in allocation square-law test"
+  ],
+  "allocation_results": [
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "positive_plane_photon_fraction": 0.5,
+      "negative_plane_fraction": 0.5,
+      "curvature_info_after_shared_nuisance_profile": 1.744062703592761,
+      "single_plane_nuisance_penalty_fraction": -5.319434187296414e-16,
+      "square_law_prediction": 0.0,
+      "relative_square_law_error": null
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "positive_plane_photon_fraction": 0.6,
+      "negative_plane_fraction": 0.4,
+      "curvature_info_after_shared_nuisance_profile": 1.7273658447083848,
+      "single_plane_nuisance_penalty_fraction": 0.04000000000000019,
+      "square_law_prediction": 0.03999999999999998,
+      "relative_square_law_error": 5.204170427930424e-15
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "positive_plane_photon_fraction": 0.75,
+      "negative_plane_fraction": 0.25,
+      "curvature_info_after_shared_nuisance_profile": 1.6397073355654117,
+      "single_plane_nuisance_penalty_fraction": 0.25000000000000056,
+      "square_law_prediction": 0.25,
+      "relative_square_law_error": 2.220446049250313e-15
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "positive_plane_photon_fraction": 1.0,
+      "negative_plane_fraction": 0.0,
+      "curvature_info_after_shared_nuisance_profile": 1.3266412314833655,
+      "single_plane_nuisance_penalty_fraction": 1.0,
+      "square_law_prediction": 1.0,
+      "relative_square_law_error": 0.0
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "positive_plane_photon_fraction": 0.5,
+      "negative_plane_fraction": 0.5,
+      "curvature_info_after_shared_nuisance_profile": 1.7821382448020153,
+      "single_plane_nuisance_penalty_fraction": 0.0,
+      "square_law_prediction": 0.0,
+      "relative_square_law_error": null
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "positive_plane_photon_fraction": 0.6,
+      "negative_plane_fraction": 0.4,
+      "curvature_info_after_shared_nuisance_profile": 1.7662823102566951,
+      "single_plane_nuisance_penalty_fraction": 0.04000000000000128,
+      "square_law_prediction": 0.03999999999999998,
+      "relative_square_law_error": 3.243932900076631e-14
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "positive_plane_photon_fraction": 0.75,
+      "negative_plane_fraction": 0.25,
+      "curvature_info_after_shared_nuisance_profile": 1.683038653893767,
+      "single_plane_nuisance_penalty_fraction": 0.25000000000000083,
+      "square_law_prediction": 0.25,
+      "relative_square_law_error": 3.3306690738754696e-15
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "positive_plane_photon_fraction": 1.0,
+      "negative_plane_fraction": 0.0,
+      "curvature_info_after_shared_nuisance_profile": 1.3857398811690231,
+      "single_plane_nuisance_penalty_fraction": 1.0,
+      "square_law_prediction": 1.0,
+      "relative_square_law_error": 0.0
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "positive_plane_photon_fraction": 0.5,
+      "negative_plane_fraction": 0.5,
+      "curvature_info_after_shared_nuisance_profile": 0.8471196209771423,
+      "single_plane_nuisance_penalty_fraction": -3.741903390561322e-16,
+      "square_law_prediction": 0.0,
+      "relative_square_law_error": null
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "positive_plane_photon_fraction": 0.6,
+      "negative_plane_fraction": 0.4,
+      "curvature_info_after_shared_nuisance_profile": 0.8352516178915935,
+      "single_plane_nuisance_penalty_fraction": 0.04000000000000057,
+      "square_law_prediction": 0.03999999999999998,
+      "relative_square_law_error": 1.4745149545802867e-14
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "positive_plane_photon_fraction": 0.75,
+      "negative_plane_fraction": 0.25,
+      "curvature_info_after_shared_nuisance_profile": 0.7729446016924635,
+      "single_plane_nuisance_penalty_fraction": 0.2500000000000015,
+      "square_law_prediction": 0.25,
+      "relative_square_law_error": 5.995204332975845e-15
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "positive_plane_photon_fraction": 1.0,
+      "negative_plane_fraction": 0.0,
+      "curvature_info_after_shared_nuisance_profile": 0.5504195438384291,
+      "single_plane_nuisance_penalty_fraction": 1.0,
+      "square_law_prediction": 1.0,
+      "relative_square_law_error": 0.0
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "positive_plane_photon_fraction": 0.5,
+      "negative_plane_fraction": 0.5,
+      "curvature_info_after_shared_nuisance_profile": 0.9049200665213601,
+      "single_plane_nuisance_penalty_fraction": 0.0,
+      "square_law_prediction": 0.0,
+      "relative_square_law_error": null
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "positive_plane_photon_fraction": 0.6,
+      "negative_plane_fraction": 0.4,
+      "curvature_info_after_shared_nuisance_profile": 0.8925728386153176,
+      "single_plane_nuisance_penalty_fraction": 0.04000000000000089,
+      "square_law_prediction": 0.03999999999999998,
+      "relative_square_law_error": 2.2724877535296186e-14
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "positive_plane_photon_fraction": 0.75,
+      "negative_plane_fraction": 0.25,
+      "curvature_info_after_shared_nuisance_profile": 0.8277498921085952,
+      "single_plane_nuisance_penalty_fraction": 0.2500000000000016,
+      "square_law_prediction": 0.25,
+      "relative_square_law_error": 6.439293542825908e-15
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "positive_plane_photon_fraction": 1.0,
+      "negative_plane_fraction": 0.0,
+      "curvature_info_after_shared_nuisance_profile": 0.5962393688703023,
+      "single_plane_nuisance_penalty_fraction": 1.0,
+      "square_law_prediction": 1.0,
+      "relative_square_law_error": 0.0
+    }
+  ],
+  "hidden_differential_focus_results": [
+    {
+      "hidden_focus_error_per_plane_waves": 0.001,
+      "differential_focus_between_planes_waves": 0.002,
+      "assumption": "errors hidden from estimator; opposite-sign drift follows the diversity sign",
+      "first_order_parameter_bias": {
+        "curvature_h_waves": -5.8303542229391264e-18,
+        "centroid_x_pixel": 1.6744266192609656e-05,
+        "centroid_y_pixel": 1.6744266192637442e-05,
+        "log_brightness": -9.258540880390218e-06,
+        "radius_lambda_over_D": 0.0006992309146827767
+      },
+      "curvature_bias_over_sigma": -7.783333442046736e-18,
+      "curvature_sigma_h_waves_nominal_poisson": 0.7490819025486789,
+      "curvature_sigma_h_waves_sandwich_under_hidden_mismatch": 0.7500444121511511,
+      "variance_h_waves_squared_sandwich": 0.5625666201991658
+    },
+    {
+      "hidden_focus_error_per_plane_waves": 0.01,
+      "differential_focus_between_planes_waves": 0.02,
+      "assumption": "errors hidden from estimator; opposite-sign drift follows the diversity sign",
+      "first_order_parameter_bias": {
+        "curvature_h_waves": -1.5344357560303977e-17,
+        "centroid_x_pixel": 0.0001728287628843046,
+        "centroid_y_pixel": 0.00017282876288435444,
+        "log_brightness": -9.614477534300595e-05,
+        "radius_lambda_over_D": 0.0072157854162835326
+      },
+      "curvature_bias_over_sigma": -2.0484218759118703e-17,
+      "curvature_sigma_h_waves_nominal_poisson": 0.7490819025486789,
+      "curvature_sigma_h_waves_sandwich_under_hidden_mismatch": 0.7589540337707504,
+      "variance_h_waves_squared_sandwich": 0.5760112253768934
+    },
+    {
+      "hidden_focus_error_per_plane_waves": 0.03,
+      "differential_focus_between_planes_waves": 0.06,
+      "assumption": "errors hidden from estimator; opposite-sign drift follows the diversity sign",
+      "first_order_parameter_bias": {
+        "curvature_h_waves": -1.3673903391953584e-17,
+        "centroid_x_pixel": 0.0005534688569577156,
+        "centroid_y_pixel": 0.0005534688569578467,
+        "log_brightness": -0.0003125374309731614,
+        "radius_lambda_over_D": 0.023096552128297337
+      },
+      "curvature_bias_over_sigma": -1.8254216722403048e-17,
+      "curvature_sigma_h_waves_nominal_poisson": 0.7490819025486789,
+      "curvature_sigma_h_waves_sandwich_under_hidden_mismatch": 0.7802264754792658,
+      "variance_h_waves_squared_sandwich": 0.6087533530387974
+    }
+  ],
+  "limitations": [
+    "Uniform disk, monochromatic, local Fisher and first-order mean-mismatch bias.",
+    "No focus error is estimated in the hidden-drift example.",
+    "Only symmetric circular pupil and ideal detector."
+  ],
+  "script_sha256": "daf5e77ee8dcac409b222e2b2cee219677909514230d0e3b290bbab5b8b8d618"
+}

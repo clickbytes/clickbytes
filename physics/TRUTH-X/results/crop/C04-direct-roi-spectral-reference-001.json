@@ -1,0 +1,692 @@
+{
+  "status": "simulated_direct_roi_broadband_point_source",
+  "model": "128 pupil grid; 8 midpoint samples per detector axis; 500\u2013600 nm flat AB; known focus and spectrum; unknown shared pointing and log brightness; curvature measured in waves at 550 nm; one incident photon in expectation",
+  "script_sha256": "4ecd2c5a24f0d082fcffd199e3a1211bf09dc9b07258d7851946af5af15b0b31",
+  "dependency_sha256": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87",
+  "results": [
+    {
+      "side": 9,
+      "nodes": 1,
+      "captured": 0.9146506535814779,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.5882505191025826,
+      "tagged": 2.5882505191025826,
+      "untagged_free_slope": 2.5882505191025826,
+      "tagged_free_slope": 2.5882505191025826
+    },
+    {
+      "side": 9,
+      "nodes": 5,
+      "captured": 0.9148266010809255,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.4930710761456503,
+      "tagged": 2.5767359884907868,
+      "untagged_free_slope": 2.492359848154266,
+      "tagged_free_slope": 2.576730636993503
+    },
+    {
+      "side": 9,
+      "nodes": 9,
+      "captured": 0.91482660104592,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.493071076801363,
+      "tagged": 2.5767311198044625,
+      "untagged_free_slope": 2.492359848247298,
+      "tagged_free_slope": 2.5767257683581315
+    },
+    {
+      "side": 9,
+      "nodes": 17,
+      "captured": 0.9148266010459198,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.4930710768013626,
+      "tagged": 2.5767311139375484,
+      "untagged_free_slope": 2.4923598482472977,
+      "tagged_free_slope": 2.576725762490674
+    },
+    {
+      "side": 10,
+      "nodes": 1,
+      "captured": 0.9231509326589348,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.129645857868096,
+      "tagged": 2.129645857868096,
+      "untagged_free_slope": 2.129645857868096,
+      "tagged_free_slope": 2.129645857868096
+    },
+    {
+      "side": 10,
+      "nodes": 5,
+      "captured": 0.9233980871316214,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.120948781631369,
+      "tagged": 2.295661998025092,
+      "untagged_free_slope": 2.0444262635353203,
+      "tagged_free_slope": 2.295657017638781
+    },
+    {
+      "side": 10,
+      "nodes": 9,
+      "captured": 0.9233980871516997,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.120948782639622,
+      "tagged": 2.2956549752135698,
+      "untagged_free_slope": 2.0444262187623554,
+      "tagged_free_slope": 2.29564999472259
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9233980871516999,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.120948782639621,
+      "tagged": 2.2956550583843724,
+      "untagged_free_slope": 2.044426218762354,
+      "tagged_free_slope": 2.2956500778931197
+    },
+    {
+      "side": 16,
+      "nodes": 1,
+      "captured": 0.953652657051649,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.1742885007644563,
+      "tagged": 2.1742885007644563,
+      "untagged_free_slope": 2.1742885007644563,
+      "tagged_free_slope": 2.1742885007644563
+    },
+    {
+      "side": 16,
+      "nodes": 5,
+      "captured": 0.9537667442585871,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.163098753133846,
+      "tagged": 2.3417145377331825,
+      "untagged_free_slope": 2.103351881102789,
+      "tagged_free_slope": 2.3417142291822763
+    },
+    {
+      "side": 16,
+      "nodes": 9,
+      "captured": 0.9537667435161941,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.1630987559502994,
+      "tagged": 2.341714760932165,
+      "untagged_free_slope": 2.1033514937960103,
+      "tagged_free_slope": 2.341714452369151
+    },
+    {
+      "side": 16,
+      "nodes": 17,
+      "captured": 0.9537667435161941,
+      "spectral_slope": 0.0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.1630987559502994,
+      "tagged": 2.3417148226157996,
+      "untagged_free_slope": 2.1033514937960565,
+      "tagged_free_slope": 2.3417145140520867
+    }
+  ],
+  "color_nuisance_control": [
+    {
+      "side": 9,
+      "nodes": 17,
+      "captured": 0.9152692177433793,
+      "spectral_slope": -2,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.5273693240789865,
+      "tagged": 2.610724499781724,
+      "untagged_free_slope": 2.527070905999314,
+      "tagged_free_slope": 2.6107191923454787
+    },
+    {
+      "side": 9,
+      "nodes": 17,
+      "captured": 0.9152692177433793,
+      "spectral_slope": -2,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.5310685637056904,
+      "tagged": 2.614424256514409,
+      "untagged_free_slope": 2.5310685637056904,
+      "tagged_free_slope": 2.614424256514409
+    },
+    {
+      "side": 9,
+      "nodes": 17,
+      "captured": 0.9148266010459198,
+      "spectral_slope": 0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.4930710768013626,
+      "tagged": 2.5767311139375484,
+      "untagged_free_slope": 2.4923598482472977,
+      "tagged_free_slope": 2.576725762490674
+    },
+    {
+      "side": 9,
+      "nodes": 17,
+      "captured": 0.9148266010459201,
+      "spectral_slope": 0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.496798003249047,
+      "tagged": 2.580457961841826,
+      "untagged_free_slope": 2.496798003249047,
+      "tagged_free_slope": 2.580457961841826
+    },
+    {
+      "side": 9,
+      "nodes": 17,
+      "captured": 0.9143825810156693,
+      "spectral_slope": 2,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.459419802577921,
+      "tagged": 2.5424524306101848,
+      "untagged_free_slope": 2.4581199872211563,
+      "tagged_free_slope": 2.542447104048762
+    },
+    {
+      "side": 9,
+      "nodes": 17,
+      "captured": 0.9143825810156694,
+      "spectral_slope": 2,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.4631758842993885,
+      "tagged": 2.5462075003044085,
+      "untagged_free_slope": 2.4631758842993885,
+      "tagged_free_slope": 2.5462075003044085
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9237983753014706,
+      "spectral_slope": -2,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.16464103132301,
+      "tagged": 2.340618522439001,
+      "untagged_free_slope": 2.0722628917769166,
+      "tagged_free_slope": 2.3406135508482953
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9237983753014705,
+      "spectral_slope": -2,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.1666078227486114,
+      "tagged": 2.342585037091225,
+      "untagged_free_slope": 2.1666078227486105,
+      "tagged_free_slope": 2.342585037091225
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9233980871516999,
+      "spectral_slope": 0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.120948782639621,
+      "tagged": 2.2956550583843724,
+      "untagged_free_slope": 2.044426218762354,
+      "tagged_free_slope": 2.2956500778931197
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9233980871516999,
+      "spectral_slope": 0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.1229351635212446,
+      "tagged": 2.297642256935218,
+      "untagged_free_slope": 2.1229351635212446,
+      "tagged_free_slope": 2.297642256935218
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9229973452331814,
+      "spectral_slope": 2,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.0806502951121852,
+      "tagged": 2.2518309896308693,
+      "untagged_free_slope": 2.018642991047691,
+      "tagged_free_slope": 2.2518260665419847
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9229973452331812,
+      "spectral_slope": 2,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.082656773336931,
+      "tagged": 2.25383945223781,
+      "untagged_free_slope": 2.082656773336931,
+      "tagged_free_slope": 2.25383945223781
+    },
+    {
+      "side": 16,
+      "nodes": 17,
+      "captured": 0.9540278301605754,
+      "spectral_slope": -2,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.2064590374543753,
+      "tagged": 2.3862534330468215,
+      "untagged_free_slope": 2.1334367694294856,
+      "tagged_free_slope": 2.386253129880583
+    },
+    {
+      "side": 16,
+      "nodes": 17,
+      "captured": 0.9540278301605754,
+      "spectral_slope": -2,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.206559780741682,
+      "tagged": 2.386354049239095,
+      "untagged_free_slope": 2.206559780741682,
+      "tagged_free_slope": 2.386354049239095
+    },
+    {
+      "side": 16,
+      "nodes": 17,
+      "captured": 0.9537667435161941,
+      "spectral_slope": 0,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.1630987559502994,
+      "tagged": 2.3417148226157996,
+      "untagged_free_slope": 2.1033514937960565,
+      "tagged_free_slope": 2.3417145140520867
+    },
+    {
+      "side": 16,
+      "nodes": 17,
+      "captured": 0.9537667435161941,
+      "spectral_slope": 0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.163200715245228,
+      "tagged": 2.3418166513353995,
+      "untagged_free_slope": 2.163200715245228,
+      "tagged_free_slope": 2.3418166513353995
+    },
+    {
+      "side": 16,
+      "nodes": 17,
+      "captured": 0.9535048857305858,
+      "spectral_slope": 2,
+      "signs": [
+        1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        1.0
+      ],
+      "untagged": 2.123178323848747,
+      "tagged": 2.2983292694965716,
+      "untagged_free_slope": 2.075541533401961,
+      "tagged_free_slope": 2.298328959608297
+    },
+    {
+      "side": 16,
+      "nodes": 17,
+      "captured": 0.9535048857305857,
+      "spectral_slope": 2,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.123281511718623,
+      "tagged": 2.2984323278838126,
+      "untagged_free_slope": 2.123281511718623,
+      "tagged_free_slope": 2.2984323278838126
+    }
+  ],
+  "color_mismatch_control": [
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9233980871516999,
+      "spectral_slope": 0.0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.1229351635212446,
+      "tagged": 2.297642256935218,
+      "untagged_free_slope": 2.1229351635212446,
+      "tagged_free_slope": 2.297642256935218
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9233980871516999,
+      "spectral_slope": 0.0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0,
+      "allocation": [
+        0.6,
+        0.4
+      ],
+      "untagged": 2.1228557082859796,
+      "tagged": 2.297562768993184,
+      "untagged_free_slope": 2.1197948057308893,
+      "tagged_free_slope": 2.297562569773534
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9233228411944283,
+      "spectral_slope": 0.0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.02,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.1194976725602444,
+      "tagged": 2.2896687247735437,
+      "untagged_free_slope": 2.1194442897207666,
+      "tagged_free_slope": 2.2896685877997305
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.923151320214674,
+      "spectral_slope": 0.0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.02,
+      "allocation": [
+        0.6,
+        0.4
+      ],
+      "untagged": 2.2170527237388855,
+      "tagged": 2.3904793483527373,
+      "untagged_free_slope": 2.2132403024281113,
+      "tagged_free_slope": 2.3904786806129215
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9229265028893594,
+      "spectral_slope": 0.0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.05,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.1103983476989328,
+      "tagged": 2.258553388293578,
+      "untagged_free_slope": 2.11003727164258,
+      "tagged_free_slope": 2.2585525345975688
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.922494933371302,
+      "spectral_slope": 0.0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.05,
+      "allocation": [
+        0.6,
+        0.4
+      ],
+      "untagged": 2.346233261933648,
+      "tagged": 2.502868814844709,
+      "untagged_free_slope": 2.341720989514442,
+      "tagged_free_slope": 2.502866926715472
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9214933052642461,
+      "spectral_slope": 0.0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.1,
+      "allocation": [
+        0.5,
+        0.5
+      ],
+      "untagged": 2.1836667345568403,
+      "tagged": 2.280124261560152,
+      "untagged_free_slope": 2.182069383925478,
+      "tagged_free_slope": 2.2801208855357995
+    },
+    {
+      "side": 10,
+      "nodes": 17,
+      "captured": 0.9206105186909695,
+      "spectral_slope": 0.0,
+      "signs": [
+        1,
+        -1
+      ],
+      "residual_waves": 0.1,
+      "allocation": [
+        0.6,
+        0.4
+      ],
+      "untagged": 2.596640831807569,
+      "tagged": 2.7091387224320043,
+      "untagged_free_slope": 2.5921966954075986,
+      "tagged_free_slope": 2.7091334520691994
+    }
+  ]
+}

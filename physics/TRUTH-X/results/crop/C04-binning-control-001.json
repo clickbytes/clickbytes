@@ -1,0 +1,491 @@
+{
+  "status": "simulated_mean_information_binning_comparison",
+  "model": "same field, same photons, balanced signed diversity, ideal point source, known focus, unknown brightness and centroid; independent read noise on each conversion. Ideal charge bins assume exactly one read per 2x2 group at the same noise. Information is a mean-based lower bound under the stated noise model.",
+  "script_sha256": "7bade23d16757ef1356649f7806879e075d3c39e989e55e4c411218f08889bec",
+  "dependencies_sha256": {
+    "crop_roi_fourier.py": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87",
+    "crop_roi_spectral_reference.py": "4ecd2c5a24f0d082fcffd199e3a1211bf09dc9b07258d7851946af5af15b0b31"
+  },
+  "rows": [
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 0,
+      "fine": 2.5665314819944296,
+      "digital_bin": 1.9229357938621423,
+      "ideal_charge_bin": 1.9229357938621423
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 1,
+      "fine": 1.6443365104739134,
+      "digital_bin": 1.1826978489475208,
+      "ideal_charge_bin": 1.6345863866158679
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 3,
+      "fine": 0.6423092423918036,
+      "digital_bin": 0.4191489348660913,
+      "ideal_charge_bin": 0.8541447034825638
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 0,
+      "fine": 2.5665314819944296,
+      "digital_bin": 1.9229357938621423,
+      "ideal_charge_bin": 1.9229357938621423
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 1,
+      "fine": 0.17215811801652758,
+      "digital_bin": 0.08125489093148554,
+      "ideal_charge_bin": 0.22813605221608987
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 3,
+      "fine": 0.026950412296160416,
+      "digital_bin": 0.01062550568267182,
+      "ideal_charge_bin": 0.039783510963328855
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 0,
+      "fine": 2.5665314819944296,
+      "digital_bin": 1.9229357938621423,
+      "ideal_charge_bin": 1.9229357938621423
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 1,
+      "fine": 2.547125702471714,
+      "digital_bin": 1.9082632545747902,
+      "ideal_charge_bin": 1.919230576962967
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 3,
+      "fine": 2.4129003306078114,
+      "digital_bin": 1.8027226833656285,
+      "ideal_charge_bin": 1.8904522791063014
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 0,
+      "fine": 2.5665314819944296,
+      "digital_bin": 1.9229357938621423,
+      "ideal_charge_bin": 1.9229357938621423
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 1,
+      "fine": 1.6443365104739134,
+      "digital_bin": 1.1826978489475208,
+      "ideal_charge_bin": 1.6345863866158679
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 3,
+      "fine": 0.6423092423918036,
+      "digital_bin": 0.4191489348660913,
+      "ideal_charge_bin": 0.8541447034825638
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 0,
+      "fine": 5.89157867804733,
+      "digital_bin": 4.638224453307758,
+      "ideal_charge_bin": 4.638224453307758
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 1,
+      "fine": 5.020914052041666,
+      "digital_bin": 3.813845164915602,
+      "ideal_charge_bin": 4.341815039723752
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 3,
+      "fine": 3.268493233923415,
+      "digital_bin": 2.129477661928556,
+      "ideal_charge_bin": 3.3069490486792485
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 0,
+      "fine": 5.89157867804733,
+      "digital_bin": 4.638224453307758,
+      "ideal_charge_bin": 4.638224453307758
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 1,
+      "fine": 0.8533645218501815,
+      "digital_bin": 0.4142112635338765,
+      "ideal_charge_bin": 1.2186789622519363
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 3,
+      "fine": 0.11660749065829626,
+      "digital_bin": 0.05173161949090406,
+      "ideal_charge_bin": 0.19767790206263938
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 0,
+      "fine": 5.89157867804733,
+      "digital_bin": 4.638224453307758,
+      "ideal_charge_bin": 4.638224453307758
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 1,
+      "fine": 5.875303252775403,
+      "digital_bin": 4.623676152633865,
+      "ideal_charge_bin": 4.634557312357127
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 3,
+      "fine": 5.758443537932887,
+      "digital_bin": 4.517216984111534,
+      "ideal_charge_bin": 4.605924826467664
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 0,
+      "fine": 5.89157867804733,
+      "digital_bin": 4.638224453307758,
+      "ideal_charge_bin": 4.638224453307758
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 1,
+      "fine": 5.020914052041666,
+      "digital_bin": 3.813845164915602,
+      "ideal_charge_bin": 4.341815039723752
+    },
+    {
+      "side": 10,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 3,
+      "fine": 3.268493233923415,
+      "digital_bin": 2.129477661928556,
+      "ideal_charge_bin": 3.3069490486792485
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 0,
+      "fine": 2.635336513583757,
+      "digital_bin": 1.335943602738759,
+      "ideal_charge_bin": 1.335943602738759
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 1,
+      "fine": 1.6546597353175483,
+      "digital_bin": 0.9025304465654899,
+      "ideal_charge_bin": 1.152083932240896
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 3,
+      "fine": 0.6436963071815227,
+      "digital_bin": 0.44627143559296467,
+      "ideal_charge_bin": 0.7185144063980171
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 0,
+      "fine": 2.635336513583757,
+      "digital_bin": 1.335943602738759,
+      "ideal_charge_bin": 1.335943602738759
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 1,
+      "fine": 0.1722865827425349,
+      "digital_bin": 0.14529227131368258,
+      "ideal_charge_bin": 0.3024012018663407
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 3,
+      "fine": 0.026964716804087723,
+      "digital_bin": 0.023543515985836653,
+      "ideal_charge_bin": 0.08008662248534529
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 0,
+      "fine": 2.635336513583757,
+      "digital_bin": 1.335943602738759,
+      "ideal_charge_bin": 1.335943602738759
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 1,
+      "fine": 2.610730768441319,
+      "digital_bin": 1.3249356263758962,
+      "ideal_charge_bin": 1.3331231083783786
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 3,
+      "fine": 2.4556304572887684,
+      "digital_bin": 1.2533881295101401,
+      "ideal_charge_bin": 1.3120603906093622
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 0,
+      "fine": 2.635336513583757,
+      "digital_bin": 1.335943602738759,
+      "ideal_charge_bin": 1.335943602738759
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 1,
+      "fine": 1.6546597353175483,
+      "digital_bin": 0.9025304465654899,
+      "ideal_charge_bin": 1.152083932240896
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.125,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 3,
+      "fine": 0.6436963071815227,
+      "digital_bin": 0.44627143559296467,
+      "ideal_charge_bin": 0.7185144063980171
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 0,
+      "fine": 6.683042128918138,
+      "digital_bin": 5.517281154395273,
+      "ideal_charge_bin": 5.517281154395273
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 1,
+      "fine": 5.274896262499136,
+      "digital_bin": 4.349046476700475,
+      "ideal_charge_bin": 4.9936637221858495
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 3,
+      "fine": 3.313473771786423,
+      "digital_bin": 2.7998486145413928,
+      "ideal_charge_bin": 3.8467540081091616
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 0,
+      "fine": 6.683042128918138,
+      "digital_bin": 5.517281154395273,
+      "ideal_charge_bin": 5.517281154395273
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 1,
+      "fine": 0.8577029489592185,
+      "digital_bin": 0.761117417378981,
+      "ideal_charge_bin": 1.8696433832871229
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 1000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 3,
+      "fine": 0.11709198061745685,
+      "digital_bin": 0.10482006334826209,
+      "ideal_charge_bin": 0.38453731157589904
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 0,
+      "fine": 6.683042128918138,
+      "digital_bin": 5.517281154395273,
+      "ideal_charge_bin": 5.517281154395273
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 1,
+      "fine": 6.6397148421058985,
+      "digital_bin": 5.482980958921769,
+      "ideal_charge_bin": 5.508442892415049
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 1,
+      "noise_e_rms": 3,
+      "fine": 6.382751846753919,
+      "digital_bin": 5.271240062150672,
+      "ideal_charge_bin": 5.443514259819898
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 0,
+      "fine": 6.683042128918138,
+      "digital_bin": 5.517281154395273,
+      "ideal_charge_bin": 5.517281154395273
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 1,
+      "fine": 5.274896262499136,
+      "digital_bin": 4.349046476700475,
+      "ideal_charge_bin": 4.9936637221858495
+    },
+    {
+      "side": 16,
+      "diversity_waves": 0.475,
+      "photons": 100000,
+      "reads_per_plane": 100,
+      "noise_e_rms": 3,
+      "fine": 3.313473771786423,
+      "digital_bin": 2.7998486145413928,
+      "ideal_charge_bin": 3.8467540081091616
+    }
+  ]
+}

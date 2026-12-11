@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIDDLE GROUND · 8D+F Universe Explorer</title>
+<style>
+:root{color-scheme:dark;--bg:#080d16;--panel:#101925;--panel2:#0b1420;--line:#24364a;--fg:#e5edf8;--muted:#91a6be;--cyan:#62cceb;--violet:#b8a6fb;--amber:#eab878;--green:#73dab4;--red:#f08d9c;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 42% 0,#152338 0,#080d16 52%);color:var(--fg);font:13px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button,select,input[type=number]{background:#142131;color:var(--fg);border:1px solid #34465c;border-radius:6px;padding:7px 10px}button:hover,select:hover{border-color:var(--cyan)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}button.primary{background:#193b4a;border-color:#427f94;color:#d0f7ff}button.active{background:#233551;border-color:#7c9cce;color:#f1f5ff}button:disabled{opacity:.5;cursor:default}input[type=range]{width:100%;margin:7px 0 2px;accent-color:var(--cyan);height:14px}input[type=checkbox]{accent-color:var(--cyan)}a{color:var(--cyan)}.wrap{max-width:1800px;margin:auto;padding:16px 20px 24px}.header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}.brand{display:flex;align-items:center;gap:13px}.logo{width:44px;height:44px;display:grid;place-items:center;background:#142336;border:1px solid #34516a;border-radius:12px;color:var(--cyan)}.eyebrow{font:10px/1.4 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}h1{font-size:23px;margin:0;letter-spacing:.07em;font-weight:650}h2{font-size:13px;margin:0;font-weight:620;letter-spacing:.06em;text-transform:uppercase}h3{font-size:12px;margin:0 0 8px}p{margin:7px 0;color:var(--muted)}.badge{padding:5px 8px;border:1px solid #685640;border-radius:5px;color:var(--amber);font:10px var(--mono);letter-spacing:.06em}.actions,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.notice{border-left:2px solid #b98f54;background:#191c22;color:#e3c9a8;padding:8px 11px;margin:0 0 12px;font-size:12px}.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:10px}.kpi{background:linear-gradient(140deg,#142132,#0e1723);border:1px solid var(--line);border-radius:8px;padding:11px 12px;min-width:0}.kpi strong{display:block;color:var(--cyan);font:600 clamp(14px,1.52vw,25px)/1.4 var(--mono);white-space:nowrap;letter-spacing:-.04em}.kpi small{display:block;color:var(--muted);font-size:10px;overflow-wrap:anywhere}.kpi:nth-child(2) strong{color:var(--violet)}.kpi:nth-child(3) strong{color:var(--green)}.main{display:grid;grid-template-columns:248px minmax(0,1fr) 305px;gap:10px;align-items:start}.panel{min-width:0;border:1px solid var(--line);border-radius:9px;background:var(--panel);overflow:hidden}.panel-head{padding:11px 12px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.panel-body{padding:12px}.tag{color:var(--muted);font:10px var(--mono);text-transform:uppercase;letter-spacing:.04em}.group{margin-bottom:13px;padding-bottom:12px;border-bottom:1px solid var(--line)}.group:last-child{border:0;margin:0;padding:0}.control{display:block;margin:10px 0 0}.control label{display:flex;align-items:center;justify-content:space-between;gap:5px;color:var(--muted);font-size:11px}.control output{color:var(--fg);font:12px var(--mono);white-space:nowrap}.control .hint{font-size:10px;color:#8296ab}.switch{display:flex;gap:6px;align-items:center;color:var(--muted);margin:7px 0;font-size:11px}.seedrow{display:flex;gap:6px;margin-top:8px}.seedrow input{width:100%;min-width:0;font-family:var(--mono)}.view{position:relative;background:#070e19;overflow:hidden}.view canvas{display:block;width:100%;height:clamp(380px,49vh,610px);touch-action:none;cursor:grab}.view canvas:active{cursor:grabbing}.hud{position:absolute;top:11px;left:11px;pointer-events:none;padding:7px 9px;border-radius:5px;background:#0a1321ce;border:1px solid #263d52;font:10px/1.55 var(--mono);color:var(--muted);max-width:85%}.hud b{color:#d5ecff;font-weight:500}.hud-bottom{position:absolute;left:10px;right:10px;bottom:10px;display:flex;justify-content:space-between;gap:10px;pointer-events:none;font:10px var(--mono);color:#97b5cf}.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:9px 12px;font-size:10px;color:var(--muted);border-top:1px solid var(--line)}.swatch{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.tabs{display:flex;gap:5px;flex-wrap:wrap}.tabs button{padding:5px 7px;font-size:11px}.side-grid{display:grid;gap:10px}.radar{display:block;width:100%;height:216px}.domains{display:grid;gap:4px}.dom{display:grid;grid-template-columns:8px 1fr 69px;gap:7px;align-items:center;padding:5px 7px;border:1px solid transparent;border-radius:5px;background:#0e1723;cursor:pointer;font-size:11px}.dom.sel{border-color:#5a7996;background:#17283b}.dom:hover{border-color:var(--cyan)}.dom i{width:7px;height:7px;border-radius:50%}.dom .dv{text-align:right;font:11px var(--mono)}.matrix{width:100%;display:grid;grid-template-columns:19px repeat(8,1fr);gap:2px}.matrix div{min-width:0;aspect-ratio:1;display:grid;place-items:center;font:9px var(--mono);border-radius:2px}.matrix .axis{color:var(--muted);background:none;aspect-ratio:1.1}.matrix .cell{border:1px solid #2e4055;cursor:help}.small{font-size:10px;color:var(--muted)}.midbottom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:10px}.plot{display:block;width:100%;height:220px}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.metric{padding:8px;background:var(--panel2);border:1px solid #23354a;border-radius:5px}.metric span{display:block;color:var(--muted);font-size:10px}.metric b{font:13px var(--mono);color:var(--fg);overflow-wrap:anywhere}.eq{font:12px/1.65 var(--mono);color:#dbe8f9;padding:9px 10px;border:1px solid #26374c;border-radius:5px;background:#0a1320;overflow:auto}.footergrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.clock-wrap{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dial{display:block;width:100%;height:125px}.testlist{display:grid;gap:6px;margin-top:9px}.test{display:grid;grid-template-columns:1fr auto;gap:8px;border-bottom:1px solid #213145;padding:4px 0;color:var(--muted);font-size:11px}.pass{color:var(--green);font:11px var(--mono)}.fail{color:var(--red);font:11px var(--mono)}.table{width:100%;border-collapse:collapse;font-size:11px}.table td,.table th{padding:7px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.table th{color:var(--muted);font-weight:500}.plan{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.plan div{border:1px solid #33465b;background:#0d1826;padding:8px;border-radius:5px;min-height:77px}.plan b{display:block;font:10px var(--mono);color:var(--cyan);margin-bottom:6px}.plan span{font-size:11px}.foot{color:#7d91a9;font-size:10px;margin-top:12px}.statusline{font:10px/1.4 var(--mono);color:var(--muted)}
+@media(max-width:1250px){.main{grid-template-columns:220px minmax(0,1fr) 260px}.wrap{padding:12px}.kpi{padding:9px}.view canvas{height:420px}.radar{height:188px}}@media(max-width:990px){.main{grid-template-columns:215px minmax(0,1fr)}.side-grid{grid-column:1/-1;grid-template-columns:1fr 1fr}.kpis{grid-template-columns:repeat(3,1fr)}.radar{height:190px}.domains{grid-template-columns:1fr 1fr}.plan{grid-template-columns:repeat(4,1fr)}}@media(max-width:650px){.wrap{padding:9px}.main{display:flex;flex-direction:column}.main>.panel,.main>.side-grid{width:100%}.main>.controls{order:2}.main>.center{order:1}.main>.side-grid{order:3;grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.kpi strong{font-size:18px}.view canvas{height:350px}.midbottom,.footergrid{grid-template-columns:1fr}.plan{grid-template-columns:repeat(2,1fr)}.control{margin-top:7px}.group{margin-bottom:8px}h1{font-size:19px}}
+.wrap{max-width:2300px}.view canvas{height:clamp(470px,64vh,900px)}.midbottom{grid-template-columns:minmax(0,1fr)}.plot{height:270px}.scale-entry{display:grid;grid-template-columns:minmax(0,1fr) 82px;align-items:center;gap:7px;margin:6px 0}.scale-entry input{width:100%;min-width:0;padding:5px 6px;font-family:var(--mono)}.control select{width:100%;margin-top:5px;padding:5px 6px}.control output{white-space:normal;text-align:right}.hud-bottom{flex-wrap:wrap;text-shadow:0 1px 3px #000}.hud-bottom span:last-child{margin-left:auto}
+@media(max-width:650px){.view canvas{height:clamp(360px,56vh,540px)}.plot{height:250px}.hud-bottom{font-size:9px}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="header"><div class="brand"><div class="logo"><svg width="31" height="31" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="4" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-width="1.3"><ellipse cx="20" cy="20" rx="17" ry="7" transform="rotate(40 20 20)"/><ellipse cx="20" cy="20" rx="17" ry="7" transform="rotate(-40 20 20)"/><circle cx="20" cy="20" r="13" stroke-dasharray="2 4"/></g></svg></div><div><div class="eyebrow">FAFO / ACTUAL OBJECTIVITY / v0.2.0</div><h1>MIDDLE GROUND <span style="color:var(--violet)">8D+F</span></h1><div class="eyebrow">Relational universe explorer · mathematical model</div></div></div><div class="actions"><span class="badge">SYNTHETIC MODEL</span><button id="run" class="primary">❚❚ Pause</button><button id="step">+1 s</button><button id="reset">↺ Clocks</button><button id="export">↓ JSON</button></div></header>
+<div class="notice"><b>Three independent axes:</b> simulation time t, proper time τ, and logarithmic scale s. The hierarchy visualization and 8D model are synthetic; the free-particle equations are standard physics. No observational data or BABE/QCD/GR solvers are included.</div>
+<div class="kpis">
+<div class="kpi"><div class="eyebrow">Simulation time · t</div><strong id="kt">00:00:00.00</strong><small>model seconds / reference clock</small></div>
+<div class="kpi"><div class="eyebrow">Proper time · τ</div><strong id="ktau">00:00:00.00</strong><small>integral of √(1 − β²) dt</small></div>
+<div class="kpi"><div class="eyebrow">Time scale</div><strong id="kmul">1.00×</strong><small>model seconds / real second</small></div>
+<div class="kpi"><div class="eyebrow">Log scale · s</div><strong id="ks">0.000</strong><small id="kratio">ℓ/ℓ* = 1.000</small></div>
+<div class="kpi"><div class="eyebrow">Hierarchy</div><strong id="kn">364</strong><small id="knsub">nodes / levels 0–5</small></div>
+<div class="kpi"><div class="eyebrow">Dimension profile</div><strong id="kd">3.000</strong><small>D_eff(s) model, not a measurement</small></div>
+</div>
+<div class="main">
+<section class="panel controls"><div class="panel-head"><h2>Model parameters</h2><button id="defaults" title="Restore settings and clocks">Reset</button></div><div class="panel-body">
+<div class="group"><h3>01 / Time & motion</h3>
+<div class="control"><label for="speed">Time scale <output id="ospeed"></output></label><input id="speed" type="range" min="-2" max="3" step="0.01" value="0"><div class="hint">0,01× — 1000× · log₁₀</div></div>
+<div class="control"><label for="beta">Speed β = v/c <output id="obeta"></output></label><input id="beta" type="range" min="0" max="0.999" step="0.001" value="0.8"></div>
+<label class="switch"><input id="toytime" type="checkbox" checked> Synthetic 8D evolution in t</label>
+<div class="hint small">Clocks SR operate independently of this option.</div></div>
+<div class="group"><h3>02 / Scale flow</h3>
+<div class="control"><label for="scale">log₁₀(ℓ/ℓ*) <output id="oscale"></output></label><div class="scale-entry"><input id="scale" type="range" min="-32" max="32" step="0.001" value="0"><input id="scaleExact" type="number" min="-32" max="32" step="0.001" value="0" aria-label="Exact logarithmic scale, log₁₀(ℓ/ℓ*)"></div><div class="hint">−32 to +32 orders relative to ℓ*. The model uses s = ln(ℓ/ℓ*). ℓ* is not calibrated in meters.</div></div>
+<div class="control"><label for="windowSpan">Window for both plots</label><select id="windowSpan"><option value="1">Detail · 1 order</option><option value="4">Close-up · 4 orders</option><option value="12" selected>Around cursor · 12 orders</option><option value="24">Wide · 24 orders</option><option value="64">Full range · 64 orders</option></select></div>
+<div class="control"><label for="amplitude">8D amplitude axis</label><select id="amplitude"><option value="symlog" selected>Signed logarithmic</option><option value="linear">Linear</option></select></div>
+<div class="control"><label for="alpha">Base exponent α <output id="oalpha"></output></label><input id="alpha" type="range" min="-0.25" max="0.12" step="0.005" value="-0.09"></div>
+<div class="control"><label for="omega">Base parameter ω <output id="oomega"></output></label><input id="omega" type="range" min="0" max="4" step="0.01" value="1.35"></div>
+<div class="control"><label for="duv">D_UV <output id="oduv"></output></label><input id="duv" type="range" min="1" max="8" step="0.05" value="2"></div>
+<div class="control"><label for="sharp">Sharpness q <output id="osharp"></output></label><input id="sharp" type="range" min="0.1" max="4" step="0.05" value="1.5"></div></div>
+<div class="group"><h3>03 / Recursive topology</h3>
+<div class="control"><label for="depth">Visual depth <output id="odepth"></output></label><input id="depth" type="range" min="0" max="8" step="1" value="6"><div class="hint" id="depthHint"></div></div>
+<div class="control"><label for="branch">Liczba dzieci B <output id="obranch"></output></label><input id="branch" type="range" min="2" max="4" step="1" value="3"></div>
+<div class="control"><label for="ratio">Kontrakcja r <output id="oratio"></output></label><input id="ratio" type="range" min="0.2" max="0.72" step="0.01" value="0.5"></div>
+<div class="seedrow"><input type="number" id="seed" value="20261211" min="0" max="4294967295" step="1" aria-label="Seed"><button id="random">New</button></div><div class="small">The seed determines the geometry and initial model conditions.</div>
+<label class="switch"><input type="checkbox" id="orbit" checked> Automatyczna rotacja kamery</label></div>
+<div class="group"><h3>04 / Display</h3><div class="control"><label for="density">Rendering density</label><select id="density"><option value="auto">Auto · screen</option><option value="2" selected>Sharp · min. 2×</option><option value="3">Very sharp · min. 3×</option><option value="4">Maximum · 4×</option></select></div><div class="control"><label for="colorDomain">Node color by domain</label><select id="colorDomain"></select></div><label class="switch"><input id="edges" type="checkbox" checked> Show parent–child relationships</label><button id="fit" style="width:100%">Fit camera</button></div>
+</div></section>
+<div class="center"><section class="panel"><div class="panel-head"><div><h2>Relational structure / viewport</h2><div class="tag" id="viewtag">Synthetic 3D hierarchy</div></div><div class="tabs"><button id="vh" class="active">3D hierarchy</button><button id="vp">State projection</button><button id="focusNode">Focus node</button></div></div>
+<div class="view"><canvas id="scene" aria-label="Interactive 3D hierarchy view" tabindex="0"></canvas><div class="hud"><b id="selname">ROOT / N0000</b><div id="selmeta"></div><div id="selval"></div><div id="selvector" style="font-size:9px;white-space:pre-line"></div></div><div class="hud-bottom"><span>Drag · orbit / Shift + drag · pan / Wheel · zoom</span><span id="cameraInfo"></span><span id="fps">— FPS</span></div></div><div class="legend"><span><i class="swatch" style="background:#65c7ec"></i>negative deviation</span><span><i class="swatch" style="background:#b3c2d4"></i>zero</span><span><i class="swatch" style="background:#e7ad73"></i>positive deviation</span><span id="viewnote">Positions follow a chosen recursion, not physical field equations.</span></div></section>
+<div class="midbottom"><section class="panel"><div class="panel-head"><h2>8D / Scale evolution</h2><span class="tag" id="plotInfo"></span></div><canvas class="plot" id="scaleplot" aria-label="Plot of eight variables against logarithmic scale"></canvas><div class="legend" id="plotlegend"></div><div class="panel-body small" style="padding-top:0">White line: root scale. Violet line: selected node scale, not its amplitude. Curves show the root state. Click the plot to set the scale.</div></section><section class="panel"><div class="panel-head"><h2>Geometry / Dimension flow</h2><span class="tag">Toy interpolation</span></div><canvas class="plot" id="dimplot" aria-label="Hypothetical dimension variation"></canvas><div class="panel-body" style="padding-top:0"><div class="metrics"><div class="metric"><span>D_eff(s) · profile</span><b id="dimcur"></b></div><div class="metric"><span>ln B / ln(1/r) · proxy</span><b id="dimsim"></b></div></div><p class="small">These are distinct quantities; neither estimates the dimension of real spacetime.</p></div></section></div></div>
+<div class="side-grid"><section class="panel"><div class="panel-head"><h2>State vector / 8 domains</h2><span class="tag">Signed x</span></div><canvas id="radar" class="radar" aria-label="Eight-domain radar chart"></canvas><div class="panel-body" style="padding-top:0"><div class="domains" id="domains"></div><p class="small">Radar: zero is on the middle ring; values are dimensionless deviations from the reference state x*=0. Outer ring <span id="radarLimit"></span>.</p></div></section><section class="panel"><div class="panel-head"><h2>Coupling matrix A</h2><span class="tag">8 × 8 · dx/ds</span></div><div class="panel-body"><div class="matrix" id="matrix"></div><div class="small" style="margin-top:8px">Blue: Aᵢⱼ &lt; 0 · Amber: Aᵢⱼ &gt; 0. Hover over a cell to read its coefficient.</div><div class="eq" style="margin-top:9px">A = Q diag(A₀…A₃) Qᵀ<br>Aₖ = [[αₖ, −ωₖ], [ωₖ, αₖ]]</div><div id="modes" class="small" style="margin-top:7px;font-family:var(--mono)"></div></div></section></div>
+</div>
+<div class="footergrid">
+<section class="panel"><div class="panel-head"><h2>Time Matters / Relativistic clocks</h2><span class="tag">Standard SR baseline</span></div><div class="panel-body"><div class="clock-wrap"><div><canvas id="clockA" class="dial" aria-label="Coordinate time clock"></canvas><div class="small" style="text-align:center">t · reference / 1 Hz normalized</div></div><div><canvas id="clockB" class="dial" aria-label="Proper time clock"></canvas><div class="small" style="text-align:center">τ · moving / 1 Hz normalized</div></div></div><div class="metrics" style="margin-top:12px"><div class="metric"><span>γ · Lorentz</span><b id="gamma"></b></div><div class="metric"><span>dτ/dt</span><b id="rate"></b></div><div class="metric"><span>E · electron (MeV)</span><b id="energy"></b></div><div class="metric"><span>pc · electron (MeV)</span><b id="momentum"></b></div><div class="metric"><span>Δt − Δτ (s)</span><b id="lag"></b></div><div class="metric"><span>q τ/h · phase cycles (absolute)</span><b id="phasecycles"></b></div></div><p class="small">The clocks are illustrative 1 Hz oscillators in their own time. Electron phase cycles are a calculated action quantity, not a directly readable Compton clock. Changes in β are idealized as segments of inertial motion.</p></div></section>
+<section class="panel"><div class="panel-head"><h2>Objectivity ↔ Relativity</h2><span class="tag">Representation control</span></div><div class="panel-body"><div class="eq">dΦ = −mc² dτ / ħ<br>m′ = m / Ω ; dτ′ = Ω dτ<br>m′dτ′ = m dτ</div><div class="control"><label for="rep">Representation change Ω <output id="orep"></output></label><input id="rep" type="range" min="0.25" max="4" step="0.05" value="1"></div><div class="metrics" style="margin-top:9px"><div class="metric"><span>Mass scale m′/m</span><b id="mrep"></b></div><div class="metric"><span>Time scale dτ′/dτ</span><b id="trep"></b></div><div class="metric"><span>Normalized product</span><b id="prod"></b></div><div class="metric"><span>Mass-shell residual</span><b id="massres"></b></div></div><p>This checks invariance of the free-particle action under a joint scale change. It does not prove equivalence of Objectivity and general relativity.</p><div class="eq">E² − (pc)² = (mc²)²<br>(v/c)² + (dτ/dt)² = 1</div></div></section>
+<section class="panel"><div class="panel-head"><h2>Verification / instrument</h2><button id="test">Run tests</button></div><div class="panel-body"><div id="testsummary" class="statusline" aria-live="polite">Waiting for tests.</div><div class="testlist" id="tests"></div><p class="small">PASS refers to a mathematical or implementation test. The fractal universe hypothesis has not been physically validated.</p></div></section>
+<section class="panel"><div class="panel-head"><h2>Graph plan / research links</h2><span class="tag">D0 — D6</span></div><div class="panel-body"><div class="plan"><div><b>D0</b><span>References and seed</span></div><div><b>D1</b><span>SR and flow</span></div><div><b>D2</b><span>8D + recursion</span></div><div><b>D3</b><span>Projections</span></div><div><b>D4</b><span>t i τ</span></div><div><b>D5</b><span>Two representations</span></div><div><b>D6</b><span>Verification</span></div></div><table class="table" style="margin-top:10px"><tr><th>Project</th><th>Planned integration</th></tr><tr><td><a href="https://github.com/clickbytes/BABE">BABE</a> / <a href="https://github.com/clickbytes/NICEIL">NICEIL</a></td><td>Multidomain states and effective matter models</td></tr><tr><td><a href="https://github.com/clickbytes/time-matters">Time Matters</a> / <a href="https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY">Objectivity</a></td><td>Clocks, causality, invariants</td></tr><tr><td><a href="https://github.com/clickbytes/MATTER">MATTER</a> / <a href="https://github.com/clickbytes/SEED-G">SEED-G</a></td><td>Relations and dependency genealogy</td></tr><tr><td><a href="https://github.com/clickbytes/TRUTH">TRUTH</a> / <a href="https://github.com/clickbytes/ASAP">ASAP</a></td><td>Calibration and falsification</td></tr><tr><td><a href="https://github.com/clickbytes/SEED">SEED</a> / <a href="https://github.com/clickbytes/AVED">AVED</a></td><td>Investigating a common foundation</td></tr></table><p class="small">These links point to future adapters, not active integrations. Visual depth ≠ FAFO mutation genealogy.</p></div></section>
+</div><div class="foot">MIDDLE GROUND · v0.2.0 · Standalone HTML/JS · Wszystkie obliczenia lokalne, bez sieci. | 8D = domeny opisowe, nie dodatkowe wymiary czasoprzestrzeni.</div></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), num=id=>Number($(id).value), set=(id,v)=>$(id).textContent=v;
+const D=[['G','Geometry','#67ccec'],['C','Causality','#8e9df5'],['Q','Quantum state','#c4a0f4'],['P','Energy and momentum','#e9ae76'],['M','Matter composition','#75d8aa'],['I','Interactions','#f285a8'],['T','Thermodynamics','#f1d36c'],['K','History / kinetics','#8cb9d0']];
+const DEFAULT={speed:0,beta:.8,scale:0,windowSpan:12,amplitude:'symlog',alpha:-.09,omega:1.35,duv:2,sharp:1.5,depth:6,branch:3,ratio:.5,seed:20261211,rep:1,density:'2'};
+const MASS=.51099895, PLANCK=4.135667696e-21, TWO=Math.PI*2, LN10=Math.LN10;
+const SCALE_MIN=-32,SCALE_MAX=32,ZOOM_MIN=.25,ZOOM_MAX=96,CANVAS_MAX_DIM=8192,CANVAS_MAX_PIXELS=12000000;
+const clamp=(v,lo,hi)=>Math.max(lo,Math.min(hi,v));
+let t=0,tau=0,running=true,last=performance.now(),lastUI=-Infinity,lastPlot=-Infinity,frames=0,fpsTime=last,fps=0;
+let center=[0,0,0],extent=1;
+let yaw=.50,pitch=-.32,zoom=1,panX=0,panY=0,focus=null,view='hierarchy',selected=0,nodes=[],rootZ=[],proj=[],needsRebuild=true,dirty=true,drag=null,sceneState=null;
+const Q=Array.from({length:8},(_,i)=>Array.from({length:8},(_,j)=>{let n=i&j,p=0;while(n){p^=n&1;n>>=1}return (p?-1:1)/Math.sqrt(8)}));
+function rng(seed){let a=seed>>>0;return ()=>{a=(a+0x6D2B79F5)|0;let u=Math.imul(a^(a>>>15),1|a);u=(u+Math.imul(u^(u>>>7),61|u))^u;return ((u^(u>>>14))>>>0)/4294967296}}
+function config(){
+ const decade=num('scale');
+ return {speed:10**num('speed'),beta:num('beta'),s:decade*LN10,decade,windowSpan:num('windowSpan'),amplitude:$('amplitude').value,a:num('alpha'),w:num('omega'),duv:num('duv'),sharp:num('sharp'),depth:num('depth'),branch:num('branch'),ratio:num('ratio'),seed:clamp(Math.floor(num('seed')||0),0,4294967295)>>>0,rep:num('rep'),toytime:$('toytime').checked,orbit:$('orbit').checked,edges:$('edges').checked,domain:num('colorDomain'),density:$('density').value}
+}
+function mode(k,c){return [c.a+[0,.02,-.025,.045][k],c.w*[1,.62,1.42,.84][k],c.toytime?.12+.07*k:0]}
+function modalFactors(s,time,c){
+ const f=new Array(8);
+ for(let k=0;k<4;k++){const [a,w,n]=mode(k,c),p=w*s+n*time,m=Math.exp(a*s);f[2*k]=m*Math.cos(p);f[2*k+1]=m*Math.sin(p)}
+ return f
+}
+function modalVector(f,z,v){
+ for(let i=0;i<8;i+=2){v[i]=f[i]*z[i]-f[i+1]*z[i+1];v[i+1]=f[i+1]*z[i]+f[i]*z[i+1]}
+ return v
+}
+function domainValue(v,j){let sum=0;for(let i=0;i<8;i++)sum+=Q[j][i]*v[i];return sum}
+function state(s,time,c,z=rootZ){const v=modalVector(modalFactors(s,time,c),z,new Array(8));return Q.map((_,j)=>domainValue(v,j))}
+function matrix(c){const B=Array.from({length:8},()=>Array(8).fill(0));for(let k=0;k<4;k++){let [a,w]=mode(k,c),i=k*2;B[i][i]=B[i+1][i+1]=a;B[i][i+1]=-w;B[i+1][i]=w}return Q.map((r,i)=>Q.map((q,j)=>r.reduce((s,v,k)=>s+v*B[k].reduce((u,b,l)=>u+b*q[l],0),0)))}
+function dim(s,c){return c.duv+(4-c.duv)/(1+Math.exp(-c.sharp*s))}
+function count(b,h){return (b**(h+1)-1)/(b-1)}
+function maxDepth(b){return b===2?12:b===3?8:6}
+function updateDepthLimit(){const b=num('branch'),d=$('depth'),max=maxDepth(b);d.max=max;set('depthHint',`Max. ${max} levels below root · ${count(b,max).toLocaleString('en-US')} nodes`)}
+function build(c){
+ const rand=rng(c.seed), angles=[];
+ rootZ=Array.from({length:8},()=>.18*(rand()-.5)*2);
+ const list=[{id:0,parent:-1,level:0,pos:[0,0,0],z:rootZ}];angles.push(rand()*TWO);
+ // Breadth-first generation keeps all existing positions, initial states and IDs when depth increases.
+ for(let i=0;i<list.length;i++){
+  const {level,pos}=list[i];if(level>=c.depth)break;
+  const r=c.ratio**level,radius=.92*r,variation=.11*(1-r*c.ratio);
+  for(let j=0;j<c.branch;j++){
+   const az=angles[i]+j*TWO/c.branch+(rand()-.5)*.56,el=Math.asin(2*rand()-1);
+   const v=[Math.cos(az)*Math.cos(el),Math.sin(el),Math.sin(az)*Math.cos(el)];
+   const id=list.length;angles.push(az+.6+rand());
+   list.push({id,parent:i,level:level+1,pos:pos.map((x,k)=>x+radius*v[k]),z:rootZ.map(x=>x+(rand()-.5)*variation)})
+  }
+ }
+ return list
+}
+function rebuild(c){
+ nodes=build(c);
+ const lo=[0,0,0],hi=[0,0,0];for(const {pos} of nodes)for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],pos[k]);hi[k]=Math.max(hi[k],pos[k])}
+ center=hi.map((v,k)=>(v+lo[k])/2);extent=.15;
+ for(const {pos} of nodes)extent=Math.max(extent,Math.hypot(pos[0]-center[0],pos[1]-center[1],pos[2]-center[2]));
+ selected=Math.min(selected,nodes.length-1);if(focus>=nodes.length)focus=null;sceneState=null;needsRebuild=false;dirty=true
+}
+function clocks(b){let r=Math.sqrt(1-b*b),g=1/r;return {r,g,e:MASS*g,p:MASS*g*b}}
+function integrateClock(clock,dt,c){return {t:clock.t+dt,tau:clock.tau+dt*clocks(c.beta).r}}
+function advance(dt,c){const next=integrateClock({t,tau},dt,c);t=next.t;tau=next.tau;dirty=true}
+function ftime(sec){if(!Number.isFinite(sec))return '—';const cs=Math.floor(sec*100+1e-8),h=Math.floor(cs/360000),m=Math.floor(cs/6000)%60,s=Math.floor(cs/100)%60,cc=cs%100;return [h,m,s].map(x=>String(x).padStart(2,'0')).join(':')+'.'+String(cc).padStart(2,'0')}
+function fix(n,k=3){return Number(n).toFixed(k)}
+function signed(n,k=4){return (n>=0?'+':'')+fix(n,k)}
+function resize(canvas){
+ const r=canvas.getBoundingClientRect(),w=Math.max(1,r.width),h=Math.max(1,r.height);
+ const density=$('density').value,native=window.devicePixelRatio||1;
+ const desired=clamp(density==='auto'?native:Math.max(native,Number(density)),1,4);
+ const d=Math.min(desired,CANVAS_MAX_DIM/w,CANVAS_MAX_DIM/h,Math.sqrt(CANVAS_MAX_PIXELS/(w*h)));
+ const dw=Math.max(1,Math.floor(w*d)),dh=Math.max(1,Math.floor(h*d));
+ if(canvas.width!==dw||canvas.height!==dh){canvas.width=dw;canvas.height=dh}
+ const ctx=canvas.getContext('2d');ctx.setTransform(dw/w,0,0,dh/h,0,0);return {ctx,w,h,d}
+}
+function line(ctx,x1,y1,x2,y2,color,width=1){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()}
+function color(value,lim,opacity=1){let f=Math.min(1,Math.abs(value)/(lim||1)),base=[177,192,209],to=value<0?[81,194,238]:[240,169,94];return `rgba(${base.map((v,i)=>Math.round(v+(to[i]-v)*f)).join(',')},${opacity})`}
+function nodeScale(decade,level,ratio){return decade+level*Math.log10(ratio)}
+function sceneValues(c){
+ const time=c.toytime?t:0, key=[time,c.s,c.a,c.w,c.ratio,c.domain,view,c.toytime].join(',');
+ if(sceneState?.key===key)return sceneState;
+ const levels=Array.from({length:c.depth+1},(_,i)=>modalFactors(nodeScale(c.decade,i,c.ratio)*LN10,time,c));
+ const v=new Array(8),values=new Float64Array(nodes.length),positions=[];
+ let lim=Number.MIN_VALUE,axis=Number.MIN_VALUE;
+ for(const n of nodes){
+  modalVector(levels[n.level],n.z,v);
+  const value=domainValue(v,c.domain);values[n.id]=value;lim=Math.max(lim,Math.abs(value));
+  if(view==='state'){
+   const pos=[domainValue(v,0),domainValue(v,1),domainValue(v,2)];positions.push(pos);
+   axis=Math.max(axis,Math.abs(pos[0]),Math.abs(pos[1]),Math.abs(pos[2]))
+  }else{positions.push(n.pos.map((v,k)=>(v-center[k])/extent))}
+ }
+ if(view==='state')for(const pos of positions)for(let k=0;k<3;k++)pos[k]=.88*(pos[k]/axis);
+ return sceneState={key,values,positions,lim}
+}
+function drawScene(c){
+ const scene=$('scene'),{ctx,w,h}=resize(scene),{values,positions,lim}=sceneValues(c);
+ const info=`zoom ${fix(zoom,2)}× · ${scene.width} × ${scene.height} px`;
+ if($('cameraInfo').textContent!==info)set('cameraInfo',info);
+ const bg=ctx.createRadialGradient(w*.5,h*.47,0,w*.5,h*.47,Math.max(w,h)*.63);bg.addColorStop(0,'#14283d');bg.addColorStop(.65,'#09131f');bg.addColorStop(1,'#060c14');ctx.fillStyle=bg;ctx.fillRect(0,0,w,h);
+ const base=Math.min(w,h)*.45*zoom,sy=Math.sin(yaw),cy=Math.cos(yaw),sp=Math.sin(pitch),cp=Math.cos(pitch);
+ function oriented([x,y,z]){const x1=x*cy+z*sy,z1=-x*sy+z*cy,y1=y*cp-z1*sp,z2=y*sp+z1*cp,f=4/(4+z2);return [x1*base*f,-y1*base*f,z2,f]}
+ const anchor=positions[focus]?oriented(positions[focus]):[0,0],px=w/2+panX-anchor[0],py=h/2+panY-anchor[1];
+ function project(pos){const p=oriented(pos);p[0]+=px;p[1]+=py;return p}
+ // visual reference plane and axes; they are illustrative display coordinates
+ for(let j=-5;j<=5;j++){let a=project([j*.26,-1.05,-1.3]),b=project([j*.26,-1.05,1.3]);line(ctx,a[0],a[1],b[0],b[1],'rgba(80,113,145,.13)');a=project([-1.3,-1.05,j*.26]);b=project([1.3,-1.05,j*.26]);line(ctx,a[0],a[1],b[0],b[1],'rgba(80,113,145,.13)')}
+ proj=nodes.map((n,i)=>{const [x,y,z,f]=project(positions[i]);return {id:n.id,x,y,z,f,v:values[i],level:n.level}});
+ if(c.edges){for(const p of proj){const par=nodes[p.id].parent;if(par<0)continue;const q=proj[par];if(Math.max(q.x,p.x)<0||Math.min(q.x,p.x)>w||Math.max(q.y,p.y)<0||Math.min(q.y,p.y)>h)continue;line(ctx,q.x,q.y,p.x,p.y,color(p.v,lim,p.level<=2?.62:.31),p.level<=2?1.25:.75)}}
+ const ordered=proj.filter(p=>p.x>=-40&&p.x<=w+40&&p.y>=-40&&p.y<=h+40).sort((a,b)=>b.z-a.z);
+ for(const p of ordered){const radius=(p.level===0?8:Math.max(.8,5.1*.73**p.level))*clamp(p.f,.4,2)*Math.sqrt(Math.min(2,zoom));if(p.level<=3||p.id===selected){ctx.fillStyle=color(p.v,lim,.08);ctx.beginPath();ctx.arc(p.x,p.y,radius*3,0,TWO);ctx.fill()}ctx.fillStyle=color(p.v,lim,.93);ctx.beginPath();ctx.arc(p.x,p.y,radius,0,TWO);ctx.fill();if(p.id===selected){ctx.strokeStyle='#e7e9ff';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(p.x,p.y,radius+6,0,TWO);ctx.stroke()}}
+ const origin=project([-1.22,-1.04,-1.1]);[['X',[.36,0,0],'#ec9588'],['Y',[0,.36,0],'#73d3a6'],['Z',[0,0,.36],'#68bde8']].forEach(([name,v,col],i)=>{const a=project(v.map((x,k)=>x+[-1.22,-1.04,-1.1][k]));line(ctx,origin[0],origin[1],a[0],a[1],col,1.4);ctx.fillStyle=col;ctx.font='10px monospace';ctx.fillText(view==='state'?['G','C','Q'][i]:name,a[0]+3,a[1]-3)});
+}
+function scaleWindow(decade,span){const lo=clamp(decade-span/2,SCALE_MIN,SCALE_MAX-span);return {lo,hi:lo+span,span}}
+function axisLabel(v){const a=Math.abs(v);return a>0&&(a<.01||a>=1e4)?v.toExponential(1):String(Number(v.toPrecision(3)))}
+function reading(v){return v!==0&&(Math.abs(v)<.001||Math.abs(v)>=1e4)?(v>0?'+':'')+v.toExponential(3):signed(v,4)}
+const PLOT_LEFT=70,PLOT_RIGHT=28;
+function plotBase(surface,range,ymin,ymax,inverse=v=>v){
+ const {ctx,w,h}=surface;ctx.clearRect(0,0,w,h);
+ const l=PLOT_LEFT,r=Math.max(l+1,w-PLOT_RIGHT),top=16,b=h-34;
+ const x=d=>l+(d-range.lo)/range.span*(r-l),y=v=>b-(v-ymin)/(ymax-ymin)*(b-top);
+ ctx.font='11px monospace';ctx.textAlign='right';ctx.textBaseline='middle';
+ for(let j=0;j<=6;j++){
+  const v=ymin+(ymax-ymin)*j/6,at=Math.abs(v)<1e-14*Math.max(Math.abs(ymin),Math.abs(ymax))?0:v;
+  line(ctx,l,y(v),r,y(v),'#25364a');ctx.fillStyle='#a1b4c7';ctx.fillText(axisLabel(inverse(at)),l-6,y(v))
+ }
+ ctx.textAlign='center';ctx.textBaseline='top';
+ const ticks=clamp(Math.floor((r-l)/64),2,8);
+ for(let i=0;i<=ticks;i++){
+  const d=range.lo+range.span*i/ticks;
+  line(ctx,x(d),top,x(d),b,'#203044');ctx.fillStyle='#a1b4c7';ctx.fillText(fix(d,3).replace(/\.?0+$/,'').replace(/^-0$/,'0'),x(d),b+5)
+ }
+ ctx.fillStyle='#a1b4c7';ctx.fillText('log₁₀(ℓ/ℓ*)',(l+r)/2,b+19);
+ return {ctx,x,y,top,b,l,r}
+}
+function sampleCount(width,density,span,maxOmega){
+ // At most 0.125 rad between samples in the fastest mode, and about one sample per backing pixel.
+ return 1+Math.ceil(Math.max(240,(width-PLOT_LEFT-PLOT_RIGHT)*density,span*LN10*maxOmega/.125))
+}
+function drawPlots(c){
+ const range=scaleWindow(c.decade,c.windowSpan),sp=resize($('scaleplot'));
+ const n=sampleCount(sp.w,sp.d,range.span,1.42*c.w),step=range.span/(n-1),active=state(c.s,t,c);
+ const vals=Array.from({length:n},(_,i)=>state((range.lo+i*step)*LN10,t,c));
+ let lim=1e-20;for(const row of vals)for(const v of row)lim=Math.max(lim,Math.abs(v));
+ for(const v of active)lim=Math.max(lim,Math.abs(v));
+ lim*=1.08;
+ const knee=Math.min(.01,lim/10),sym=c.amplitude==='symlog';
+ const transform=sym?v=>Math.sign(v)*Math.log1p(Math.abs(v)/knee)/LN10:v=>v;
+ const inverse=sym?v=>Math.sign(v)*knee*Math.expm1(Math.abs(v)*LN10):v=>v;
+ const p=plotBase(sp,range,-transform(lim),transform(lim),inverse);
+ const info=`${n.toLocaleString('en-US')} samples · ${sym?'±log axis':'linear axis'}`;
+ const plotInfo=$('plotInfo');
+ if(plotInfo.textContent!==info){plotInfo.textContent=info;plotInfo.dataset.samples=n;plotInfo.dataset.axis=c.amplitude}
+ const {ctx,x}=p,y=v=>p.y(transform(v));
+ const node=nodes[selected],ds=nodeScale(c.decade,node.level,c.ratio);
+ if(node.level&&ds>=range.lo&&ds<=range.hi){ctx.setLineDash([4,3]);line(ctx,x(ds),p.top,x(ds),p.b,'#b8a6fb');ctx.setLineDash([])}
+ line(ctx,x(c.decade),p.top,x(c.decade),p.b,'#d7e3ef',1);
+ for(const j of [...D.keys()].filter(j=>j!==c.domain).concat(c.domain)){
+  const selected=j===c.domain;ctx.strokeStyle=D[j][2];ctx.lineWidth=selected?2.1:1;ctx.globalAlpha=selected?1:.72;
+  ctx.beginPath();for(let i=0;i<n;i++){const a=x(range.lo+i*step),b=y(vals[i][j]);i?ctx.lineTo(a,b):ctx.moveTo(a,b)}ctx.stroke();
+  ctx.globalAlpha=1;ctx.fillStyle=D[j][2];ctx.beginPath();ctx.arc(x(c.decade),y(active[j]),selected?3.4:2,0,TWO);ctx.fill()
+ }
+ const dp=resize($('dimplot')),dn=sampleCount(dp.w,dp.d,range.span,c.sharp);
+ const q=plotBase(dp,range,0,8),dy=q.y,dx=q.x,g=q.ctx;
+ line(g,q.l,dy(4),q.r,dy(4),'#52657c');line(g,dx(c.decade),q.top,dx(c.decade),q.b,'#d7e3ef');
+ g.strokeStyle='#b8a6fb';g.lineWidth=2.1;g.beginPath();
+ for(let i=0;i<dn;i++){const d=range.lo+range.span*i/(dn-1),v=dy(dim(d*LN10,c));i?g.lineTo(dx(d),v):g.moveTo(dx(d),v)}g.stroke();
+ g.beginPath();g.fillStyle='#b8a6fb';g.arc(dx(c.decade),dy(dim(c.s,c)),4,0,TWO);g.fill()
+}
+function drawRadar(x){const {ctx,w,h}=resize($('radar'));ctx.clearRect(0,0,w,h);let cx=w/2,cy=h/2,R=Math.min(w,h)*.36,lim=Math.max(1e-20,...x.map(Math.abs))*1.12;set('radarLimit','+'+axisLabel(lim));const pt=(i,r)=>[cx+r*Math.sin(i*Math.PI/4),cy-r*Math.cos(i*Math.PI/4)];for(const k of [.25,.5,.75,1]){ctx.beginPath();for(let i=0;i<8;i++){const p=pt(i,R*k);i?ctx.lineTo(...p):ctx.moveTo(...p)}ctx.closePath();ctx.strokeStyle=k===.5?'#58718d':'#2c4157';ctx.setLineDash(k===.5?[3,3]:[]);ctx.stroke();ctx.setLineDash([])}for(let i=0;i<8;i++){const q=pt(i,R),p=pt(i,R+16);line(ctx,cx,cy,q[0],q[1],'#2d4258');ctx.fillStyle=D[i][2];ctx.font='11px monospace';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(D[i][0],...p)}ctx.beginPath();x.forEach((v,i)=>{let p=pt(i,R*(.5+.5*v/lim));i?ctx.lineTo(...p):ctx.moveTo(...p)});ctx.closePath();ctx.fillStyle='#73b9e82b';ctx.fill();ctx.strokeStyle='#93cfef';ctx.lineWidth=1.6;ctx.stroke();x.forEach((v,i)=>{let p=pt(i,R*(.5+.5*v/lim));ctx.fillStyle=D[i][2];ctx.beginPath();ctx.arc(...p,3,0,TWO);ctx.fill()})}
+function dial(id,sec,col){let {ctx,w,h}=resize($(id));ctx.clearRect(0,0,w,h);let R=Math.min(w,h)*.36,cx=w/2,cy=h*.48;ctx.beginPath();ctx.arc(cx,cy,R,0,TWO);ctx.fillStyle='#0c1521';ctx.fill();ctx.strokeStyle='#30465f';ctx.lineWidth=1.5;ctx.stroke();for(let i=0;i<12;i++){let a=i*TWO/12;line(ctx,cx+Math.sin(a)*R*.82,cy-Math.cos(a)*R*.82,cx+Math.sin(a)*R*.96,cy-Math.cos(a)*R*.96,'#71849c',i%3===0?2:1)}let a=(sec%1)*TWO;line(ctx,cx,cy,cx+Math.sin(a)*R*.72,cy-Math.cos(a)*R*.72,col,2.4);ctx.fillStyle=col;ctx.beginPath();ctx.arc(cx,cy,3,0,TWO);ctx.fill();ctx.fillStyle=col;ctx.textAlign='center';ctx.font='11px monospace';ctx.fillText(fix(sec,2)+' s',cx,h-5)}
+function initUI(){D.forEach((d,i)=>{const o=document.createElement('option');o.value=i;o.textContent=d[0]+' — '+d[1];$('colorDomain').appendChild(o);let div=document.createElement('div');div.className='dom';div.id='dom'+i;div.tabIndex=0;div.setAttribute('role','button');div.innerHTML=`<i style="background:${d[2]}"></i><span>${d[0]} · ${d[1]}</span><span class="dv" id="dv${i}">—</span>`;div.onclick=()=>{$('colorDomain').value=i;dirty=true};div.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();div.click()}};$('domains').appendChild(div);let leg=document.createElement('span');leg.innerHTML=`<i class="swatch" style="background:${d[2]}"></i>${d[0]}`;$('plotlegend').appendChild(leg)});let m=$('matrix');for(let i=-1;i<8;i++){for(let j=-1;j<8;j++){let cell=document.createElement('div');if(i<0||j<0){cell.className='axis';cell.textContent=i<0&&j<0?'':D[i<0?j:i][0]}else{cell.className='cell';cell.id=`a${i}_${j}`}m.appendChild(cell)}}}
+let matrixKey='';function updateUI(c){const cl=clocks(c.beta),x=state(c.s,t,c),d=dim(c.s,c),node=nodes[selected]||nodes[0];const mult=c.speed;set('kt',ftime(t));set('ktau',ftime(tau));set('kmul',fix(mult,mult<.1?3:2)+'×');set('ks',signed(c.s,3));set('kratio','ℓ/ℓ* = '+Math.exp(c.s).toPrecision(4));set('kn',nodes.length.toLocaleString('en-US'));set('knsub',`nodes / levels 0–${c.depth}`);set('kd',fix(d));set('dimcur',fix(d));set('dimsim',fix(Math.log(c.branch)/Math.log(1/c.ratio)));set('ospeed',fix(mult,mult<.1?3:2)+'×');set('obeta',fix(c.beta,3)+' c');set('oscale','s = '+signed(c.s,3));set('oalpha',signed(c.a,3));set('oomega',fix(c.w,2));set('oduv',fix(c.duv,2));set('osharp',fix(c.sharp,2));set('odepth',c.depth);set('obranch',c.branch);set('oratio',fix(c.ratio,2));set('orep',fix(c.rep,2));set('gamma',fix(cl.g,5));set('rate',fix(cl.r,6));set('energy',fix(cl.e,6));set('momentum',fix(cl.p,6));set('lag',fix(t-tau,4));set('phasecycles',(MASS*tau/PLANCK).toExponential(4));set('mrep',fix(1/c.rep,5)+'×');set('trep',fix(c.rep,5)+'×');set('prod',fix(c.rep*(1/c.rep),9));set('massres',(cl.e*cl.e-cl.p*cl.p-MASS*MASS).toExponential(2)+' MeV²');set('fps',running?fps+' FPS':'PAUSED');if(node){const d=nodeScale(c.decade,node.level,c.ratio),xn=state(d*LN10,t,c,node.z);set('selname',(node.id===0?'ROOT':'NODE')+' / N'+String(node.id).padStart(4,'0'));set('selmeta',`Level ${node.level} · log₁₀(ℓ/ℓ*) = ${signed(d,3)}`);set('selval',`x_${D[c.domain][0]} = ${reading(xn[c.domain])}`);set('selvector',xn.slice(0,4).map((v,i)=>`${D[i][0]} ${reading(v)}`).join(' · ')+'\n'+xn.slice(4).map((v,i)=>`${D[i+4][0]} ${reading(v)}`).join(' · '))}D.forEach((d,i)=>{set('dv'+i,reading(x[i]));$('dom'+i).classList.toggle('sel',i===c.domain)});const key=c.a+','+c.w;if(key!==matrixKey){let A=matrix(c),lim=Math.max(.0001,...A.flatMap(r=>r.map(Math.abs)));for(let i=0;i<8;i++)for(let j=0;j<8;j++){let cell=$(`a${i}_${j}`);cell.style.background=color(A[i][j],lim,.78);cell.title=`A[${D[i][0]},${D[j][0]}] = ${signed(A[i][j],7)}`;cell.setAttribute('aria-label',cell.title)}set('modes',Array.from({length:4},(_,k)=>{let [a,w]=mode(k,c);return `λ${k} = ${signed(a,3)} ± ${fix(w,3)}i`}).join(' | '));matrixKey=key}drawRadar(x);dial('clockA',t,'#62cceb');dial('clockB',tau,'#b8a6fb')}
+function setView(v){view=v;$('vh').classList.toggle('active',v==='hierarchy');$('vp').classList.toggle('active',v==='state');set('viewtag',v==='hierarchy'?'Synthetic 3D hierarchy':'3D projection of 8D domain states');set('viewnote',v==='hierarchy'?'Positions follow a chosen recursion, not physical field equations.':'Coordinates G,C,Q are normalized to the current view, not physical positions.');dirty=true}
+function updateRun(){set('run',running?'❚❚ Pause':'▶ Start')}
+function invalidate(){dirty=true;lastUI=-Infinity;lastPlot=-Infinity}
+function fitCamera(){yaw=.5;pitch=-.32;zoom=1;panX=panY=0;focus=null;dirty=true}
+function reset(all=false){
+ if(all){
+  Object.entries(DEFAULT).forEach(([k,v])=>$(k).value=v);
+  updateDepthLimit();syncScale();
+  $('toytime').checked=true;$('orbit').checked=true;$('edges').checked=true;$('colorDomain').value=0;
+  selected=0;setView('hierarchy');needsRebuild=true;fitCamera()
+ }
+ t=0;tau=0;last=performance.now();invalidate()
+}
+function runTests(){const c=config(),out=[],test=(name,ok)=>out.push([name,!!ok]);let err=Math.max(...Q.flatMap((r,i)=>Q.map((v,j)=>Math.abs(r.reduce((s,a,k)=>s+a*v[k],0)-(i===j?1:0)))));test('Q Qᵀ = I (max error '+err.toExponential(1)+')',err<1e-12);let ca={...c,s:0,toytime:false},z=[.1,-.2,.3,.04,.06,-.07,.08,-.09],xx=state(.72,0,ca,z),A=matrix(ca),h=1e-5,plus=state(.72+h,0,ca,z),minus=state(.72-h,0,ca,z);err=Math.max(...xx.map((v,i)=>Math.abs((plus[i]-minus[i])/(2*h)-A[i].reduce((s,a,j)=>s+a*xx[j],0))));test('dx/ds = A x, finite difference ('+err.toExponential(1)+')',err<1e-7);test('Clock rates β=0, 0.6, 0.8, 0.99',[[0,1],[.6,.8],[.8,.6],[.99,Math.sqrt(.0199)]].every(([b,r])=>Math.abs(clocks(b).r-r)<1e-12));test('Mass shell · E² − p²c² = q²',[0,.6,.8,.99,.999].every(b=>{let a=clocks(b);return Math.abs(a.e*a.e-a.p*a.p-MASS*MASS)<1e-10}));let aClock=integrateClock(integrateClock({t:0,tau:0},3,{beta:.6}),5,{beta:.8});test('Piecewise clock accumulation',aClock.t===8&&Math.abs(aClock.tau-5.4)<1e-12);test('Phase re-expression Ω',[.25,1,1.75,4].every(a=>Math.abs(a*(1/a)-1)<1e-12));test('Hierarchy count and cap',nodes.length===count(c.branch,c.depth)&&c.depth<=maxDepth(c.branch)&&nodes.every(n=>n.level<=c.depth&&n.parent<n.id));const saved=rootZ.slice(),other=build(c),equal=JSON.stringify(other)===JSON.stringify(nodes);const prefix=build({...c,depth:Math.max(0,c.depth-1)});rootZ=saved;test('Same seed reproduces hierarchy',equal);test('Depth extends the same hierarchy',JSON.stringify(prefix)===JSON.stringify(nodes.slice(0,prefix.length)));test('Scale window clips without losing the cursor',[-32,0,32].every(d=>[1,4,12,24,64].every(span=>{const r=scaleWindow(d,span);return r.lo>=SCALE_MIN&&r.hi<=SCALE_MAX&&d>=r.lo&&d<=r.hi&&r.hi-r.lo===span})));test('Child scale contracts at every level',Math.abs(nodeScale(2,3,.5)-Math.log10(100*.5**3))<1e-12);test('Scale endpoints stay finite',[SCALE_MIN,SCALE_MAX].every(d=>[-.25,.12].every(a=>state(nodeScale(d,12,.2)*LN10,1,{...c,a,w:4}).every(Number.isFinite))));test('Sample density resolves the fastest mode',64*LN10*1.42*4/(sampleCount(400,1,64,1.42*4)-1)<=.125);test('Dimension IR/UV interpolation',Math.abs(dim(1000,c)-4)<1e-10&&Math.abs(dim(-1000,c)-c.duv)<1e-10);let ca1=integrateClock({t:0,tau:0},1,{...c,s:SCALE_MIN*LN10}),ca2=integrateClock({t:0,tau:0},1,{...c,s:SCALE_MAX*LN10});test('Scale and clock independent in model',ca1.t===ca2.t&&ca1.tau===ca2.tau);$('tests').replaceChildren();out.forEach(([n,ok])=>{let row=document.createElement('div');row.className='test';let a=document.createElement('span');a.textContent=n;let b=document.createElement('span');b.className=ok?'pass':'fail';b.textContent=ok?'PASS':'FAIL';row.append(a,b);$('tests').append(row)});set('testsummary',`${out.filter(x=>x[1]).length} / ${out.length} passed · instrument only`);return out}
+function exportState(){const c=config();if(needsRebuild)rebuild(c);const data={version:'0.2.0',status:'synthetic_model_not_observation',config:c,simulation:{t,tau,clock:clocks(c.beta)},scale:{window:scaleWindow(c.decade,c.windowSpan),x:state(c.s,t,c),A:matrix(c),modes:Array.from({length:4},(_,k)=>mode(k,c)),dimension_profile:dim(c.s,c),similarity_proxy:Math.log(c.branch)/Math.log(1/c.ratio)},hierarchy:{count:nodes.length,selected,selected_node:nodes[selected],selected_log10_scale:nodeScale(c.decade,nodes[selected].level,c.ratio)},tests:[...$('tests').children].map(r=>r.textContent),limitations:['No physical fractal data','No BABE/NICEIL solver','No causal reconstruction','No FOUNDATION derivation']};const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='middleground-state.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+function syncScale(){$('scaleExact').value=$('scale').value}
+function inputScale(value){
+ if(Number.isFinite(value))$('scale').value=clamp(value,SCALE_MIN,SCALE_MAX);
+ syncScale();invalidate()
+}
+initUI();updateDepthLimit();rebuild(config());
+Object.keys(DEFAULT).forEach(id=>$(id).addEventListener('input',()=>{
+ if(id==='branch')updateDepthLimit();
+ if(id==='scale')syncScale();
+ if(['depth','branch','ratio','seed'].includes(id))needsRebuild=true;
+ invalidate()
+}));
+$('scaleExact').addEventListener('change',()=>inputScale($('scaleExact').valueAsNumber));
+$('scaleExact').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();e.currentTarget.blur()}});
+for(const id of ['scaleplot','dimplot'])$(id).addEventListener('click',e=>{
+ const r=e.currentTarget.getBoundingClientRect(),width=r.width-PLOT_LEFT-PLOT_RIGHT;
+ const pos=(e.clientX-r.left-PLOT_LEFT)/width;
+ if(pos<0||pos>1||e.clientY-r.top>r.height-34)return;
+ const c=config(),range=scaleWindow(c.decade,c.windowSpan);inputScale(range.lo+pos*range.span)
+});
+['toytime','orbit','edges','colorDomain'].forEach(id=>$(id).addEventListener('change',invalidate));
+$('domains').addEventListener('click',invalidate);
+$('run').onclick=()=>{running=!running;last=performance.now();updateRun();invalidate()};
+$('step').onclick=()=>{running=false;updateRun();advance(1,config());invalidate()};
+$('reset').onclick=()=>reset(false);$('defaults').onclick=()=>reset(true);
+$('random').onclick=()=>{const v=new Uint32Array(1);crypto.getRandomValues(v);$('seed').value=v[0];needsRebuild=true;invalidate()};
+$('vh').onclick=()=>setView('hierarchy');$('vp').onclick=()=>setView('state');$('fit').onclick=fitCamera;
+$('focusNode').onclick=()=>{focus=selected;zoom=Math.max(zoom,clamp(2/(config().ratio**nodes[selected].level),4,ZOOM_MAX));panX=panY=0;$('orbit').checked=false;dirty=true};
+$('export').onclick=exportState;$('test').onclick=()=>{if(needsRebuild)rebuild(config());runTests()};
+const scene=$('scene');
+function changeZoom(factor,x=0,y=0){
+ const next=clamp(zoom*factor,ZOOM_MIN,ZOOM_MAX),by=next/zoom;
+ panX=x+(panX-x)*by;panY=y+(panY-y)*by;zoom=next;dirty=true
+}
+scene.addEventListener('pointerdown',e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ drag={id:e.pointerId,x:e.clientX,y:e.clientY,lastX:e.clientX,lastY:e.clientY,moved:false,pan:e.shiftKey};
+ scene.setPointerCapture(e.pointerId)
+});
+scene.addEventListener('pointermove',e=>{
+ if(drag?.id!==e.pointerId)return;
+ if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>4)drag.moved=true;
+ if(drag.moved){
+  const dx=e.clientX-drag.lastX,dy=e.clientY-drag.lastY;
+  if(drag.pan){panX+=dx;panY+=dy}else{yaw+=dx*.009;pitch=clamp(pitch+dy*.009,-1.5,1.5)}
+  $('orbit').checked=false;dirty=true
+ }
+ drag.lastX=e.clientX;drag.lastY=e.clientY
+});
+scene.addEventListener('pointerup',e=>{
+ if(drag?.id!==e.pointerId)return;
+ if(!drag.moved&&!drag.pan){
+  const r=scene.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  let best=18,bestZ=Infinity;
+  for(const p of proj){const d=Math.hypot(p.x-x,p.y-y);if(d<best||(d===best&&p.z<bestZ)){best=d;bestZ=p.z;selected=p.id}}
+  invalidate()
+ }
+ drag=null
+});
+scene.addEventListener('lostpointercapture',e=>{if(drag?.id===e.pointerId)drag=null});
+scene.addEventListener('wheel',e=>{
+ e.preventDefault();$('orbit').checked=false;
+ const r=scene.getBoundingClientRect(),delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?r.height:1);
+ changeZoom(Math.exp(clamp(-delta*.0015,-2,2)),e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2)
+},{passive:false});
+scene.addEventListener('keydown',e=>{
+ const moves={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]},move=moves[e.key];
+ if(!move&&!['+','=','-'].includes(e.key))return;
+ e.preventDefault();$('orbit').checked=false;
+ if(move){
+  if(e.shiftKey){panX+=move[0]*24;panY+=move[1]*24}else{yaw+=move[0]*.13;pitch=clamp(pitch-move[1]*.13,-1.5,1.5)}
+  dirty=true
+ }else changeZoom(e.key==='-'?1/1.2:1.2)
+});
+window.addEventListener('resize',invalidate);
+function frame(now){
+ const dt=clamp((now-last)/1000,0,.1);last=now;
+ const c=config();if(needsRebuild)rebuild(c);
+ if(running){advance(dt*c.speed,c);if(c.orbit)yaw+=dt*.10}
+ if(dirty){drawScene(c);dirty=false;frames++}
+ if(now-fpsTime>1000){fps=Math.round(frames*1000/(now-fpsTime));frames=0;fpsTime=now}
+ if(lastUI===-Infinity||(running&&now-lastUI>=90)){updateUI(c);lastUI=now}
+ if(lastPlot===-Infinity||(running&&c.toytime&&now-lastPlot>=130)){drawPlots(c);lastPlot=now}
+ requestAnimationFrame(frame)
+}
+updateUI(config());drawPlots(config());drawScene(config());runTests();requestAnimationFrame(frame);
+</script></body></html>

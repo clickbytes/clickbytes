@@ -1,0 +1,4009 @@
+{
+  "status": "simulated_local_poisson_fisher_with_nuisance",
+  "model": {
+    "wavelength_nm": 550,
+    "phase_diversity_edge_waves": 0.125,
+    "nyquist_pixel_pitch_lambda_over_D": 0.5,
+    "full_detector_width_lambda_over_D": "equal to pupil_grid",
+    "source": "on-axis point source",
+    "input_budget": "one expected incident photon per normalized scene; pixel means are unconditioned Poisson intensities",
+    "parameters": [
+      "curvature_edge_path/lambda",
+      "focus_edge_path/lambda",
+      "pointing_x/pixel",
+      "pointing_y/pixel",
+      "log_brightness"
+    ],
+    "pointing_derivatives": "symmetric finite difference, step 0.001 detector pixel"
+  },
+  "results": [
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 2,
+      "pixel_count": 16,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.7997556454149384,
+      "raw_fisher_fraction_of_matched_full_frame": 0.24930830257425554,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            1.7992474587667593,
+            1.043945027860786,
+            1.042634178003596,
+            0.32548730256960834,
+            2.3681855635276243e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.649529236921015,
+          "singular_values": [
+            10000.66385701715,
+            1.222710530871975,
+            1.0439450278607856,
+            1.0409483376449438,
+            0.2398530536729895
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.6525273684442343,
+          "singular_values": [
+            100.67059068515415,
+            1.2163681893516496,
+            1.0439450278607856,
+            1.0408810430412552,
+            0.2395290217928943
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.9289496373563584,
+          "singular_values": [
+            2.2851167400410075,
+            1.0439450278607856,
+            1.0432104768113057,
+            0.6384455011772195,
+            0.200596221310432
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 2.658495001675836
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 2,
+      "pixel_count": 16,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.7899273342657943,
+      "raw_fisher_fraction_of_matched_full_frame": 0.30340594089973716,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            1.940743384952953,
+            1.0313820926968515,
+            0.9413680841249623,
+            0.37114834176587275,
+            1.4410943320187296e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.4606772344303247,
+          "singular_values": [
+            10000.771627321805,
+            1.2537994576137064,
+            1.0309163468689282,
+            0.9407557841277094,
+            0.28754299312504755
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.4640621514071805,
+          "singular_values": [
+            100.77986075186763,
+            1.2460093323079353,
+            1.0308985911297237,
+            0.9407393902456357,
+            0.28713383798969977
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.7701632645558496,
+          "singular_values": [
+            2.448690707807023,
+            1.031553306718834,
+            0.9417407453753321,
+            0.6289331965594889,
+            0.23372394707996108
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 2.302904582526731
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 2,
+      "pixel_count": 16,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.7694318128380693,
+      "raw_fisher_fraction_of_matched_full_frame": 0.3496931654848427,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            2.155861363137592,
+            0.9973246351286719,
+            0.8326191418489542,
+            0.41496877928798237,
+            6.488421499685985e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.2500042067972923,
+          "singular_values": [
+            10000.93117398617,
+            1.3059468596732144,
+            0.9968954106112694,
+            0.8180047712160137,
+            0.3487528917339239
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.2539579406865797,
+          "singular_values": [
+            100.9418532201752,
+            1.296013367821928,
+            0.9968819013572245,
+            0.8177201909664492,
+            0.3483052390823688
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.6007531093241478,
+          "singular_values": [
+            2.6895321736054814,
+            0.9975300116690903,
+            0.84597746260731,
+            0.5906672993450823,
+            0.2770669721762362
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 2.017298461305025
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 2,
+      "pixel_count": 16,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.7392396452795014,
+      "raw_fisher_fraction_of_matched_full_frame": 0.4518811421592888,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            2.591057973719481,
+            0.8500769643133377,
+            0.7141992362501206,
+            0.44174508747666463,
+            1.019949919387169e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.0359200809481985,
+          "singular_values": [
+            10001.203306772975,
+            1.4414477094905243,
+            0.8330157355520726,
+            0.7141992362501206,
+            0.40510980749226505
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.040687471872186,
+          "singular_values": [
+            101.21941260308256,
+            1.42604630421835,
+            0.8326360924396669,
+            0.7141992362501205,
+            0.40478502576888775
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.4398022135389716,
+          "singular_values": [
+            3.1439463087220996,
+            0.8625411316222055,
+            0.7141992362501207,
+            0.5505177038179802,
+            0.32587488134719705
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.6742006789778805
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9058918526026046,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9478777901959428,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.052325392431905,
+            1.19005826392108,
+            1.1792836890591114,
+            0.9029784776342171,
+            3.1224076114674415e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6307670233072991,
+          "singular_values": [
+            10002.524385282904,
+            2.5296028430329724,
+            1.1900582639210795,
+            1.1784020809491953,
+            0.9021973522401358
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6385663925481443,
+          "singular_values": [
+            102.5875005042515,
+            2.4665362972019707,
+            1.1900582639210795,
+            1.1783716679966127,
+            0.9021790896751324
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.182271981268249,
+          "singular_values": [
+            5.600758385220141,
+            1.1900582639210797,
+            1.1796550764183455,
+            0.9035737461394396,
+            0.45060035134730625
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0272904372080898
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9043163985631917,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9465473724847376,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            4.820345938775061,
+            1.1884473016155053,
+            1.176818890373631,
+            0.9008171956783161,
+            8.006592098937907e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6462050509661147,
+          "singular_values": [
+            10002.407598128071,
+            2.4151736627288742,
+            1.1884323869836966,
+            1.1753714058165703,
+            0.8998537428415025
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6538202871539847,
+          "singular_values": [
+            102.46504455718821,
+            2.3578016944375944,
+            1.188431911976424,
+            1.1753202691838938,
+            0.8998308936563824
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1905800972190486,
+          "singular_values": [
+            5.370868053317425,
+            1.1884543429025511,
+            1.1774079769671386,
+            0.9015330177196534,
+            0.44816593553574474
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0284302029040688
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.901746163014236,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9451413622500885,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.040498379374314,
+            1.183644045506412,
+            1.1597142219511645,
+            0.8974439398357713,
+            3.2245364788536223e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6323377157029539,
+          "singular_values": [
+            10002.517096348614,
+            2.526062262130601,
+            1.183566052445482,
+            1.158169711046789,
+            0.8964062124329686
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6401179474912648,
+          "singular_values": [
+            102.57990409746155,
+            2.463333047770347,
+            1.183563515986558,
+            1.1581178185310046,
+            0.8963821069182168
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1831107246155914,
+          "singular_values": [
+            5.588713321583172,
+            1.1836797785584834,
+            1.1603874553736062,
+            0.8982426003338714,
+            0.45027743081852817
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0297864933339222
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.8974312863683466,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9425638599230939,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.029605130866561,
+            1.1644385665354937,
+            1.1535141608027084,
+            0.8915048122685162,
+            6.996736781799742e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6338955995183042,
+          "singular_values": [
+            10002.510230796843,
+            2.52304061275573,
+            1.164438566535493,
+            1.1511821045335788,
+            0.8901705898036033
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6416569419001639,
+          "singular_values": [
+            102.57275477022263,
+            2.4606246112720744,
+            1.164438566535493,
+            1.1511048934267478,
+            0.890139829016316
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.183944099646884,
+          "singular_values": [
+            5.577582721122293,
+            1.1644385665354935,
+            1.1545497148258508,
+            0.8925435436759709,
+            0.44994812431367054
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0322623427641902
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9229968666740658,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9842873916803119,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.245723092461162,
+            1.2166172824999326,
+            1.2070494639027203,
+            0.922207494567076,
+            3.2855744978474394e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6187191787338001,
+          "singular_values": [
+            10002.621376506973,
+            2.62607103007116,
+            1.2166172824999335,
+            1.2055421454825512,
+            0.9219903684047284
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6266685105644196,
+          "singular_values": [
+            102.68941384015055,
+            2.558091781102958,
+            1.2166172824999326,
+            1.2054892361153806,
+            0.9219851935620629
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1758883544508074,
+          "singular_values": [
+            5.792447189166197,
+            1.216617282499933,
+            1.207668568900679,
+            0.9223680378941236,
+            0.4524962549699589
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0081497800617945
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9230993821118026,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9823655320744712,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.0011393681756395,
+            1.2304089724718472,
+            1.2055193946741718,
+            0.922221500455219,
+            5.596405663012224e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.633827474574479,
+          "singular_values": [
+            10002.498726158527,
+            2.5045503199431516,
+            1.2304059841188848,
+            1.203646231416067,
+            0.9219605417712792
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6415896410677636,
+          "singular_values": [
+            102.56056554452915,
+            2.4427847994018124,
+            1.2304058805622204,
+            1.2035787985992874,
+            0.9219542126843782
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1839076262637478,
+          "singular_values": [
+            5.5500264918385165,
+            1.2304102265899042,
+            1.2062620420759562,
+            0.9224088096953316,
+            0.4501816655771719
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.009191941132088
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9230837999528595,
+      "raw_fisher_fraction_of_matched_full_frame": 0.980349306688605,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.2245652570667005,
+            1.2148994343193833,
+            1.2050320924062976,
+            0.9221877284190011,
+            1.113554965010625e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6199320728831026,
+          "singular_values": [
+            10002.610885736018,
+            2.615316289046646,
+            1.2148611118234338,
+            1.2036811770416993,
+            0.9219401982805517
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6278660486036336,
+          "singular_values": [
+            102.6783766707036,
+            2.5478800340109253,
+            1.2148599166459464,
+            1.2036335978778994,
+            0.9219342929729878
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.176526997135697,
+          "singular_values": [
+            5.771497934624982,
+            1.2149180640704598,
+            1.2055840867270118,
+            0.9223704205128763,
+            0.45231400627605217
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0100763132934731
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9230999116305143,
+      "raw_fisher_fraction_of_matched_full_frame": 0.976464155795916,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.203744874795873,
+            1.211994269854513,
+            1.2040146277749175,
+            0.9220825300547709,
+            6.2056512931201065e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6211471545291085,
+          "singular_values": [
+            10002.60053601028,
+            2.604779553214998,
+            1.2119942698545128,
+            1.2027256903819887,
+            0.9218007787498904
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6290658054445563,
+          "singular_values": [
+            102.66749115400829,
+            2.537876417709759,
+            1.2119942698545134,
+            1.2026804097483468,
+            0.921794051159156
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1771676973055318,
+          "singular_values": [
+            5.750878235577583,
+            1.2119942698545132,
+            1.204543740578064,
+            0.9222901396856146,
+            0.4521299167843004
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0120064160111193
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 6,
+      "pixel_count": 144,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9385961658367181,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9927696900925339,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.290060026065333,
+            1.2354194037699595,
+            1.228374240675364,
+            0.9383484981295184,
+            6.544519460642842e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6158498873372906,
+          "singular_values": [
+            10002.643972546855,
+            2.6475711698421205,
+            1.2354194037699586,
+            1.2269545768506578,
+            0.9382844713237832
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6238357826650804,
+          "singular_values": [
+            102.7131676209256,
+            2.578428727472086,
+            1.2354194037699582,
+            1.2269035035627283,
+            0.938282912909808
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.174381149258346,
+          "singular_values": [
+            5.836491935106108,
+            1.2354194037699588,
+            1.2289383920580872,
+            0.9383942213635182,
+            0.4529582163425019
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0035926434567948
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 6,
+      "pixel_count": 144,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9380170157710785,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9925420217551073,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.052038025715067,
+            1.2508605487496893,
+            1.224736887361334,
+            0.9377239813241698,
+            3.188706771998585e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6303365231105796,
+          "singular_values": [
+            10002.524617239755,
+            2.529289905270093,
+            1.2508583194329173,
+            1.2229472213601993,
+            0.93764675733324
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6381411539519563,
+          "singular_values": [
+            102.58772478103978,
+            2.4662501746440935,
+            1.2508582399018018,
+            1.2228814007396627,
+            0.9376448468249282
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1820423564183875,
+          "singular_values": [
+            5.600542625531157,
+            1.2508614479898101,
+            1.225426563537912,
+            0.9377776510460649,
+            0.45075115504531604
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0037676244293139
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 6,
+      "pixel_count": 144,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9371877721335706,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9925347054284788,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.289215214641339,
+            1.233274443234505,
+            1.2245442559787607,
+            0.9368554410797317,
+            3.2425339520287345e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6160073497780519,
+          "singular_values": [
+            10002.6433466475,
+            2.6475115852177065,
+            1.2332162806603078,
+            1.2230375920188996,
+            0.936777249540454
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6239912298907567,
+          "singular_values": [
+            102.71251761384916,
+            2.578398535111106,
+            1.2332144930988775,
+            1.2229833630851692,
+            0.9367753497900271
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1744637308067793,
+          "singular_values": [
+            5.8356072549945015,
+            1.2333032875371164,
+            1.2251412039383658,
+            0.9369114453470441,
+            0.4529261631173115
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0038427183907266
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 6,
+      "pixel_count": 144,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9358680044255644,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9922712277922804,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.2881894887708,
+            1.2299385194275732,
+            1.2232654672727266,
+            0.935457149604069,
+            5.458714833079331e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6161672044086944,
+          "singular_values": [
+            10002.642644838683,
+            2.647337492905479,
+            1.229938519427573,
+            1.2215652548743325,
+            0.9353645191838516
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6241490397243481,
+          "singular_values": [
+            102.7117871034719,
+            2.5782581819149923,
+            1.229938519427573,
+            1.221504547795872,
+            0.9353622724648003
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.17454758259886,
+          "singular_values": [
+            5.834546519640825,
+            1.2299385194275727,
+            1.2239475159488848,
+            0.9355236816462978,
+            0.45289438841158464
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0040965941581292
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9541632764440269,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9982985340658692,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.319610747123455,
+            1.2580503287765004,
+            1.2524781742253808,
+            0.9541197969404472,
+            3.0176889257706873e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6141325374790232,
+          "singular_values": [
+            10002.658701050941,
+            2.662511864371739,
+            1.258050328776501,
+            1.250887476663705,
+            0.9541083263106402
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6221404773766323,
+          "singular_values": [
+            102.72866974549092,
+            2.592602319183903,
+            1.2580503287765006,
+            1.250828612522478,
+            0.9541080410919519
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1734814756059953,
+          "singular_values": [
+            5.865773375307307,
+            1.2580503287765008,
+            1.253086601410616,
+            0.9541277049061954,
+            0.45322103666516533
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0008653296938177
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9539248914548077,
+      "raw_fisher_fraction_of_matched_full_frame": 0.998244025844723,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.0810236428343165,
+            1.278561719208756,
+            1.2482964947092787,
+            0.9538745358734481,
+            4.062299252396236e-19
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6284963575282736,
+          "singular_values": [
+            10002.539124456296,
+            2.54384916184545,
+            1.2785613100644209,
+            1.2463605239994722,
+            0.9538609404196765
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6363235587547482,
+          "singular_values": [
+            102.60295733119075,
+            2.480089897752482,
+            1.278561294896845,
+            1.2462872722537577,
+            0.953860596531939
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.181062094653074,
+          "singular_values": [
+            5.6292548479930575,
+            1.2785618759461008,
+            1.2490147334033543,
+            0.9538836494271212,
+            0.4510412858561657
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0009086281054176
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9536007283162216,
+      "raw_fisher_fraction_of_matched_full_frame": 0.998268965425031,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.31954750503452,
+            1.257197087652769,
+            1.251116205713962,
+            0.9535461936596771,
+            3.2249099549578084e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6141606244239972,
+          "singular_values": [
+            10002.658622301326,
+            2.662564950780788,
+            1.2571782280492327,
+            1.2495085791973555,
+            0.9535329327066863
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6221682028140575,
+          "singular_values": [
+            102.72858885554386,
+            2.5926588077890704,
+            1.2571776761910678,
+            1.2494490493222161,
+            0.9535326032147331
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1734961749374704,
+          "singular_values": [
+            5.865699769186208,
+            1.2572071493174446,
+            1.2517296787121979,
+            0.9535553469597883,
+            0.45321504788529093
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0009099328503046
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9530051568475151,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9982400030867226,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.319493135228173,
+            1.256089747824239,
+            1.2502481134394752,
+            0.9529374836234823,
+            3.1479423416987877e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6141894708568948,
+          "singular_values": [
+            10002.658545167977,
+            2.662628258517938,
+            1.256089747824239,
+            1.2485831478722618,
+            0.9529221579224042
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6221966779977794,
+          "singular_values": [
+            102.72850978136505,
+            2.5927254443724226,
+            1.2560897478242379,
+            1.2485217291246642,
+            0.9529217774289871
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1735112722558196,
+          "singular_values": [
+            5.865634279434646,
+            1.2560897478242388,
+            1.2508875068077816,
+            0.9529480758168134,
+            0.45320887023188927
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0009557421573345
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 16,
+      "pixel_count": 1024,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9772569677208498,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999482313766075,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328510428654578,
+            1.2932587303828567,
+            1.2863358340341369,
+            0.9772562626730753,
+            3.151353294997458e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6136205700242993,
+          "singular_values": [
+            10002.663095764636,
+            2.6671554601941403,
+            1.2932587303828562,
+            1.2845952165765022,
+            0.9772560839578333
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6216351051516846,
+          "singular_values": [
+            102.73329737163589,
+            2.5970210912231098,
+            1.2932587303828562,
+            1.2845279831364367,
+            0.9772560793663281
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1732136224733098,
+          "singular_values": [
+            5.874580442874957,
+            1.293258730382856,
+            1.2869647472790162,
+            0.9772563794903337,
+            0.45330095571748347
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000523146965086
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 16,
+      "pixel_count": 1024,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9772152197556588,
+      "raw_fisher_fraction_of_matched_full_frame": 0.999946460528708,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.089776930712432,
+            1.3170722752411619,
+            1.2828473346409963,
+            0.9772143911584658,
+            2.4795137503524105e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6279480996597664,
+          "singular_values": [
+            10002.543455865367,
+            2.548429022648614,
+            1.3170722737435796,
+            1.2807395895220934,
+            0.9772141804705203
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6357820506009209,
+          "singular_values": [
+            102.60750751509615,
+            2.4844608385993348,
+            1.3170722736850264,
+            1.2806561294138497,
+            0.9772141749587071
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1807704331775555,
+          "singular_values": [
+            5.637910768174043,
+            1.3170722757759417,
+            1.2835838689466037,
+            0.9772145249368126,
+            0.45112949391965423
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000568598879782
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 16,
+      "pixel_count": 1024,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9771634035586347,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999482184225006,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328514167282763,
+            1.293127649862363,
+            1.2862057063490817,
+            0.9771625375880276,
+            1.0075967152132384e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6136213555159479,
+          "singular_values": [
+            10002.66309573092,
+            2.667160647553345,
+            1.293127368075522,
+            1.2844639801547755,
+            0.9771623343797481
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6216358805162627,
+          "singular_values": [
+            102.73329741766354,
+            2.5970262415657643,
+            1.293127359349993,
+            1.2843967133432659,
+            0.9771623291596531
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1732140333056151,
+          "singular_values": [
+            5.874583713147129,
+            1.2931277884298622,
+            1.286835123620031,
+            0.9771626704430355,
+            0.45330076544217884
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000535620603308
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 16,
+      "pixel_count": 1024,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9770736798710868,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999481884748709,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328517643695239,
+            1.292960874641012,
+            1.2861295674380213,
+            0.9770726669236856,
+            8.208022487454564e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6136220798866248,
+          "singular_values": [
+            10002.663095651891,
+            2.66716567193944,
+            1.292960874641012,
+            1.2843861146004731,
+            0.9770724396266732
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.621636595547903,
+          "singular_values": [
+            102.73329741148447,
+            2.5970312423864725,
+            1.2929608746410117,
+            1.2843187903974669,
+            0.9770724337885093
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.173214412170421,
+          "singular_values": [
+            5.874586738785544,
+            1.2929608746410126,
+            1.286759730659835,
+            0.9770728155576379,
+            0.4533005930539322
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000547123638464
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 32,
+      "pixel_count": 4096,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9887647091397311,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999984332711487,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328801531050577,
+            1.310631471647293,
+            1.303492398999878,
+            0.9887646981430146,
+            6.280590113841224e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6135976488094264,
+          "singular_values": [
+            10002.663229501175,
+            2.667369429511668,
+            1.3106314716472927,
+            1.3016950022090077,
+            0.988764695298457
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6216124794632554,
+          "singular_values": [
+            102.73343832384353,
+            2.5972315905027257,
+            1.310631471647293,
+            1.3016240186230283,
+            0.9887646952241723
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1732016342574947,
+          "singular_values": [
+            5.8748645979150105,
+            1.3106314716472935,
+            1.3041232365616289,
+            0.9887646999543158,
+            0.45330609376251557
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000159157352888
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 32,
+      "pixel_count": 4096,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.988759564656573,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999983692623611,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.090066010882053,
+            1.3355318281309483,
+            1.3001005830342736,
+            0.9887595518986084,
+            6.973203935841806e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6279227929424358,
+          "singular_values": [
+            10002.543587934744,
+            2.5486567068253234,
+            1.3355318280944797,
+            1.2979219557164199,
+            0.9887595485682713
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6357570557191081,
+          "singular_values": [
+            102.60764635963623,
+            2.4846865769605953,
+            1.3355318280930168,
+            1.2978336607763488,
+            0.9887595484796731
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.180756974951505,
+          "singular_values": [
+            5.6381919604874255,
+            1.3355318281435544,
+            1.3008392631861494,
+            0.9887595539577868,
+            0.45113536817096755
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000175440516859
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 32,
+      "pixel_count": 4096,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9887534918142198,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999984342620797,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328801667202035,
+            1.3106160929407324,
+            1.3034887040922152,
+            0.9887534788563832,
+            4.2445741256184017e-19
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6135976742561424,
+          "singular_values": [
+            10002.663229503843,
+            2.6673696151417654,
+            1.3106160916265144,
+            1.3016912567830066,
+            0.9887534756989258
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6216125045818713,
+          "singular_values": [
+            102.73343832942578,
+            2.5972317749191616,
+            1.3106160915849114,
+            1.301620271545003,
+            0.988753475616471
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.173201647566413,
+          "singular_values": [
+            5.874864717766745,
+            1.3106160935668258,
+            1.3041195632197282,
+            0.9887534808669773,
+            0.45330608767109015
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000159561447342
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 32,
+      "pixel_count": 4096,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.988741833052406,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999984352742854,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328801811601525,
+            1.3106001620081977,
+            1.3034888101655577,
+            0.9887418177432635,
+            1.4873723062837693e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6135976985826576,
+          "singular_values": [
+            10002.663229506565,
+            2.6673698230087948,
+            1.3106001620081973,
+            1.301691295706516,
+            0.9887418142294507
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6216125285947299,
+          "singular_values": [
+            102.7334383351668,
+            2.597231982373149,
+            1.310600162008197,
+            1.301620307832711,
+            0.9887418141376921
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.173201660289455,
+          "singular_values": [
+            5.874864844463943,
+            1.310600162008198,
+            1.3041196929952668,
+            0.9887418199808353,
+            0.45330608207030143
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.000015994775298
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 64,
+      "pixel_count": 16384,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9949098698609322,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999999519765888,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328819038407164,
+            1.3202494987197264,
+            1.313074877575585,
+            0.994909869701626,
+            1.0111888495102646e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6135923932919898,
+          "singular_values": [
+            10002.663233547004,
+            2.6674134258705955,
+            1.320249498719725,
+            1.3112469431500087,
+            0.994909869657079
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6216072917089953,
+          "singular_values": [
+            102.73344259909032,
+            2.597277464079027,
+            1.3202494987197262,
+            1.31117385285912,
+            0.9949098696559051
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.173198885571322,
+          "singular_values": [
+            5.874879901128148,
+            1.3202494987197266,
+            1.3137061676751405,
+            0.9949098697296028,
+            0.45330784715148303
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000075699620001
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 64,
+      "pixel_count": 16384,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9949093734765078,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999999497097601,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.090085029698608,
+            1.3454004150347711,
+            1.3096884673189044,
+            0.994909373294061,
+            3.1900182241019447e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6279168695383862,
+          "singular_values": [
+            10002.543591955846,
+            2.5487104663573947,
+            1.3454004150333467,
+            1.3074710748684721,
+            0.9949093732421749
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6357512053082454,
+          "singular_values": [
+            102.60765059766342,
+            2.4847428609074043,
+            1.3454004150332894,
+            1.3073800385014134,
+            0.9949093732407821
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1807538249147815,
+          "singular_values": [
+            5.638208262709133,
+            1.3454004150352548,
+            1.3104278505858684,
+            0.9949093733256965,
+            0.45113738369039097
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000083416158654
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 64,
+      "pixel_count": 16384,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9949086588722582,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999999521029489,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328819042899141,
+            1.3202510230305944,
+            1.3130734129287933,
+            0.9949086586749155,
+            3.0752968797711486e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6135923949037949,
+          "singular_values": [
+            10002.663233547342,
+            2.667413427854911,
+            1.3202510229973459,
+            1.3112454807110636,
+            0.9949086586257768
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.621607293300018,
+          "singular_values": [
+            102.7334425995518,
+            2.59727746571362,
+            1.320251022996282,
+            1.3111723906472716,
+            0.9949086586244829
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1731988864143088,
+          "singular_values": [
+            5.874879905272331,
+            1.3202510230462021,
+            1.3137047038171268,
+            0.9949086587057768,
+            0.4533078466920078
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000075725215494
+    },
+    {
+      "grid": 128,
+      "crop_width_lambda_over_D": 64,
+      "pixel_count": 16384,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9949075440213644,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999999522296268,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.328819048027344,
+            1.3202510752716232,
+            1.3130727437363388,
+            0.9949075437940108,
+            6.300282305001665e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6135923960947345,
+          "singular_values": [
+            10002.663233547684,
+            2.6674134329585013,
+            1.320251075271623,
+            1.3112448111755606,
+            0.9949075437407956
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6216072944756018,
+          "singular_values": [
+            102.73344260001241,
+            2.5972774706436925,
+            1.3202510752716226,
+            1.3111717211621923,
+            0.9949075437393942
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.17319888703718,
+          "singular_values": [
+            5.874879909893877,
+            1.3202510752716228,
+            1.313704035459688,
+            0.9949075438274313,
+            0.45330784637669524
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000075744127637
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 2,
+      "pixel_count": 16,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.799723095149949,
+      "raw_fisher_fraction_of_matched_full_frame": 0.24850582523101003,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            1.789121680340351,
+            1.042014804764348,
+            1.040589993793245,
+            0.323342504759576,
+            8.112506642219545e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.6594288970755429,
+          "singular_values": [
+            10000.657850984831,
+            1.2184587571887586,
+            1.0420148047643483,
+            1.039009218846159,
+            0.23773521802619063
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.662409174797033,
+          "singular_values": [
+            100.66449213550322,
+            1.2122007799305026,
+            1.0420148047643483,
+            1.0389461071022548,
+            0.23741515635718546
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.937422066677613,
+          "singular_values": [
+            2.2743427186531227,
+            1.0420148047643487,
+            1.0411307225101218,
+            0.6384993255522512,
+            0.19908141217767625
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 2.6666550315104653
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 2,
+      "pixel_count": 16,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.789837224456555,
+      "raw_fisher_fraction_of_matched_full_frame": 0.3025303726248256,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            1.9283690927840285,
+            1.0293182027192564,
+            0.9400262234473497,
+            0.3692785247127925,
+            1.7459923764373027e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.4686488314372017,
+          "singular_values": [
+            10000.764718199149,
+            1.2485333026711083,
+            1.0289101548759225,
+            0.9393600761184133,
+            0.2854703108456901
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.4720154177459754,
+          "singular_values": [
+            100.77283094507203,
+            1.2408599167556509,
+            1.0288945925278066,
+            0.9393422569521759,
+            0.2850643323557426
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.7767468559369561,
+          "singular_values": [
+            2.43592571240169,
+            1.0294681961550591,
+            0.9404320216323467,
+            0.6288728522146705,
+            0.23229326125966043
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 2.308401827638981
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 2,
+      "pixel_count": 16,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.7692710162156051,
+      "raw_fisher_fraction_of_matched_full_frame": 0.34862668490345533,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            2.1405483811403716,
+            0.99525971564905,
+            0.8316612721738931,
+            0.4131679343947897,
+            5.3883890251379546e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.2566079950840217,
+          "singular_values": [
+            10000.922905726322,
+            1.2994643666740668,
+            0.9948781953406793,
+            0.8168004495202306,
+            0.3465885655032859
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.2605410161153363,
+          "singular_values": [
+            100.93341986175761,
+            1.2896972129284627,
+            0.9948662062970031,
+            0.8165116701980847,
+            0.3461423521769396
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.6059152073845882,
+          "singular_values": [
+            2.6740891846277384,
+            0.9954427468355679,
+            0.8452490467743313,
+            0.5902469929644624,
+            0.27560933215600497
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 2.022022071346954
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 2,
+      "pixel_count": 16,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.7389704307030457,
+      "raw_fisher_fraction_of_matched_full_frame": 0.4501685465072449,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            2.5689148646074718,
+            0.8492514494360219,
+            0.7129475454661615,
+            0.4399218424360761,
+            7.990674235171698e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.0417165904294925,
+          "singular_values": [
+            10001.19173630434,
+            1.4315900663397594,
+            0.8318389949492445,
+            0.7129475454661616,
+            0.40292279084965715
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.0464575742838536,
+          "singular_values": [
+            101.20755714811817,
+            1.4164826442454614,
+            0.8314514470990927,
+            0.7129475454661615,
+            0.4025969170168349
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.4439783429040918,
+          "singular_values": [
+            3.1219873056750655,
+            0.8619222394596937,
+            0.7129475454661611,
+            0.549844852600257,
+            0.32433375874455384
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.6786128217001552
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9058317392143538,
+      "raw_fisher_fraction_of_matched_full_frame": 0.947716425551455,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.022055153648845,
+            1.1892532654560544,
+            1.1772381638390346,
+            0.9029069580135726,
+            4.964155764196274e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6326919114708142,
+          "singular_values": [
+            10002.50919493098,
+            2.5145774973109325,
+            1.1892532654560544,
+            1.1763120780447993,
+            0.9021157691655062
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6404678405982557,
+          "singular_values": [
+            102.57155586163807,
+            2.4522670661033623,
+            1.1892532654560544,
+            1.1762801147173993,
+            0.9020972330425915
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1833000696529146,
+          "singular_values": [
+            5.5707622379377915,
+            1.1892532654560537,
+            1.177627966187911,
+            0.9035077229747034,
+            0.4503023484010453
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0273684815656188
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9042467685306008,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9463841220868919,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            4.790397994628134,
+            1.18784882941307,
+            1.1752962498162125,
+            0.9007296795322891,
+            3.004536661483482e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6482707802316284,
+          "singular_values": [
+            10002.392531341673,
+            2.400395084189869,
+            1.1878328499147917,
+            1.173761727333268,
+            0.899751750277379
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6558620316058282,
+          "singular_values": [
+            102.4492653459178,
+            2.3437391306100546,
+            1.1878323383912985,
+            1.1737074360070574,
+            0.8997285024634882
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1917025654508444,
+          "singular_values": [
+            5.341206183632124,
+            1.1878563188448321,
+            1.1759193486621657,
+            0.9014532624935025,
+            0.4478376397570813
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.028517156944057
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9016680799649014,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9449658735372455,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.0102932762221,
+            1.1825521535273478,
+            1.158191116814752,
+            0.8973381958220891,
+            1.8392141871892752e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6342848003317001,
+          "singular_values": [
+            10002.501911240239,
+            2.5111256447279198,
+            1.1824838565549292,
+            1.1565703161951728,
+            0.89628368466987
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6420414378619379,
+          "singular_values": [
+            102.56396781580499,
+            2.449150319526942,
+            1.1824816355041792,
+            1.1565158324967981,
+            0.8962591390533785
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1841525273088027,
+          "singular_values": [
+            5.558774086737005,
+            1.1825834481648843,
+            1.1588969652066712,
+            0.8981468327081961,
+            0.4499734095695319
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0298926742399537
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 4,
+      "pixel_count": 64,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.8973300511849052,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9423741764007127,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            4.999463569417694,
+            1.1637844212900144,
+            1.151860643030387,
+            0.8913481047870722,
+            3.206450146935205e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6358662659305718,
+          "singular_values": [
+            10002.495048268771,
+            2.50819420931068,
+            1.1637844212900141,
+            1.1494414829529087,
+            0.8899883562040757
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6436038441063638,
+          "singular_values": [
+            102.55682398941927,
+            2.4465300451315843,
+            1.1637844212900135,
+            1.1493613380211483,
+            0.8899569446631139
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1850003831849543,
+          "singular_values": [
+            5.5476982078873815,
+            1.163784421290014,
+            1.152933632960621,
+            0.8924029207465576,
+            0.44963755564059205
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0323989155048154
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9229262011405808,
+      "raw_fisher_fraction_of_matched_full_frame": 0.984227982786952,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.214905669455121,
+            1.2160216096921734,
+            1.2051239139231036,
+            0.9221318646384551,
+            3.255308706429264e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6205824350871084,
+          "singular_values": [
+            10002.605888801623,
+            2.6108150755122623,
+            1.2160216096921739,
+            1.2035463051240616,
+            0.9219112657583101
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6285082010114467,
+          "singular_values": [
+            102.67312863268508,
+            2.5436359206754147,
+            1.2160216096921737,
+            1.2034908973448923,
+            0.9219059973112816
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1768698138446092,
+          "singular_values": [
+            5.761883651203643,
+            1.216021609692174,
+            1.205771261853158,
+            0.9222944036675577,
+            0.4522121312923223
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.008184135399393
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9230336522902913,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9822903768295752,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            4.970564171740663,
+            1.2299076526463644,
+            1.2041410752876596,
+            0.9221501139305931,
+            6.34620573360475e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6358295998220646,
+          "singular_values": [
+            10002.48332734706,
+            2.4894901530597946,
+            1.2299043337491828,
+            1.2021564902356612,
+            0.9218846895010792
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6435676188326187,
+          "singular_values": [
+            102.5444119836998,
+            2.4284836427113983,
+            1.2299042185685025,
+            1.2020849320781302,
+            0.9218782365474426
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.184980708707904,
+          "singular_values": [
+            5.519719377896871,
+            1.2299090426686508,
+            1.2049259507275698,
+            0.9223398552171514,
+            0.4498687870950362
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.00923716532625
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9230214755098967,
+      "raw_fisher_fraction_of_matched_full_frame": 0.980252615763335,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.193660836227666,
+            1.214268368246007,
+            1.203164383982271,
+            0.9221205470242161,
+            1.0305861274640527e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6218083913023938,
+          "singular_values": [
+            10002.595360661562,
+            2.6000053261060514,
+            1.2142352080742618,
+            1.201743696201218,
+            0.9218692435379148
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6297187272855008,
+          "singular_values": [
+            102.66205513738295,
+            2.5333679343535596,
+            1.2142341626548194,
+            1.2016936653863792,
+            0.921863235702467
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1775167410674343,
+          "singular_values": [
+            5.740851853737261,
+            1.2142842447799735,
+            1.2037450239562146,
+            0.9223053660741757,
+            0.45202764693253744
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.010125929290104
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 5,
+      "pixel_count": 100,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9230491677158008,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9763310917116638,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.17275670732408,
+            1.211337891134212,
+            1.2021306943684085,
+            0.9220272683818229,
+            3.0091563780845454e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6230363907965392,
+          "singular_values": [
+            10002.584975148933,
+            2.5894153835122813,
+            1.2113378911342119,
+            1.2007826930439998,
+            0.9217414445832646
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6309313308568357,
+          "singular_values": [
+            102.65113492631228,
+            2.5233098349466823,
+            1.211337891134212,
+            1.2007353035080737,
+            0.9217346053072413
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1781656692743927,
+          "singular_values": [
+            5.72015279869533,
+            1.2113378911342123,
+            1.2026834170116185,
+            0.9222371212115577,
+            0.451841333155806
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0120710553539816
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 6,
+      "pixel_count": 144,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9385463135357788,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9927386631802924,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.259112044843596,
+            1.2347436297750836,
+            1.2264202848547383,
+            0.938297509045303,
+            3.1767414380691576e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6176915612003705,
+          "singular_values": [
+            10002.628427821737,
+            2.632234179732782,
+            1.2347436297750836,
+            1.224935154085303,
+            0.9382326831883988
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6256539497023502,
+          "singular_values": [
+            102.69681533882654,
+            2.563901706670012,
+            1.234743629775084,
+            1.2248816912623817,
+            0.9382311019846729
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.17534797603865,
+          "singular_values": [
+            5.8057972122913615,
+            1.2347436297750842,
+            1.2270098320508114,
+            0.9383436392849746,
+            0.45267915511648893
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0036056575312553
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 6,
+      "pixel_count": 144,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9379614995333279,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9925125456240784,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.021363102265699,
+            1.2503854446282272,
+            1.2232602398300343,
+            0.9376666905245771,
+            3.1484116298051785e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6323090223671045,
+          "singular_values": [
+            10002.509176306712,
+            2.5141639053927003,
+            1.250383197210278,
+            1.2213637393465309,
+            0.9375883285854396
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6400896029204377,
+          "singular_values": [
+            102.57151901707235,
+            2.4518930761473836,
+            1.2503831168796757,
+            1.2212938819774273,
+            0.9375863851716825
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.183095389124158,
+          "singular_values": [
+            5.570133821515037,
+            1.250386348820891,
+            1.2239893633864505,
+            0.9377209308615215,
+            0.4504450126646374
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.003782970899041
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 6,
+      "pixel_count": 144,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9371267372579289,
+      "raw_fisher_fraction_of_matched_full_frame": 0.992502838167839,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.258280224468427,
+            1.2326013649542131,
+            1.2227229426418786,
+            0.9367919821762435,
+            3.1217141851259975e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6178518557284478,
+          "singular_values": [
+            10002.627803360181,
+            2.632191387757545,
+            1.2325602754644043,
+            1.2211289489169375,
+            0.9367125419203902
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.625812204760411,
+          "singular_values": [
+            102.69616718500832,
+            2.5638880668392448,
+            1.2325589963408063,
+            1.2210716582865417,
+            0.9367106077658519
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.175432225024942,
+          "singular_values": [
+            5.804923994875189,
+            1.2326213875865937,
+            1.2233561006178424,
+            0.9368486804087629,
+            0.4526463507523737
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0038595129918952
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 6,
+      "pixel_count": 144,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9357967099428381,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9922390185735409,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.25727020304361,
+            1.2294517993553287,
+            1.221385735164928,
+            0.9353818384247086,
+            2.889945140971231e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6180141995994192,
+          "singular_values": [
+            10002.627104752966,
+            2.6320347472159114,
+            1.2294517993553287,
+            1.2196107820310773,
+            0.9352874944195476
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6259724841448789,
+          "singular_values": [
+            102.6954403930676,
+            2.5637648183624693,
+            1.2294517993553287,
+            1.2195473638563383,
+            0.9352852013468417
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1755175672470874,
+          "singular_values": [
+            5.8038775417272825,
+            1.2294517993553282,
+            1.222096970834687,
+            0.9354493635276634,
+            0.45261390054361134
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0041166156556183
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9541148547029054,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9982899421687383,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.288620445828136,
+            1.2573167440531268,
+            1.2506455542336232,
+            0.9540711478810093,
+            3.0100926345046655e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6159635056287746,
+          "singular_values": [
+            10002.643129585165,
+            2.6471671214012624,
+            1.2573167440531277,
+            1.2489809061349275,
+            0.9540595352429144
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6239479467603763,
+          "singular_values": [
+            102.71228503335844,
+            2.5780736184259005,
+            1.2573167440531274,
+            1.2489192502915665,
+            0.9540592458668605
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.174440735101814,
+          "singular_values": [
+            5.835032379335571,
+            1.257316744053127,
+            1.25128137937036,
+            0.9540791252217765,
+            0.4529442640150614
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0008690741449529
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9538727697349183,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9982356449747344,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.05028509852924,
+            1.2781773459228922,
+            1.246885777972095,
+            0.9538220581566172,
+            1.5714622865446443e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6304565996762144,
+          "singular_values": [
+            10002.523648546365,
+            2.528701296767526,
+            1.2781769494180275,
+            1.244835223520903,
+            0.9538082645096669
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6382597622248284,
+          "singular_values": [
+            102.58671056138313,
+            2.4657173686093725,
+            1.2781769346892056,
+            1.2447575011668386,
+            0.9538079147323023
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1821063928747253,
+          "singular_values": [
+            5.59877901981775,
+            1.278177497408563,
+            1.247644542139942,
+            0.9538312668735413,
+            0.45073795434104974
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0009134305701082
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9535449318630218,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9982602559258253,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.288560452881211,
+            1.2564747308959414,
+            1.249359160697048,
+            0.9534899438598438,
+            6.305620349677427e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6159922743628756,
+          "singular_values": [
+            10002.643050985338,
+            2.6472248959668834,
+            1.2564621125810465,
+            1.2476698209767416,
+            0.953476473473857
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6239763473680299,
+          "singular_values": [
+            102.71220437184643,
+            2.578134774184461,
+            1.2564617340035629,
+            1.2476072702440286,
+            0.9534761380555885
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.174455823807242,
+          "singular_values": [
+            5.8349615797670875,
+            1.2564812232030107,
+            1.2500041764271985,
+            0.9534992087238734,
+            0.45293810021287567
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0009146312944477
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 8,
+      "pixel_count": 256,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9529423749878517,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9982311959845978,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.288509553576546,
+            1.2554201581081779,
+            1.248518086904323,
+            0.9528739474960718,
+            8.735677551514098e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6160218168888936,
+          "singular_values": [
+            10002.64297404531,
+            2.6472931804000557,
+            1.2554201581081779,
+            1.2467760288664642,
+            0.95285833340144
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6240055119012119,
+          "singular_values": [
+            102.71212557315616,
+            2.57820636815575,
+            1.255420158108178,
+            1.2467117017500464,
+            0.9528579449149928
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1744713188848392,
+          "singular_values": [
+            5.83489909371064,
+            1.255420158108178,
+            1.249186049816776,
+            0.9528847008646779,
+            0.4529317435848452
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0009614138497474
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 16,
+      "pixel_count": 1024,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9771835084214149,
+      "raw_fisher_fraction_of_matched_full_frame": 0.999947768324269,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.297519523354866,
+            1.2925259977832466,
+            1.2845459890224793,
+            0.9771828031383546,
+            3.3050992919255307e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154479442993414,
+          "singular_values": [
+            10002.647520120072,
+            2.6518225853959856,
+            1.2925259977832464,
+            1.282722988371688,
+            0.9771826216760161
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6234389883078255,
+          "singular_values": [
+            102.71690703910598,
+            2.582506166782025,
+            1.2925259977832462,
+            1.2826524926241312,
+            0.9771826170035555
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.174170418696658,
+          "singular_values": [
+            5.8438368398251415,
+            1.2925259977832464,
+            1.2852035443601673,
+            0.9771829213271473,
+            0.4530250100032437
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.000052658644545
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 16,
+      "pixel_count": 1024,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9771425799266591,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999459806634124,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.059033018743904,
+            1.3168311469636518,
+            1.2814572240666406,
+            0.9771417538811079,
+            3.142997067150825e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6299040794895332,
+          "singular_values": [
+            10002.527973565719,
+            2.533293192844618,
+            1.316831145752661,
+            1.2792236996749766,
+            0.9771415396634657
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6377140027924401,
+          "singular_values": [
+            102.59125281889933,
+            2.470102561583596,
+            1.3168311457051942,
+            1.2791350834223705,
+            0.9771415340447958
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.181811807927792,
+          "singular_values": [
+            5.607427442426353,
+            1.3168311473946805,
+            1.2822354426505755,
+            0.9771418893416575,
+            0.4508272218420381
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000575753555578
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 16,
+      "pixel_count": 1024,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9770919768959787,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999477352113347,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.297523261447214,
+            1.2924170135609796,
+            1.2844451956279979,
+            0.9770911154745384,
+            1.9900628048720002e-17
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154487402820902,
+          "singular_values": [
+            10002.647520033182,
+            2.651827950497715,
+            1.2924168745815954,
+            1.2826208186684611,
+            0.97709090918038
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.623439774087932,
+          "singular_values": [
+            102.71690703032066,
+            2.582511503400849,
+            1.2924168701839516,
+            1.2825502783360683,
+            0.9770909038692052
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1741708359156309,
+          "singular_values": [
+            5.843840091354826,
+            1.2924170798086392,
+            1.2851033462539627,
+            0.9770912498642611,
+            0.45302481882903983
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000539191070756
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 16,
+      "pixel_count": 1024,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9770043949261509,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999476791819153,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.2975267040157155,
+            1.2922845777792802,
+            1.284402347119794,
+            0.9770033908083868,
+            3.1130182790454204e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154494710125433,
+          "singular_values": [
+            10002.647519885557,
+            2.651833154698725,
+            1.2922845777792804,
+            1.2825762414929536,
+            0.9770031601960745
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6234404954521477,
+          "singular_values": [
+            102.7169069529486,
+            2.5825166950321274,
+            1.292284577779281,
+            1.282505639703599,
+            0.9770031542595444
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1741712189325795,
+          "singular_values": [
+            5.843843064886842,
+            1.2922845777792804,
+            1.285061188766134,
+            0.9770035410698305,
+            0.45302464722109
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000550762406764
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 32,
+      "pixel_count": 4096,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9886095350310529,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999983890429675,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.297812381562216,
+            1.3097586237955057,
+            1.3015371757145797,
+            0.9886095231825727,
+            3.2177699205609226e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154246539926392,
+          "singular_values": [
+            10002.647654183582,
+            2.652040539394098,
+            1.3097586237955061,
+            1.2996548371077075,
+            0.9886095203740393
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6234159965399987,
+          "singular_values": [
+            102.7170483044984,
+            2.582720833371918,
+            1.3097586237955063,
+            1.2995804222884992,
+            0.988609520300538
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1741582111206137,
+          "singular_values": [
+            5.844122488552346,
+            1.3097586237955052,
+            1.3021967951003763,
+            0.9886095249647984,
+            0.4530302718418484
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000157777645016
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 32,
+      "pixel_count": 4096,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9886028626277661,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999983273976719,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.059324133927639,
+            1.3350989939146327,
+            1.2985453265694853,
+            0.9886028483609519,
+            3.078601412271437e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6298782497307771,
+          "singular_values": [
+            10002.528105938722,
+            2.533526686101161,
+            1.3350989938588622,
+            1.2962368390474157,
+            0.988602845041648
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6376884893769899,
+          "singular_values": [
+            102.5913919519622,
+            2.4703344072472926,
+            1.3350989938566213,
+            1.2961431047534466,
+            0.9886028449531199
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1817980409037356,
+          "singular_values": [
+            5.60771030733578,
+            1.3350989939338536,
+            1.2993258750053664,
+            0.9886028504051713,
+            0.45083327609253754
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000175654384438
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 32,
+      "pixel_count": 4096,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.9885951201819507,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999983904114546,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.297812531403151,
+            1.3097468321636365,
+            1.3015197815271389,
+            0.9885951056658676,
+            3.171270664218625e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154246912941516,
+          "singular_values": [
+            10002.64765418724,
+            2.6520407044259215,
+            1.3097468300643906,
+            1.299637426583008,
+            0.988595102446802
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6234160333633566,
+          "singular_values": [
+            102.71704831160855,
+            2.5827209939882256,
+            1.309746829996456,
+            1.2995630128039883,
+            0.9885951023625574
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1741582306718723,
+          "singular_values": [
+            5.844122621887189,
+            1.309746833132791,
+            1.3021794259406925,
+            0.9885951077086738,
+            0.4530302620904466
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000158368325065
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 32,
+      "pixel_count": 4096,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9885803490757407,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999983918116884,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.29781268995251,
+            1.3097325482719546,
+            1.3015067118882189,
+            0.9885803314335169,
+            3.01264819620685e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154247270728095,
+          "singular_values": [
+            10002.64765419098,
+            2.65204089434676,
+            1.3097325482719548,
+            1.299624320193752,
+            0.988580327752987
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6234160686833811,
+          "singular_values": [
+            102.71704831890065,
+            2.582721180454838,
+            1.309732548271954,
+            1.2995499062620937,
+            0.9885803276566671
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.174158249424941,
+          "singular_values": [
+            5.844122762396511,
+            1.3097325482719542,
+            1.3021663841412536,
+            0.9885803337692441,
+            0.45303025296723715
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000158934890273
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 64,
+      "pixel_count": 16384,
+      "offset_pixels": [
+        0.0,
+        0.0
+      ],
+      "captured_incident_flux": 0.9943693465533923,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999999503468083,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.297829770611636,
+            1.3184320220595434,
+            1.3101841689075353,
+            0.9943693463551758,
+            6.615276725015914e-19
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154197031914993,
+          "singular_values": [
+            10002.647658318605,
+            2.652082906164159,
+            1.318432022059544,
+            1.3082727147925193,
+            0.9943693463117697
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6234111092018757,
+          "singular_values": [
+            102.71705267605525,
+            2.582764969110898,
+            1.3184320220595436,
+            1.308196294397583,
+            0.9943693463106243
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.174155616209501,
+          "singular_values": [
+            5.84413774850767,
+            1.3184320220595434,
+            1.31084426425002,
+            0.9943693463823653,
+            0.4530319267342926
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.000007938031063
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 64,
+      "pixel_count": 16384,
+      "offset_pixels": [
+        0.25,
+        0.0
+      ],
+      "captured_incident_flux": 0.9943683524976309,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999999481642293,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.059342963762942,
+            1.3441724475188994,
+            1.3071966251861453,
+            0.9943683522516198,
+            6.186231557684646e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6298726071287604,
+          "singular_values": [
+            10002.528110037329,
+            2.5335787642374594,
+            1.3441724475171573,
+            1.3048507874349229,
+            0.9943683522000043
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6376829158846752,
+          "singular_values": [
+            102.59139627240971,
+            2.470388904733979,
+            1.3441724475170866,
+            1.304754411860189,
+            0.9943683521986159
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1817950335025027,
+          "singular_values": [
+            5.607726500996279,
+            1.3441724475194912,
+            1.3079778890595144,
+            0.9943683522829919,
+            0.45083519886133167
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.000008825136073
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 64,
+      "pixel_count": 16384,
+      "offset_pixels": [
+        0.5,
+        0.0
+      ],
+      "captured_incident_flux": 0.994367185496065,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999999503617989,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.2978297768278,
+            1.3184312768612834,
+            1.3101846591073572,
+            0.9943671852438523,
+            2.9260698682484993e-16
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154197039258088,
+          "singular_values": [
+            10002.647658318647,
+            2.6520829167296758,
+            1.3184312767956852,
+            1.3082732006753715,
+            0.9943671851928243
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6234111099267723,
+          "singular_values": [
+            102.7170526762144,
+            2.5827649797815804,
+            1.3184312767935438,
+            1.3081967800592795,
+            0.9943671851914778
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1741556165943807,
+          "singular_values": [
+            5.84413775388638,
+            1.3184312768911963,
+            1.310844755390033,
+            0.9943671852758155,
+            0.45303192659686836
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000079391938632
+    },
+    {
+      "grid": 256,
+      "crop_width_lambda_over_D": 64,
+      "pixel_count": 16384,
+      "offset_pixels": [
+        0.5,
+        0.5
+      ],
+      "captured_incident_flux": 0.9943650814907715,
+      "raw_fisher_fraction_of_matched_full_frame": 0.9999999503757789,
+      "pointing_and_brightness_profiled": {
+        "None": {
+          "status": "unidentified_focus_curvature_degeneracy",
+          "fisher_rank": 4,
+          "marginal_sigma_h_waves": null,
+          "singular_values": [
+            5.297829783477102,
+            1.3184299492227152,
+            1.3101858199672383,
+            0.9943650811863045,
+            3.76427772491952e-18
+          ]
+        },
+        "0.01": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6154197042688855,
+          "singular_values": [
+            10002.647658318685,
+            2.652082929873247,
+            1.3184299492227152,
+            1.3082743549450606,
+            0.9943650811275025
+          ]
+        },
+        "0.1": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 0.6234111102654512,
+          "singular_values": [
+            102.71705267636672,
+            2.582764993186679,
+            1.318429949222714,
+            1.3081979339512821,
+            0.9943650811259508
+          ]
+        },
+        "1.0": {
+          "status": "locally_identifiable_with_focus_calibration",
+          "fisher_rank": 5,
+          "marginal_sigma_h_waves": 1.1741556167742002,
+          "singular_values": [
+            5.844137759572899,
+            1.3184299492227143,
+            1.3108459172429603,
+            0.9943650812231378,
+            0.45303192659164615
+          ]
+        }
+      },
+      "calibrated_sigma_h_over_full_frame_sigma_h_at_0p1_wave_focus_calibration": 1.0000079397371342
+    }
+  ],
+  "pointing_derivative_step_sensitivity": [
+    {
+      "step_pixel": 0.01,
+      "marginal_sigma_h_waves_at_8_lambda_over_D_with_0p1_wave_focus_calibration": 0.6221407617493863
+    },
+    {
+      "step_pixel": 0.001,
+      "marginal_sigma_h_waves_at_8_lambda_over_D_with_0p1_wave_focus_calibration": 0.6221404773766323
+    },
+    {
+      "step_pixel": 0.0001,
+      "marginal_sigma_h_waves_at_8_lambda_over_D_with_0p1_wave_focus_calibration": 0.6221404745331375
+    }
+  ],
+  "limitations": [
+    "Local Fisher approximation, known scene morphology, no backgrounds/read noise/binaries/bandwidth.",
+    "Focus sigma values are illustrative dimensionless priors, not instrument requirements.",
+    "Focal sampling is two samples per Nyquist pixel. Confirm offset and derivative convergence before design use."
+  ],
+  "script_sha256": "15c746dffc3f9a1b80a89b0051eb5fc2adbb800056634de752bebd5ff233736e"
+}

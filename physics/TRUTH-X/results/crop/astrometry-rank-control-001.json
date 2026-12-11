@@ -1,0 +1,185 @@
+{
+  "status": "analytical_linear_rank_control",
+  "script_sha256": "7715a1e19e04d4aa8c3297f6b0c0120fe80d3a1079795cdc9da6d2892f79154e",
+  "model": "one projected differential observation per star with common angular offset; independent target noise 0.0136 uas and reference noise 0.25 uas; optional independent prior on each reference displacement",
+  "cases": [
+    {
+      "refs": 0,
+      "prior_uas": null,
+      "rank": 1,
+      "columns": 2,
+      "target_variance_uas2": null
+    },
+    {
+      "refs": 0,
+      "prior_uas": 0.1,
+      "rank": 1,
+      "columns": 2,
+      "target_variance_uas2": null
+    },
+    {
+      "refs": 1,
+      "prior_uas": null,
+      "rank": 2,
+      "columns": 3,
+      "target_variance_uas2": null
+    },
+    {
+      "refs": 1,
+      "prior_uas": 0.1,
+      "rank": 3,
+      "columns": 3,
+      "target_variance_uas2": 0.07268495999999977
+    },
+    {
+      "refs": 4,
+      "prior_uas": null,
+      "rank": 5,
+      "columns": 6,
+      "target_variance_uas2": null
+    },
+    {
+      "refs": 4,
+      "prior_uas": 0.1,
+      "rank": 6,
+      "columns": 6,
+      "target_variance_uas2": 0.018309959999999997
+    },
+    {
+      "refs": 16,
+      "prior_uas": null,
+      "rank": 17,
+      "columns": 18,
+      "target_variance_uas2": null
+    },
+    {
+      "refs": 16,
+      "prior_uas": 0.1,
+      "rank": 18,
+      "columns": 18,
+      "target_variance_uas2": 0.00471621
+    }
+  ],
+  "common_zero_point_examples": [
+    {
+      "refs": 1,
+      "common_sigma_uas": 0,
+      "target_sigma_uas": 0.26960148367544273
+    },
+    {
+      "refs": 1,
+      "common_sigma_uas": 0.1,
+      "target_sigma_uas": 0.28754992609979924
+    },
+    {
+      "refs": 1,
+      "common_sigma_uas": 0.2,
+      "target_sigma_uas": 0.3356858054788734
+    },
+    {
+      "refs": 1,
+      "common_sigma_uas": 0.25,
+      "target_sigma_uas": 0.3676750739443728
+    },
+    {
+      "refs": 4,
+      "common_sigma_uas": 0,
+      "target_sigma_uas": 0.13531430079633122
+    },
+    {
+      "refs": 4,
+      "common_sigma_uas": 0.1,
+      "target_sigma_uas": 0.16825563883567174
+    },
+    {
+      "refs": 4,
+      "common_sigma_uas": 0.2,
+      "target_sigma_uas": 0.2414745535247969
+    },
+    {
+      "refs": 4,
+      "common_sigma_uas": 0.25,
+      "target_sigma_uas": 0.28427092711003704
+    },
+    {
+      "refs": 16,
+      "common_sigma_uas": 0,
+      "target_sigma_uas": 0.06867466781863601
+    },
+    {
+      "refs": 16,
+      "common_sigma_uas": 0.1,
+      "target_sigma_uas": 0.12131038702435996
+    },
+    {
+      "refs": 16,
+      "common_sigma_uas": 0.2,
+      "target_sigma_uas": 0.21146207697835565
+    },
+    {
+      "refs": 16,
+      "common_sigma_uas": 0.25,
+      "target_sigma_uas": 0.25926089176734696
+    },
+    {
+      "refs": 64,
+      "common_sigma_uas": 0,
+      "target_sigma_uas": 0.03630113634585012
+    },
+    {
+      "refs": 64,
+      "common_sigma_uas": 0.1,
+      "target_sigma_uas": 0.10638502009211637
+    },
+    {
+      "refs": 64,
+      "common_sigma_uas": 0.2,
+      "target_sigma_uas": 0.20326773600352813
+    },
+    {
+      "refs": 64,
+      "common_sigma_uas": 0.25,
+      "target_sigma_uas": 0.25262179735723517
+    }
+  ],
+  "cadence_examples": [
+    {
+      "times_years": [
+        0,
+        1,
+        2
+      ],
+      "assumed_anchored_epoch_sigma_uas": 0.1,
+      "rank": 2,
+      "columns": 3,
+      "target_variance_uas2": null
+    },
+    {
+      "times_years": [
+        0,
+        0.5,
+        1
+      ],
+      "assumed_anchored_epoch_sigma_uas": 0.1,
+      "rank": 3,
+      "columns": 3,
+      "target_variance_uas2": 0.00375
+    },
+    {
+      "times_years": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "assumed_anchored_epoch_sigma_uas": 0.1,
+      "rank": 3,
+      "columns": 3,
+      "target_variance_uas2": 0.0027631578947368424
+    }
+  ]
+}

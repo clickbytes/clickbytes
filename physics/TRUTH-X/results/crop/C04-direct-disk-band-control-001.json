@@ -1,0 +1,155 @@
+{
+  "status": "simulated_direct_broadband_uniform_disk",
+  "model": "64\u00b2 pupil, four midpoint samples per axis, +0.125 waves at 550 nm, one incident photon in expectation, fixed detector and edge path; known uniform disk radius and focus, unknown centroid and brightness",
+  "script_sha256": "a1ce81bd281e251bca6fee58185efd03f13abd47cca75dfcd7c083d25a61b312",
+  "dependencies_sha256": {
+    "crop_roi_fourier.py": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87",
+    "crop_roi_spectral_reference.py": "4ecd2c5a24f0d082fcffd199e3a1211bf09dc9b07258d7851946af5af15b0b31"
+  },
+  "results": [
+    {
+      "side": 10,
+      "radius": 0.4,
+      "spectral_nodes": 1,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9228555771617414,
+      "untagged": 1.646476537935409,
+      "tagged": 1.646476537935409
+    },
+    {
+      "side": 10,
+      "radius": 0.4,
+      "spectral_nodes": 5,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9230778617919289,
+      "untagged": 1.6522618605177848,
+      "tagged": 1.687171041443674
+    },
+    {
+      "side": 10,
+      "radius": 0.4,
+      "spectral_nodes": 9,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9230778618119229,
+      "untagged": 1.6522618606025674,
+      "tagged": 1.6871710644031959
+    },
+    {
+      "side": 10,
+      "radius": 1.0,
+      "spectral_nodes": 1,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.91830518695127,
+      "untagged": 0.8146225855497767,
+      "tagged": 0.8146225855497767
+    },
+    {
+      "side": 10,
+      "radius": 1.0,
+      "spectral_nodes": 5,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9185325996085891,
+      "untagged": 0.8197739331755548,
+      "tagged": 0.8298620603048579
+    },
+    {
+      "side": 10,
+      "radius": 1.0,
+      "spectral_nodes": 9,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9185325995945746,
+      "untagged": 0.8197739328492198,
+      "tagged": 0.8298620593902358
+    },
+    {
+      "side": 16,
+      "radius": 0.4,
+      "spectral_nodes": 1,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9535210908112317,
+      "untagged": 1.6921840407833457,
+      "tagged": 1.6921840407833457
+    },
+    {
+      "side": 16,
+      "radius": 0.4,
+      "spectral_nodes": 5,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.953647095914163,
+      "untagged": 1.6975396129913765,
+      "tagged": 1.7328513262903422
+    },
+    {
+      "side": 16,
+      "radius": 0.4,
+      "spectral_nodes": 9,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9536470958108301,
+      "untagged": 1.697539612990236,
+      "tagged": 1.7328511970055842
+    },
+    {
+      "side": 16,
+      "radius": 1.0,
+      "spectral_nodes": 1,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9526599266487382,
+      "untagged": 0.88588635798745,
+      "tagged": 0.88588635798745
+    },
+    {
+      "side": 16,
+      "radius": 1.0,
+      "spectral_nodes": 5,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9527901575515982,
+      "untagged": 0.8909256227768079,
+      "tagged": 0.9010418419550601
+    },
+    {
+      "side": 16,
+      "radius": 1.0,
+      "spectral_nodes": 9,
+      "disk_nodes": [
+        4,
+        8
+      ],
+      "capture": 0.9527901574142692,
+      "untagged": 0.8909256223791723,
+      "tagged": 0.9010418405154408
+    }
+  ]
+}

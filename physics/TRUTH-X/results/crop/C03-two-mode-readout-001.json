@@ -1,0 +1,158 @@
+{
+  "status": "simulated_ideal_local_mode_projector_comparison",
+  "parameter": "edge optical path h in meters; curvature h = D^2 q / 8",
+  "model": {
+    "source": "single on-axis point source in a pure spatial state",
+    "pupil": "uniform unobstructed circular pupil",
+    "wavelength_nm": 550.0,
+    "detector": "ideal Nyquist pixels with 2x2 fine-sample integration",
+    "photons": "one incident photon per normalized scene; Fisher scales linearly with photon count",
+    "mode_measurement": "project onto (psi +/- normalized orthogonal curvature tangent)/sqrt(2)",
+    "mode_assumption": "locally matched to known reference pupil state and nominal h=0"
+  },
+  "results": [
+    {
+      "pupil_grid": 64,
+      "two_mode": {
+        "probabilities_at_reference": [
+          0.5000000000000024,
+          0.5000000000000024
+        ],
+        "probability_derivatives_per_m": [
+          3308940.81277848,
+          -3308940.81277848
+        ],
+        "probability_sum": 1.0000000000000049,
+        "tangent_norm_per_m": 3308940.8127784748,
+        "reference_tangent_overlap": [
+          0.0,
+          -1.0018028073766061e-16
+        ],
+        "two_mode_fisher_per_photon_inv_m2": 43796357209884.22,
+        "pure_state_qfi_per_photon_inv_m2": 43796357209884.29,
+        "fisher_over_qfi": 0.9999999999999984
+      },
+      "direct_image": [
+        {
+          "reference_edge_waves": 0.0,
+          "pixel_probability_sum": 1.0000000000000002,
+          "fisher_per_photon_inv_m2": 4.943944245761397e-18
+        },
+        {
+          "reference_edge_waves": 0.125,
+          "pixel_probability_sum": 1.0000000000000002,
+          "fisher_per_photon_inv_m2": 8843174803024.441
+        },
+        {
+          "reference_edge_waves": -0.125,
+          "pixel_probability_sum": 1.0000000000000002,
+          "fisher_per_photon_inv_m2": 8843174803024.441
+        }
+      ],
+      "direct_image_phase_diversity_fraction_of_qfi": 0.20191576118181462
+    },
+    {
+      "pupil_grid": 128,
+      "two_mode": {
+        "probabilities_at_reference": [
+          0.500000000000001,
+          0.500000000000001
+        ],
+        "probability_derivatives_per_m": [
+          3303853.6579609397,
+          -3303853.6579609397
+        ],
+        "probability_sum": 1.000000000000002,
+        "tangent_norm_per_m": 3303853.657960937,
+        "reference_tangent_overlap": [
+          0.0,
+          -1.0408340855860843e-16
+        ],
+        "two_mode_fisher_per_photon_inv_m2": 43661795972887.445,
+        "pure_state_qfi_per_photon_inv_m2": 43661795972887.45,
+        "fisher_over_qfi": 0.9999999999999998
+      },
+      "direct_image": [
+        {
+          "reference_edge_waves": 0.0,
+          "pixel_probability_sum": 1.0000000000000002,
+          "fisher_per_photon_inv_m2": 6.992662658076129e-18
+        },
+        {
+          "reference_edge_waves": 0.125,
+          "pixel_probability_sum": 0.9999999999999998,
+          "fisher_per_photon_inv_m2": 8801732280211.828
+        },
+        {
+          "reference_edge_waves": -0.125,
+          "pixel_probability_sum": 0.9999999999999998,
+          "fisher_per_photon_inv_m2": 8801732280211.832
+        }
+      ],
+      "direct_image_phase_diversity_fraction_of_qfi": 0.20158887384470894
+    },
+    {
+      "pupil_grid": 256,
+      "two_mode": {
+        "probabilities_at_reference": [
+          0.5000000000000084,
+          0.5000000000000084
+        ],
+        "probability_derivatives_per_m": [
+          3297564.9999473155,
+          -3297564.9999473155
+        ],
+        "probability_sum": 1.0000000000000169,
+        "tangent_norm_per_m": 3297564.999947289,
+        "reference_tangent_overlap": [
+          0.0,
+          -3.469446951953614e-17
+        ],
+        "two_mode_fisher_per_photon_inv_m2": 43495739715509.42,
+        "pure_state_qfi_per_photon_inv_m2": 43495739715509.45,
+        "fisher_over_qfi": 0.9999999999999993
+      },
+      "direct_image": [
+        {
+          "reference_edge_waves": 0.0,
+          "pixel_probability_sum": 0.9999999999999998,
+          "fisher_per_photon_inv_m2": 6.963914643908712e-18
+        },
+        {
+          "reference_edge_waves": 0.125,
+          "pixel_probability_sum": 1.0000000000000002,
+          "fisher_per_photon_inv_m2": 8750271179122.314
+        },
+        {
+          "reference_edge_waves": -0.125,
+          "pixel_probability_sum": 1.0000000000000002,
+          "fisher_per_photon_inv_m2": 8750271179122.313
+        }
+      ],
+      "direct_image_phase_diversity_fraction_of_qfi": 0.20117536191716254
+    }
+  ],
+  "calibration_degeneracy": {
+    "observation_parameter": "h_source + delta_focus",
+    "fisher_block_for_one_two_mode_photon": [
+      [
+        43495739715509.42,
+        43495739715509.42
+      ],
+      [
+        43495739715509.42,
+        43495739715509.42
+      ]
+    ],
+    "rank_without_independent_focus_calibration": 1,
+    "consequence": "The mode sorter measures the shared wavefront mode and cannot separate source curvature from an unknown identical focus mode."
+  },
+  "limitations": [
+    "The two output channels form a mathematically optimal local projector, not a specified or feasible optical mode sorter.",
+    "The reference spatial mode and pupil are assumed known, aligned, and stable.",
+    "The result is local at zero source curvature; finite-offset estimation needs a global likelihood and mode mismatch study.",
+    "No read noise, loss, background, extended source, or broadband response is included.",
+    "An independent focus calibration remains necessary because source curvature and instrumental focus have identical pupil dependence."
+  ],
+  "script_sha256": "4f851763763238a4482f3d08950cb7c5097f4eb9355de34f145636d443a4d514"
+}

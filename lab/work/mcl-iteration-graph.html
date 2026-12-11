@@ -1,0 +1,70 @@
+<div id="mcl-iteration-graph">
+  <style>
+    #mcl-iteration-graph .flow { display: grid; justify-items: center; gap: calc(var(--font-size-base) * .28); text-align: center; margin-top: var(--font-size-base); }
+    #mcl-iteration-graph .stage { display: grid; justify-items: center; gap: calc(var(--font-size-base) * .17); max-width: 90%; }
+    #mcl-iteration-graph .measure { color: var(--foreground); font-weight: 500; }
+    #mcl-iteration-graph .edge { width: 1px; height: var(--font-size-base); background: var(--muted-foreground); }
+    #mcl-iteration-graph .junction { width: 65%; height: var(--font-size-base); overflow: visible; }
+    #mcl-iteration-graph .junction path { fill: none; stroke: var(--muted-foreground); stroke-width: 1; vector-effect: non-scaling-stroke; }
+    #mcl-iteration-graph .ends { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: var(--font-size-base); }
+    #mcl-iteration-graph .ends > div { display: grid; justify-items: center; align-content: start; gap: calc(var(--font-size-base) * .25); }
+  </style>
+  <label class="form-label">Wybierz wynik poprzedniej próby
+    <select class="form-select" data-field="branch">
+      <option value="stop">Błędny kod zatrzymania · S27</option>
+      <option value="source">Pominięta zmiana źródła · G1</option>
+      <option value="packet">Brak drugiego dokumentu · wyszukiwanie</option>
+      <option value="cost">Koszt wspólnej reguły · partie zadań</option>
+    </select>
+  </label>
+  <div class="flow" role="group" aria-label="Graf jednej iteracji. Od obserwacji przez zmianę i test do jednej z dwóch decyzji." aria-live="polite">
+    <div class="stage">
+      <span class="text-small text-muted">Zmierzone</span>
+      <span class="measure" data-field="observed">Instrukcja angielska 6/6, krótki operator 3/6 na obu profilach.</span>
+    </div>
+    <div class="edge" aria-hidden="true"></div>
+    <div class="stage">
+      <span class="text-small text-muted">Hipoteza następnej generacji</span>
+      <span data-field="change">Wyliczenie kodów w przykładzie wyjścia może poprawić wynik.</span>
+    </div>
+    <div class="edge" aria-hidden="true"></div>
+    <div class="stage">
+      <span class="text-small text-muted">Proponowana próba</span>
+      <span data-field="test">Zmień tylko przykład pola stop. Oceń kody, poprawki i koszt na nowych grafach.</span>
+    </div>
+    <svg class="junction" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M50 0 V5 M50 5 L12 17 V20 M50 5 L88 17 V20"></path>
+    </svg>
+    <div class="ends">
+      <div><span class="text-small text-muted">Utrzymana jakość i akceptowalny koszt</span><span>Próba transferu</span></div>
+      <div><span class="text-small text-muted">Regresja lub niepewny wynik</span><span>Zachowaj kontrolę</span></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById("mcl-iteration-graph");
+      const fields = Object.fromEntries([...root.querySelectorAll("[data-field]")].map(el => [el.dataset.field, el]));
+      const cases = {
+        stop: ["Instrukcja angielska 6/6, krótki operator 3/6 na obu profilach.", "Wyliczenie kodów w przykładzie wyjścia może poprawić wynik.", "Zmień tylko przykład pola stop. Oceń kody, poprawki i koszt na nowych grafach."],
+        source: ["Po zmianie A na B wariant nazwany użył tabeli B. ASCII nadal wydało werdykt na podstawie A.", "Jawne żądanie podania ID źródła może pomóc utrzymać wiązanie.", "Zmień jedną dyrektywę L0. Na nowych parach A/B sprawdź źródło i werdykt."],
+        packet: ["Podpisany rekord wystarczył dla 8/8 werdyktów i dla 0/8 różnic między wpisami.", "Drugi odczyt ukierunkowany na wpis roboczy może dostarczyć brakujący fakt.", "Zachowaj L0 i korpus. Porównaj jeden odczyt z dwoma, policz dostępne dowody, poprawne wyniki i koszt."],
+        cost: ["16 przypadków ze wspólną regułą: angielski 289, nazwy 340, ASCII 332 tokeny wejścia.", "Koszt zależy od tego, ile ograniczeń da się zapisać tylko raz.", "Zachowaj przypadki. Porównaj regułę per przypadek z grupową i sprawdź też odpowiedzi modelu."]
+      };
+      function show(key) {
+        if (!Object.hasOwn(cases, key)) return;
+        fields.branch.value = key;
+        [fields.observed.textContent, fields.change.textContent, fields.test.textContent] = cases[key];
+      }
+      show(window.openai?.widgetState?.modelContent?.branch || "stop");
+      fields.branch.addEventListener("change", () => {
+        const key = fields.branch.value;
+        show(key);
+        window.openai?.setWidgetState?.({modelContent: {branch: key}, privateContent: null})?.catch(() => {});
+      });
+      window.addEventListener("openai:set_globals", event => {
+        const key = event.detail?.globals?.widgetState?.modelContent?.branch;
+        if (key) show(key);
+      });
+    })();
+  </script>
+</div>

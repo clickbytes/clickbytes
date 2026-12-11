@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Pustynia jako koło: D(μ) dla możliwych pustyń (szkic)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { --bg:#fbf8f1; --ink:#2b2b2b; --mute:#6b6454; --line:#e3dccb; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink);
+    font:13px/1.35 "Segoe UI",Arial,sans-serif; overflow:hidden; }
+  canvas { position:fixed; inset:0; width:100%; height:100%; cursor:grab; display:block; }
+  canvas.drag { cursor:grabbing; }
+  .panel { position:fixed; background:rgba(251,248,241,.92); border:1px solid var(--line);
+    border-radius:8px; padding:10px 12px; }
+  #left { position:fixed; left:14px; top:12px; width:340px; display:flex; flex-direction:column; gap:8px; max-height:calc(100% - 86px); z-index:2; }
+  #left .panel, #rightcol .panel { position:static; }
+  #title h1 { margin:0 0 4px; font-size:16px; font-weight:600; }
+  #title p { margin:0 0 6px; color:var(--mute); font-size:11.5px; }
+  details summary { cursor:pointer; font-weight:600; font-size:12.5px; }
+  details ol { margin:6px 0 0; padding-left:18px; font-size:12px; } details li { margin-bottom:4px; }
+  #who { overflow:auto; min-height:90px; }
+  .hd { font-weight:600; font-size:12.5px; margin-bottom:6px; } .hd span { font-weight:400; color:var(--mute); font-size:11px; }
+  .item { display:flex; gap:8px; padding:6px 6px; border-radius:6px; cursor:pointer; border:1px solid transparent; }
+  .item:hover { background:#f3ecda; } .item.sel { border-color:#2b2b2b; background:#fff; }
+  .item i { flex:0 0 11px; height:11px; border-radius:50%; margin-top:3px; }
+  .item b { font-size:12.5px; } .item p { margin:2px 0 0; font-size:11.5px; color:#4a4538; line-height:1.35; }
+  .item em { font-style:normal; font-size:11px; font-weight:600; }
+  #rightcol { position:fixed; right:14px; top:12px; width:250px; display:flex; flex-direction:column; gap:8px; max-height:calc(100% - 86px); z-index:2; }
+  #scale { overflow:auto; font-size:11.5px; }
+  .sc { display:flex; gap:6px; padding:3px 0; border-bottom:1px dotted var(--line); } .sc b { flex:0 0 74px; white-space:nowrap; } .sc span { color:#4a4538; }
+  .cap { display:flex; justify-content:space-between; font-size:10.5px; color:var(--mute); text-align:center; margin-top:2px; line-height:1.25; }
+  .note { font-size:10.5px; color:var(--mute); margin-top:6px; }
+  .hint { color:var(--mute); font-size:11px; }
+  #ctl { left:370px; bottom:14px; display:flex; gap:8px; flex-wrap:wrap; align-items:center; max-width:calc(100% - 650px); }
+  button { font:inherit; padding:5px 11px; border:1px solid #cfc6af; background:#fff; border-radius:6px; cursor:pointer; }
+  button:hover { background:#f3ecda; }
+  button.on { background:#2b2b2b; color:#fff; border-color:#2b2b2b; }
+  label { display:flex; align-items:center; gap:5px; color:var(--mute); font-size:12px; }
+  input[type=range] { width:110px; }
+
+  #grad { height:14px; border-radius:3px; border:1px solid var(--line); }
+  #ticks { position:relative; height:20px; font-size:10.5px; color:var(--mute); }
+  #ticks span { position:absolute; transform:translateX(-50%); white-space:nowrap; }
+  #ticks i { position:absolute; top:0; width:1px; height:5px; background:#555; }
+  #tip { position:fixed; pointer-events:none; display:none; background:#2b2b2b; color:#fff; padding:7px 10px;
+    border-radius:6px; font-size:12px; max-width:340px; z-index:5; line-height:1.4; }
+
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="left">
+  <div class="panel" id="title">
+    <h1>Pustynia między kwarkiem top a skalą Plancka</h1>
+    <p>Szkic poglądowy. Z repozytorium pochodzą tylko: cel +0,010, budżet B = 0,0019 i zaznaczone skale. Kształty i szum są ilustracją.</p>
+    <details open><summary>Jak to czytać (30 s)</summary>
+      <ol>
+        <li><b>Wycinek koła = jedna możliwa pustynia</b>, czyli to, co mogłoby leżeć w nieznanym zakresie energii.</li>
+        <li><b>Promień = energia</b> (w GeV; 1 GeV ≈ masa protonu). Zbadany jest tylko skraj od strony kwarka top: LHC dochodzi do ok. 14 000 GeV. Skala Plancka to 10<sup>19</sup> GeV. Domyślnie leży w <i>środku</i>, a my na obrzeżu.</li>
+        <li><b>Kolor</b> = jak mocno ta pustynia <i>popchnęła</i> samosprzężenie Higgsa po drodze w górę. Beż: nic. Czerwień: mocno w górę. Błękit: w dół.</li>
+        <li><b>Po co +0,010?</b> Z zmierzonej masy topa wynika, że bez niczego Higgs jest przy skali Plancka lekko „ujemny” (−0,010). Hipoteza FOUNDATION chce tam dokładnie zera. Pustynia musi więc dołożyć <b>+0,010</b>.</li>
+        <li><b>Wniosek:</b> wiele zupełnie różnych pustyń kończy w tym samym kolorze. Sama masa topa nie powie, która jest prawdziwa.</li>
+      </ol>
+    </details>
+  </div>
+  <div class="panel" id="who"><div class="hd">Kto mógłby tam mieszkać <span>(kliknij, by wyróżnić)</span></div><div id="wholist"></div></div>
+</div>
+<div id="rightcol">
+  <div class="panel" id="bar">
+    <div style="font-size:12px;margin-bottom:5px"><b>Popchnięcie Higgsa D</b> (kolor)</div>
+    <div id="grad"></div><div id="ticks"></div>
+    <div class="cap"><span>ciągnie w dół<br>(źle)</span><span>nic<br>(pusto)</span><span>pcha w górę<br>(potrzebne +0,010)</span></div>
+    <div class="note">Jednostka błędu B = 0,0019: tyle odpowiada niepewności masy topa (±0,29 GeV). Cel to ok. 5 takich jednostek.</div>
+  </div>
+  <div class="panel" id="scale"><div class="hd">Ściąga skali energii</div><div id="scalelist"></div></div>
+</div>
+<div class="panel" id="ctl">
+  <button id="bplanck" class="on">Środek: skala Plancka</button><button id="btop2">Środek: kwark top</button><button id="breset">Reset</button>
+  <label><input type="checkbox" id="cnoise" checked>szum</label>
+  <label><input type="checkbox" id="clab" checked>podpisy</label>
+  <label><input type="checkbox" id="cspin" checked>obracaj powoli</label>
+  <span class="hint">przeciągnij: obrót · Shift/prawy przycisk: przesuwanie · kółko: zoom · najedź: opis</span>
+</div>
+<div id="tip"></div>
+
+<script>
+"use strict";
+/* ---------- data (schematic; seeded) ---------- */
+const X0 = Math.log10(173.34), X1 = Math.log10(1.22e19), NX = 170;
+const B = 0.0019, TARGET = 0.010, DMAX = 0.012;
+const xs = Array.from({length:NX}, (_,i) => X0 + (X1-X0)*i/(NX-1));
+const sig = (x,c,w=0.12) => 1/(1+Math.exp(-(x-c)/w));
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const rnd = mulberry32(20261208);
+const gauss = () => { let u=0,v=0; while(!u)u=rnd(); while(!v)v=rnd(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
+const step = (c,h) => xs.map(x => h*sig(x,c));
+const ramp = (c,h) => xs.map(x => h*Math.pow(Math.max(0,(x-c)/(X1-c)),1.5));
+function rhn(){ const p=[[13,0],[13.18,-0.05*B],[13.83,-1*B],[14,-2.1*B]];
+  return xs.map(x => { if(x<13) return 0; if(x>14) return null;
+    for(let k=0;k<3;k++){ const [a,ya]=p[k],[b,yb]=p[k+1]; if(x>=a&&x<=b) return ya+(yb-ya)*(x-a)/(b-a); } return null; }); }
+const SHAPES = [
+  {name:"Ciężkie neutrina", col:"#5b5fc7", d:rhn(),
+   what:"Bardzo ciężkie „kuzyny” zwykłego neutrina (prawoskrętne). Tłumaczą, czemu zwykłe neutrina są tak lekkie (mechanizm huśtawki) i mogą wyjaśniać przewagę materii nad antymaterią.",
+   eff:"To fermiony, więc ciągną samosprzężenie Higgsa w DÓŁ. Czyli w złą stronę: pustynia z nimi oddala się od celu.", verdict:"nie widziane; zły kierunek"},
+  {name:"Pusta pustynia", col:"#333333", d:xs.map(()=>0),
+   what:"Nic nie leży między kwarkiem top a skalą Plancka. Najprostsza wersja i założenie za zapieczętowanymi przewidywaniami E1, E2, E5, E13, E14.",
+   eff:"Zero popchnięcia. FOUNDATION chybia wtedy o ok. 5 jednostek błędu (3,5σ).", verdict:"najprostsza; napięcie z pomiarem"},
+  {name:"Skalar z wartością próżni (~1 TeV)", col:"#c0392b", d:step(3.0,0.0105),
+   what:"Nowa cząstka podobna do Higgsa, niewrażliwa na znane siły, sprzężona tylko z Higgsem. Jeśli ma wartość próżni, daje nagły skok.",
+   eff:"Bozony PCHAJĄ w górę. Skok nie zależy od masy cząstki, więc może leżeć gdziekolwiek od 1 TeV do skali Plancka. Jako cała ciemna materia (termiczna) jest wykluczony ok. 20×.", verdict:"pasuje, bez przewidzianej masy"},
+  {name:"SMASH (pole Peccei–Quinna)", col:"#d4851f", d:step(10.0,0.0114),
+   what:"Jedno nowe pole, które naraz tłumaczy: aksjon (rozwiązanie problemu silnego CP i kandydat na ciemną materię), ciężkie neutrina i inflację.",
+   eff:"Skok +0,0112…0,0116 przy ok. 10^10 GeV, dokładnie tyle, ile trzeba dla F1. Skala aksjonu (50–200 μeV) zostaje wolna.", verdict:"pasuje; testowalny aksjonem"},
+  {name:"Skalaron (inflacja R²)", col:"#2e7d6b", d:ramp(13.5,0.010),
+   what:"Dodatkowy tryb samej grawitacji (cząstka spinu 0), który napędza inflację w modelu R². Waży ok. 3·10^13 GeV.",
+   eff:"Stopniowe pchnięcie w górę powyżej ok. 3·10^13 GeV. Jego wielkość nie jest ustalona, więc tu rysunek jest tylko szkicem.", verdict:"nie obliczone (P11)"},
+  ];
+const NOISEINFO = {what:"Wiele drobnych, nieznanych cząstek na losowych energiach (30 progów, dodatnie i ujemne). Sumują się do losowej wartości.",
+  eff:"To hipoteza zerowa: jeśli pustynia jest szumem, +0,010 to zwykły traf, a FOUNDATION przypadek.", verdict:"nie do odróżnienia samym topem"};
+const NNOISE = 24;
+function noiseRow(){ let c = xs.map(()=>0);
+  for(let k=0;k<30;k++){ const p = 2.5+rnd()*16.5, h = gauss()*0.0012; c = c.map((v,i)=>v+h*sig(xs[i],p,0.08)); } return c; }
+const ROWS = SHAPES.map((s,i)=>({name:s.name, col:s.col, d:s.d, named:true, k:i, info:s}));
+for(let i=0;i<NNOISE;i++) ROWS.push({name:"Szum, losowanie "+(i+1), col:"#8a8a8a", d:noiseRow(), named:false, k:SHAPES.length+1+i, info:NOISEINFO});
+let SEL=null;   // null | row.k of a named row | "noise"
+const isSel = r => SEL===null || (SEL==="noise" ? !r.named : r.k===SEL);
+
+/* ---------- colour ---------- */
+const hex = h => [1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const lerp = (a,b,t) => a.map((v,i)=>v+(b[i]-v)*t);
+const POS = [[0,hex("#f1ece0")],[0.35,hex("#f2c46d")],[0.7,hex("#e0643a")],[1,hex("#8e1b2a")]];
+const NEG = [[0,hex("#f1ece0")],[0.5,hex("#8fb4d9")],[1,hex("#27407f")]];
+function ramp3(st,t){ for(let i=0;i<st.length-1;i++){ const [a,ca]=st[i],[b,cb]=st[i+1]; if(t<=b) return lerp(ca,cb,(t-a)/(b-a)); } return st[st.length-1][1]; }
+function cmap(d){ const t = Math.max(-1,Math.min(1,d/DMAX)); return t>=0 ? ramp3(POS,t) : ramp3(NEG,-t); }
+const rgb = (c,s=1) => `rgb(${(c[0]*s)|0},${(c[1]*s)|0},${(c[2]*s)|0})`;
+
+/* colour bar */
+(function(){ const st=[]; for(let i=0;i<=24;i++){ const d=-DMAX+2*DMAX*i/24; st.push(rgb(cmap(d))+" "+(i/24*100).toFixed(1)+"%"); }
+  document.getElementById("grad").style.background="linear-gradient(90deg,"+st.join(",")+")";
+  const T=document.getElementById("ticks"); const w=230-24;
+  [[-0.010,"−0,010"],[0,"0"],[0.005,"+0,005"],[TARGET,"+0,010"]].forEach(([d,l])=>{
+    const f=(d+DMAX)/(2*DMAX)*100; T.insertAdjacentHTML("beforeend",`<i style="left:${f}%"></i><span style="left:${f}%;top:7px">${l}</span>`); });
+})();
+
+/* ---------- side lists ---------- */
+(function(){ const L=document.getElementById("wholist");
+  SHAPES.forEach((s,i)=>L.insertAdjacentHTML("beforeend",`<div class="item" data-k="${i}"><i style="background:${s.col}"></i><div><b>${s.name}</b><p>${s.what}</p><p><em style="color:${s.col}">${s.verdict}</em></p></div></div>`));
+  L.insertAdjacentHTML("beforeend",`<div class="item" data-k="noise"><i style="background:#8a8a8a"></i><div><b>Szum (24 losowania)</b><p>${NOISEINFO.what}</p><p><em style="color:#6b6454">${NOISEINFO.verdict}</em></p></div></div>`);
+  L.querySelectorAll(".item").forEach(el=>el.onclick=()=>{ const k=el.dataset.k, v=k==="noise"?"noise":+k; SEL=(SEL===v)?null:v;
+    L.querySelectorAll(".item").forEach(e=>e.classList.toggle("sel", SEL!==null && e.dataset.k===String(SEL))); dirty=true; });
+  const S=[["173 GeV","kwark top (najcięższa znana cząstka), tu startujemy"],["14 000 GeV","maksimum LHC: tu kończy się to, co zmierzono"],
+    ["10^9–10^12","okno aksjonu (skala Peccei–Quinna)"],["4,5·10^10","tu Model Standardowy sam by się „przewrócił” (niestabilność)"],
+    ["10^9–10^14","możliwe ciężkie neutrina"],["3·10^13","skalaron (inflacja R²)"],["~10^16","tu trzy siły miały się spotkać; nie spotykają się (77σ)"],
+    ["1,2·10^19","skala Plancka: grawitacja staje się kwantowa"]];
+  document.getElementById("scalelist").innerHTML=S.map(([a,b])=>`<div class="sc"><b>${a}</b><span>${b}</span></div>`).join("");
+})();
+
+/* ---------- radial scene ---------- */
+const cv=document.getElementById("c"), ctx=cv.getContext("2d");
+let W=0,H=0,dpr=1, dirty=true, rot=-Math.PI/2, panX=0,panY=0, Z=1, centerPlanck=true, spin=true;
+const opt={noise:true, lab:true};
+function resize(){ dpr=window.devicePixelRatio||1; W=innerWidth; H=innerHeight; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); dirty=true; }
+const GAP=0.30;                          // empty slot (radians) at the label gap, after the named rows and at the end
+const N=ROWS.length, TOTAL=2*Math.PI-2*GAP, DA=TOTAL/N;
+// angular slots: named rows first, then a gap, then noise rows, then a gap
+function slot(r){ const named=r.k<SHAPES.length; const idx = named? r.k : r.k-1; const gaps = named?0:1; return idx*DA + gaps*GAP; }
+// note: noise rows have k = SHAPES.length+1+i, so idx = SHAPES.length+i : contiguous after the named rows
+function geom(){ const R=Math.min(W-760,H-230)/2*Z, cx=W/2+panX+10, cy=H/2+panY-8; return {R, cx, cy, r0:R*0.07}; }
+const rad = (g,x) => g.r0 + (g.R-g.r0)*(centerPlanck ? (X1-x)/(X1-X0) : (x-X0)/(X1-X0));
+const xOfRad = (g,r) => { const f=(r-g.r0)/(g.R-g.r0); return centerPlanck ? X1-f*(X1-X0) : X0+f*(X1-X0); };
+function wedge(g,r,i,a0,a1){ const rA=rad(g,xs[i]), rB=rad(g,xs[i+1]); const lo=Math.min(rA,rB), hi=Math.max(rA,rB)+0.6;
+  ctx.beginPath(); ctx.arc(g.cx,g.cy,hi,a0,a1); ctx.arc(g.cx,g.cy,lo,a1,a0,true); ctx.closePath(); }
+function txt(s,x,y){ ctx.lineWidth=3.5; ctx.lineJoin="round"; ctx.strokeStyle="rgba(251,248,241,.95)"; ctx.strokeText(s,x,y); ctx.fillText(s,x,y); }
+const LAND=[[Math.log10(1.4e4),"LHC 14 000 GeV: dalej niezbadane"],[9,"10^9"],[Math.log10(4.5e10),"niestabilność 4,5·10^10"],[Math.log10(3e13),"skalaron 3·10^13"],[16.3,"~10^16: siły się nie spotykają"]];
+function draw(){
+  ctx.clearRect(0,0,W,H); const g=geom();
+  /* disc background + landmark bands */
+  ctx.fillStyle="#efe6cf"; ctx.beginPath(); ctx.arc(g.cx,g.cy,g.R+4,0,7); ctx.fill();
+  const band=(xa,xb,col)=>{ const ra=rad(g,xa), rb=rad(g,xb), lo=Math.min(ra,rb), hi=Math.max(ra,rb);
+    ctx.fillStyle=col; ctx.beginPath(); ctx.arc(g.cx,g.cy,hi,0,7); ctx.arc(g.cx,g.cy,lo,0,7,true); ctx.fill(); };
+  band(X0,4.15,"rgba(140,193,154,.55)"); band(10,11,"rgba(232,207,143,.9)");
+  /* rows */
+  for(const r of ROWS){ if(!r.named&&!opt.noise) continue;
+    const a0=rot+slot(r), a1=a0+DA*0.9; ctx.globalAlpha=isSel(r)?1:0.14;
+    for(let i=0;i<NX-1;i++){ const d0=r.d[i], d1=r.d[i+1]; if(d0==null||d1==null) continue;
+      ctx.fillStyle=rgb(cmap((d0+d1)/2)); wedge(g,r,i,a0,a1); ctx.fill(); } }
+  ctx.globalAlpha=1;
+  /* rings */
+  ctx.lineWidth=1; ctx.setLineDash([3,3]); ctx.strokeStyle="rgba(60,50,30,.55)";
+  for(const [x] of LAND){ ctx.beginPath(); ctx.arc(g.cx,g.cy,rad(g,x),0,7); ctx.stroke(); }
+  ctx.setLineDash([]); ctx.strokeStyle="rgba(60,50,30,.8)"; ctx.beginPath(); ctx.arc(g.cx,g.cy,g.R+4,0,7); ctx.stroke(); ctx.beginPath(); ctx.arc(g.cx,g.cy,g.r0,0,7); ctx.stroke();
+  /* labels on the gap after the named rows (angle = rot + SHAPES.length*DA + GAP/2) */
+  if(opt.lab){
+    ctx.font="11px Segoe UI,Arial"; ctx.fillStyle="#2b2b2b";
+    const ga=rot+SHAPES.length*DA+GAP*0.5, cs=Math.cos(ga), sn=Math.sin(ga);
+    ctx.textAlign="center";
+    LAND.forEach(([x,lb],i)=>{ const rr=rad(g,x); ctx.save(); ctx.translate(g.cx+rr*cs,g.cy+rr*sn); ctx.rotate(ga+Math.PI/2*(Math.cos(ga)>=0? -1:1)*0); ctx.restore(); txt(lb,g.cx+rr*cs,g.cy+rr*sn+4); });
+    const pr=rad(g,X1), tr=rad(g,X0);
+    txt("skala Plancka 1,2·10^19",g.cx+(g.r0+ (centerPlanck?-14:g.R+16))*cs, g.cy+(g.r0+(centerPlanck?-14:g.R+16))*sn);
+    ctx.font="600 11.5px Segoe UI,Arial"; ctx.fillStyle="#2e6b3c";
+    const tx=centerPlanck? g.R+18 : g.r0-14; txt("kwark top 173 GeV",g.cx+tx*cs,g.cy+tx*sn);
+    /* names of the named rows around the rim */
+    ctx.font="11.5px Segoe UI,Arial";
+    for(const r of ROWS){ if(!r.named) continue; const am=rot+slot(r)+DA*0.45, rr=g.R+30; const x=g.cx+rr*Math.cos(am), y=g.cy+rr*Math.sin(am);
+      ctx.fillStyle=r.col; ctx.textAlign=Math.cos(am)>=0?"left":"right"; txt(r.name,x,y+4); }
+    if(opt.noise){ const am=rot+slot(ROWS[SHAPES.length+11])+DA*.45, rr=g.R+30; ctx.fillStyle="#6b6454"; ctx.textAlign=Math.cos(am)>=0?"left":"right"; txt("24 losowania szumu",g.cx+rr*Math.cos(am),g.cy+rr*Math.sin(am)+4); }
+    ctx.textAlign="center"; ctx.fillStyle="#6b6454"; ctx.font="11px Segoe UI,Arial";
+    txt(centerPlanck?"środek = skala Plancka · obrzeże = to, co zmierzyliśmy":"środek = kwark top · obrzeże = skala Plancka",g.cx,g.cy+g.R+50);
+  }
+  dirty=false;
+}
+function loop(){ if(spin && !drag && opt.spin!==false){ rot+=0.0006; dirty=true; } if(dirty) draw(); requestAnimationFrame(loop); }
+
+/* ---------- interaction ---------- */
+let drag=null; const tip=document.getElementById("tip"), $=id=>document.getElementById(id);
+cv.addEventListener("contextmenu",e=>e.preventDefault());
+cv.addEventListener("mousedown",e=>{ drag={x:e.clientX,y:e.clientY,pan:(e.button!==0||e.shiftKey)}; cv.classList.add("drag"); });
+addEventListener("mouseup",()=>{ drag=null; cv.classList.remove("drag"); });
+function hit(mx,my){ const g=geom(), dx=mx-g.cx, dy=my-g.cy, rr=Math.hypot(dx,dy); if(rr<g.r0||rr>g.R+4) return null;
+  let a=Math.atan2(dy,dx)-rot; a=((a%(2*Math.PI))+2*Math.PI)%(2*Math.PI);
+  for(const r of ROWS){ if(!r.named&&!opt.noise) continue; const s=slot(r); if(a>=s&&a<=s+DA*0.9){ const x=xOfRad(g,rr); const i=Math.max(0,Math.min(NX-2,Math.round((x-X0)/(X1-X0)*(NX-1)))); const d=r.d[i]; if(d==null) return null; return {r,x,d}; } }
+  return null; }
+addEventListener("mousemove",e=>{
+  if(drag){ const dx=e.clientX-drag.x, dy=e.clientY-drag.y; drag.x=e.clientX; drag.y=e.clientY;
+    if(drag.pan){ panX+=dx; panY+=dy; } else { const g=geom(); const a0=Math.atan2(e.clientY-dy-g.cy,e.clientX-dx-g.cx), a1=Math.atan2(e.clientY-g.cy,e.clientX-g.cx); let da=a1-a0; if(da>Math.PI)da-=2*Math.PI; if(da<-Math.PI)da+=2*Math.PI; rot+=da; }
+    dirty=true; tip.style.display="none"; return; }
+  if(e.target!==cv){ tip.style.display="none"; return; }
+  const h=hit(e.clientX,e.clientY);
+  if(h){ const mu=Math.pow(10,h.x), inf=h.r.info;
+    tip.innerHTML=`<b>${h.r.name}</b><br>energia ≈ ${mu.toExponential(1).replace("e+","·10^")} GeV · D = ${h.d>=0?"+":""}${h.d.toFixed(4)} (${(h.d/B).toFixed(1)} B)<hr style="border:0;border-top:1px solid #555;margin:5px 0">${inf.what}<br><i>${inf.eff}</i>`;
+    tip.style.display="block"; tip.style.left=Math.min(e.clientX+14,W-360)+"px"; tip.style.top=(e.clientY+14)+"px"; spinHold=true; } else { tip.style.display="none"; }
+});
+let spinHold=false;
+cv.addEventListener("wheel",e=>{ e.preventDefault(); const k=Math.exp(-e.deltaY*0.0014), nz=Math.max(0.4,Math.min(12,Z*k)), f=nz/Z; const mx=e.clientX-W/2, my=e.clientY-H/2; panX=mx-(mx-panX)*f; panY=my-(my-panY)*f; Z=nz; dirty=true; },{passive:false});
+$("bplanck").onclick=()=>{ centerPlanck=true; $("bplanck").classList.add("on"); $("btop2").classList.remove("on"); dirty=true; };
+$("btop2").onclick=()=>{ centerPlanck=false; $("btop2").classList.add("on"); $("bplanck").classList.remove("on"); dirty=true; };
+$("breset").onclick=()=>{ Z=1; panX=0; panY=0; rot=-Math.PI/2; dirty=true; };
+$("cnoise").onchange=e=>{opt.noise=e.target.checked; dirty=true;};
+$("clab").onchange=e=>{opt.lab=e.target.checked; dirty=true;};
+$("cspin").onchange=e=>{spin=e.target.checked;};
+addEventListener("resize",resize);
+if(location.hash==="#still") spin=false, $("cspin").checked=false;
+if(location.hash==="#top") { centerPlanck=false; $("btop2").classList.add("on"); $("bplanck").classList.remove("on"); spin=false; $("cspin").checked=false; }
+resize(); loop();
+</script>
+</body>
+</html>

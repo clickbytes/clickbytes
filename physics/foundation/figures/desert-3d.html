@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pl" >
+<head>
+<meta charset="utf-8">
+<title>Pustynia: teren, koło, kula (szkic)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { --bg:#fbf8f1; --ink:#2b2b2b; --mute:#6b6454; --line:#e3dccb; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink);
+    font:13px/1.35 "Segoe UI",Arial,sans-serif; overflow:hidden; }
+  canvas { position:fixed; inset:0; width:100%; height:100%; cursor:grab; display:block; }
+  canvas.drag { cursor:grabbing; }
+  .panel { position:fixed; background:rgba(251,248,241,.92); border:1px solid var(--line);
+    border-radius:8px; padding:10px 12px; }
+  #left { position:fixed; left:14px; top:12px; width:340px; display:flex; flex-direction:column; gap:8px; max-height:calc(100% - 86px); z-index:2; }
+  #left .panel, #rightcol .panel { position:static; }
+  #title h1 { margin:0 0 4px; font-size:16px; font-weight:600; }
+  #title p { margin:0 0 6px; color:var(--mute); font-size:11.5px; }
+  details summary { cursor:pointer; font-weight:600; font-size:12.5px; }
+  details ol { margin:6px 0 0; padding-left:18px; font-size:12px; } details li { margin-bottom:4px; }
+  #who { overflow:auto; min-height:90px; }
+  .hd { font-weight:600; font-size:12.5px; margin-bottom:6px; } .hd span { font-weight:400; color:var(--mute); font-size:11px; }
+  .item { display:flex; gap:8px; padding:6px 6px; border-radius:6px; cursor:pointer; border:1px solid transparent; }
+  .item:hover { background:#f3ecda; } .item.sel { border-color:#2b2b2b; background:#fff; }
+  .item i { flex:0 0 11px; height:11px; border-radius:50%; margin-top:3px; }
+  .item b { font-size:12.5px; } .item p { margin:2px 0 0; font-size:11.5px; color:#4a4538; line-height:1.35; }
+  .item em { font-style:normal; font-size:11px; font-weight:600; }
+  #rightcol { position:fixed; right:14px; top:12px; width:250px; display:flex; flex-direction:column; gap:8px; max-height:calc(100% - 86px); z-index:2; }
+  #scale { overflow:auto; font-size:11.5px; }
+  .sc { display:flex; gap:6px; padding:3px 0; border-bottom:1px dotted var(--line); } .sc b { flex:0 0 74px; white-space:nowrap; } .sc span { color:#4a4538; }
+  .cap { display:flex; justify-content:space-between; font-size:10.5px; color:var(--mute); text-align:center; margin-top:2px; line-height:1.25; }
+  .note { font-size:10.5px; color:var(--mute); margin-top:6px; }
+  .hint { color:var(--mute); font-size:11px; }
+  #modes { left:370px; top:12px; display:flex; gap:6px; align-items:center; z-index:3; padding:6px 10px; }
+  .g { display:none; } body[data-mode="terrain"] .g-terrain, body[data-mode="disc"] .g-disc, body[data-mode="sphere"] .g-sphere { display:inline-flex; align-items:center; gap:5px; }
+  #barS { display:none; } body[data-mode="sphere"] #barS { display:block; } body[data-mode="sphere"] #barD { display:none; }
+  #ctl { left:370px; bottom:14px; display:flex; gap:8px; flex-wrap:wrap; align-items:center; max-width:calc(100% - 650px); }
+  button { font:inherit; padding:5px 11px; border:1px solid #cfc6af; background:#fff; border-radius:6px; cursor:pointer; }
+  button:hover { background:#f3ecda; }
+  button.on { background:#2b2b2b; color:#fff; border-color:#2b2b2b; }
+  label { display:flex; align-items:center; gap:5px; color:var(--mute); font-size:12px; }
+  input[type=range] { width:110px; }
+
+  #grad { height:14px; border-radius:3px; border:1px solid var(--line); }
+  #ticks { position:relative; height:20px; font-size:10.5px; color:var(--mute); }
+  #ticks span { position:absolute; transform:translateX(-50%); white-space:nowrap; }
+  #ticks i { position:absolute; top:0; width:1px; height:5px; background:#555; }
+  #tip { position:fixed; pointer-events:none; display:none; background:#2b2b2b; color:#fff; padding:7px 10px;
+    border-radius:6px; font-size:12px; max-width:340px; z-index:5; line-height:1.4; }
+
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="left">
+  <div class="panel" id="title">
+    <h1>Pustynia między kwarkiem top a skalą Plancka</h1>
+    <p>Szkic poglądowy. Z repozytorium pochodzą tylko: cel +0,010, budżet B = 0,0019 i zaznaczone skale. Kształty i szum są ilustracją.</p>
+    <details open><summary>Jak to czytać (30 s)</summary><ol id="guide"></ol></details>
+  </div>
+  <div class="panel" id="who"><div class="hd">Kto mógłby tam mieszkać <span>(kliknij, by wyróżnić)</span></div><div id="wholist"></div></div>
+</div>
+<div id="rightcol">
+  <div class="panel" id="bar">
+    <div style="font-size:12px;margin-bottom:5px"><b>Popchnięcie Higgsa D</b> (kolor i wysokość)</div>
+    <div id="barD"><div id="grad"></div><div id="ticks"></div>
+    <div class="cap"><span>ciągnie w dół<br>(źle)</span><span>nic<br>(pusto)</span><span>pcha w górę<br>(potrzebne +0,010)</span></div>
+    <div class="note" id="noteD">Jednostka błędu B = 0,0019: tyle odpowiada niepewności masy topa (±0,29 GeV). Cel to ok. 5 takich jednostek.</div></div>
+    <div id="barS"><div class="cap" style="text-align:left;display:block;font-size:11.5px;color:#2b2b2b;line-height:1.5"><b>Kolor punktu = jego współrzędne</b> (jak w palecie barw):<br><span style="display:inline-block;width:100%;height:10px;border-radius:3px;background:linear-gradient(90deg,hsl(0,100%,50%),hsl(60,100%,50%),hsl(120,100%,50%),hsl(180,100%,50%),hsl(240,100%,50%),hsl(300,100%,50%))"></span><br><b>odcień</b> = energia: od kwarka top (czerwień) do skali Plancka (fiolet)<br><b>jasność</b> = D: góra jasna (mocno w górę), równik środkowy (nic), dół ciemny (w dół)<br><b>nasycenie</b> = ostrość: nasycony = nagły skok, blady = rozmyte</div><div class="note">Czerwony pierścień = wszystkie pustynie z D = +0,010.</div></div>
+  </div>
+  <div class="panel" id="scale"><div class="hd">Ściąga skali energii</div><div id="scalelist"></div></div>
+</div>
+<div class="panel" id="modes"><b style="font-size:12px;margin-right:4px">Widok:</b>
+  <button id="mt" class="on">Teren</button><button id="md">Koło</button><button id="ms">Kula</button></div>
+<div class="panel" id="ctl">
+  <span class="g g-terrain"><button id="b3d" class="on">3D</button><button id="btop">Z góry</button><button id="bside">Z boku</button></span>
+  <span class="g g-disc"><button id="bplanck" class="on">Środek: skala Plancka</button><button id="btop2">Środek: kwark top</button></span>
+  <span class="g g-sphere"><label>przekrój na D = <input type="range" id="slat" min="-0.02" max="0.02" step="0.0005" value="0.010"><b id="slatv">+0,0100</b></label></span>
+  <button id="breset">Reset</button>
+  <label><input type="checkbox" id="cnoise" checked>szum</label>
+  <label class="g g-terrain"><input type="checkbox" id="ccurt" checked>ściany</label>
+  <label><input type="checkbox" id="clab" checked>podpisy</label>
+  <label class="g g-disc g-sphere"><input type="checkbox" id="cspin" checked>obracaj powoli</label>
+  <label class="g g-terrain">wysokość <input type="range" id="sy" min="0.2" max="3" step="0.05" value="1"></label>
+  <span class="hint" id="hint"></span>
+</div>
+<div id="tip"></div>
+
+<script>
+"use strict";
+/* ---------- data (schematic; seeded) ---------- */
+const X0 = Math.log10(173.34), X1 = Math.log10(1.22e19), NX = 170;
+const B = 0.0019, TARGET = 0.010, DMAX = 0.012;
+const xs = Array.from({length:NX}, (_,i) => X0 + (X1-X0)*i/(NX-1));
+const sig = (x,c,w=0.12) => 1/(1+Math.exp(-(x-c)/w));
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const rnd = mulberry32(20261208);
+const gauss = () => { let u=0,v=0; while(!u)u=rnd(); while(!v)v=rnd(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
+const step = (c,h) => xs.map(x => h*sig(x,c));
+const ramp = (c,h) => xs.map(x => h*Math.pow(Math.max(0,(x-c)/(X1-c)),1.5));
+function rhn(){ const p=[[13,0],[13.18,-0.05*B],[13.83,-1*B],[14,-2.1*B]];
+  return xs.map(x => { if(x<13) return 0; if(x>14) return null;
+    for(let k=0;k<3;k++){ const [a,ya]=p[k],[b,yb]=p[k+1]; if(x>=a&&x<=b) return ya+(yb-ya)*(x-a)/(b-a); } return null; }); }
+const SHAPES = [
+  {name:"Ciężkie neutrina", col:"#5b5fc7", d:rhn(),
+   what:"Bardzo ciężkie „kuzyny” zwykłego neutrina (prawoskrętne). Tłumaczą, czemu zwykłe neutrina są tak lekkie (mechanizm huśtawki) i mogą wyjaśniać przewagę materii nad antymaterią.",
+   eff:"To fermiony, więc ciągną samosprzężenie Higgsa w DÓŁ. Czyli w złą stronę: pustynia z nimi oddala się od celu.", verdict:"nie widziane; zły kierunek"},
+  {name:"Pusta pustynia", col:"#333333", d:xs.map(()=>0),
+   what:"Nic nie leży między kwarkiem top a skalą Plancka. Najprostsza wersja i założenie za zapieczętowanymi przewidywaniami E1, E2, E5, E13, E14.",
+   eff:"Zero popchnięcia. FOUNDATION chybia wtedy o ok. 5 jednostek błędu (3,5σ).", verdict:"najprostsza; napięcie z pomiarem"},
+  {name:"Skalar z wartością próżni (~1 TeV)", col:"#c0392b", d:step(3.0,0.0105),
+   what:"Nowa cząstka podobna do Higgsa, niewrażliwa na znane siły, sprzężona tylko z Higgsem. Jeśli ma wartość próżni, daje nagły skok.",
+   eff:"Bozony PCHAJĄ w górę. Skok nie zależy od masy cząstki, więc może leżeć gdziekolwiek od 1 TeV do skali Plancka. Jako cała ciemna materia (termiczna) jest wykluczony ok. 20×.", verdict:"pasuje, bez przewidzianej masy"},
+  {name:"SMASH (pole Peccei–Quinna)", col:"#d4851f", d:step(10.0,0.0114),
+   what:"Jedno nowe pole, które naraz tłumaczy: aksjon (rozwiązanie problemu silnego CP i kandydat na ciemną materię), ciężkie neutrina i inflację.",
+   eff:"Skok +0,0112…0,0116 przy ok. 10^10 GeV, dokładnie tyle, ile trzeba dla F1. Skala aksjonu (50–200 μeV) zostaje wolna.", verdict:"pasuje; testowalny aksjonem"},
+  {name:"Skalaron (inflacja R²)", col:"#2e7d6b", d:ramp(13.5,0.010),
+   what:"Dodatkowy tryb samej grawitacji (cząstka spinu 0), który napędza inflację w modelu R². Waży ok. 3·10^13 GeV.",
+   eff:"Stopniowe pchnięcie w górę powyżej ok. 3·10^13 GeV. Jego wielkość nie jest ustalona, więc tu rysunek jest tylko szkicem.", verdict:"nie obliczone (P11)"},
+  ];
+const NOISEINFO = {what:"Wiele drobnych, nieznanych cząstek na losowych energiach (30 progów, dodatnie i ujemne). Sumują się do losowej wartości.",
+  eff:"To hipoteza zerowa: jeśli pustynia jest szumem, +0,010 to zwykły traf, a FOUNDATION przypadek.", verdict:"nie do odróżnienia samym topem"};
+const NNOISE = 24;
+function noiseRow(){ let c = xs.map(()=>0);
+  for(let k=0;k<30;k++){ const p = 2.5+rnd()*16.5, h = gauss()*0.0012; c = c.map((v,i)=>v+h*sig(xs[i],p,0.08)); } return c; }
+const ROWS = SHAPES.map((s,i)=>({name:s.name, col:s.col, d:s.d, named:true, k:i, info:s}));
+for(let i=0;i<NNOISE;i++) ROWS.push({name:"Szum, losowanie "+(i+1), col:"#8a8a8a", d:noiseRow(), named:false, k:SHAPES.length+1+i, info:NOISEINFO});
+let SEL=null;   // null | row.k of a named row | "noise"
+const isSel = r => SEL===null || (SEL==="noise" ? !r.named : r.k===SEL);
+
+/* ---------- colour ---------- */
+const hex = h => [1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const lerp = (a,b,t) => a.map((v,i)=>v+(b[i]-v)*t);
+const POS = [[0,hex("#f1ece0")],[0.35,hex("#f2c46d")],[0.7,hex("#e0643a")],[1,hex("#8e1b2a")]];
+const NEG = [[0,hex("#f1ece0")],[0.5,hex("#8fb4d9")],[1,hex("#27407f")]];
+function ramp3(st,t){ for(let i=0;i<st.length-1;i++){ const [a,ca]=st[i],[b,cb]=st[i+1]; if(t<=b) return lerp(ca,cb,(t-a)/(b-a)); } return st[st.length-1][1]; }
+function cmap(d){ const t = Math.max(-1,Math.min(1,d/DMAX)); return t>=0 ? ramp3(POS,t) : ramp3(NEG,-t); }
+const rgb = (c,s=1) => `rgb(${(c[0]*s)|0},${(c[1]*s)|0},${(c[2]*s)|0})`;
+
+/* colour bar */
+(function(){ const st=[]; for(let i=0;i<=24;i++){ const d=-DMAX+2*DMAX*i/24; st.push(rgb(cmap(d))+" "+(i/24*100).toFixed(1)+"%"); }
+  document.getElementById("grad").style.background="linear-gradient(90deg,"+st.join(",")+")";
+  const T=document.getElementById("ticks"); const w=230-24;
+  [[-0.010,"−0,010"],[0,"0"],[0.005,"+0,005"],[TARGET,"+0,010"]].forEach(([d,l])=>{
+    const f=(d+DMAX)/(2*DMAX)*100; T.insertAdjacentHTML("beforeend",`<i style="left:${f}%"></i><span style="left:${f}%;top:7px">${l}</span>`); });
+})();
+
+/* ---------- side lists ---------- */
+(function(){ const L=document.getElementById("wholist");
+  SHAPES.forEach((s,i)=>L.insertAdjacentHTML("beforeend",`<div class="item" data-k="${i}"><i style="background:${s.col}"></i><div><b>${s.name}</b><p>${s.what}</p><p><em style="color:${s.col}">${s.verdict}</em></p></div></div>`));
+  L.insertAdjacentHTML("beforeend",`<div class="item" data-k="noise"><i style="background:#8a8a8a"></i><div><b>Szum (24 losowania)</b><p>${NOISEINFO.what}</p><p><em style="color:#6b6454">${NOISEINFO.verdict}</em></p></div></div>`);
+  L.querySelectorAll(".item").forEach(el=>el.onclick=()=>{ const k=el.dataset.k, v=k==="noise"?"noise":+k; SEL=(SEL===v)?null:v;
+    L.querySelectorAll(".item").forEach(e=>e.classList.toggle("sel", SEL!==null && e.dataset.k===String(SEL))); dirty=true; });
+  const S=[["173 GeV","kwark top (najcięższa znana cząstka), tu startujemy"],["14 000 GeV","maksimum LHC: tu kończy się to, co zmierzono"],
+    ["10^9–10^12","okno aksjonu (skala Peccei–Quinna)"],["4,5·10^10","tu Model Standardowy sam by się „przewrócił” (niestabilność)"],
+    ["10^9–10^14","możliwe ciężkie neutrina"],["3·10^13","skalaron (inflacja R²)"],["~10^16","tu trzy siły miały się spotkać; nie spotykają się (77σ)"],
+    ["1,2·10^19","skala Plancka: grawitacja staje się kwantowa"]];
+  document.getElementById("scalelist").innerHTML=S.map(([a,b])=>`<div class="sc"><b>${a}</b><span>${b}</span></div>`).join("");
+})();
+
+/* ---------- common: canvas, dispatcher ---------- */
+const GUIDE={
+ terrain:["<b>Pas = jedna możliwa pustynia</b>, czyli to, co mogłoby leżeć w nieznanym zakresie energii.","<b>Oś pozioma = energia</b> (w GeV; 1 GeV ≈ masa protonu). Zbadany jest tylko lewy skraj: LHC dochodzi do ok. 14 000 GeV. Skala Plancka to 10<sup>19</sup> GeV.","<b>Kolor i wysokość</b> = jak mocno ta pustynia <i>popchnęła</i> samosprzężenie Higgsa po drodze w górę. Beż: nic. Czerwień: w górę. Błękit: w dół."],
+ disc:["<b>Wycinek koła = jedna możliwa pustynia</b>, czyli to, co mogłoby leżeć w nieznanym zakresie energii.","<b>Promień = energia</b> (w GeV; 1 GeV ≈ masa protonu). Zbadany jest tylko skraj od strony kwarka top: LHC dochodzi do ok. 14 000 GeV. Skala Plancka to 10<sup>19</sup> GeV; domyślnie w <i>środku</i>, a my na obrzeżu.","<b>Kolor</b> = jak mocno ta pustynia <i>popchnęła</i> samosprzężenie Higgsa po drodze w górę. Beż: nic. Czerwień: w górę. Błękit: w dół."],
+ sphere:["<b>Punkt = jedna możliwa pustynia</b>. Kolor punktu to jego współrzędne, jak w palecie barw.","<b>Odcień</b> (wokół równika) = gdzie działa: energia od kwarka top do skali Plancka. <b>Szerokość</b> (góra–dół) = ile popchnęła Higgsa: równik = nic, góra = mocno w górę. <b>Głębokość</b> = jak ostro: powierzchnia = nagły skok, środek = rozmyte (tam mieszka szum).","<b>Czerwony pierścień</b> to wszystkie pustynie z D = +0,010. Każdy punkt na nim pasuje do masy topa, więc sama masa topa nie wskazuje, który jest prawdziwy. Suwak „przekrój” pokazuje ten plaster jako koło barw."]
+};
+const COMMON=["<b>Po co +0,010?</b> Z zmierzonej masy topa wynika, że bez niczego Higgs jest przy skali Plancka lekko „ujemny” (−0,010). Hipoteza FOUNDATION chce tam dokładnie zera. Pustynia musi więc dołożyć <b>+0,010</b>.","<b>Wniosek:</b> wiele zupełnie różnych pustyń daje to samo +0,010. Sama masa topa nie powie, która jest prawdziwa."];
+const cv=document.getElementById("c"), ctx=cv.getContext("2d"), tip=document.getElementById("tip"), $=id=>document.getElementById(id);
+let W=0,H=0,dpr=1, dirty=true, drag=null, mode="terrain";
+const opt={noise:true, curt:true, lab:true};
+function txt(s,x,y){ ctx.lineWidth=3.5; ctx.lineJoin="round"; ctx.strokeStyle="rgba(251,248,241,.95)"; ctx.strokeText(s,x,y); ctx.fillText(s,x,y); }
+function hideTip(){ tip.style.display="none"; }
+function showTip(e,r,mu,d,extra=""){ const inf=r.info, en=mu==null?"":`energia ≈ ${mu.toExponential(1).replace("e+","·10^")} GeV · `;
+  tip.innerHTML=`<b>${r.name}</b><br>${en}D = ${d>=0?"+":""}${d.toFixed(4)} (${(d/B).toFixed(1)} B)${extra}<hr style="border:0;border-top:1px solid #555;margin:5px 0">${inf.what}<br><i>${inf.eff}</i>`;
+  tip.style.display="block"; tip.style.left=Math.min(e.clientX+14,W-360)+"px"; tip.style.top=Math.min(e.clientY+14,H-200)+"px"; }
+
+const TERRAIN=(function(){
+const XSPAN = 12, ZSTEP = 0.30, ZW = 0.12, FLOOR_D = -0.0075;
+let YS = 220;               // D -> world height
+const nRows = ROWS.length;
+const rowZ = r => ((nRows+1)/2 - r.k)*ZSTEP;           // shapes near (positive z), noise far
+const wx = x => (x-(X0+X1)/2)/(X1-X0)*XSPAN;
+let yaw=-0.55, pitch=0.62, S=60, panX=0, panY=0, S0=60;
+function fit(){ if(W<=0||H<=0) return; S0 = Math.min((W-640)/(XSPAN*1.25), (H*0.74)/((nRows+1)*ZSTEP+4.4)); if(!ready){S=S0; panX=70; panY=20; ready=true;} }
+let ready=false, tween=null;
+
+function proj(x,y,z){
+  const cx=Math.cos(yaw), sx=Math.sin(yaw), cp=Math.cos(pitch), sp=Math.sin(pitch);
+  const x1=x*cx+z*sx, z1=-x*sx+z*cx;
+  const y2=y*cp - z1*sp, z2=y*sp + z1*cp;
+  return [W/2+panX+x1*S, H/2+panY-y2*S, z2];
+}
+let hits = [];
+
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  const quads=[]; hits=[];
+  const fy = FLOOR_D*YS;
+  const zmin = rowZ(ROWS[nRows-1])-0.4, zmax = rowZ(ROWS[0])+0.4, zfl = zmax+3*0.38+0.12;
+  /* floor + oasis guides */
+  const fl=[[wx(X0),fy,zmin],[wx(X1),fy,zmin],[wx(X1),fy,zfl],[wx(X0),fy,zfl]].map(p=>proj(...p));
+  ctx.fillStyle="#efe6cf"; ctx.beginPath(); fl.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])); ctx.closePath(); ctx.fill();
+  const oas=[[10,fy,zmin],[11,fy,zmin],[11,fy,zfl],[10,fy,zfl]].map(p=>proj(wx(p[0]),p[1],p[2]));
+  ctx.fillStyle="rgba(232,207,143,.75)"; ctx.beginPath(); oas.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])); ctx.closePath(); ctx.fill();
+  const inst=Math.log10(4.5e10);
+  const MARK=[[inst,"niestabilność 4,5·10^10"],[Math.log10(3e13),"skalaron 3·10^13"],[16.3,"~10^16: siły się nie spotykają"],[X1,"skala Plancka"]];
+  ctx.strokeStyle="#8a6d1f"; ctx.setLineDash([3,3]);
+  for(const [mx] of MARK){ const a=proj(wx(mx),fy,zmin), b=proj(wx(mx),fy,zfl); ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]); ctx.stroke(); }
+  ctx.setLineDash([]);
+  const LANES=[[X0,4.15,"#8cc19a","LHC: zbadane",0],[4.15,X1,"#e2d8bb","tu nikt jeszcze nie mierzył bezpośrednio",0],
+    [9,14,"#c4bff0","możliwe ciężkie neutrina",1],[9,12,"#a9d8cb","aksjon (Peccei–Quinn)",2]];
+  ctx.font="10.5px Segoe UI,Arial"; ctx.textAlign="center";
+  for(const [xa,xb,col,lab,ln] of LANES){ const z0=zmax+0.05+ln*0.38, z1=z0+0.32;
+    const q=[[xa,z0],[xb,z0],[xb,z1],[xa,z1]].map(([x,z])=>proj(wx(x),fy,z));
+    ctx.fillStyle=col; ctx.beginPath(); q.forEach((pt,i)=>i?ctx.lineTo(pt[0],pt[1]):ctx.moveTo(pt[0],pt[1])); ctx.closePath(); ctx.fill();
+    if(opt.lab){ const c=proj(wx((xa+xb)/2),fy,(z0+z1)/2); ctx.fillStyle="#2b2b2b"; txt(lab,c[0],c[1]+3.5); } }
+  /* ribbons */
+  for(const r of ROWS){
+    if(!r.named && !opt.noise) continue;
+    const z=rowZ(r);
+    for(let i=0;i<NX-1;i++){
+      const d0=r.d[i], d1=r.d[i+1]; if(d0==null||d1==null) continue;
+      const y0=d0*YS, y1=d1*YS, xa=wx(xs[i]), xb=wx(xs[i+1]), dm=(d0+d1)/2, c=cmap(dm);
+      const A=proj(xa,y0,z-ZW), Bq=proj(xb,y1,z-ZW), C=proj(xb,y1,z+ZW), D=proj(xa,y0,z+ZW);
+      const dep=(A[2]+Bq[2]+C[2]+D[2])/4;
+      const al=isSel(r)?1:0.14; quads.push({p:[A,Bq,C,D], d:dep, col:rgb(c), a:al});
+      hits.push({x:(A[0]+C[0])/2, y:(A[1]+C[1])/2, r, i, dm});
+      if(opt.curt){
+        const A2=proj(xa,fy,z-ZW), B2=proj(xb,fy,z-ZW), C2=proj(xb,fy,z+ZW), D2=proj(xa,fy,z+ZW);
+        quads.push({p:[A,Bq,B2,A2], d:(A[2]+Bq[2]+B2[2]+A2[2])/4, col:rgb(lerp(c,[251,248,241],.35),.86), a:al});
+        quads.push({p:[D,C,C2,D2], d:(D[2]+C[2]+C2[2]+D2[2])/4, col:rgb(lerp(c,[251,248,241],.35),.70), a:al});
+      }
+    }
+  }
+  quads.sort((u,v)=>u.d-v.d);
+  for(const q of quads){
+    ctx.globalAlpha=q.a; ctx.fillStyle=q.col; ctx.strokeStyle=q.col; ctx.lineWidth=.6;
+    ctx.beginPath(); ctx.moveTo(q.p[0][0],q.p[0][1]); for(let k=1;k<4;k++) ctx.lineTo(q.p[k][0],q.p[k][1]); ctx.closePath(); ctx.fill(); ctx.stroke();
+  }
+  ctx.globalAlpha=1;
+  /* target and zero lines on the rear wall */
+  const wall=(d,col,dash,lab)=>{ const p=proj(wx(X0),d*YS,zmin), q=proj(wx(X1),d*YS,zmin);
+    ctx.strokeStyle=col; ctx.setLineDash(dash); ctx.beginPath(); ctx.moveTo(p[0],p[1]); ctx.lineTo(q[0],q[1]); ctx.stroke(); ctx.setLineDash([]);
+    if(opt.lab && pitch<1.2){ ctx.fillStyle=col; ctx.font="11.5px Segoe UI,Arial"; ctx.textAlign="left"; txt(lab,p[0]+4,p[1]-5); } };
+  wall(TARGET,"#c0392b",[6,4],"potrzebne: D ≈ +0,010");
+  wall(0,"#555",[2,3],"D = 0 (pusta pustynia)");
+  /* labels */
+  if(opt.lab){
+    ctx.font="11.5px Segoe UI,Arial"; ctx.textAlign="center"; ctx.fillStyle="#2b2b2b";
+    for(let e=3;e<=19;e+=2){ const p=proj(wx(e),fy,zfl+0.05); txt("10^"+e,p[0]+(pitch<1.2?10:0),p[1]+(pitch<1.2?20:14)); }
+    const t=proj(0,fy,zfl+0.05); txt("energia μ w GeV (każdy krok osi = 100× więcej)",t[0]+(pitch<1.2?60:0),t[1]+(pitch<1.2?44:32));
+    ctx.textAlign="left";
+    const L=[]; for(const r of ROWS){ if(!r.named) continue; let last=null; for(let i=NX-1;i>=0;i--) if(r.d[i]!=null){last=i;break;}
+      const p=proj(wx(xs[last]),(r.d[last]||0)*YS,rowZ(r)); L.push({r,x:p[0]+8,y:p[1]+4}); }
+    L.sort((a,b)=>a.y-b.y); for(let k=1;k<L.length;k++) if(L[k].y-L[k-1].y<14) L[k].y=L[k-1].y+14;
+    for(const l of L){ ctx.fillStyle=l.r.col; txt(l.r.name,l.x,l.y); }
+    if(opt.noise){ const r=ROWS[SHAPES.length+6]; const p=proj(wx(X1),0,rowZ(r)); ctx.fillStyle="#6b6454"; txt("24 losowania szumu",p[0]+8,p[1]+4); }
+    ctx.fillStyle="#8a6d1f"; ctx.textAlign="center";
+    MARK.forEach(([mx,lb],i)=>{ const o=proj(wx(mx),fy,zmin); txt(lb,o[0],o[1]-6-(i%2)*13); });
+    const o=proj(wx(10.5),fy,zmin); txt("oaza 10^10–10^11",o[0],o[1]-6-26);
+    const m0=proj(wx(X0),fy,zmin); txt("kwark top 173 GeV",m0[0]+34,m0[1]-6);
+    const m=proj(wx(inst),fy,zmax); txt("",m[0],m[1]);
+  }
+  dirty=false;
+}
+function setView(y,p,ms=450){ tween={y0:yaw,p0:pitch,y1:y,p1:p,t0:performance.now(),ms}; }
+function stepTween(){ const t=Math.min(1,(performance.now()-tween.t0)/tween.ms), e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+  yaw=tween.y0+(tween.y1-tween.y0)*e; pitch=tween.p0+(tween.p1-tween.p0)*e; if(t>=1) tween=null; syncBtns(); }
+function syncBtns(){ const top=pitch>1.5, side=pitch<0.03; $("btop").classList.toggle("on",top); $("bside").classList.toggle("on",side); $("b3d").classList.toggle("on",!top&&!side); }
+$("b3d").onclick=()=>setView(-0.55,0.62); $("btop").onclick=()=>setView(0,Math.PI/2); $("bside").onclick=()=>setView(0,0);
+$("ccurt").onchange=e=>{opt.curt=e.target.checked; dirty=true;};
+$("sy").oninput=e=>{YS=220*parseFloat(e.target.value); dirty=true;};
+return {
+  draw, fit,
+  tick(){ if(tween){ stepTween(); return true; } return false; },
+  drag(dx,dy,pan){ tween=null; if(pan){ panX+=dx; panY+=dy; } else { yaw+=dx*0.008; pitch=Math.max(0,Math.min(Math.PI/2,pitch+dy*0.006)); syncBtns(); } },
+  hover(e){ let best=null,bd=14*14; for(const h of hits){ const dx=h.x-e.clientX, dy=h.y-e.clientY, d=dx*dx+dy*dy; if(d<bd){bd=d;best=h;} }
+    if(best){ const mu=Math.pow(10,(xs[best.i]+xs[best.i+1])/2); showTip(e, best.r, mu, best.dm); } else hideTip(); },
+  wheel(e){ const k=Math.exp(-e.deltaY*0.0014), ns=Math.max(S0*0.35,Math.min(S0*30,S*k)), f=ns/S; const mx=e.clientX-W/2, my=e.clientY-H/2; panX=mx-(mx-panX)*f; panY=my-(my-panY)*f; S=ns; },
+  reset(){ S=S0; panX=70; panY=20; $("sy").value=1; YS=220; setView(-0.55,0.62); },
+  hash(h){ if(h.startsWith("top")){ yaw=0; pitch=Math.PI/2; } else if(h.startsWith("side")){ yaw=0; pitch=0; } syncBtns(); },
+  hint:"przeciągnij: obrót · Shift/prawy przycisk: przesuwanie · kółko: zoom · najedź: opis"
+};
+})();
+
+const DISC=(function(){
+let rot=-Math.PI/2, panX=0, panY=0, Z=1, centerPlanck=true, spin=true;
+const GAP=0.30;                          // empty slot (radians) at the label gap, after the named rows and at the end
+const N=ROWS.length, TOTAL=2*Math.PI-2*GAP, DA=TOTAL/N;
+// angular slots: named rows first, then a gap, then noise rows, then a gap
+function slot(r){ const named=r.k<SHAPES.length; const idx = named? r.k : r.k-1; const gaps = named?0:1; return idx*DA + gaps*GAP; }
+// note: noise rows have k = SHAPES.length+1+i, so idx = SHAPES.length+i : contiguous after the named rows
+function geom(){ const R=Math.min(W-760,H-230)/2*Z, cx=W/2+panX+10, cy=H/2+panY-8; return {R, cx, cy, r0:R*0.07}; }
+const rad = (g,x) => g.r0 + (g.R-g.r0)*(centerPlanck ? (X1-x)/(X1-X0) : (x-X0)/(X1-X0));
+const xOfRad = (g,r) => { const f=(r-g.r0)/(g.R-g.r0); return centerPlanck ? X1-f*(X1-X0) : X0+f*(X1-X0); };
+function wedge(g,r,i,a0,a1){ const rA=rad(g,xs[i]), rB=rad(g,xs[i+1]); const lo=Math.min(rA,rB), hi=Math.max(rA,rB)+0.6;
+  ctx.beginPath(); ctx.arc(g.cx,g.cy,hi,a0,a1); ctx.arc(g.cx,g.cy,lo,a1,a0,true); ctx.closePath(); }
+const LAND=[[Math.log10(1.4e4),"LHC 14 000 GeV: dalej niezbadane"],[9,"10^9"],[Math.log10(4.5e10),"niestabilność 4,5·10^10"],[Math.log10(3e13),"skalaron 3·10^13"],[16.3,"~10^16: siły się nie spotykają"]];
+function draw(){
+  ctx.clearRect(0,0,W,H); const g=geom();
+  /* disc background + landmark bands */
+  ctx.fillStyle="#efe6cf"; ctx.beginPath(); ctx.arc(g.cx,g.cy,g.R+4,0,7); ctx.fill();
+  const band=(xa,xb,col)=>{ const ra=rad(g,xa), rb=rad(g,xb), lo=Math.min(ra,rb), hi=Math.max(ra,rb);
+    ctx.fillStyle=col; ctx.beginPath(); ctx.arc(g.cx,g.cy,hi,0,7); ctx.arc(g.cx,g.cy,lo,0,7,true); ctx.fill(); };
+  band(X0,4.15,"rgba(140,193,154,.55)"); band(10,11,"rgba(232,207,143,.9)");
+  /* rows */
+  for(const r of ROWS){ if(!r.named&&!opt.noise) continue;
+    const a0=rot+slot(r), a1=a0+DA*0.9; ctx.globalAlpha=isSel(r)?1:0.14;
+    for(let i=0;i<NX-1;i++){ const d0=r.d[i], d1=r.d[i+1]; if(d0==null||d1==null) continue;
+      ctx.fillStyle=rgb(cmap((d0+d1)/2)); wedge(g,r,i,a0,a1); ctx.fill(); } }
+  ctx.globalAlpha=1;
+  /* rings */
+  ctx.lineWidth=1; ctx.setLineDash([3,3]); ctx.strokeStyle="rgba(60,50,30,.55)";
+  for(const [x] of LAND){ ctx.beginPath(); ctx.arc(g.cx,g.cy,rad(g,x),0,7); ctx.stroke(); }
+  ctx.setLineDash([]); ctx.strokeStyle="rgba(60,50,30,.8)"; ctx.beginPath(); ctx.arc(g.cx,g.cy,g.R+4,0,7); ctx.stroke(); ctx.beginPath(); ctx.arc(g.cx,g.cy,g.r0,0,7); ctx.stroke();
+  /* labels on the gap after the named rows (angle = rot + SHAPES.length*DA + GAP/2) */
+  if(opt.lab){
+    ctx.font="11px Segoe UI,Arial"; ctx.fillStyle="#2b2b2b";
+    const ga=rot+SHAPES.length*DA+GAP*0.5, cs=Math.cos(ga), sn=Math.sin(ga);
+    ctx.textAlign="center";
+    LAND.forEach(([x,lb],i)=>{ const rr=rad(g,x); ctx.save(); ctx.translate(g.cx+rr*cs,g.cy+rr*sn); ctx.rotate(ga+Math.PI/2*(Math.cos(ga)>=0? -1:1)*0); ctx.restore(); txt(lb,g.cx+rr*cs,g.cy+rr*sn+4); });
+    const pr=rad(g,X1), tr=rad(g,X0);
+    txt("skala Plancka 1,2·10^19",g.cx+(g.r0+ (centerPlanck?-14:g.R+16))*cs, g.cy+(g.r0+(centerPlanck?-14:g.R+16))*sn);
+    ctx.font="600 11.5px Segoe UI,Arial"; ctx.fillStyle="#2e6b3c";
+    const tx=centerPlanck? g.R+18 : g.r0-14; txt("kwark top 173 GeV",g.cx+tx*cs,g.cy+tx*sn);
+    /* names of the named rows around the rim */
+    ctx.font="11.5px Segoe UI,Arial";
+    for(const r of ROWS){ if(!r.named) continue; const am=rot+slot(r)+DA*0.45, rr=g.R+30; const x=g.cx+rr*Math.cos(am), y=g.cy+rr*Math.sin(am);
+      ctx.fillStyle=r.col; ctx.textAlign=Math.cos(am)>=0?"left":"right"; txt(r.name,x,y+4); }
+    if(opt.noise){ const am=rot+slot(ROWS[SHAPES.length+11])+DA*.45, rr=g.R+30; ctx.fillStyle="#6b6454"; ctx.textAlign=Math.cos(am)>=0?"left":"right"; txt("24 losowania szumu",g.cx+rr*Math.cos(am),g.cy+rr*Math.sin(am)+4); }
+    ctx.textAlign="center"; ctx.fillStyle="#6b6454"; ctx.font="11px Segoe UI,Arial";
+    txt(centerPlanck?"środek = skala Plancka · obrzeże = to, co zmierzyliśmy":"środek = kwark top · obrzeże = skala Plancka",g.cx,g.cy+g.R+50);
+  }
+  dirty=false;
+}
+
+$("bplanck").onclick=()=>{ centerPlanck=true; $("bplanck").classList.add("on"); $("btop2").classList.remove("on"); dirty=true; };
+$("btop2").onclick=()=>{ centerPlanck=false; $("btop2").classList.add("on"); $("bplanck").classList.remove("on"); dirty=true; };
+function hit(mx,my){ const g=geom(), dx=mx-g.cx, dy=my-g.cy, rr=Math.hypot(dx,dy); if(rr<g.r0||rr>g.R+4) return null;
+  let a=Math.atan2(dy,dx)-rot; a=((a%(2*Math.PI))+2*Math.PI)%(2*Math.PI);
+  for(const r of ROWS){ if(!r.named&&!opt.noise) continue; const s=slot(r); if(a>=s&&a<=s+DA*0.9){ const x=xOfRad(g,rr); const i=Math.max(0,Math.min(NX-2,Math.round((x-X0)/(X1-X0)*(NX-1)))); const d=r.d[i]; if(d==null) return null; return {r,x,d}; } }
+  return null; }
+return {
+  draw, fit(){},
+  tick(){ if($("cspin").checked && !drag){ rot+=0.0006; return true; } return false; },
+  drag(dx,dy,pan,e){ if(pan){ panX+=dx; panY+=dy; } else { const g=geom(); const a0=Math.atan2(e.clientY-dy-g.cy,e.clientX-dx-g.cx), a1=Math.atan2(e.clientY-g.cy,e.clientX-g.cx); let da=a1-a0; if(da>Math.PI)da-=2*Math.PI; if(da<-Math.PI)da+=2*Math.PI; rot+=da; } },
+  hover(e){ const h=hit(e.clientX,e.clientY); if(h) showTip(e,h.r,Math.pow(10,h.x),h.d); else hideTip(); },
+  wheel(e){ const k=Math.exp(-e.deltaY*0.0014), nz=Math.max(0.4,Math.min(12,Z*k)), f=nz/Z; const mx=e.clientX-W/2, my=e.clientY-H/2; panX=mx-(mx-panX)*f; panY=my-(my-panY)*f; Z=nz; },
+  reset(){ Z=1; panX=0; panY=0; rot=-Math.PI/2; },
+  hash(h){ if(h.startsWith("disctop")){ centerPlanck=false; $("btop2").classList.add("on"); $("bplanck").classList.remove("on"); } },
+  hint:"przeciągnij: obrót koła · Shift/prawy przycisk: przesuwanie · kółko: zoom · najedź: opis"
+};
+})();
+
+const SPHERE=(function(){
+const DL=0.02, SEAM=Math.PI*5/3;
+let yaw=-0.6, pitch=0.42, Z=1, panX=0, panY=0, hits=[];
+const thOf = x => (x-X0)/(X1-X0)*SEAM;
+const PTS = ROWS.map(r=>{
+  const dv=[]; let last=0; for(let i=0;i<NX;i++){ if(r.d[i]!=null) last=r.d[i]; dv.push(last); }
+  let ws=0, m=0; const ws_=[]; for(let i=0;i<NX-1;i++){ const w=Math.abs(dv[i+1]-dv[i]); ws+=w; m+=w*(xs[i]+xs[i+1])/2; ws_.push(w); }
+  const empty = ws<1e-6; const xb = empty?X0:m/ws; let v=0; if(!empty) for(let i=0;i<NX-1;i++) v+=ws_[i]*(((xs[i]+xs[i+1])/2)-xb)**2; const sg=empty?0:Math.sqrt(v/ws);
+  const Dend=dv[NX-1], phi=Math.PI/2*Math.max(-1,Math.min(1,Dend/DL)), th=thOf(xb), rho=empty?0:1-0.88*Math.min(1,sg/4.5);
+  const pos=[rho*Math.cos(phi)*Math.cos(th), rho*Math.sin(phi), rho*Math.cos(phi)*Math.sin(th)];
+  const col = empty? "#333" : `hsl(${Math.round(th*180/Math.PI)},${Math.round(25+75*rho)}%,${Math.round(50+38*Math.sin(phi))}%)`;
+  return {r,Dend,phi,th,rho,sg,xb,empty,pos,col};
+});
+function geom(){ return {Rb:Math.max(70,Math.min(W-820,H-250)/2*Z), cx:W/2+panX+10, cy:H/2+panY-6}; }
+function make(g){ const c=Math.cos(yaw), s=Math.sin(yaw), cp=Math.cos(pitch), sp=Math.sin(pitch);
+  return p=>{ const x1=p[0]*c+p[2]*s, z1=-p[0]*s+p[2]*c, y2=p[1]*cp-z1*sp, z2=p[1]*sp+z1*cp; return [g.cx+x1*g.Rb, g.cy-y2*g.Rb, z2]; }; }
+function ring(phi,rho=1,n=120,th0=0,th1=2*Math.PI){ const a=[]; for(let k=0;k<=n;k++){ const th=th0+(th1-th0)*k/n; a.push([rho*Math.cos(phi)*Math.cos(th), rho*Math.sin(phi), rho*Math.cos(phi)*Math.sin(th)]); } return a; }
+function draw(){
+  ctx.clearRect(0,0,W,H); const g=geom(), P=make(g), items=[]; hits=[];
+  const poly=(pts,col,w,dash)=>{ for(let k=0;k<pts.length-1;k++){ if(dash&&(k%dash[0])>=dash[1]) continue; const a=P(pts[k]), b=P(pts[k+1]); items.push({t:"s",a,b,col,w,z:(a[2]+b[2])/2}); } };
+  for(let m=0;m<6;m++){ const th=m*Math.PI/3, pts=[]; for(let k=0;k<=100;k++){ const ph=-Math.PI/2+Math.PI*k/100; pts.push([Math.cos(ph)*Math.cos(th),Math.sin(ph),Math.cos(ph)*Math.sin(th)]); } poly(pts,"rgba(90,80,55,.22)",1); }
+  for(const ph of [-Math.PI/4+0, Math.PI/4]) {}
+  poly(ring(0),"rgba(60,50,30,.55)",1.2);
+  const bph=Math.PI/2*0.0019/DL; poly(ring(bph),"rgba(60,60,60,.7)",1.2,[4,2]); poly(ring(-bph),"rgba(60,60,60,.7)",1.2,[4,2]);
+  poly(ring(Math.PI/2*TARGET/DL),"#c0392b",2.4,[6,4]);
+  const sl=parseFloat($("slat").value); if(Math.abs(sl-TARGET)>1e-4) poly(ring(Math.PI/2*sl/DL),"#2b2b2b",2);
+  poly([[0,-1.12,0],[0,1.12,0]],"rgba(60,50,30,.5)",1.2);
+  /* hue ring on the equator = energy */
+  const HR=1.0; const nseg=160; for(let k=0;k<nseg;k++){ const t0=SEAM*k/nseg, t1=SEAM*(k+1)/nseg; const a=P([HR*Math.cos(t0),0,HR*Math.sin(t0)]), b=P([HR*Math.cos(t1),0,HR*Math.sin(t1)]);
+    items.push({t:"s",a,b,col:`hsl(${Math.round(t0*180/Math.PI)},100%,50%)`,w:6,z:(a[2]+b[2])/2}); }
+  /* points */
+  const q=[]; for(const p of PTS){ const r=p.r; if(!r.named&&!opt.noise) continue; const s=P(p.pos); const al=isSel(r)?1:0.14;
+    if(r.named){ const f=P([p.pos[0],0,p.pos[2]]); items.push({t:"s",a:s,b:f,col:"rgba(60,50,30,.45)",w:1,z:s[2]-0.001,dash:true}); }
+    items.push({t:"p",s,p,al,z:s[2]}); hits.push({x:s[0],y:s[1],p}); }
+  items.sort((u,v)=>u.z-v.z);
+  const drawItem=it=>{ if(it.t==="s"){ ctx.globalAlpha=(it.z<0?0.3:1); ctx.strokeStyle=it.col; ctx.lineWidth=it.w; ctx.lineCap="round"; if(it.dash) ctx.setLineDash([3,3]); ctx.beginPath(); ctx.moveTo(it.a[0],it.a[1]); ctx.lineTo(it.b[0],it.b[1]); ctx.stroke(); ctx.setLineDash([]); }
+    else { const r=it.p.r; ctx.globalAlpha=it.al*(it.z<0?0.55:1); const rad=r.named?8:4.5; ctx.fillStyle=it.p.col; ctx.beginPath(); ctx.arc(it.s[0],it.s[1],rad,0,7); ctx.fill();
+      ctx.lineWidth=r.named?3:1; ctx.strokeStyle=r.named?r.col:"rgba(60,50,30,.5)"; ctx.stroke(); } };
+  for(const it of items) if(it.z<0) drawItem(it);
+  ctx.globalAlpha=1; const gr=ctx.createRadialGradient(g.cx-g.Rb*.3,g.cy-g.Rb*.3,g.Rb*.1,g.cx,g.cy,g.Rb); gr.addColorStop(0,"rgba(255,255,255,.55)"); gr.addColorStop(1,"rgba(215,200,165,.38)");
+  ctx.fillStyle=gr; ctx.beginPath(); ctx.arc(g.cx,g.cy,g.Rb,0,7); ctx.fill(); ctx.strokeStyle="rgba(60,50,30,.5)"; ctx.lineWidth=1; ctx.stroke();
+  for(const it of items) if(it.z>=0) drawItem(it);
+  ctx.globalAlpha=1;
+  if(opt.lab){
+    ctx.font="11px Segoe UI,Arial"; ctx.textAlign="center"; ctx.fillStyle="#2b2b2b";
+    for(let e=3;e<=19;e+=4){ const th=thOf(e), p=P([1.16*Math.cos(th),0,1.16*Math.sin(th)]); if(p[2]>-0.3) txt("10^"+e+" GeV",p[0],p[1]+4); }
+    const top=P([0,1.2,0]), bot=P([0,-1.2,0]); ctx.fillStyle="#6b6454"; txt("D = +0,02 mocno w górę",top[0],top[1]); txt("D = −0,02 w dół",bot[0],bot[1]+10);
+    const tr=P([Math.cos(Math.PI/4)*1.0*Math.cos(0.3)*1.1,Math.sin(Math.PI/4)*1.1,Math.cos(Math.PI/4)*1.1*Math.sin(0.3)]); ctx.fillStyle="#c0392b"; ctx.textAlign="left"; txt("pierścień celu D = +0,010",tr[0]+8,tr[1]-4);
+    const be=P([Math.cos(bph)*1.1,Math.sin(bph)*1.1,0]); ctx.fillStyle="#555"; txt("pusta pustynia |D| < B",be[0]+10,be[1]+16);
+    for(const p of PTS){ if(!p.r.named) continue; const s=P(p.pos); ctx.fillStyle=p.r.col; txt(p.r.name,s[0]+12,s[1]+4); }
+    if(opt.noise){ const p=PTS[SHAPES.length+6], s=P(p.pos); ctx.fillStyle="#6b6454"; txt("chmura szumu",s[0]+10,s[1]+4); }
+  }
+  drawInset(); dirty=false;
+}
+function drawInset(){
+  if(W<1150||H<760) return; const R=84, cx=W-285, cy=H-240, v=parseFloat($("slat").value);
+  ctx.fillStyle="rgba(251,248,241,.92)"; ctx.strokeStyle="#e3dccb"; ctx.lineWidth=1; ctx.beginPath(); ctx.roundRect(cx-R-20,cy-R-40,2*R+40,2*R+66,10); ctx.fill(); ctx.stroke();
+  const cg=ctx.createConicGradient(-Math.PI/2,cx,cy); for(let h=0;h<=300;h+=20) cg.addColorStop(h/360,`hsl(${h},100%,50%)`); cg.addColorStop(300/360,"hsl(300,100%,50%)"); cg.addColorStop(300.01/360,"#c9c3b0"); cg.addColorStop(1,"#c9c3b0");
+  ctx.fillStyle=cg; ctx.beginPath(); ctx.arc(cx,cy,R,0,7); ctx.fill();
+  const rg=ctx.createRadialGradient(cx,cy,0,cx,cy,R); rg.addColorStop(0,"rgba(255,255,255,1)"); rg.addColorStop(1,"rgba(255,255,255,0)"); ctx.fillStyle=rg; ctx.beginPath(); ctx.arc(cx,cy,R,0,7); ctx.fill();
+  ctx.strokeStyle="rgba(60,50,30,.6)"; ctx.stroke();
+  ctx.font="600 11.5px Segoe UI,Arial"; ctx.fillStyle="#2b2b2b"; ctx.textAlign="center"; ctx.fillText("przekrój na D = "+(v>=0?"+":"")+v.toFixed(4).replace(".",","),cx,cy-R-24);
+  ctx.font="10.5px Segoe UI,Arial"; ctx.fillStyle="#6b6454"; ctx.fillText("kąt = energia · promień od środka = ostrość",cx,cy-R-10);
+  for(const p of PTS){ const r=p.r; if(!r.named&&!opt.noise) continue; if(Math.abs(p.Dend-v)>0.0015||p.empty) continue; const a=p.th-Math.PI/2, rr=p.rho*R, x=cx+rr*Math.cos(a), y=cy+rr*Math.sin(a);
+    ctx.globalAlpha=isSel(r)?1:0.2; ctx.fillStyle=p.col; ctx.beginPath(); ctx.arc(x,y,r.named?6:3.5,0,7); ctx.fill(); ctx.lineWidth=r.named?2.5:1; ctx.strokeStyle=r.named?r.col:"rgba(60,50,30,.6)"; ctx.stroke(); ctx.globalAlpha=1;
+    if(r.named){ ctx.fillStyle=r.col; ctx.textAlign="left"; ctx.fillText(r.name.split(" ")[0],x+8,y+4); } }
+  ctx.fillStyle="#6b6454"; ctx.textAlign="center"; ctx.fillText("szare = brak energii (szew)",cx,cy+R+16);
+}
+$("slat").oninput=e=>{ const v=parseFloat(e.target.value); $("slatv").textContent=(v>=0?"+":"")+v.toFixed(4).replace(".",","); dirty=true; };
+return {
+  draw, fit(){},
+  tick(){ if($("cspin").checked && !drag){ yaw+=0.0035; return true; } return false; },
+  drag(dx,dy,pan){ if(pan){ panX+=dx; panY+=dy; } else { yaw+=dx*0.008; pitch=Math.max(-1.4,Math.min(1.4,pitch+dy*0.006)); } },
+  hover(e){ let best=null,bd=14*14; for(const h of hits){ const dx=h.x-e.clientX, dy=h.y-e.clientY, d=dx*dx+dy*dy; if(d<bd){bd=d;best=h;} }
+    if(best){ const p=best.p, r=p.r; const how=p.empty?"brak progu":(p.sg<0.6?"ostry skok":(p.sg<2.2?"stopniowe":"rozmyte"));
+      showTip(e,r,p.empty?null:Math.pow(10,p.xb),p.Dend,`<br><span style="color:#ddd">gdzie: ${p.empty?"nigdzie":"~10^"+p.xb.toFixed(1)+" GeV"} · ile: D = ${(p.Dend>=0?"+":"")+p.Dend.toFixed(4)} · jak: ${how}</span>`); } else hideTip(); },
+  wheel(e){ const k=Math.exp(-e.deltaY*0.0014), nz=Math.max(0.4,Math.min(8,Z*k)), f=nz/Z; const mx=e.clientX-W/2, my=e.clientY-H/2; panX=mx-(mx-panX)*f; panY=my-(my-panY)*f; Z=nz; },
+  reset(){ Z=1; panX=0; panY=0; yaw=-0.6; pitch=0.42; $("slat").value=0.010; $("slat").oninput({target:$("slat")}); },
+  hash(){},
+  hint:"przeciągnij: obrót kuli · Shift/prawy przycisk: przesuwanie · kółko: zoom · najedź: opis · suwak: przekrój"
+};
+})();
+
+
+const MODES={terrain:TERRAIN, disc:DISC, sphere:SPHERE};
+function setMode(m){ mode=m; document.body.dataset.mode=m; $("mt").classList.toggle("on",m==="terrain"); $("md").classList.toggle("on",m==="disc"); $("ms").classList.toggle("on",m==="sphere");
+  $("guide").innerHTML=GUIDE[m].concat(COMMON).map(s=>"<li>"+s+"</li>").join(""); $("hint").textContent=MODES[m].hint; MODES[m].fit(); hideTip(); dirty=true; }
+$("mt").onclick=()=>setMode("terrain"); $("md").onclick=()=>setMode("disc"); $("ms").onclick=()=>setMode("sphere");
+function resize(){ dpr=window.devicePixelRatio||1; W=innerWidth; H=innerHeight; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); MODES[mode].fit(); dirty=true; }
+function loop(){ if(MODES[mode].tick()) dirty=true; if(dirty) MODES[mode].draw(); requestAnimationFrame(loop); }
+cv.addEventListener("contextmenu",e=>e.preventDefault());
+cv.addEventListener("mousedown",e=>{ drag={x:e.clientX,y:e.clientY,pan:(e.button!==0||e.shiftKey)}; cv.classList.add("drag"); });
+addEventListener("mouseup",()=>{ drag=null; cv.classList.remove("drag"); });
+addEventListener("mousemove",e=>{ if(drag){ const dx=e.clientX-drag.x, dy=e.clientY-drag.y; drag.x=e.clientX; drag.y=e.clientY; MODES[mode].drag(dx,dy,drag.pan,e); dirty=true; hideTip(); return; }
+  if(e.target!==cv){ hideTip(); return; } MODES[mode].hover(e); });
+cv.addEventListener("wheel",e=>{ e.preventDefault(); MODES[mode].wheel(e); dirty=true; },{passive:false});
+$("breset").onclick=()=>{ MODES[mode].reset(); dirty=true; };
+$("cnoise").onchange=e=>{opt.noise=e.target.checked; dirty=true;};
+$("clab").onchange=e=>{opt.lab=e.target.checked; dirty=true;};
+addEventListener("resize",resize);
+(function(){ const h=location.hash.slice(1); let m="terrain"; if(h.startsWith("disc")) m="disc"; else if(h.startsWith("sphere")) m="sphere";
+  if(h.includes("still")) $("cspin").checked=false; setMode(m); resize(); MODES[m].hash(h); setMode(m); })();
+loop();
+</script>
+</body>
+</html>

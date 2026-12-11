@@ -1,0 +1,1542 @@
+{
+  "status": "simulated_fixed_local_projector_mismatch_sweep",
+  "model": {
+    "source": "monochromatic on-axis point source",
+    "pupil": "uniform unobstructed circular aperture",
+    "wavelength_nm": 550,
+    "reference_edge_waves": 0.125,
+    "parameter": "residual h/lambda around the reference; identical focus error adds to h",
+    "pointing": "pupil tilt in Nyquist detector-pixel units",
+    "modes": "fixed balanced projectors built at h=0 and zero pointing from reference state and its normalized orthogonal curvature tangent",
+    "photon_budget": "one incident photon per normalized scene; Fisher scales linearly with incident photons and detection throughput",
+    "complement": "explicit third orthogonal outcome; two-port-only result treats its photons as unobserved loss"
+  },
+  "results": [
+    {
+      "pupil_grid": 128,
+      "qfi_per_input_photon_inv_m2": 43661795972887.47,
+      "rows": [
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.0022539052738375126,
+            0.8951748683958451,
+            0.10257122633031734
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43167389933773.305,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 27206537932541.355,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9886764612380771,
+          "two_port_efficiency_fraction_of_qfi": 0.6231199914322286,
+          "direct_image_fisher_per_input_photon_inv_m2": 21238165891503.42,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.4919955995506484,
+          "throughput_ratio_break_even_two_port_only": 0.7806272868735993
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.11195423882792582,
+            0.8801121220748186,
+            0.00793363909725553
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43630191946779.0,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37383547168213.945,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9992761629382334,
+          "two_port_efficiency_fraction_of_qfi": 0.8562072708009513,
+          "direct_image_fisher_per_input_photon_inv_m2": 8801732280211.832,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.20173489703983805,
+          "throughput_ratio_break_even_two_port_only": 0.23544401071965873
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.32292944400720486,
+            0.6768550055623501,
+            0.00021555043044507727
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43660981599052.68,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 42533752472100.29,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9999813481370465,
+          "two_port_efficiency_fraction_of_qfi": 0.974164060922101,
+          "direct_image_fisher_per_input_photon_inv_m2": 568821324971.0446,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.013028138721081488,
+          "throughput_ratio_break_even_two_port_only": 0.013373410336747478
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.5000000000000001,
+            0.5000000000000002,
+            0.0
+          ],
+          "probability_sum": 1.0000000000000004,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43661795972887.484,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 43661795972887.484,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 1.0000000000000004,
+          "two_port_efficiency_fraction_of_qfi": 1.0000000000000004,
+          "direct_image_fisher_per_input_photon_inv_m2": 8801732280211.828,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.20158887384470875,
+          "throughput_ratio_break_even_two_port_only": 0.20158887384470875
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.6768550055623499,
+            0.32292944400720486,
+            0.0002155504304452993
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43660981599051.44,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 42533752472100.27,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9999813481370181,
+          "two_port_efficiency_fraction_of_qfi": 0.9741640609221006,
+          "direct_image_fisher_per_input_photon_inv_m2": 15895478166880.986,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.3640659825940864,
+          "throughput_ratio_break_even_two_port_only": 0.3737144560030888
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8801121220748179,
+            0.11195423882792578,
+            0.007933639097256306
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43630191946778.51,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37383547168213.92,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9992761629382221,
+          "two_port_efficiency_fraction_of_qfi": 0.8562072708009507,
+          "direct_image_fisher_per_input_photon_inv_m2": 21238165891503.414,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.48677681540824763,
+          "throughput_ratio_break_even_two_port_only": 0.5681153207837263
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8951748683958451,
+            0.00225390527383751,
+            0.10257122633031734
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43167389933773.32,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 27206537932541.36,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9886764612380774,
+          "two_port_efficiency_fraction_of_qfi": 0.6231199914322287,
+          "direct_image_fisher_per_input_photon_inv_m2": 23503771478278.59,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.544479791674634,
+          "throughput_ratio_break_even_two_port_only": 0.8639015936741462
+        },
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.0022417642225996104,
+            0.8896573977488192,
+            0.10810083802858117
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 41976624700917.78,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 27018244681369.766,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9614039863816842,
+          "two_port_efficiency_fraction_of_qfi": 0.6188074512131201,
+          "direct_image_fisher_per_input_photon_inv_m2": 21219431875674.65,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5055059101788788,
+          "throughput_ratio_break_even_two_port_only": 0.7853741842195379
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.11126638125348916,
+            0.8746876486250549,
+            0.01404597012145592
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40637480614346.555,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37152386709346.72,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9307331434460709,
+          "two_port_efficiency_fraction_of_qfi": 0.850912929289879,
+          "direct_image_fisher_per_input_photon_inv_m2": 8562422425314.139,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.21070259021646343,
+          "throughput_ratio_break_even_two_port_only": 0.23046762761973574
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.3209408476810767,
+            0.6726839835068805,
+            0.0063751688120428085
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 42308849818866.22,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 42271194859476.97,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9690130439237684,
+          "two_port_efficiency_fraction_of_qfi": 0.9681506204125452,
+          "direct_image_fisher_per_input_photon_inv_m2": 546352322279.86255,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.012913428859893869,
+          "throughput_ratio_break_even_two_port_only": 0.012924932074811539
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.4969195573189501,
+            0.4969195573189501,
+            0.006160885362099799
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43392322066378.3,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 43392322066378.3,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9938281534118178,
+          "two_port_efficiency_fraction_of_qfi": 0.9938281534118178,
+          "direct_image_fisher_per_input_photon_inv_m2": 8562422425314.139,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.19732574837124392,
+          "throughput_ratio_break_even_two_port_only": 0.19732574837124392
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.6726839835068805,
+            0.3209408476810767,
+            0.0063751688120428085
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 42308849818866.21,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 42271194859476.96,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9690130439237682,
+          "two_port_efficiency_fraction_of_qfi": 0.968150620412545,
+          "direct_image_fisher_per_input_photon_inv_m2": 15706546486386.107,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.3712354874601744,
+          "throughput_ratio_break_even_two_port_only": 0.37156618209160436
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8746876486250549,
+            0.11126638125348916,
+            0.01404597012145592
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40637480614346.61,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37152386709346.734,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9307331434460722,
+          "two_port_efficiency_fraction_of_qfi": 0.8509129292898794,
+          "direct_image_fisher_per_input_photon_inv_m2": 21219431875674.65,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5221640602440144,
+          "throughput_ratio_break_even_two_port_only": 0.5711458604713624
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8896573977488195,
+            0.002241764222599608,
+            0.10810083802858095
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 41976624700917.82,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 27018244681369.77,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9614039863816851,
+          "two_port_efficiency_fraction_of_qfi": 0.6188074512131202,
+          "direct_image_fisher_per_input_photon_inv_m2": 23540653199547.84,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5608038608933967,
+          "throughput_ratio_break_even_two_port_only": 0.8712872903908566
+        },
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.002238138360022664,
+            0.8611666647272685,
+            0.13659519691270883
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36470279984313.83,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 25376588883499.145,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8352904220193018,
+          "two_port_efficiency_fraction_of_qfi": 0.5812080863383899,
+          "direct_image_fisher_per_input_photon_inv_m2": 21206215244616.33,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5814656551509146,
+          "throughput_ratio_break_even_two_port_only": 0.835660590238172
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.10778755326544466,
+            0.8466803701185089,
+            0.04553207661604641
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36942471256637.97,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 35933624300094.484,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8461051689119252,
+          "two_port_efficiency_fraction_of_qfi": 0.822999226197843,
+          "direct_image_fisher_per_input_photon_inv_m2": 8406428543934.67,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.22755458035104162,
+          "throughput_ratio_break_even_two_port_only": 0.23394324139779482
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.3107319671126253,
+            0.6511716031919007,
+            0.038096429695474
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40907879550558.27,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 40901910636867.59,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9369261762837404,
+          "two_port_efficiency_fraction_of_qfi": 0.9367894683550426,
+          "direct_image_fisher_per_input_photon_inv_m2": 529861774277.05786,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.012952560242634888,
+          "throughput_ratio_break_even_two_port_only": 0.012954450440744409
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.48105664932505626,
+            0.48105664932505626,
+            0.037886701349887475
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 41988539285283.97,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 41988539285283.97,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9616768698969108,
+          "two_port_efficiency_fraction_of_qfi": 0.9616768698969108,
+          "direct_image_fisher_per_input_photon_inv_m2": 8406428543934.667,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.20020769207565478,
+          "throughput_ratio_break_even_two_port_only": 0.20020769207565478
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.6511716031919007,
+            0.3107319671126253,
+            0.038096429695474
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40907879550558.25,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 40901910636867.57,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9369261762837399,
+          "two_port_efficiency_fraction_of_qfi": 0.9367894683550421,
+          "direct_image_fisher_per_input_photon_inv_m2": 15575826117499.508,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.38075369069788295,
+          "throughput_ratio_break_even_two_port_only": 0.38080925499504653
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8466803701185092,
+            0.10778755326544466,
+            0.04553207661604619
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36942471256637.95,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 35933624300094.5,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8461051689119249,
+          "two_port_efficiency_fraction_of_qfi": 0.8229992261978434,
+          "direct_image_fisher_per_input_photon_inv_m2": 21206215244616.336,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5740334775466849,
+          "throughput_ratio_break_even_two_port_only": 0.5901496344347477
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8611666647272683,
+            0.0022381383600226664,
+            0.13659519691270905
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36470279984313.81,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 25376588883499.15,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8352904220193015,
+          "two_port_efficiency_fraction_of_qfi": 0.5812080863383899,
+          "direct_image_fisher_per_input_photon_inv_m2": 23566397369591.47,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.6461808732953951,
+          "throughput_ratio_break_even_two_port_only": 0.9286668699950947
+        },
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.0029875752308239022,
+            0.7657011260540003,
+            0.23131129871517575
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 20417675873922.59,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 15225288462389.045,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.4676325244752023,
+          "two_port_efficiency_fraction_of_qfi": 0.3487096241263975,
+          "direct_image_fisher_per_input_photon_inv_m2": 21238165891503.42,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 1.040185279786362,
+          "throughput_ratio_break_even_two_port_only": 1.3949269955684556
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.0970756749297087,
+            0.7528761765694627,
+            0.1500481485008286
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 31779051411641.688,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 31531056829404.977,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.7278457219527897,
+          "two_port_efficiency_fraction_of_qfi": 0.7221658231600167,
+          "direct_image_fisher_per_input_photon_inv_m2": 8801732280211.832,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.2769664885902628,
+          "throughput_ratio_break_even_two_port_only": 0.2791448547961001
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.27729659748667074,
+            0.5794203958924979,
+            0.14328300662083127
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36141369316291.51,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 36139879436986.38,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8277572763780515,
+          "two_port_efficiency_fraction_of_qfi": 0.8277231531984633,
+          "direct_image_fisher_per_input_photon_inv_m2": 568821324971.0444,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.015738787315804213,
+          "throughput_ratio_break_even_two_port_only": 0.01573943615287492
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.4284686587857714,
+            0.42846865878577156,
+            0.1430626824284571
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 37126269494032.5,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37126269494032.5,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8503147584008383,
+          "two_port_efficiency_fraction_of_qfi": 0.8503147584008383,
+          "direct_image_fisher_per_input_photon_inv_m2": 8801732280211.834,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.23707559095390887,
+          "throughput_ratio_break_even_two_port_only": 0.23707559095390887
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.5794203958924978,
+            0.27729659748667074,
+            0.1432830066208315
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36141369316291.5,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 36139879436986.375,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8277572763780513,
+          "two_port_efficiency_fraction_of_qfi": 0.8277231531984631,
+          "direct_image_fisher_per_input_photon_inv_m2": 15895478166880.986,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.4398139436215483,
+          "throughput_ratio_break_even_two_port_only": 0.43983207510684696
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.7528761765694625,
+            0.09707567492970874,
+            0.15004814850082882
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 31779051411641.688,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 31531056829404.98,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.7278457219527897,
+          "two_port_efficiency_fraction_of_qfi": 0.7221658231600167,
+          "direct_image_fisher_per_input_photon_inv_m2": 21238165891503.418,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.668307106351299,
+          "throughput_ratio_break_even_two_port_only": 0.673563401519016
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.7657011260540001,
+            0.0029875752308239,
+            0.23131129871517597
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 20417675873922.574,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 15225288462389.031,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.467632524475202,
+          "two_port_efficiency_fraction_of_qfi": 0.34870962412639717,
+          "direct_image_fisher_per_input_photon_inv_m2": 23503771478278.59,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 1.151148231728841,
+          "throughput_ratio_break_even_two_port_only": 1.543732424928425
+        },
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.002360458673034212,
+            0.828272288382261,
+            0.16936725294470478
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 30595042259414.152,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 22314326244387.438,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.700727983759822,
+          "two_port_efficiency_fraction_of_qfi": 0.5110721111482427,
+          "direct_image_fisher_per_input_photon_inv_m2": 21220916167872.87,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.6936063688992995,
+          "throughput_ratio_break_even_two_port_only": 0.9509996374284622
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.10392775891778631,
+            0.8143510873791452,
+            0.08172115370306854
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 34995353612667.18,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 34472929353330.02,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8015097142224323,
+          "two_port_efficiency_fraction_of_qfi": 0.7895444652514195,
+          "direct_image_fisher_per_input_photon_inv_m2": 7630359670940.609,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.2180392218748339,
+          "throughput_ratio_break_even_two_port_only": 0.22134352415291714
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.29907321507433443,
+            0.6263891957225561,
+            0.07453758920310949
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 39294969452315.27,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 39292049292441.94,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8999851833102823,
+          "two_port_efficiency_fraction_of_qfi": 0.8999183019599332,
+          "direct_image_fisher_per_input_photon_inv_m2": 424778719521.2207,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.010810002538281464,
+          "throughput_ratio_break_even_two_port_only": 0.010810805930728827
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.462835577844551,
+            0.46283557784455087,
+            0.07432884431089815
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40341434437908.46,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 40341434437908.46,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.9239527037082752,
+          "two_port_efficiency_fraction_of_qfi": 0.9239527037082752,
+          "direct_image_fisher_per_input_photon_inv_m2": 7630359670940.61,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.18914448078649465,
+          "throughput_ratio_break_even_two_port_only": 0.18914448078649465
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.6263891957225558,
+            0.29907321507433443,
+            0.07453758920310971
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 39294969452315.305,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 39292049292441.97,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.899985183310283,
+          "two_port_efficiency_fraction_of_qfi": 0.8999183019599338,
+          "direct_image_fisher_per_input_photon_inv_m2": 15163861129992.418,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.3858982801448379,
+          "throughput_ratio_break_even_two_port_only": 0.3859269598572265
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8143510873791457,
+            0.10392775891778636,
+            0.08172115370306787
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 34995353612667.16,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 34472929353330.004,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.8015097142224318,
+          "two_port_efficiency_fraction_of_qfi": 0.7895444652514192,
+          "direct_image_fisher_per_input_photon_inv_m2": 21220916167872.88,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.6063923914799824,
+          "throughput_ratio_break_even_two_port_only": 0.6155820397613813
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8282722883822612,
+            0.0023604586730342192,
+            0.16936725294470456
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 30595042259414.145,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 22314326244387.42,
+          "pure_state_qfi_per_input_photon_inv_m2": 43661795972887.47,
+          "mode_efficiency_fraction_of_qfi": 0.7007279837598218,
+          "two_port_efficiency_fraction_of_qfi": 0.5110721111482422,
+          "direct_image_fisher_per_input_photon_inv_m2": 23627893643555.96,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.7722785098061311,
+          "throughput_ratio_break_even_two_port_only": 1.058866549891863
+        }
+      ]
+    },
+    {
+      "pupil_grid": 256,
+      "qfi_per_input_photon_inv_m2": 43495739715509.43,
+      "rows": [
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.00213081395500884,
+            0.8959485854514406,
+            0.10192060059355057
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43006543888002.13,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 27127562741109.684,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9887530174056826,
+          "two_port_efficiency_fraction_of_qfi": 0.623683214000766,
+          "direct_image_fisher_per_input_photon_inv_m2": 21144205853224.49,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.49165089639121756,
+          "throughput_ratio_break_even_two_port_only": 0.7794362528994214
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.11246669599853672,
+            0.8796561495983636,
+            0.007877154403099662
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43464469576129.45,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37260632393152.414,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9992810758114586,
+          "two_port_efficiency_fraction_of_qfi": 0.8566501601504264,
+          "direct_image_fisher_per_input_photon_inv_m2": 8750271179122.313,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.20132009580367533,
+          "throughput_ratio_break_even_two_port_only": 0.23483957778264647
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.323249400383635,
+            0.6765366303197486,
+            0.00021396929661632313
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43494933974638.125,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 42375926968022.86,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9999814754070956,
+          "two_port_efficiency_fraction_of_qfi": 0.9742546567822302,
+          "direct_image_fisher_per_input_photon_inv_m2": 564965904937.2676,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.0129892346834392,
+          "throughput_ratio_break_even_two_port_only": 0.013332237082709586
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.5000000000000001,
+            0.5000000000000002,
+            0.0
+          ],
+          "probability_sum": 1.0000000000000004,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43495739715509.45,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 43495739715509.45,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 1.0000000000000004,
+          "two_port_efficiency_fraction_of_qfi": 1.0000000000000004,
+          "direct_image_fisher_per_input_photon_inv_m2": 8750271179122.314,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.20117536191716254,
+          "throughput_ratio_break_even_two_port_only": 0.20117536191716254
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.6765366303197484,
+            0.3232494003836351,
+            0.00021396929661654518
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43494933974636.86,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 42375926968022.83,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9999814754070665,
+          "two_port_efficiency_fraction_of_qfi": 0.9742546567822296,
+          "direct_image_fisher_per_input_photon_inv_m2": 15814968658024.129,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.3636048434340949,
+          "throughput_ratio_break_even_two_port_only": 0.3732064355774026
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.879656149598363,
+            0.11246669599853665,
+            0.007877154403100328
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43464469576128.85,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37260632393152.375,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9992810758114449,
+          "two_port_efficiency_fraction_of_qfi": 0.8566501601504255,
+          "direct_image_fisher_per_input_photon_inv_m2": 21144205853224.49,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.4864710431169534,
+          "throughput_ratio_break_even_two_port_only": 0.5674677131113398
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.0,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8959485854514404,
+            0.0021308139550088494,
+            0.10192060059355079
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43006543888002.08,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 27127562741109.688,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9887530174056813,
+          "two_port_efficiency_fraction_of_qfi": 0.6236832140007661,
+          "direct_image_fisher_per_input_photon_inv_m2": 23416402866258.168,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5444846469699894,
+          "throughput_ratio_break_even_two_port_only": 0.8631959711873581
+        },
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.0021195296727604678,
+            0.8904369412721983,
+            0.10744352905504118
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 41816145596042.31,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 26938087337769.992,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9613848590585478,
+          "two_port_efficiency_fraction_of_qfi": 0.6193270309681521,
+          "direct_image_fisher_per_input_photon_inv_m2": 21122907900636.86,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5051376113114556,
+          "throughput_ratio_break_even_two_port_only": 0.7841279759688191
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.11177708047857945,
+            0.8742448393150344,
+            0.013978080206386134
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40483983837312.016,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37030646178626.38,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9307574512378393,
+          "two_port_efficiency_fraction_of_qfi": 0.8513626028855014,
+          "direct_image_fisher_per_input_photon_inv_m2": 8511093542098.102,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.21023359697752528,
+          "throughput_ratio_break_even_two_port_only": 0.22983918511826013
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.3212626927536162,
+            0.6723755473437407,
+            0.006361759902643094
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 42152012435576.46,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 42114827289433.8,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9691066920870453,
+          "two_port_efficiency_fraction_of_qfi": 0.9682517774129673,
+          "direct_image_fisher_per_input_photon_inv_m2": 542513509042.3419,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.012870405888010661,
+          "throughput_ratio_break_even_two_port_only": 0.012881769769917905
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.4969254770278314,
+            0.4969254770278316,
+            0.006149045944336962
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 43227788459426.234,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 43227788459426.234,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9938395976747201,
+          "two_port_efficiency_fraction_of_qfi": 0.9938395976747201,
+          "direct_image_fisher_per_input_photon_inv_m2": 8511093542098.103,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.1968894048347314,
+          "throughput_ratio_break_even_two_port_only": 0.1968894048347314
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.672375547343741,
+            0.3212626927536162,
+            0.006361759902642761
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 42152012435576.484,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 42114827289433.82,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9691066920870458,
+          "two_port_efficiency_fraction_of_qfi": 0.9682517774129679,
+          "direct_image_fisher_per_input_photon_inv_m2": 15624338028103.527,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.3706664789014087,
+          "throughput_ratio_break_even_two_port_only": 0.3709937576313774
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8742448393150339,
+            0.1117770804785795,
+            0.013978080206386578
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40483983837311.87,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 37030646178626.375,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9307574512378358,
+          "two_port_efficiency_fraction_of_qfi": 0.8513626028855011,
+          "direct_image_fisher_per_input_photon_inv_m2": 21122907900636.855,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5217596169764556,
+          "throughput_ratio_break_even_two_port_only": 0.5704169405725557
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.1,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.890436941272198,
+            0.0021195296727604717,
+            0.10744352905504151
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 41816145596042.26,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 26938087337770.01,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9613848590585465,
+          "two_port_efficiency_fraction_of_qfi": 0.6193270309681526,
+          "direct_image_fisher_per_input_photon_inv_m2": 23452904056126.29,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5608576238156684,
+          "throughput_ratio_break_even_two_port_only": 0.8706224670688801
+        },
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.002120216325749898,
+            0.8619753848990488,
+            0.13590439877520133
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36281454518378.19,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 25257342208848.816,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.8341381191740298,
+          "two_port_efficiency_fraction_of_qfi": 0.5806854274475695,
+          "direct_image_fisher_per_input_photon_inv_m2": 21107920587836.062,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5817826453772396,
+          "throughput_ratio_break_even_two_port_only": 0.8357142415578858
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.10828875290484703,
+            0.8463047679397032,
+            0.04540647915544971
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36815887422023.21,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 35818193759187.93,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.846425136411593,
+          "two_port_efficiency_fraction_of_qfi": 0.8234874034437012,
+          "direct_image_fisher_per_input_photon_inv_m2": 8355274487590.081,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.22694752381799083,
+          "throughput_ratio_break_even_two_port_only": 0.23326900691207583
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.3110629930464461,
+            0.6509137993930537,
+            0.03802320756050026
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40759039600808.24,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 40753145587208.97,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9370811915695423,
+          "two_port_efficiency_fraction_of_qfi": 0.9369456837327329,
+          "direct_image_fisher_per_input_photon_inv_m2": 526055322493.28625,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.012906470016110358,
+          "throughput_ratio_break_even_two_port_only": 0.012908336642813585
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.4810924973610931,
+            0.4810924973610931,
+            0.037815005277813785
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 41831927100843.87,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 41831927100843.87,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9617476878069442,
+          "two_port_efficiency_fraction_of_qfi": 0.9617476878069442,
+          "direct_image_fisher_per_input_photon_inv_m2": 8355274487590.084,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.1997343910895641,
+          "throughput_ratio_break_even_two_port_only": 0.1997343910895641
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.6509137993930534,
+            0.31106299304644586,
+            0.038023207560500705
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40759039600808.24,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 40753145587208.97,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9370811915695423,
+          "two_port_efficiency_fraction_of_qfi": 0.9369456837327329,
+          "direct_image_fisher_per_input_photon_inv_m2": 15492729716070.5,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.38010536724627053,
+          "throughput_ratio_break_even_two_port_only": 0.38016034082368216
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8463047679397032,
+            0.10828875290484703,
+            0.04540647915544971
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36815887422023.21,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 35818193759187.94,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.846425136411593,
+          "two_port_efficiency_fraction_of_qfi": 0.8234874034437013,
+          "direct_image_fisher_per_input_photon_inv_m2": 21107920587836.062,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.5733372754505256,
+          "throughput_ratio_break_even_two_port_only": 0.589307231116911
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8619753848990491,
+            0.0021202163257498926,
+            0.135904398775201
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36281454518378.234,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 25257342208848.82,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.8341381191740309,
+          "two_port_efficiency_fraction_of_qfi": 0.5806854274475696,
+          "direct_image_fisher_per_input_photon_inv_m2": 23478395818936.6,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.6471183730256379,
+          "throughput_ratio_break_even_two_port_only": 0.9295671581276287
+        },
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.0028827711087838497,
+            0.766595803140129,
+            0.23052142575108714
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 20054912324260.203,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 14901236121568.71,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.4610776240485261,
+          "two_port_efficiency_fraction_of_qfi": 0.34259070472263575,
+          "direct_image_fisher_per_input_photon_inv_m2": 21144205853224.484,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 1.0543155468022951,
+          "throughput_ratio_break_even_two_port_only": 1.4189565000328679
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.09753968418746177,
+            0.7527158608779561,
+            0.14974445493458222
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 31684992606377.684,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 31439814699923.664,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.7284619784286518,
+          "two_port_efficiency_fraction_of_qfi": 0.7228251526600216,
+          "direct_image_fisher_per_input_photon_inv_m2": 8750271179122.312,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.27616453277508485,
+          "throughput_ratio_break_even_two_port_only": 0.2783181536735825
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.2776510543009357,
+            0.5793233269111125,
+            0.14302561878795172
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36018989781611.125,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 36017518417035.95,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.8281038560833512,
+          "two_port_efficiency_fraction_of_qfi": 0.8280700282973474,
+          "direct_image_fisher_per_input_photon_inv_m2": 564965904937.2677,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.015685223499124934,
+          "throughput_ratio_break_even_two_port_only": 0.015685864261821104
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.4285965545531282,
+            0.42859655455312845,
+            0.14280689089374343
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36996939242950.055,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 36996939242950.055,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.8505876549044624,
+          "two_port_efficiency_fraction_of_qfi": 0.8505876549044624,
+          "direct_image_fisher_per_input_photon_inv_m2": 8750271179122.314,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.23651338078702608,
+          "throughput_ratio_break_even_two_port_only": 0.23651338078702608
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.5793233269111123,
+            0.2776510543009357,
+            0.14302561878795195
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 36018989781611.1,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 36017518417035.93,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.8281038560833507,
+          "two_port_efficiency_fraction_of_qfi": 0.8280700282973469,
+          "direct_image_fisher_per_input_photon_inv_m2": 15814968658024.133,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.4390730765608036,
+          "throughput_ratio_break_even_two_port_only": 0.43909101329268174
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.7527158608779563,
+            0.09753968418746191,
+            0.14974445493458177
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 31684992606377.676,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 31439814699923.66,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.7284619784286516,
+          "two_port_efficiency_fraction_of_qfi": 0.7228251526600215,
+          "direct_image_fisher_per_input_photon_inv_m2": 21144205853224.49,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.6673255732105963,
+          "throughput_ratio_break_even_two_port_only": 0.6725295951975133
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.5,
+            0.0
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.766595803140129,
+            0.0028827711087838505,
+            0.23052142575108714
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 20054912324260.24,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 14901236121568.744,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.4610776240485269,
+          "two_port_efficiency_fraction_of_qfi": 0.3425907047226365,
+          "direct_image_fisher_per_input_photon_inv_m2": 23416402866258.17,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 1.1676143224985118,
+          "throughput_ratio_break_even_two_port_only": 1.5714402936253173
+        },
+        {
+          "h_waves_from_reference": -0.5,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.0022472593743846953,
+            0.829112070853182,
+            0.1686406697724333
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 30330739374788.79,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 22107092904239.223,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.6973266709147069,
+          "two_port_efficiency_fraction_of_qfi": 0.5082588099164208,
+          "direct_image_fisher_per_input_photon_inv_m2": 21116663137503.113,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.6962132665666401,
+          "throughput_ratio_break_even_two_port_only": 0.9551985522915052
+        },
+        {
+          "h_waves_from_reference": -0.25,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.10441718208358758,
+            0.8140506959430062,
+            0.0815321219734062
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 34881740741513.312,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 34365243478140.816,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.8019576392920938,
+          "two_port_efficiency_fraction_of_qfi": 0.7900829760089603,
+          "direct_image_fisher_per_input_photon_inv_m2": 7577580579619.23,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.21723630812383832,
+          "throughput_ratio_break_even_two_port_only": 0.22050129179032904
+        },
+        {
+          "h_waves_from_reference": -0.1,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.299413538705628,
+            0.6261878749671483,
+            0.07439858632722363
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 39155027051261.31,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 39152143116134.586,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9002037281665005,
+          "two_port_efficiency_fraction_of_qfi": 0.900137424313627,
+          "direct_image_fisher_per_input_photon_inv_m2": 421560263716.5083,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.010766440364467287,
+          "throughput_ratio_break_even_two_port_only": 0.01076723341723747
+        },
+        {
+          "h_waves_from_reference": 0.0,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.46290433321416524,
+            0.46290433321416524,
+            0.07419133357166952
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 40194013555552.66,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 40194013555552.66,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.924090814834919,
+          "two_port_efficiency_fraction_of_qfi": 0.924090814834919,
+          "direct_image_fisher_per_input_photon_inv_m2": 7577580579619.23,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.18852510384776977,
+          "throughput_ratio_break_even_two_port_only": 0.18852510384776977
+        },
+        {
+          "h_waves_from_reference": 0.1,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.6261878749671483,
+            0.299413538705628,
+            0.07439858632722363
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 39155027051261.32,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 39152143116134.59,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.9002037281665007,
+          "two_port_efficiency_fraction_of_qfi": 0.9001374243136271,
+          "direct_image_fisher_per_input_photon_inv_m2": 15073421948488.184,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.38496773169775184,
+          "throughput_ratio_break_even_two_port_only": 0.384996088305481
+        },
+        {
+          "h_waves_from_reference": 0.25,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8140506959430062,
+            0.10441718208358765,
+            0.0815321219734062
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 34881740741513.33,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 34365243478140.836,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.8019576392920942,
+          "two_port_efficiency_fraction_of_qfi": 0.7900829760089607,
+          "direct_image_fisher_per_input_photon_inv_m2": 21116663137503.117,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.605378707845616,
+          "throughput_ratio_break_even_two_port_only": 0.6144773323353603
+        },
+        {
+          "h_waves_from_reference": 0.5,
+          "pointing_offset_pixels_xy": [
+            0.25,
+            0.25
+          ],
+          "mode_probabilities_plus_minus_complement": [
+            0.8291120708531821,
+            0.002247259374384688,
+            0.1686406697724333
+          ],
+          "probability_sum": 1.0,
+          "mode_fisher_with_complement_per_input_photon_inv_m2": 30330739374788.797,
+          "mode_fisher_two_ports_only_poisson_per_input_photon_inv_m2": 22107092904239.22,
+          "pure_state_qfi_per_input_photon_inv_m2": 43495739715509.43,
+          "mode_efficiency_fraction_of_qfi": 0.697326670914707,
+          "two_port_efficiency_fraction_of_qfi": 0.5082588099164207,
+          "direct_image_fisher_per_input_photon_inv_m2": 23539617914946.145,
+          "throughput_ratio_break_even_mode_vs_camera_with_complement": 0.7760977279212818,
+          "throughput_ratio_break_even_two_port_only": 1.064799339149302
+        }
+      ]
+    }
+  ],
+  "finite_difference_check": {
+    "grid": 128,
+    "step_waves": 1e-05,
+    "cases": [
+      {
+        "h_waves": 0.0,
+        "offset_pixels_xy": [
+          0.0,
+          0.0
+        ],
+        "relative_l2_probability_derivative_error": 2.661433655724597e-10,
+        "analytic_three_port_fisher": 43661795972887.484,
+        "finite_difference_three_port_fisher": 43661795949652.34
+      },
+      {
+        "h_waves": 0.25,
+        "offset_pixels_xy": [
+          0.25,
+          0.0
+        ],
+        "relative_l2_probability_derivative_error": 2.362014869475972e-10,
+        "analytic_three_port_fisher": 36942471256637.95,
+        "finite_difference_three_port_fisher": 36942471249668.34
+      },
+      {
+        "h_waves": 0.5,
+        "offset_pixels_xy": [
+          0.5,
+          0.5
+        ],
+        "relative_l2_probability_derivative_error": 3.52822161802973e-10,
+        "analytic_three_port_fisher": 8792066370605.548,
+        "finite_difference_three_port_fisher": 8792066349095.326
+      }
+    ]
+  },
+  "interpretation_limits": [
+    "The projector is an ideal local mathematical measurement, not a physical mode-sorter design.",
+    "The fixed basis is matched to a known pupil/reference wavefront; reference mismatch lowers information.",
+    "Complement probability is included as an observed category in the three-port result. If unobserved, use the separate two-port-only Poisson Fisher value.",
+    "Break-even throughput ratio is Fisher_camera/Fisher_mode for equal incident photons. A mode throughput must exceed this ratio times camera throughput to win locally.",
+    "No extended source, background, read noise, aberrations, bandwidth, finite-rate estimator, or physical mode sorter is modeled."
+  ],
+  "script_sha256": "518f7eecf6a793e3cb5a77911c957cbbb0c7541c2d8ea70d7cd267371b24387f"
+}

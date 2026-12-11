@@ -1,0 +1,5527 @@
+{
+  "status": "synthetic_cpu_paired_estimator_morphology_mismatch",
+  "design": {
+    "truth": "20% obstruction-diameter ratio annular pupil, independent direct DFT generator",
+    "estimators": "clear circular pupil versus matching annular pupil; both fit h,x,y jointly with known focus",
+    "paired_data": "same count vectors and replicate seeds from prior C04 obstruction mismatch coverage run",
+    "curvature_waves": 0.00473,
+    "pointing_xy_pixels": [
+      0.5,
+      0.5
+    ],
+    "phase_diversity_edge_waves": [
+      -0.125,
+      0.125
+    ],
+    "photons": "100,000 incident per paired trial; unknown common brightness profiled by conditioning on captured total",
+    "seed_source": "results/crop/C04-obstruction-mismatch-coverage-001.json"
+  },
+  "summary": [
+    {
+      "crop_side_pixels": 10,
+      "estimator": "clear_fit",
+      "scene_seed_reused_from_prior": 3229295264,
+      "replicates": 100,
+      "valid_fits": 96,
+      "failures_and_boundary_hits_uncovered": 4,
+      "coverage_unconditional": 0.83,
+      "coverage_wilson_95ci_unconditional": [
+        0.7445181876635703,
+        0.8910652394022684
+      ],
+      "coverage_conditional_valid": 0.8645833333333334,
+      "coverage_wilson_95ci_conditional_valid": [
+        0.7819868570932831,
+        0.9191237020323721
+      ],
+      "curvature_bias_waves": 0.0008900683395266332,
+      "curvature_rmse_waves": 0.0033061059187503134,
+      "median_fit_sigma_waves": 0.002131618825440427
+    },
+    {
+      "crop_side_pixels": 10,
+      "estimator": "annular_fit",
+      "scene_seed_reused_from_prior": 3229295264,
+      "replicates": 100,
+      "valid_fits": 100,
+      "failures_and_boundary_hits_uncovered": 0,
+      "coverage_unconditional": 0.96,
+      "coverage_wilson_95ci_unconditional": [
+        0.9016278276739262,
+        0.984336949448152
+      ],
+      "coverage_conditional_valid": 0.96,
+      "coverage_wilson_95ci_conditional_valid": [
+        0.9016278276739262,
+        0.984336949448152
+      ],
+      "curvature_bias_waves": -3.317405489747787e-05,
+      "curvature_rmse_waves": 0.002131352109259536,
+      "median_fit_sigma_waves": 0.0021594480917843466
+    },
+    {
+      "crop_side_pixels": 16,
+      "estimator": "clear_fit",
+      "scene_seed_reused_from_prior": 1639612634,
+      "replicates": 100,
+      "valid_fits": 96,
+      "failures_and_boundary_hits_uncovered": 4,
+      "coverage_unconditional": 0.75,
+      "coverage_wilson_95ci_unconditional": [
+        0.6569535362992417,
+        0.8245490599627573
+      ],
+      "coverage_conditional_valid": 0.78125,
+      "coverage_wilson_95ci_conditional_valid": [
+        0.6886190795275433,
+        0.8522376375122478
+      ],
+      "curvature_bias_waves": 0.0006838642845157025,
+      "curvature_rmse_waves": 0.0036181641457395486,
+      "median_fit_sigma_waves": 0.0020986373382571475
+    },
+    {
+      "crop_side_pixels": 16,
+      "estimator": "annular_fit",
+      "scene_seed_reused_from_prior": 1639612634,
+      "replicates": 100,
+      "valid_fits": 100,
+      "failures_and_boundary_hits_uncovered": 0,
+      "coverage_unconditional": 0.94,
+      "coverage_wilson_95ci_unconditional": [
+        0.8752303146877748,
+        0.9722142547333433
+      ],
+      "coverage_conditional_valid": 0.94,
+      "coverage_wilson_95ci_conditional_valid": [
+        0.8752303146877748,
+        0.9722142547333433
+      ],
+      "curvature_bias_waves": -0.00016465335031855667,
+      "curvature_rmse_waves": 0.0019086745269878114,
+      "median_fit_sigma_waves": 0.0018700873828204343
+    }
+  ],
+  "paired_replicates_by_crop": {
+    "10": [
+      {
+        "replicate": 0,
+        "clear_fit": {
+          "estimate_h_waves": 0.007681068426303989,
+          "estimate_xy": [
+            0.4993765527314272,
+            0.5009392070431614
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021306386765836656,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003542435334941812,
+          "estimate_xy": [
+            0.4998954661063262,
+            0.5009195535936093
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00215830650811232,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 1,
+        "clear_fit": {
+          "estimate_h_waves": 0.004256343903553042,
+          "estimate_xy": [
+            0.49766155248925553,
+            0.49930498376591015
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132535600277927,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003394533504312732,
+          "estimate_xy": [
+            0.49690596673430815,
+            0.49917153413260346
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021599772187404433,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 2,
+        "clear_fit": {
+          "estimate_h_waves": 0.006089961105805872,
+          "estimate_xy": [
+            0.4991615820562082,
+            0.4953870936109802
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021321714469039383,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004590213827928591,
+          "estimate_xy": [
+            0.4986038251348645,
+            0.49508527339171826
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159379848812016,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 3,
+        "clear_fit": {
+          "estimate_h_waves": 0.00308368825601197,
+          "estimate_xy": [
+            0.5005244590974379,
+            0.4995518915196203
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131755527689148,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.001319170377259696,
+          "estimate_xy": [
+            0.4996675505679074,
+            0.4992862546610734
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021594032746893688,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 4,
+        "clear_fit": {
+          "estimate_h_waves": 9.510749970066266e-06,
+          "estimate_xy": [
+            0.49694787322459394,
+            0.5006568271809306
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021319012781117336,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.001554948697986619,
+          "estimate_xy": [
+            0.4964601477932474,
+            0.5001368280650049
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021593805886731716,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 5,
+        "clear_fit": {
+          "estimate_h_waves": 0.006379761632740038,
+          "estimate_xy": [
+            0.49432448946797647,
+            0.4984678827141731
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132698445856419,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005935603306039571,
+          "estimate_xy": [
+            0.49386393543988916,
+            0.4990692141157779
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021600666724903737,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 6,
+        "clear_fit": {
+          "estimate_h_waves": 0.007499071670998372,
+          "estimate_xy": [
+            0.4980200131218205,
+            0.49923526557437076
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021308307976956524,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006216688962724047,
+          "estimate_xy": [
+            0.4972647094211625,
+            0.49775421840621326
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021582874013998748,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 7,
+        "clear_fit": {
+          "estimate_h_waves": 0.003241815274401168,
+          "estimate_xy": [
+            0.49916147460184934,
+            0.500513807296305
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021310858611335803,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007895052542367154,
+          "estimate_xy": [
+            0.4989972045472239,
+            0.49972894677946383
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159721355028969,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 8,
+        "clear_fit": {
+          "estimate_h_waves": 0.003695725078970063,
+          "estimate_xy": [
+            0.4998460704865586,
+            0.5022338433328134
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130462398775422,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0038228926875739674,
+          "estimate_xy": [
+            0.49900322033038746,
+            0.501473463872333
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021584534215967847,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 9,
+        "clear_fit": {
+          "estimate_h_waves": 0.0053290441211065985,
+          "estimate_xy": [
+            0.5034520981645062,
+            0.499390707977998
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130516494711305,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005725820342593936,
+          "estimate_xy": [
+            0.5027544581740099,
+            0.4992756440230197
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158896408580795,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 10,
+        "clear_fit": {
+          "estimate_h_waves": 0.010019446027191174,
+          "estimate_xy": [
+            0.498231878262701,
+            0.4973768989480696
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132225821091248,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0087291632156907,
+          "estimate_xy": [
+            0.49842152681621915,
+            0.4972011157112426
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160109843582738,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 11,
+        "clear_fit": {
+          "estimate_h_waves": -8.80278343103166e-05,
+          "estimate_xy": [
+            0.4987349609229682,
+            0.5007326714308508
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021302484429700486,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0011402439357621876,
+          "estimate_xy": [
+            0.4984329234265285,
+            0.5005782353571382
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021579552962546905,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 12,
+        "clear_fit": {
+          "estimate_h_waves": 0.00337377119943883,
+          "estimate_xy": [
+            0.5017016989305831,
+            0.49997765668123734
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130799854948835,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004933836455890312,
+          "estimate_xy": [
+            0.501707595728759,
+            0.4992325749918901
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159032238738728,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 13,
+        "clear_fit": {
+          "estimate_h_waves": 0.008602326866465292,
+          "estimate_xy": [
+            0.49726586035233256,
+            0.5032690583445996
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021306206442519306,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0015756844601690443,
+          "estimate_xy": [
+            0.4977508565285561,
+            0.5032319030956652
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158045637492871,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 14,
+        "clear_fit": {
+          "estimate_h_waves": 0.006465853289167834,
+          "estimate_xy": [
+            0.5038522769022271,
+            0.4983988095578132
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021322157187651574,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005331802010082988,
+          "estimate_xy": [
+            0.503293839070698,
+            0.49941421935332886
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021605387524532213,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 15,
+        "clear_fit": {
+          "estimate_h_waves": 0.008160416975017997,
+          "estimate_xy": [
+            0.4966034879861741,
+            0.5072033735867421
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132302207932715,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0040799095090995295,
+          "estimate_xy": [
+            0.49672681431494103,
+            0.5073850976762777
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160441561585438,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 16,
+        "clear_fit": {
+          "estimate_h_waves": 0.010475706841354729,
+          "estimate_xy": [
+            0.49996125528713276,
+            0.4971992744794915
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131900046999919,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006806724227016059,
+          "estimate_xy": [
+            0.5000981290923625,
+            0.4969350559290625
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021593568034896722,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 17,
+        "clear_fit": {
+          "estimate_h_waves": 0.00605646927301312,
+          "estimate_xy": [
+            0.4984076650836117,
+            0.496303412221306
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021305547182332517,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006129828436200387,
+          "estimate_xy": [
+            0.4979676735363856,
+            0.49548057607942725
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021579838002073345,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 18,
+        "clear_fit": {
+          "estimate_h_waves": 0.003949989152104123,
+          "estimate_xy": [
+            0.4969517688797036,
+            0.498915560669283
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021315523705036205,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0036527586523681654,
+          "estimate_xy": [
+            0.4967880330625173,
+            0.49894707323736376
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021590087566469335,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 19,
+        "clear_fit": {
+          "estimate_h_waves": 0.008313948045170518,
+          "estimate_xy": [
+            0.5038966376584789,
+            0.5010736133601209
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00213130073101787,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0025404073004354957,
+          "estimate_xy": [
+            0.5037879742062972,
+            0.5009339320565289
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021592460816098106,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 20,
+        "clear_fit": {
+          "estimate_h_waves": 0.0027373869942841633,
+          "estimate_xy": [
+            0.5022422022896882,
+            0.504248145145789
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021332854209002252,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004973001379016234,
+          "estimate_xy": [
+            0.5019237952696057,
+            0.5045046480368965
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021622309209519174,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 21,
+        "clear_fit": {
+          "estimate_h_waves": -0.0022974967983219385,
+          "estimate_xy": [
+            0.5003544903450523,
+            0.5044064769942317
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021314061618315293,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0009296308762679681,
+          "estimate_xy": [
+            0.5001793748399015,
+            0.5038496967146032
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159665243471915,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 22,
+        "clear_fit": {
+          "estimate_h_waves": 0.007965972250255578,
+          "estimate_xy": [
+            0.5053694696496919,
+            0.5030075355004552
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131750366868369,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0045410489735145014,
+          "estimate_xy": [
+            0.5055118265697239,
+            0.5026005780801621
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021603882095592953,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 23,
+        "clear_fit": {
+          "estimate_h_waves": 0.0027060794922672236,
+          "estimate_xy": [
+            0.49979993428539965,
+            0.5042004270121413
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131277097505696,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004848195518033942,
+          "estimate_xy": [
+            0.4996438544443106,
+            0.5047139966800289
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159937915396206,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 24,
+        "clear_fit": {
+          "estimate_h_waves": 0.006820495978309982,
+          "estimate_xy": [
+            0.5012483001989001,
+            0.49954544258538824
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021306908670125045,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004658645420542115,
+          "estimate_xy": [
+            0.5013431953281743,
+            0.4988795799953128
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021585310844846033,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 25,
+        "clear_fit": {
+          "estimate_h_waves": 0.003180312441801753,
+          "estimate_xy": [
+            0.503073408447488,
+            0.4974474458390561
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021312112443862834,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005370406803544129,
+          "estimate_xy": [
+            0.5031799924541472,
+            0.4965574764390799
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159410175598905,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 26,
+        "clear_fit": {
+          "estimate_h_waves": 0.0020612401538165435,
+          "estimate_xy": [
+            0.5040129152698583,
+            0.5023226566038983
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131526432077013,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0024990364090720016,
+          "estimate_xy": [
+            0.5028754853766394,
+            0.5013348294538139
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159902959037981,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 27,
+        "clear_fit": {
+          "estimate_h_waves": 0.0095861285003945,
+          "estimate_xy": [
+            0.49739967046199596,
+            0.49932825021271987
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021312832728170943,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0031268310795178576,
+          "estimate_xy": [
+            0.49662182414085926,
+            0.4993440994498682
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021581156976359615,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 28,
+        "clear_fit": {
+          "estimate_h_waves": -0.0025543106025543816,
+          "estimate_xy": [
+            0.500278226331715,
+            0.5019432560027051
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021311671503073497,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0006138456177234957,
+          "estimate_xy": [
+            0.500217637238006,
+            0.5013808597796691
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159113086623491,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 29,
+        "clear_fit": {
+          "estimate_h_waves": -0.0031399853192155026,
+          "estimate_xy": [
+            0.4989102189561001,
+            0.5029766437160452
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021337867482487697,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0007958993381714335,
+          "estimate_xy": [
+            0.4984607927869491,
+            0.5032867292874516
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002161769357813356,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 30,
+        "clear_fit": {
+          "estimate_h_waves": 0.008797754716413655,
+          "estimate_xy": [
+            0.4955965335453763,
+            0.5006309477410888
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021321594729024162,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004819530896977086,
+          "estimate_xy": [
+            0.49510628654620065,
+            0.49970465118007157
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159219368165312,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 31,
+        "clear_fit": {
+          "estimate_h_waves": 0.011857055517289017,
+          "estimate_xy": [
+            0.49739658233199835,
+            0.5018211352909951
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021335558607855337,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00524745101038956,
+          "estimate_xy": [
+            0.49673453778790705,
+            0.5014490558709248
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021606089909428803,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 32,
+        "clear_fit": {
+          "estimate_h_waves": 0.0013483572533651265,
+          "estimate_xy": [
+            0.5000366181946037,
+            0.4999047397500579
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021300118610109785,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": -0.0007465200328999171,
+          "estimate_xy": [
+            0.49951635229674163,
+            0.4994228970425746
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002157673813238013,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 33,
+        "clear_fit": {
+          "estimate_h_waves": 0.0039011100439414084,
+          "estimate_xy": [
+            0.5010891181220126,
+            0.502241231157394
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021309070618239063,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004162996963713235,
+          "estimate_xy": [
+            0.4998605790867297,
+            0.5023328380253816
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021591345762710713,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 34,
+        "clear_fit": {
+          "estimate_h_waves": 0.007065325236880433,
+          "estimate_xy": [
+            0.49966480746371605,
+            0.5026381331513337
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00213195652574991,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005969583354112462,
+          "estimate_xy": [
+            0.4985321143319426,
+            0.5027284523077301
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021601405713536797,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 35,
+        "clear_fit": {
+          "estimate_h_waves": 0.0017972769985163267,
+          "estimate_xy": [
+            0.49200792834083906,
+            0.5036789287779284
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021318906400245065,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004590426200723776,
+          "estimate_xy": [
+            0.49132242941070897,
+            0.5027018373131277
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159446623478539,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 36,
+        "clear_fit": {
+          "estimate_h_waves": 0.006813211273195474,
+          "estimate_xy": [
+            0.5012502276921513,
+            0.4970296951639402
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130601444758356,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00593943543043794,
+          "estimate_xy": [
+            0.5006480477698085,
+            0.49710412401448983
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158409016448912,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 37,
+        "clear_fit": {
+          "estimate_h_waves": 0.0038914825338153035,
+          "estimate_xy": [
+            0.4969047763686757,
+            0.49751966358455535
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130557475362025,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005426270558132579,
+          "estimate_xy": [
+            0.49682178068539834,
+            0.49732401199443654
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158104639674292,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 38,
+        "clear_fit": {
+          "estimate_h_waves": 0.0065666035352072724,
+          "estimate_xy": [
+            0.5019675877805748,
+            0.5001391376372478
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002129931071927997,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005301824206013804,
+          "estimate_xy": [
+            0.5016904459845084,
+            0.49943174280337804
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021579966131925264,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 39,
+        "clear_fit": {
+          "estimate_h_waves": 0.006473287455719879,
+          "estimate_xy": [
+            0.49833149148333017,
+            0.5010934488092843
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132066389034369,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0037802821637375524,
+          "estimate_xy": [
+            0.49794973262941217,
+            0.5011051043892522
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021597073448562515,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 40,
+        "clear_fit": {
+          "estimate_h_waves": 0.00774312557208857,
+          "estimate_xy": [
+            0.5024915813051026,
+            0.5037453697958878
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021314246956927975,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005335869225583231,
+          "estimate_xy": [
+            0.5030778163091263,
+            0.5033649782283736
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021600130536347734,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 41,
+        "clear_fit": {
+          "estimate_h_waves": 0.008660829500603087,
+          "estimate_xy": [
+            0.5050643934791234,
+            0.49653288898883213
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130949034634344,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.008020230508566952,
+          "estimate_xy": [
+            0.5050659518760334,
+            0.4965273188890695
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021595026630315977,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 42,
+        "clear_fit": {
+          "estimate_h_waves": 0.0035915242659141145,
+          "estimate_xy": [
+            0.5019564273352899,
+            0.499899207687691
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002133929332006366,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0020457824977072243,
+          "estimate_xy": [
+            0.501639755246818,
+            0.4995128157446991
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021618760684840744,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 43,
+        "clear_fit": {
+          "estimate_h_waves": 0.007988004017078266,
+          "estimate_xy": [
+            0.49776599554628426,
+            0.5047825377803759
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021323589823183235,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00695566428804282,
+          "estimate_xy": [
+            0.49751479207898636,
+            0.5048829210848267
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021608201792829894,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 44,
+        "clear_fit": {
+          "estimate_h_waves": 0.006875603912937105,
+          "estimate_xy": [
+            0.5036029589771311,
+            0.4992649758551825
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021303364497834896,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007864661546927961,
+          "estimate_xy": [
+            0.503138270938655,
+            0.4986875566207308
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159038027319105,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 45,
+        "clear_fit": {
+          "estimate_h_waves": 0.00923810989354674,
+          "estimate_xy": [
+            0.49776199509603003,
+            0.49951960661094746
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130678856071737,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00621271869593722,
+          "estimate_xy": [
+            0.4973755012553637,
+            0.4989564102034313
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158079811705156,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 46,
+        "clear_fit": {
+          "estimate_h_waves": 0.006270859180670429,
+          "estimate_xy": [
+            0.5004138012178184,
+            0.5005942481251134
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021325414885081093,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005546121398424501,
+          "estimate_xy": [
+            0.4997418440533376,
+            0.5005786639706984
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160623551786211,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 47,
+        "clear_fit": {
+          "estimate_h_waves": 0.007238856319100173,
+          "estimate_xy": [
+            0.4983160042355736,
+            0.49496816835216184
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132910110443857,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006148259249248862,
+          "estimate_xy": [
+            0.49874926226742966,
+            0.4946730992834911
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021602858718271995,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 48,
+        "clear_fit": {
+          "estimate_h_waves": 0.0031560249485824312,
+          "estimate_xy": [
+            0.49612839658144936,
+            0.5025338497842895
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021299323035934166,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005923519271149709,
+          "estimate_xy": [
+            0.49587277275265096,
+            0.5015526152820923
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002157973700499977,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 49,
+        "clear_fit": {
+          "estimate_h_waves": 0.0013335137090181607,
+          "estimate_xy": [
+            0.4983220512931225,
+            0.4991394306221017
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131407514775434,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003617296385687783,
+          "estimate_xy": [
+            0.4980164848070424,
+            0.4988133743147269
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021590712163627956,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 50,
+        "clear_fit": {
+          "estimate_h_waves": 0.002530707904297251,
+          "estimate_xy": [
+            0.5041976579155243,
+            0.5017158236249831
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021318004612571042,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0052122998913674825,
+          "estimate_xy": [
+            0.5044023224117434,
+            0.5014665821675578
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021607099406320365,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 51,
+        "clear_fit": {
+          "estimate_h_waves": 0.006701326672883717,
+          "estimate_xy": [
+            0.5038909099064197,
+            0.5031988260018703
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021317815129728757,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005681507286957072,
+          "estimate_xy": [
+            0.5042227638762062,
+            0.5025081869500038
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160587270213308,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 52,
+        "clear_fit": {
+          "estimate_h_waves": 0.012,
+          "estimate_xy": [
+            0.5024643345509137,
+            0.5041839693136076
+          ],
+          "valid": false,
+          "optimizer_success": true,
+          "boundary_hit": true,
+          "sigma_fit_waves": 0.0021333241801374373,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.008731721020878248,
+          "estimate_xy": [
+            0.5017932465803652,
+            0.5038240436639895
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021620290402726548,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 53,
+        "clear_fit": {
+          "estimate_h_waves": 0.006792021744132976,
+          "estimate_xy": [
+            0.4999190339206339,
+            0.49594386613984703
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021314010940676567,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004349402647092189,
+          "estimate_xy": [
+            0.4986828026455142,
+            0.4961331094453634
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021586165302044727,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 54,
+        "clear_fit": {
+          "estimate_h_waves": 0.00845238578989738,
+          "estimate_xy": [
+            0.4974346413823176,
+            0.4995296146366539
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021330126575561065,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0036501677407410936,
+          "estimate_xy": [
+            0.49734442511805926,
+            0.4991766705036884
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021601478189425356,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 55,
+        "clear_fit": {
+          "estimate_h_waves": 0.012,
+          "estimate_xy": [
+            0.5008614204178465,
+            0.5031833400091136
+          ],
+          "valid": false,
+          "optimizer_success": true,
+          "boundary_hit": true,
+          "sigma_fit_waves": 0.0021322884414263998,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.008479921667242877,
+          "estimate_xy": [
+            0.5003772351233379,
+            0.5030601480185478
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021606474407927056,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 56,
+        "clear_fit": {
+          "estimate_h_waves": 0.01094448568910885,
+          "estimate_xy": [
+            0.4957060920625415,
+            0.4995448183270369
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021322865888902766,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007829679911309485,
+          "estimate_xy": [
+            0.4952932294515371,
+            0.49902190905205007
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021596268830551798,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 57,
+        "clear_fit": {
+          "estimate_h_waves": 0.012,
+          "estimate_xy": [
+            0.49947184376914705,
+            0.5001068675948162
+          ],
+          "valid": false,
+          "optimizer_success": true,
+          "boundary_hit": true,
+          "sigma_fit_waves": 0.0021312326032646317,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006251697266187909,
+          "estimate_xy": [
+            0.49852990450368695,
+            0.5005350404224906
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158519248664689,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 58,
+        "clear_fit": {
+          "estimate_h_waves": 0.006065219865998266,
+          "estimate_xy": [
+            0.4977281746212256,
+            0.5000319534723912
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021327192918065914,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0036856543238226666,
+          "estimate_xy": [
+            0.4966951589030501,
+            0.49908069112407716
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160010113744285,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 59,
+        "clear_fit": {
+          "estimate_h_waves": 0.00630644109450632,
+          "estimate_xy": [
+            0.49751742708963603,
+            0.49878247629416544
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002133941021505055,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004389209226267035,
+          "estimate_xy": [
+            0.4966142969412785,
+            0.4980735699926428
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002161205338018753,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 60,
+        "clear_fit": {
+          "estimate_h_waves": -0.00189931858153518,
+          "estimate_xy": [
+            0.4994835633718632,
+            0.49787673159907087
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021315356581810803,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": -0.0014022389640518322,
+          "estimate_xy": [
+            0.4996194877295372,
+            0.4974969227058669
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021590355122607157,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 61,
+        "clear_fit": {
+          "estimate_h_waves": 0.007332593568648976,
+          "estimate_xy": [
+            0.5014852440585226,
+            0.49805931626768474
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021311130426660703,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0056947204478971294,
+          "estimate_xy": [
+            0.5011920546357463,
+            0.49831679107756066
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021590194135271377,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 62,
+        "clear_fit": {
+          "estimate_h_waves": 0.00588824069088626,
+          "estimate_xy": [
+            0.5000002684077862,
+            0.5005332202520442
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131959857649381,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0032376880768680695,
+          "estimate_xy": [
+            0.5000061715544184,
+            0.5010181051064411
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159813708912324,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 63,
+        "clear_fit": {
+          "estimate_h_waves": 0.005399142593088768,
+          "estimate_xy": [
+            0.5042991062450742,
+            0.4953857647340289
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021320376731739058,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0036931005301278456,
+          "estimate_xy": [
+            0.5045941888825904,
+            0.49560559241766916
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021599425579153213,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 64,
+        "clear_fit": {
+          "estimate_h_waves": 0.003450598848076546,
+          "estimate_xy": [
+            0.4950923814795002,
+            0.5013891414208295
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021323110773540724,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007435662405836277,
+          "estimate_xy": [
+            0.4949478087502061,
+            0.5006618741025294
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160515749420341,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 65,
+        "clear_fit": {
+          "estimate_h_waves": 0.008050033174519147,
+          "estimate_xy": [
+            0.5010990241992965,
+            0.4996784445283046
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021311335000388414,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0066947990000089455,
+          "estimate_xy": [
+            0.500506669979117,
+            0.4999251209589692
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159261374942783,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 66,
+        "clear_fit": {
+          "estimate_h_waves": 0.008605661879098,
+          "estimate_xy": [
+            0.4974766173671845,
+            0.49493123839440784
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021320144082320937,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007661067970991279,
+          "estimate_xy": [
+            0.49714782490169207,
+            0.49468071929500534
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021593884047330075,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 67,
+        "clear_fit": {
+          "estimate_h_waves": 0.0025807166732606576,
+          "estimate_xy": [
+            0.5006266128795247,
+            0.4967559957028411
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00213135660033969,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00308177775508501,
+          "estimate_xy": [
+            0.5000152762245516,
+            0.49657240705372
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158902799759507,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 68,
+        "clear_fit": {
+          "estimate_h_waves": 0.005949830117798447,
+          "estimate_xy": [
+            0.49894310701871447,
+            0.49574043721310185
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021304911743716595,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004684802052743541,
+          "estimate_xy": [
+            0.49871017664540046,
+            0.4953936310417023
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021577518657493614,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 69,
+        "clear_fit": {
+          "estimate_h_waves": 0.0013923975534646535,
+          "estimate_xy": [
+            0.5026579455935429,
+            0.4977067886756465
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021316991576335793,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00036086392163450467,
+          "estimate_xy": [
+            0.5019159698888194,
+            0.4973711996301763
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159429994398578,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 70,
+        "clear_fit": {
+          "estimate_h_waves": 0.005281191450074069,
+          "estimate_xy": [
+            0.5005504436482212,
+            0.4952994102503214
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021321256436220245,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0022334760899388327,
+          "estimate_xy": [
+            0.5009026466246578,
+            0.49531993596496154
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021594283983158843,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 71,
+        "clear_fit": {
+          "estimate_h_waves": 0.006494882385972789,
+          "estimate_xy": [
+            0.5001417253660025,
+            0.5029195326173604
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130169901367548,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005301969299954018,
+          "estimate_xy": [
+            0.5003666199851308,
+            0.5027688995485662
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021584857610063473,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 72,
+        "clear_fit": {
+          "estimate_h_waves": 0.005575447420253033,
+          "estimate_xy": [
+            0.5032285383154373,
+            0.5023199742383835
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131413991073983,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0036571046720535742,
+          "estimate_xy": [
+            0.5036018347664841,
+            0.5022149875652557
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00215988757386394,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 73,
+        "clear_fit": {
+          "estimate_h_waves": 0.003998360573950533,
+          "estimate_xy": [
+            0.5026984556955829,
+            0.49721762624216514
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132987666380138,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006044735624161347,
+          "estimate_xy": [
+            0.502220750965899,
+            0.49658609333700304
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002161192526529471,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 74,
+        "clear_fit": {
+          "estimate_h_waves": 0.003837538613387195,
+          "estimate_xy": [
+            0.49999327161176366,
+            0.4954486497434333
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021311775539916322,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004927875891263976,
+          "estimate_xy": [
+            0.49960714339541307,
+            0.4941109101425339
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158580401614823,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 75,
+        "clear_fit": {
+          "estimate_h_waves": 0.012,
+          "estimate_xy": [
+            0.49825567181637537,
+            0.5024787281930474
+          ],
+          "valid": false,
+          "optimizer_success": true,
+          "boundary_hit": true,
+          "sigma_fit_waves": 0.0021317780873105216,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007714004160274028,
+          "estimate_xy": [
+            0.4978494904591187,
+            0.5023924603973815
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021595604485120513,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 76,
+        "clear_fit": {
+          "estimate_h_waves": 0.005438609357630386,
+          "estimate_xy": [
+            0.500750095625895,
+            0.5002699506446248
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130416253976254,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0033705031941388295,
+          "estimate_xy": [
+            0.49986087403421053,
+            0.4996932098974533
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021581227387714695,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 77,
+        "clear_fit": {
+          "estimate_h_waves": 0.005648678640649295,
+          "estimate_xy": [
+            0.5006550934515441,
+            0.4994959398721978
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132938981461529,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006361681947302199,
+          "estimate_xy": [
+            0.5006474698051674,
+            0.49864849150578566
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021611293927855566,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 78,
+        "clear_fit": {
+          "estimate_h_waves": 0.008572655835859023,
+          "estimate_xy": [
+            0.5011879468564465,
+            0.49359690976486587
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002133131709785518,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.008280186605597512,
+          "estimate_xy": [
+            0.5004705597127963,
+            0.493250656251572
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160911543785519,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 79,
+        "clear_fit": {
+          "estimate_h_waves": 0.004872260131282349,
+          "estimate_xy": [
+            0.495920688948075,
+            0.5010074135141696
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021316543783558074,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0029021132223795215,
+          "estimate_xy": [
+            0.4954339236451005,
+            0.5011331661253148
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159062680346506,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 80,
+        "clear_fit": {
+          "estimate_h_waves": 0.006639681964342988,
+          "estimate_xy": [
+            0.49502595311303466,
+            0.5012065650573198
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131556869746857,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005420255131900947,
+          "estimate_xy": [
+            0.49510174580666966,
+            0.5011183810763951
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159146186991329,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 81,
+        "clear_fit": {
+          "estimate_h_waves": 0.005179114050917537,
+          "estimate_xy": [
+            0.5047177480820384,
+            0.5045896624264613
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002133305358526877,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004907417718345799,
+          "estimate_xy": [
+            0.5040061153211556,
+            0.5043469938642581
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002162334076443393,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 82,
+        "clear_fit": {
+          "estimate_h_waves": 0.004567133860739793,
+          "estimate_xy": [
+            0.5020021358473693,
+            0.5026903702017606
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132036008597366,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005532290028078084,
+          "estimate_xy": [
+            0.5019371897948465,
+            0.5018508536957572
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021606506595068867,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 83,
+        "clear_fit": {
+          "estimate_h_waves": 0.0006782709707191009,
+          "estimate_xy": [
+            0.4994417273841303,
+            0.4983563228264765
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021331974359298763,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0031991520936856584,
+          "estimate_xy": [
+            0.4998448826582617,
+            0.498427728057905
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002161019186778707,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 84,
+        "clear_fit": {
+          "estimate_h_waves": 0.006168263057754583,
+          "estimate_xy": [
+            0.5014286657012199,
+            0.4999403427358539
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021331110633982095,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007419213564633734,
+          "estimate_xy": [
+            0.5012273726055055,
+            0.4993926579076394
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002161656804921204,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 85,
+        "clear_fit": {
+          "estimate_h_waves": 0.0066858649399853635,
+          "estimate_xy": [
+            0.5031998903602626,
+            0.4994734686288212
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021315832725250466,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.002916475610093646,
+          "estimate_xy": [
+            0.5032173121908131,
+            0.49911426101710205
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159473729996777,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 86,
+        "clear_fit": {
+          "estimate_h_waves": 0.008138316005544861,
+          "estimate_xy": [
+            0.49410118544526827,
+            0.5011308535894343
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132044509596215,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0037304743275358367,
+          "estimate_xy": [
+            0.49335341885789874,
+            0.5013363963406293
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021590362609910548,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 87,
+        "clear_fit": {
+          "estimate_h_waves": 0.0032032611720622926,
+          "estimate_xy": [
+            0.500091392656533,
+            0.5010908248000541
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130920310513564,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0017292379083772985,
+          "estimate_xy": [
+            0.5001628893134058,
+            0.5013424975142453
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021588715467232445,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 88,
+        "clear_fit": {
+          "estimate_h_waves": 0.005390209162369325,
+          "estimate_xy": [
+            0.49552396489830464,
+            0.500380115748377
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021325058009430604,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005261311044804494,
+          "estimate_xy": [
+            0.4949249071103293,
+            0.499996091351567
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160024176904799,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 89,
+        "clear_fit": {
+          "estimate_h_waves": 0.005021635642288499,
+          "estimate_xy": [
+            0.5006654806079734,
+            0.4981962795646195
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002132870785455166,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0032446893494268055,
+          "estimate_xy": [
+            0.49952402173331495,
+            0.4983717325500735
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021604511566808526,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 90,
+        "clear_fit": {
+          "estimate_h_waves": 0.0057582505004940485,
+          "estimate_xy": [
+            0.4999113732749436,
+            0.503085676995362
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131172233902475,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005340050241009286,
+          "estimate_xy": [
+            0.49924847604982064,
+            0.5028220972274727
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021594495600901543,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 91,
+        "clear_fit": {
+          "estimate_h_waves": 0.007175244488100133,
+          "estimate_xy": [
+            0.5018669741834303,
+            0.4968521379942423
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021323822600626346,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005942996489421869,
+          "estimate_xy": [
+            0.5016605858525551,
+            0.4971306937519672
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021603016864197005,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 92,
+        "clear_fit": {
+          "estimate_h_waves": 0.004219265707008043,
+          "estimate_xy": [
+            0.5055117922350125,
+            0.5029497023960988
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002130748222408179,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005650516064709053,
+          "estimate_xy": [
+            0.5048488616795955,
+            0.5028912313095932
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159870782380973,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 93,
+        "clear_fit": {
+          "estimate_h_waves": 0.004659337612809718,
+          "estimate_xy": [
+            0.5010152689030182,
+            0.4980654859825324
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002131167734482689,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00711777550778641,
+          "estimate_xy": [
+            0.5007954956608972,
+            0.49804907751352634
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021595465625844643,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 94,
+        "clear_fit": {
+          "estimate_h_waves": 0.007699570182516613,
+          "estimate_xy": [
+            0.5004370893181195,
+            0.49758023034422433
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021309983670848077,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005885048824140579,
+          "estimate_xy": [
+            0.5002842825129662,
+            0.4975952074908488
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002158714931250113,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 95,
+        "clear_fit": {
+          "estimate_h_waves": 0.006827175014003823,
+          "estimate_xy": [
+            0.495696785715842,
+            0.49854112703019754
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021318291200187792,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005922153930807772,
+          "estimate_xy": [
+            0.49554992553861005,
+            0.49832238731064554
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002159224721418848,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 96,
+        "clear_fit": {
+          "estimate_h_waves": 0.0021720342905230685,
+          "estimate_xy": [
+            0.4980150219724699,
+            0.5015054933017604
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021312891068034226,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004759892314144107,
+          "estimate_xy": [
+            0.49769116402273084,
+            0.5012702441751082
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021593343412967896,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 97,
+        "clear_fit": {
+          "estimate_h_waves": 0.0056122780474131195,
+          "estimate_xy": [
+            0.5013158245120647,
+            0.49796528379155847
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021329521963611322,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004273797240746919,
+          "estimate_xy": [
+            0.5017012767928554,
+            0.4972204797789065
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002160734698628629,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 98,
+        "clear_fit": {
+          "estimate_h_waves": 0.0032900688671369596,
+          "estimate_xy": [
+            0.4973071316279552,
+            0.5034040499522637
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021289746586920628,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00044674441344159547,
+          "estimate_xy": [
+            0.49647132226652174,
+            0.5031139173232632
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002156639172811463,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 99,
+        "clear_fit": {
+          "estimate_h_waves": 0.010390119699348348,
+          "estimate_xy": [
+            0.5012682204534533,
+            0.4978970411516964
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00213179126837041,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007350284800630622,
+          "estimate_xy": [
+            0.5013309759783313,
+            0.4982362066508007
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021596784594533746,
+          "covered": true
+        }
+      }
+    ],
+    "16": [
+      {
+        "replicate": 0,
+        "clear_fit": {
+          "estimate_h_waves": 0.00862754666160457,
+          "estimate_xy": [
+            0.497070722264083,
+            0.5020288758767238
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020992920502190767,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0044648058803768076,
+          "estimate_xy": [
+            0.49889484338342976,
+            0.5049501651415556
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00187035360801955,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 1,
+        "clear_fit": {
+          "estimate_h_waves": 0.007886207248784433,
+          "estimate_xy": [
+            0.5006903478567912,
+            0.49662809003831065
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021000479289211764,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007014615312673228,
+          "estimate_xy": [
+            0.5020885273153387,
+            0.49774921836644676
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018716344285596039,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 2,
+        "clear_fit": {
+          "estimate_h_waves": 0.00956467601196119,
+          "estimate_xy": [
+            0.4978764532678679,
+            0.4943184296051661
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020994822540888465,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007383316352958626,
+          "estimate_xy": [
+            0.4995902851527129,
+            0.4949110428827995
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001871118228925213,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 3,
+        "clear_fit": {
+          "estimate_h_waves": -0.0009053901908667666,
+          "estimate_xy": [
+            0.5030395337880993,
+            0.49300062552576546
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098644147742498,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0011309382598839524,
+          "estimate_xy": [
+            0.5043365028957537,
+            0.49555710709377204
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018699141793839071,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 4,
+        "clear_fit": {
+          "estimate_h_waves": 0.006570530730725244,
+          "estimate_xy": [
+            0.4987975502915553,
+            0.4984296429127756
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098363706802808,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0037045415599097874,
+          "estimate_xy": [
+            0.5002225693126299,
+            0.5010200452322843
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018695868052756232,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 5,
+        "clear_fit": {
+          "estimate_h_waves": 0.006720726148607419,
+          "estimate_xy": [
+            0.4949626677909649,
+            0.49948721481022573
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020985995269760553,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0036741219103798507,
+          "estimate_xy": [
+            0.49661907147499434,
+            0.5002267643374041
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018698260516483716,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 6,
+        "clear_fit": {
+          "estimate_h_waves": 0.009694730893041683,
+          "estimate_xy": [
+            0.49733137960959733,
+            0.4969567378498173
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020975826412178503,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007803367465307535,
+          "estimate_xy": [
+            0.4996170018441439,
+            0.49933978045026656
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018694957164334086,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 7,
+        "clear_fit": {
+          "estimate_h_waves": 0.0071790040736118554,
+          "estimate_xy": [
+            0.49987756862710103,
+            0.49694570794291426
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020984683845588635,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005646000627385396,
+          "estimate_xy": [
+            0.5026795009930599,
+            0.49892913365707764
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001869963283281676,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 8,
+        "clear_fit": {
+          "estimate_h_waves": 0.007068337043444433,
+          "estimate_xy": [
+            0.4965693208840542,
+            0.49391596126556336
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020981061899104795,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0058220075964481146,
+          "estimate_xy": [
+            0.49816858327297037,
+            0.4953689473181325
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018697644471854398,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 9,
+        "clear_fit": {
+          "estimate_h_waves": 0.004995774753895614,
+          "estimate_xy": [
+            0.49673201881725604,
+            0.4970615868951192
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002097684366585633,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.002435792736441901,
+          "estimate_xy": [
+            0.4981279983833425,
+            0.4986382160911852
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018689739371608204,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 10,
+        "clear_fit": {
+          "estimate_h_waves": 0.00712081587825731,
+          "estimate_xy": [
+            0.5013853726389316,
+            0.49866254308651187
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020978386370242145,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004992675639602929,
+          "estimate_xy": [
+            0.5023160894626929,
+            0.49902150252537747
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018692778987135692,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 11,
+        "clear_fit": {
+          "estimate_h_waves": 0.00762199824297043,
+          "estimate_xy": [
+            0.4925278604107015,
+            0.49902751358856096
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00209830213540572,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003992806148591243,
+          "estimate_xy": [
+            0.4940793817973773,
+            0.500675924166367
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018695806269806794,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 12,
+        "clear_fit": {
+          "estimate_h_waves": 0.008945933325023202,
+          "estimate_xy": [
+            0.5084121650928854,
+            0.49749788971963776
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002097270941851792,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004135388058386853,
+          "estimate_xy": [
+            0.5104511070828626,
+            0.49865815794598356
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018685197463641384,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 13,
+        "clear_fit": {
+          "estimate_h_waves": 0.006312254925901276,
+          "estimate_xy": [
+            0.4971854646695659,
+            0.49718864628831383
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020977564630295857,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0033097408514527007,
+          "estimate_xy": [
+            0.49853256454886347,
+            0.4990745440152299
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001869042914802489,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 14,
+        "clear_fit": {
+          "estimate_h_waves": 0.0030536428998590936,
+          "estimate_xy": [
+            0.4944513507711488,
+            0.49630311588804915
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020986305287717974,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.002716325287731332,
+          "estimate_xy": [
+            0.49673717598085104,
+            0.4984990691456342
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018699682511961553,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 15,
+        "clear_fit": {
+          "estimate_h_waves": 0.006038312857810377,
+          "estimate_xy": [
+            0.49891205613407014,
+            0.4946907832003973
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020994196422494654,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0076780265301256406,
+          "estimate_xy": [
+            0.5011949144574794,
+            0.49651940267716477
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018714150411529898,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 16,
+        "clear_fit": {
+          "estimate_h_waves": 0.008231745527844074,
+          "estimate_xy": [
+            0.49865269185353545,
+            0.49803203434365106
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002099059830691448,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00367287124392032,
+          "estimate_xy": [
+            0.5006490239925356,
+            0.499141646359294
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018700820145477884,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 17,
+        "clear_fit": {
+          "estimate_h_waves": 0.007100790082655275,
+          "estimate_xy": [
+            0.5027771428586079,
+            0.501850824491314
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020993150645366794,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004156058733118862,
+          "estimate_xy": [
+            0.5041511724265383,
+            0.504278539613109
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870432805180194,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 18,
+        "clear_fit": {
+          "estimate_h_waves": 0.012,
+          "estimate_xy": [
+            0.5014301966016713,
+            0.49938807848445943
+          ],
+          "valid": false,
+          "optimizer_success": true,
+          "boundary_hit": true,
+          "sigma_fit_waves": 0.0020994446919321724,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007821674448340084,
+          "estimate_xy": [
+            0.5031201647390692,
+            0.501449968252675
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018708598917793332,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 19,
+        "clear_fit": {
+          "estimate_h_waves": 0.00287977319661932,
+          "estimate_xy": [
+            0.4998031860945644,
+            0.4962581885872831
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098615594671172,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0047006733356012185,
+          "estimate_xy": [
+            0.5009581851838879,
+            0.4971825547958995
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018701655057118593,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 20,
+        "clear_fit": {
+          "estimate_h_waves": 0.004236929261331602,
+          "estimate_xy": [
+            0.49861017236330285,
+            0.49654342165196685
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020988854288702904,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005455034584396644,
+          "estimate_xy": [
+            0.5009127876443387,
+            0.49743452025036233
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018704908057852812,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 21,
+        "clear_fit": {
+          "estimate_h_waves": -0.0004974292467709145,
+          "estimate_xy": [
+            0.5003274520236193,
+            0.4997717654099053
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020981812377698097,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0006666020056612114,
+          "estimate_xy": [
+            0.5036897373267756,
+            0.5004563355150505
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018693903168456886,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 22,
+        "clear_fit": {
+          "estimate_h_waves": -0.00045645704807137095,
+          "estimate_xy": [
+            0.4948488472662221,
+            0.4955102263597433
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002100708736466269,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.001498203952989313,
+          "estimate_xy": [
+            0.4962224303754359,
+            0.497615358096723
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018717793692346856,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 23,
+        "clear_fit": {
+          "estimate_h_waves": 0.0028529909968629747,
+          "estimate_xy": [
+            0.499088073248766,
+            0.5038006528195317
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021005283457914297,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003414582572582368,
+          "estimate_xy": [
+            0.5006627090286779,
+            0.5046775801036504
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018716615010758125,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 24,
+        "clear_fit": {
+          "estimate_h_waves": 0.0044720914079165895,
+          "estimate_xy": [
+            0.4996979911419355,
+            0.5007201027720736
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002097054272104153,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004315433372835407,
+          "estimate_xy": [
+            0.5013585219294988,
+            0.5024486437684823
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018686130892775568,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 25,
+        "clear_fit": {
+          "estimate_h_waves": 0.0119244843865954,
+          "estimate_xy": [
+            0.5001589746139167,
+            0.502970036481526
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098285188160936,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005419455412990212,
+          "estimate_xy": [
+            0.500856666798192,
+            0.5047396089335973
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018692715401984951,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 26,
+        "clear_fit": {
+          "estimate_h_waves": 0.0014307599809322152,
+          "estimate_xy": [
+            0.5044793502295919,
+            0.49742955172755277
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020987888614449426,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0038307659783713404,
+          "estimate_xy": [
+            0.5057491002302268,
+            0.49968199257568713
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018702094416439973,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 27,
+        "clear_fit": {
+          "estimate_h_waves": 0.006416613761076296,
+          "estimate_xy": [
+            0.4976319151099111,
+            0.5017319690094131
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098572605619876,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004897829167784122,
+          "estimate_xy": [
+            0.5002330501880826,
+            0.5029378825028359
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018699658816105202,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 28,
+        "clear_fit": {
+          "estimate_h_waves": 0.006872717228852599,
+          "estimate_xy": [
+            0.5013037632649554,
+            0.4974303593562151
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020986540277103663,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005529484220125404,
+          "estimate_xy": [
+            0.5037632158052401,
+            0.5003060185706385
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870115875145339,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 29,
+        "clear_fit": {
+          "estimate_h_waves": 0.004043758601907304,
+          "estimate_xy": [
+            0.5038481256435378,
+            0.4974805164055889
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098263995125782,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0027316863090954733,
+          "estimate_xy": [
+            0.5057788627796156,
+            0.49996485960990766
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018695251886958265,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 30,
+        "clear_fit": {
+          "estimate_h_waves": 0.00571082846572239,
+          "estimate_xy": [
+            0.5053236354599031,
+            0.49904343575497234
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002099672977646142,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0008768074529410931,
+          "estimate_xy": [
+            0.5074621796747852,
+            0.5007197960057741
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870568922675578,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 31,
+        "clear_fit": {
+          "estimate_h_waves": 0.0027334182383909186,
+          "estimate_xy": [
+            0.4947915609124468,
+            0.4944681477240751
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002099705286159544,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003012148736787483,
+          "estimate_xy": [
+            0.49593561479040044,
+            0.4962439063698936
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018709853210212132,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 32,
+        "clear_fit": {
+          "estimate_h_waves": 0.009993785962256422,
+          "estimate_xy": [
+            0.49660758615332234,
+            0.493865387624367
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020992067606790984,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0058839546975757,
+          "estimate_xy": [
+            0.4991367291907183,
+            0.4959916802717107
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870501149138841,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 33,
+        "clear_fit": {
+          "estimate_h_waves": 0.0035916405345239816,
+          "estimate_xy": [
+            0.4997311247558256,
+            0.495624400200531
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020985328168716794,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0036284630510511947,
+          "estimate_xy": [
+            0.5011726901130912,
+            0.4967845867309095
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018699154327764932,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 34,
+        "clear_fit": {
+          "estimate_h_waves": 0.0070704436039372865,
+          "estimate_xy": [
+            0.5003989384151694,
+            0.4989820803177782
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020979404660452245,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004154818299447065,
+          "estimate_xy": [
+            0.5024393274506128,
+            0.5013428026895013
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001869221460315921,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 35,
+        "clear_fit": {
+          "estimate_h_waves": 0.005300596371150045,
+          "estimate_xy": [
+            0.4944801457624085,
+            0.5020481363712332
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002100223522683408,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004042738544762124,
+          "estimate_xy": [
+            0.49602632465436736,
+            0.5038710182741277
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001871408322818077,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 36,
+        "clear_fit": {
+          "estimate_h_waves": -0.00149129289270844,
+          "estimate_xy": [
+            0.5014121541429863,
+            0.49631702741746875
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098396499897247,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0024050110053955524,
+          "estimate_xy": [
+            0.5030962123329865,
+            0.4983823855183888
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018697030200546757,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 37,
+        "clear_fit": {
+          "estimate_h_waves": 0.0011947271373541342,
+          "estimate_xy": [
+            0.49527271974375714,
+            0.5008653377452476
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020974897002488152,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00446070971866928,
+          "estimate_xy": [
+            0.4970158062215128,
+            0.5028317485906082
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018691649533387601,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 38,
+        "clear_fit": {
+          "estimate_h_waves": 0.010167332471323638,
+          "estimate_xy": [
+            0.5000430270036423,
+            0.5012766800448233
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021002699061515267,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0071113774943424935,
+          "estimate_xy": [
+            0.5007896423644306,
+            0.5029986391470819
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018716165756451182,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 39,
+        "clear_fit": {
+          "estimate_h_waves": 0.002856842571634786,
+          "estimate_xy": [
+            0.4957219551198551,
+            0.5027023116560394
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020986762250450415,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004373866584333222,
+          "estimate_xy": [
+            0.4976984015174084,
+            0.504913493331166
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018701619971782974,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 40,
+        "clear_fit": {
+          "estimate_h_waves": 0.008013975982524554,
+          "estimate_xy": [
+            0.4957633639602314,
+            0.4975372622374434
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020988269755278393,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004085736166035086,
+          "estimate_xy": [
+            0.496245963102754,
+            0.4981260198678794
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018699850519941377,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 41,
+        "clear_fit": {
+          "estimate_h_waves": -0.00320584354438942,
+          "estimate_xy": [
+            0.4974829210735157,
+            0.4983788432254759
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00209802753435312,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": -0.0008894674557486221,
+          "estimate_xy": [
+            0.49944391696002544,
+            0.5005758059567523
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001869241507139783,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 42,
+        "clear_fit": {
+          "estimate_h_waves": 0.003296966446258263,
+          "estimate_xy": [
+            0.49712246499464247,
+            0.49396502264097625
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002097972369835738,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004430501333415217,
+          "estimate_xy": [
+            0.4989652399950409,
+            0.49636662305358153
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018695916664188458,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 43,
+        "clear_fit": {
+          "estimate_h_waves": 0.009991727933030938,
+          "estimate_xy": [
+            0.4991922930365126,
+            0.49762457720814374
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020995666647781346,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005803875495075655,
+          "estimate_xy": [
+            0.5012628571250408,
+            0.49858058285407475
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018707275367402687,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 44,
+        "clear_fit": {
+          "estimate_h_waves": 0.003617675875774582,
+          "estimate_xy": [
+            0.498860413661727,
+            0.4999632410233071
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098800917642683,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006538815850388921,
+          "estimate_xy": [
+            0.5001539295050845,
+            0.5011883454555581
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018706485598283815,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 45,
+        "clear_fit": {
+          "estimate_h_waves": 0.011366678087929537,
+          "estimate_xy": [
+            0.5017739657771324,
+            0.4984161871413081
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020987432850098045,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00885299280017668,
+          "estimate_xy": [
+            0.5034501334652262,
+            0.5001718906993123
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018706245795679258,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 46,
+        "clear_fit": {
+          "estimate_h_waves": 0.009171787444104205,
+          "estimate_xy": [
+            0.49692714136100974,
+            0.49875136025994427
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020988560144398973,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006398753921586337,
+          "estimate_xy": [
+            0.4988967625339833,
+            0.5003875530210327
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018703157383594298,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 47,
+        "clear_fit": {
+          "estimate_h_waves": 0.0025731066881065504,
+          "estimate_xy": [
+            0.4981746720827016,
+            0.4984097334727368
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002097645283743951,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0024825004317049586,
+          "estimate_xy": [
+            0.4999505596206929,
+            0.5003549382269722
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001869010534911838,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 48,
+        "clear_fit": {
+          "estimate_h_waves": 0.006262563164606044,
+          "estimate_xy": [
+            0.49903168818974625,
+            0.5000270145298396
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020989999751824043,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006123007369974591,
+          "estimate_xy": [
+            0.5000777270844454,
+            0.501798398602219
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00187059123062852,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 49,
+        "clear_fit": {
+          "estimate_h_waves": 0.0012270394084677382,
+          "estimate_xy": [
+            0.49946575846621505,
+            0.49375122847978614
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098036485768587,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0027565793074580984,
+          "estimate_xy": [
+            0.49992428411454815,
+            0.495651464319128
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018694716375984393,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 50,
+        "clear_fit": {
+          "estimate_h_waves": 0.004484895686291697,
+          "estimate_xy": [
+            0.5002636078190259,
+            0.500935667356966
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002096975670087824,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.001662534453700109,
+          "estimate_xy": [
+            0.5021120452826056,
+            0.5024202418697606
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018682569686511023,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 51,
+        "clear_fit": {
+          "estimate_h_waves": 0.004333746860662313,
+          "estimate_xy": [
+            0.5005845237486019,
+            0.49832955183102656
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020974871650728927,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0037034634056258404,
+          "estimate_xy": [
+            0.5026041259108369,
+            0.4998831525400596
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018689257308108034,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 52,
+        "clear_fit": {
+          "estimate_h_waves": 0.001397725728032059,
+          "estimate_xy": [
+            0.5005442471966907,
+            0.49865130314263123
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020974336672313436,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0024924333397302683,
+          "estimate_xy": [
+            0.5024764156523743,
+            0.5011466492477126
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018688273692727033,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 53,
+        "clear_fit": {
+          "estimate_h_waves": 0.008981812409198582,
+          "estimate_xy": [
+            0.5006242229750272,
+            0.5010314050918746
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020992709588950305,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003875830390670297,
+          "estimate_xy": [
+            0.501852569039755,
+            0.5026043353374677
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018702066255082664,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 54,
+        "clear_fit": {
+          "estimate_h_waves": -0.0013463932744034197,
+          "estimate_xy": [
+            0.4948921776338021,
+            0.500490714137348
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020973085977778467,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0017240231617580122,
+          "estimate_xy": [
+            0.4958611826840523,
+            0.502252782114275
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018687062715707621,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 55,
+        "clear_fit": {
+          "estimate_h_waves": -0.0002834252370178947,
+          "estimate_xy": [
+            0.5036639646010995,
+            0.5009008324354166
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021003134422175346,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00437038545206371,
+          "estimate_xy": [
+            0.5046742542556637,
+            0.5033167121655705
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018716291044105823,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 56,
+        "clear_fit": {
+          "estimate_h_waves": 0.00840443659369342,
+          "estimate_xy": [
+            0.4971204385734962,
+            0.49889613162530255
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020993472381728284,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005710419294544566,
+          "estimate_xy": [
+            0.4996083933628929,
+            0.5005812277630176
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018706700256063283,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 57,
+        "clear_fit": {
+          "estimate_h_waves": 0.008351471460076039,
+          "estimate_xy": [
+            0.4992655632086663,
+            0.49820480950522783
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0021005987753119943,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004585600031453541,
+          "estimate_xy": [
+            0.5002303821486207,
+            0.49962741334670147
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018715751656624706,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 58,
+        "clear_fit": {
+          "estimate_h_waves": 0.008433720849969052,
+          "estimate_xy": [
+            0.4990307218158815,
+            0.49810397976840665
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020994370403244014,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003930598449708753,
+          "estimate_xy": [
+            0.5017194810693306,
+            0.5003225639787297
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870425420930061,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 59,
+        "clear_fit": {
+          "estimate_h_waves": 0.004140835655672609,
+          "estimate_xy": [
+            0.49690783850145864,
+            0.49557577135845765
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020999528711758077,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0025933988501407835,
+          "estimate_xy": [
+            0.4978535649903372,
+            0.49685655039074295
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018710669204396375,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 60,
+        "clear_fit": {
+          "estimate_h_waves": 0.008732759932640596,
+          "estimate_xy": [
+            0.4983159081530019,
+            0.5009863626066515
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020991877536145204,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00609403120204344,
+          "estimate_xy": [
+            0.4993593118724501,
+            0.5025041115205144
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018705625005242404,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 61,
+        "clear_fit": {
+          "estimate_h_waves": 0.006901234598871736,
+          "estimate_xy": [
+            0.49817007407852554,
+            0.5040144958514179
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020980731935913237,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005560433137458585,
+          "estimate_xy": [
+            0.5000959725548059,
+            0.5060659578562027
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018696033599783252,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 62,
+        "clear_fit": {
+          "estimate_h_waves": 0.007251806129994745,
+          "estimate_xy": [
+            0.5039371615591309,
+            0.4995086869232307
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002099052689235983,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0073152744332193155,
+          "estimate_xy": [
+            0.506165995243534,
+            0.5012077422896445
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870841852503931,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 63,
+        "clear_fit": {
+          "estimate_h_waves": 0.0036789206375474675,
+          "estimate_xy": [
+            0.5039782502666155,
+            0.499366032560908
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020991664412742107,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004439422592387909,
+          "estimate_xy": [
+            0.5058695484489836,
+            0.5012921082344078
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870549153734657,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 64,
+        "clear_fit": {
+          "estimate_h_waves": 0.006142141357298854,
+          "estimate_xy": [
+            0.5011170911913058,
+            0.49646248003034504
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020995329973457918,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006417935111429793,
+          "estimate_xy": [
+            0.5021197086719611,
+            0.49820496242376433
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018711639977526953,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 65,
+        "clear_fit": {
+          "estimate_h_waves": 0.0011166931393313732,
+          "estimate_xy": [
+            0.5028078120819104,
+            0.4960492935960196
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020982724853955016,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0032601938951641748,
+          "estimate_xy": [
+            0.5040238758232835,
+            0.4971234334742972
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018696920126750121,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 66,
+        "clear_fit": {
+          "estimate_h_waves": 0.004904593047129094,
+          "estimate_xy": [
+            0.49992532994203087,
+            0.49470392952889225
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020979702246421796,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004860807946401248,
+          "estimate_xy": [
+            0.5016138357014577,
+            0.49559264314586793
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001869552234574788,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 67,
+        "clear_fit": {
+          "estimate_h_waves": 0.00376596547203108,
+          "estimate_xy": [
+            0.5070122374105437,
+            0.4986107129728731
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098459991854522,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0035217584595630467,
+          "estimate_xy": [
+            0.5082252013378772,
+            0.5007159647168514
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001869824035389305,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 68,
+        "clear_fit": {
+          "estimate_h_waves": 0.004711391558406863,
+          "estimate_xy": [
+            0.5029398221493867,
+            0.4952581195131898
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020981259015906465,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00501847101544046,
+          "estimate_xy": [
+            0.5041212849168032,
+            0.4967199265377029
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018697225509844897,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 69,
+        "clear_fit": {
+          "estimate_h_waves": 0.004111631682512696,
+          "estimate_xy": [
+            0.49428837070292037,
+            0.5015641471387433
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098655650843572,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0052950421187068384,
+          "estimate_xy": [
+            0.4963448075237042,
+            0.5035964979388451
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018702821669072326,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 70,
+        "clear_fit": {
+          "estimate_h_waves": 0.007052784884932778,
+          "estimate_xy": [
+            0.4975726029619854,
+            0.49860051880802236
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020992507931184364,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0066101369362322965,
+          "estimate_xy": [
+            0.499683855283094,
+            0.49924281726899
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018708913655447628,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 71,
+        "clear_fit": {
+          "estimate_h_waves": 0.007860985579934629,
+          "estimate_xy": [
+            0.4999734109714731,
+            0.4945992435736798
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002100402128405922,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005737076805984089,
+          "estimate_xy": [
+            0.5016852927641188,
+            0.49693484136707694
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018716926477608839,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 72,
+        "clear_fit": {
+          "estimate_h_waves": 0.0064060146915727164,
+          "estimate_xy": [
+            0.5007638956999366,
+            0.5046621190476142
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020981465507371243,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004739237793324675,
+          "estimate_xy": [
+            0.503231468708649,
+            0.5063893911415716
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018695393880608592,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 73,
+        "clear_fit": {
+          "estimate_h_waves": -0.002519941453979918,
+          "estimate_xy": [
+            0.4983961344052877,
+            0.49921491651073385
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020970269879222016,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0006666280835173947,
+          "estimate_xy": [
+            0.500414948321789,
+            0.5004196396622262
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001868353338840134,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 74,
+        "clear_fit": {
+          "estimate_h_waves": 0.0014783057285724169,
+          "estimate_xy": [
+            0.49836797973461366,
+            0.5013578275961524
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098583862966138,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0017585165239412965,
+          "estimate_xy": [
+            0.4994838482968442,
+            0.5039788063101025
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018697942434709749,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 75,
+        "clear_fit": {
+          "estimate_h_waves": 0.001511190694011113,
+          "estimate_xy": [
+            0.502012048203613,
+            0.497094518357626
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098357211827298,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004275474696036467,
+          "estimate_xy": [
+            0.5043468514665007,
+            0.4983060730104109
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018698753852099273,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 76,
+        "clear_fit": {
+          "estimate_h_waves": 0.002677203475214151,
+          "estimate_xy": [
+            0.5017647636955913,
+            0.5004687645000753
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020983572875832167,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005517364170243223,
+          "estimate_xy": [
+            0.5036175114214873,
+            0.5021297468389848
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018700462631222451,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 77,
+        "clear_fit": {
+          "estimate_h_waves": 0.00664503703760191,
+          "estimate_xy": [
+            0.49600953878373644,
+            0.4947864630317551
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020978284725864495,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006433390952213252,
+          "estimate_xy": [
+            0.4968913681196308,
+            0.495693301280225
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018696708665940425,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 78,
+        "clear_fit": {
+          "estimate_h_waves": 0.004219988094357486,
+          "estimate_xy": [
+            0.49863350071114415,
+            0.49272639765852394
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002099948374544405,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0041391037321091,
+          "estimate_xy": [
+            0.49993329814598714,
+            0.49311371210793997
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018712722820212854,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 79,
+        "clear_fit": {
+          "estimate_h_waves": 0.006735127847431695,
+          "estimate_xy": [
+            0.4934010525489165,
+            0.5005858018436373
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098784874299766,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005575986234167644,
+          "estimate_xy": [
+            0.49517986255242336,
+            0.5028958066591322
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018703185801249378,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 80,
+        "clear_fit": {
+          "estimate_h_waves": 0.012,
+          "estimate_xy": [
+            0.5037248109302596,
+            0.5007407962712266
+          ],
+          "valid": false,
+          "optimizer_success": true,
+          "boundary_hit": true,
+          "sigma_fit_waves": 0.0020997040192233026,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007423117888108862,
+          "estimate_xy": [
+            0.5053329984715313,
+            0.5020660252658147
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018709842995481667,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 81,
+        "clear_fit": {
+          "estimate_h_waves": 0.005748142795548749,
+          "estimate_xy": [
+            0.4953651057977604,
+            0.5014591869204159
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098074265172687,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005487318742399303,
+          "estimate_xy": [
+            0.49716521807061453,
+            0.5045219543016818
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018696884648719992,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 82,
+        "clear_fit": {
+          "estimate_h_waves": -0.002905547702565942,
+          "estimate_xy": [
+            0.5034790574210936,
+            0.4969665675315293
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002100509265572002,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.001326187226656416,
+          "estimate_xy": [
+            0.5050012925587909,
+            0.49814601711091255
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018714768359063487,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 83,
+        "clear_fit": {
+          "estimate_h_waves": 0.008661486419296727,
+          "estimate_xy": [
+            0.5007441887743436,
+            0.49794931245930685
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020980353404251267,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007069440915275983,
+          "estimate_xy": [
+            0.5020844945521971,
+            0.49918450297468253
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018697751020491076,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 84,
+        "clear_fit": {
+          "estimate_h_waves": 0.004819615541268425,
+          "estimate_xy": [
+            0.499716490152492,
+            0.49430090041555813
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098978511366471,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003312369518399278,
+          "estimate_xy": [
+            0.5008551527847014,
+            0.4960217857150619
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00187024230420277,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 85,
+        "clear_fit": {
+          "estimate_h_waves": 0.0038533959471825007,
+          "estimate_xy": [
+            0.49998045361720334,
+            0.5032145726289285
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020979648188511456,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005536500749332915,
+          "estimate_xy": [
+            0.5008265701287582,
+            0.50523320386678
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018696650070966594,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 86,
+        "clear_fit": {
+          "estimate_h_waves": 0.008276416330311199,
+          "estimate_xy": [
+            0.49515322518313376,
+            0.49963985515328657
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002099595701045923,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0037326573451463914,
+          "estimate_xy": [
+            0.4955001437965888,
+            0.5020285506215172
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870584329627615,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 87,
+        "clear_fit": {
+          "estimate_h_waves": 0.011562484737134074,
+          "estimate_xy": [
+            0.494106714107926,
+            0.49790711895555934
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002099442333826904,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.007236319947177695,
+          "estimate_xy": [
+            0.49585574528194304,
+            0.49963199766991295
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870835852572041,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 88,
+        "clear_fit": {
+          "estimate_h_waves": 0.004023649164982679,
+          "estimate_xy": [
+            0.4954196871551486,
+            0.4966779982374599
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020994074537291755,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006574199830624283,
+          "estimate_xy": [
+            0.49709860932082606,
+            0.49799744493862963
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018712426556133537,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 89,
+        "clear_fit": {
+          "estimate_h_waves": 0.006796105244314995,
+          "estimate_xy": [
+            0.4941573329999154,
+            0.49807776502771295
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002097361632259093,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.004740140168522441,
+          "estimate_xy": [
+            0.4955218720897556,
+            0.5001414836189532
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001868895285229857,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 90,
+        "clear_fit": {
+          "estimate_h_waves": 0.0024215538112480396,
+          "estimate_xy": [
+            0.4984951162699943,
+            0.5024324686187636
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098829771287702,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006245918388288618,
+          "estimate_xy": [
+            0.4997363788633102,
+            0.5035877858972616
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018706459887739984,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 91,
+        "clear_fit": {
+          "estimate_h_waves": 0.003224505166666312,
+          "estimate_xy": [
+            0.4972222166694359,
+            0.4984395940828997
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098892422275318,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0033218344986736294,
+          "estimate_xy": [
+            0.49866533768187565,
+            0.49914826252196015
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001870201784925475,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 92,
+        "clear_fit": {
+          "estimate_h_waves": 0.008137321840533774,
+          "estimate_xy": [
+            0.5000148504182347,
+            0.5000762499064662
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020987807537911304,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.005389985446591554,
+          "estimate_xy": [
+            0.5018047884052182,
+            0.5023346467795539
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018700927510930802,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 93,
+        "clear_fit": {
+          "estimate_h_waves": 0.007266166179510028,
+          "estimate_xy": [
+            0.5005124377815213,
+            0.4974938178422345
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002097448099788096,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.006185712560849072,
+          "estimate_xy": [
+            0.5031802993137677,
+            0.49873490676063664
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018691538437068343,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 94,
+        "clear_fit": {
+          "estimate_h_waves": 0.0028719930668303487,
+          "estimate_xy": [
+            0.49925984869912954,
+            0.4975704999060865
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002099175117582422,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0030531929227110887,
+          "estimate_xy": [
+            0.500326717025748,
+            0.4999449136205616
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018704229267887966,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 95,
+        "clear_fit": {
+          "estimate_h_waves": 0.00034413538397969344,
+          "estimate_xy": [
+            0.4939486559577892,
+            0.4994975774720936
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0020984774174959355,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.003826996782617774,
+          "estimate_xy": [
+            0.4952929693719962,
+            0.501205259489133
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018699867563882209,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 96,
+        "clear_fit": {
+          "estimate_h_waves": 0.012,
+          "estimate_xy": [
+            0.5005473094035628,
+            0.505580280655069
+          ],
+          "valid": false,
+          "optimizer_success": true,
+          "boundary_hit": true,
+          "sigma_fit_waves": 0.0020988549933140003,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00852308027074009,
+          "estimate_xy": [
+            0.5023384487736616,
+            0.5067631362295923
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018705544477389815,
+          "covered": false
+        }
+      },
+      {
+        "replicate": 97,
+        "clear_fit": {
+          "estimate_h_waves": 0.00599445378667808,
+          "estimate_xy": [
+            0.497568167351825,
+            0.4997062472779656
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.002098383349912079,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0038952500385634166,
+          "estimate_xy": [
+            0.4988881167337978,
+            0.5018375186501156
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018696709361928137,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 98,
+        "clear_fit": {
+          "estimate_h_waves": 0.012,
+          "estimate_xy": [
+            0.4985538790286622,
+            0.49799074464259413
+          ],
+          "valid": false,
+          "optimizer_success": true,
+          "boundary_hit": true,
+          "sigma_fit_waves": 0.0020992866787475357,
+          "covered": false
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.00792244025252461,
+          "estimate_xy": [
+            0.5004830459521067,
+            0.4993696711235496
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.0018707728192721108,
+          "covered": true
+        }
+      },
+      {
+        "replicate": 99,
+        "clear_fit": {
+          "estimate_h_waves": 0.006560020278681738,
+          "estimate_xy": [
+            0.4998926306519867,
+            0.508385212740058
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.00209839748296139,
+          "covered": true
+        },
+        "annular_fit": {
+          "estimate_h_waves": 0.0032990124451207515,
+          "estimate_xy": [
+            0.5021575012130206,
+            0.509821698616558
+          ],
+          "valid": true,
+          "optimizer_success": true,
+          "boundary_hit": false,
+          "sigma_fit_waves": 0.001869593823745883,
+          "covered": true
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Synthetic monochromatic ideal annular pupil and point source.",
+    "Only obstruction mismatch is corrected. Other aberrations/backgrounds remain absent.",
+    "Local Fisher Wald intervals and 100 replicates limit coverage precision."
+  ],
+  "environment": {
+    "command": "rtk proxy python analysis/crop_obstruction_paired_estimator.py",
+    "python": "3.14.7",
+    "executable": "C:\\Users\\ppotepa\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "flags": "sys.flags(debug=0, inspect=0, interactive=0, optimize=0, dont_write_bytecode=0, no_user_site=0, no_site=0, ignore_environment=0, verbose=0, bytes_warning=0, quiet=0, hash_randomization=1, isolated=0, dev_mode=False, utf8_mode=0, warn_default_encoding=0, safe_path=False, int_max_str_digits=4300)",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "openblas_threads": "1",
+    "script_sha256": "7a499b29b69889d3124fa67b18ea61ff25815546f69f15162eb0a6f58daefa43",
+    "RoiFourier_sha256": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87"
+  }
+}

@@ -1,0 +1,723 @@
+{
+  "status": "simulated_local_fisher_radius_nuisance",
+  "grid": 64,
+  "model": {
+    "source": "incoherent uniform-brightness disk",
+    "radii_lambda_over_D": [
+      0.4,
+      1.0
+    ],
+    "pointing_and_brightness": "profiled nuisance",
+    "focus": "known exactly",
+    "parameters": [
+      "edge_path/lambda",
+      "centroid_x/pixel",
+      "centroid_y/pixel",
+      "log_brightness",
+      "disk_radius/lambda_over_D"
+    ],
+    "phase_diversity_edge_waves": 0.125,
+    "offset_derivative_step_pixel": 0.005,
+    "radius_derivative_step_lambda_over_D": 0.005,
+    "likelihood": "unconditioned Poisson pixel counts; total incident photons normalized to one across planes",
+    "split_design": "half the incident photons in each of + and - diversity planes"
+  },
+  "results": [
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "plus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9231881877208845,
+      "sigma_h_waves_if_radius_known": 0.7578563102833684,
+      "sigma_h_waves_if_radius_profiled": 0.8682069430394669,
+      "radius_profile_penalty_sigma_ratio": 1.1456089119517094,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 0.03256024844788678,
+          "sigma_h_waves_known_radius": 0.7578563102833684,
+          "bias_over_sigma": 0.04296361725313371
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -0.03256024844788678,
+          "sigma_h_waves_known_radius": 0.7578563102833684,
+          "bias_over_sigma": -0.04296361725313371
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "minus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9231881877208846,
+      "sigma_h_waves_if_radius_known": 0.7578563102833684,
+      "sigma_h_waves_if_radius_profiled": 0.8682069430394663,
+      "radius_profile_penalty_sigma_ratio": 1.1456089119517088,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -0.03256024844788671,
+          "sigma_h_waves_known_radius": 0.7578563102833684,
+          "bias_over_sigma": -0.042963617253133614
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 0.03256024844788671,
+          "sigma_h_waves_known_radius": 0.7578563102833684,
+          "bias_over_sigma": 0.042963617253133614
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "equal_photon_pm_split",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9231881877208845,
+      "sigma_h_waves_if_radius_known": 0.7572145537353281,
+      "sigma_h_waves_if_radius_profiled": 0.7572145537353281,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 5.252223235950432e-17,
+          "sigma_h_waves_known_radius": 0.7572145537353281,
+          "bias_over_sigma": 6.936241795725259e-17
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -5.252223235950432e-17,
+          "sigma_h_waves_known_radius": 0.7572145537353281,
+          "bias_over_sigma": -6.936241795725259e-17
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "plus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.922136251305649,
+      "sigma_h_waves_if_radius_known": 0.7613290604797712,
+      "sigma_h_waves_if_radius_profiled": 0.8684262603081,
+      "radius_profile_penalty_sigma_ratio": 1.1406713672020332,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 0.03226421453176682,
+          "sigma_h_waves_known_radius": 0.7613290604797712,
+          "bias_over_sigma": 0.042378803340876924
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -0.03226421453176682,
+          "sigma_h_waves_known_radius": 0.7613290604797712,
+          "bias_over_sigma": -0.042378803340876924
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "minus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.922136251305649,
+      "sigma_h_waves_if_radius_known": 0.7613290604797714,
+      "sigma_h_waves_if_radius_profiled": 0.868426260308101,
+      "radius_profile_penalty_sigma_ratio": 1.140671367202034,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -0.03226421453176675,
+          "sigma_h_waves_known_radius": 0.7613290604797714,
+          "bias_over_sigma": -0.04237880334087682
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 0.03226421453176675,
+          "sigma_h_waves_known_radius": 0.7613290604797714,
+          "bias_over_sigma": 0.04237880334087682
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "equal_photon_pm_split",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.922136251305649,
+      "sigma_h_waves_if_radius_known": 0.760491994924898,
+      "sigma_h_waves_if_radius_profiled": 0.760491994924898,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 1.963834546256907e-17,
+          "sigma_h_waves_known_radius": 0.760491994924898,
+          "bias_over_sigma": 2.582321128115023e-17
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -1.963834546256907e-17,
+          "sigma_h_waves_known_radius": 0.760491994924898,
+          "bias_over_sigma": -2.582321128115023e-17
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "plus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9538527485976132,
+      "sigma_h_waves_if_radius_known": 0.7493142314360085,
+      "sigma_h_waves_if_radius_profiled": 0.8494917040401921,
+      "radius_profile_penalty_sigma_ratio": 1.1336922060217653,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 0.031855598349660404,
+          "sigma_h_waves_known_radius": 0.7493142314360085,
+          "bias_over_sigma": 0.042513003241125384
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -0.031855598349660404,
+          "sigma_h_waves_known_radius": 0.7493142314360085,
+          "bias_over_sigma": -0.042513003241125384
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "minus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9538527485976132,
+      "sigma_h_waves_if_radius_known": 0.7493142314360085,
+      "sigma_h_waves_if_radius_profiled": 0.8494917040401917,
+      "radius_profile_penalty_sigma_ratio": 1.1336922060217647,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -0.03185559834966032,
+          "sigma_h_waves_known_radius": 0.7493142314360085,
+          "bias_over_sigma": -0.04251300324112527
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 0.03185559834966032,
+          "sigma_h_waves_known_radius": 0.7493142314360085,
+          "bias_over_sigma": 0.04251300324112527
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "equal_photon_pm_split",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9538527485976132,
+      "sigma_h_waves_if_radius_known": 0.7490819025486789,
+      "sigma_h_waves_if_radius_profiled": 0.7490819025486789,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 4.488137803344448e-17,
+          "sigma_h_waves_known_radius": 0.7490819025486789,
+          "bias_over_sigma": 5.991518134497699e-17
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -4.488137803344448e-17,
+          "sigma_h_waves_known_radius": 0.7490819025486789,
+          "bias_over_sigma": -5.991518134497699e-17
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "plus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9530796882272127,
+      "sigma_h_waves_if_radius_known": 0.7494286550470259,
+      "sigma_h_waves_if_radius_profiled": 0.8498679447277069,
+      "radius_profile_penalty_sigma_ratio": 1.134021149317247,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 0.0319124780180644,
+          "sigma_h_waves_known_radius": 0.7494286550470259,
+          "bias_over_sigma": 0.042582409683897024
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -0.0319124780180644,
+          "sigma_h_waves_known_radius": 0.7494286550470259,
+          "bias_over_sigma": -0.042582409683897024
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "minus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9530796882272127,
+      "sigma_h_waves_if_radius_known": 0.749428655047026,
+      "sigma_h_waves_if_radius_profiled": 0.8498679447277079,
+      "radius_profile_penalty_sigma_ratio": 1.134021149317248,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -0.03191247801806434,
+          "sigma_h_waves_known_radius": 0.749428655047026,
+          "bias_over_sigma": -0.04258240968389694
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 0.03191247801806434,
+          "sigma_h_waves_known_radius": 0.749428655047026,
+          "bias_over_sigma": 0.04258240968389694
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 0.4,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "equal_photon_pm_split",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9530796882272127,
+      "sigma_h_waves_if_radius_known": 0.7491713182454228,
+      "sigma_h_waves_if_radius_profiled": 0.7491713182454228,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 3.121075748446369e-17,
+          "sigma_h_waves_known_radius": 0.7491713182454228,
+          "bias_over_sigma": 4.1660374235308464e-17
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -3.121075748446369e-17,
+          "sigma_h_waves_known_radius": 0.7491713182454228,
+          "bias_over_sigma": -4.1660374235308464e-17
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "plus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9198736558255306,
+      "sigma_h_waves_if_radius_known": 1.0884148629425128,
+      "sigma_h_waves_if_radius_profiled": 1.3478857346040505,
+      "radius_profile_penalty_sigma_ratio": 1.2383933557835312,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 0.0657761044205669,
+          "sigma_h_waves_known_radius": 1.0884148629425128,
+          "bias_over_sigma": 0.06043293477520347
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -0.0657761044205669,
+          "sigma_h_waves_known_radius": 1.0884148629425128,
+          "bias_over_sigma": -0.06043293477520347
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "minus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9198736558255306,
+      "sigma_h_waves_if_radius_known": 1.0884148629425126,
+      "sigma_h_waves_if_radius_profiled": 1.3478857346040498,
+      "radius_profile_penalty_sigma_ratio": 1.2383933557835307,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -0.06577610442056663,
+          "sigma_h_waves_known_radius": 1.0884148629425126,
+          "bias_over_sigma": -0.06043293477520323
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 0.06577610442056663,
+          "sigma_h_waves_known_radius": 1.0884148629425126,
+          "bias_over_sigma": 0.06043293477520323
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "equal_photon_pm_split",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9198736558255306,
+      "sigma_h_waves_if_radius_known": 1.0864947434477974,
+      "sigma_h_waves_if_radius_profiled": 1.0864947434477974,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 1.4469805560069926e-16,
+          "sigma_h_waves_known_radius": 1.0864947434477974,
+          "bias_over_sigma": 1.3317879030093212e-16
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -1.4469805560069926e-16,
+          "sigma_h_waves_known_radius": 1.0864947434477974,
+          "bias_over_sigma": -1.3317879030093212e-16
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "plus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9161064789115384,
+      "sigma_h_waves_if_radius_known": 1.1078354448032632,
+      "sigma_h_waves_if_radius_profiled": 1.3794389993105363,
+      "radius_profile_penalty_sigma_ratio": 1.2451659727817304,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 0.0676383915117875,
+          "sigma_h_waves_known_radius": 1.1078354448032632,
+          "bias_over_sigma": 0.06105454725164455
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -0.0676383915117875,
+          "sigma_h_waves_known_radius": 1.1078354448032632,
+          "bias_over_sigma": -0.06105454725164455
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "minus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9161064789115384,
+      "sigma_h_waves_if_radius_known": 1.107835444803263,
+      "sigma_h_waves_if_radius_profiled": 1.3794389993105365,
+      "radius_profile_penalty_sigma_ratio": 1.2451659727817308,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -0.06763839151178755,
+          "sigma_h_waves_known_radius": 1.107835444803263,
+          "bias_over_sigma": -0.061054547251644616
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 0.06763839151178755,
+          "sigma_h_waves_known_radius": 1.107835444803263,
+          "bias_over_sigma": 0.061054547251644616
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 5,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "equal_photon_pm_split",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9161064789115384,
+      "sigma_h_waves_if_radius_known": 1.1043508558798498,
+      "sigma_h_waves_if_radius_profiled": 1.1043508558798498,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -3.306430987441151e-17,
+          "sigma_h_waves_known_radius": 1.1043508558798498,
+          "bias_over_sigma": -2.9940040973725483e-17
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 3.306430987441151e-17,
+          "sigma_h_waves_known_radius": 1.1043508558798498,
+          "bias_over_sigma": 2.9940040973725483e-17
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "plus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9528302120609777,
+      "sigma_h_waves_if_radius_known": 1.0513036063596153,
+      "sigma_h_waves_if_radius_profiled": 1.2950593619735555,
+      "radius_profile_penalty_sigma_ratio": 1.2318604769729666,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 0.06320206279492484,
+          "sigma_h_waves_known_radius": 1.0513036063596153,
+          "bias_over_sigma": 0.060117802709511066
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -0.06320206279492484,
+          "sigma_h_waves_known_radius": 1.0513036063596153,
+          "bias_over_sigma": -0.060117802709511066
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "minus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9528302120609776,
+      "sigma_h_waves_if_radius_known": 1.0513036063596153,
+      "sigma_h_waves_if_radius_profiled": 1.2950593619735546,
+      "radius_profile_penalty_sigma_ratio": 1.2318604769729657,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -0.06320206279492456,
+          "sigma_h_waves_known_radius": 1.0513036063596153,
+          "bias_over_sigma": -0.0601178027095108
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 0.06320206279492456,
+          "sigma_h_waves_known_radius": 1.0513036063596153,
+          "bias_over_sigma": 0.0601178027095108
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "readout_design": "equal_photon_pm_split",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9528302120609777,
+      "sigma_h_waves_if_radius_known": 1.0512230877446316,
+      "sigma_h_waves_if_radius_profiled": 1.0512230877446316,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 1.347671308386188e-16,
+          "sigma_h_waves_known_radius": 1.0512230877446316,
+          "bias_over_sigma": 1.2820031486157494e-16
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -1.347671308386188e-16,
+          "sigma_h_waves_known_radius": 1.0512230877446316,
+          "bias_over_sigma": -1.2820031486157494e-16
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "plus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9523865498019407,
+      "sigma_h_waves_if_radius_known": 1.0516978636008565,
+      "sigma_h_waves_if_radius_profiled": 1.2952798324616666,
+      "radius_profile_penalty_sigma_ratio": 1.2316083138429337,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": 0.06320091774592965,
+          "sigma_h_waves_known_radius": 1.0516978636008565,
+          "bias_over_sigma": 0.06009417717132099
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": -0.06320091774592965,
+          "sigma_h_waves_known_radius": 1.0516978636008565,
+          "bias_over_sigma": -0.06009417717132099
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "minus",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9523865498019407,
+      "sigma_h_waves_if_radius_known": 1.0516978636008565,
+      "sigma_h_waves_if_radius_profiled": 1.2952798324616663,
+      "radius_profile_penalty_sigma_ratio": 1.2316083138429335,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -0.06320091774592963,
+          "sigma_h_waves_known_radius": 1.0516978636008565,
+          "bias_over_sigma": -0.06009417717132098
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 0.06320091774592963,
+          "sigma_h_waves_known_radius": 1.0516978636008565,
+          "bias_over_sigma": 0.06009417717132098
+        }
+      ]
+    },
+    {
+      "radius_lambda_over_D": 1.0,
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "readout_design": "equal_photon_pm_split",
+      "equal_total_incident_photons": 1.0,
+      "captured_flux_fraction": 0.9523865498019407,
+      "sigma_h_waves_if_radius_known": 1.0516009749551556,
+      "sigma_h_waves_if_radius_profiled": 1.0516009749551556,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_wrong_radius_linear_bias": [
+        {
+          "delta_radius_lambda_over_D": -0.1,
+          "bias_h_waves": -6.021259493248957e-18,
+          "sigma_h_waves_known_radius": 1.0516009749551556,
+          "bias_over_sigma": -5.725802501757596e-18
+        },
+        {
+          "delta_radius_lambda_over_D": 0.1,
+          "bias_h_waves": 6.021259493248957e-18,
+          "sigma_h_waves_known_radius": 1.0516009749551556,
+          "bias_over_sigma": 5.725802501757596e-18
+        }
+      ]
+    }
+  ],
+  "analytic_defocus_derivative_relative_fd_error": 2.5974567847232505e-10,
+  "radius_derivative_step_refinement_equal_photon_pm_centered_radius0p4_width8": [
+    {
+      "radius_step_lambda_over_D": 0.02,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_radius_bias_h_waves_for_delta_radius_0p1": 8.071983930808854e-18
+    },
+    {
+      "radius_step_lambda_over_D": 0.005,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_radius_bias_h_waves_for_delta_radius_0p1": -4.488137803344448e-17
+    },
+    {
+      "radius_step_lambda_over_D": 0.001,
+      "radius_profile_penalty_sigma_ratio": 1.0,
+      "fixed_radius_bias_h_waves_for_delta_radius_0p1": -1.5390160148213756e-16
+    }
+  ],
+  "limitations": [
+    "Local Fisher and linear bias approximations.",
+    "Uniform disk, monochromatic, ideal Poisson detector.",
+    "No focus uncertainty, background, read noise, limb darkening or model mismatch beyond radius perturbation."
+  ],
+  "script_sha256": "589ee24bb47f5b032b2b6e6954be5e0bd3c76c3d057225e6ab27194ad84a117b"
+}

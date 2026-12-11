@@ -1,0 +1,197 @@
+{
+  "run_id": "Focus-Center-budget-run-001",
+  "protocol": "CROP-P-0001-draft",
+  "status": "reproduced",
+  "evidence_class": "geometric_and_data_budget_only",
+  "started_utc": "2026-12-11T13:14:53.457546+00:00",
+  "finished_utc": "2026-12-11T13:14:53.485037+00:00",
+  "command": [
+    "C:\\Users\\ppotepa\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "D:\\Git\\physics\\TRUTH-X\\analysis\\focus_center_budget.py"
+  ],
+  "working_directory": "D:\\Git\\physics\\TRUTH-X",
+  "python": "3.14.7",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "repository_revision": null,
+  "revision_note": "This workspace is an isolated directory; no project revision is asserted.",
+  "inputs": {
+    "focus_center_budget.py_sha256": "d1ed2e9152381efccffede550bb0bcbc5ffe0ba37af83862cfc10124d2183ae4",
+    "record_focus_center_run.py_sha256": "2860d01d02eff8184c24626e37b44dfc18a1d5fe5891740dc96d9a36d9f04013",
+    "CROP-P-0001-draft.md_sha256": "7f3f07c6cf1280d52d1a96a20c81f9ce7b53f7cd996e2e5d93184370a8894607"
+  },
+  "return_code": 0,
+  "stdout_json": {
+    "status": "geometric_and_data_budget_only",
+    "assumptions": {
+      "full_side_px": 31623,
+      "full_pixel_count": 1000014129,
+      "roi_side_px": 1440,
+      "roi_pixel_count": 2073600,
+      "bit_depth": 16,
+      "fps": 100,
+      "aperture_m": 10.0,
+      "focal_ratio": 15.0,
+      "focal_length_m": 150.0,
+      "wavelength_nm": 550.0,
+      "units": "decimal MB/GB; angles use small-angle approximation"
+    },
+    "rows": [
+      {
+        "pitch_um": 5.0,
+        "full_width_mm": 158.115,
+        "roi_width_mm": 7.200000000000001,
+        "full_fov_arcsec": 217.4237322650643,
+        "roi_fov_arcsec": 9.900710699860626,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 4.026
+      },
+      {
+        "pitch_um": 4.125,
+        "full_width_mm": 130.44487500000002,
+        "roi_width_mm": 5.940000000000001,
+        "full_fov_arcsec": 179.37457911867804,
+        "roi_fov_arcsec": 8.168086327385017,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 4.879999999999999
+      },
+      {
+        "pitch_um": 2.0,
+        "full_width_mm": 63.245999999999995,
+        "roi_width_mm": 2.88,
+        "full_fov_arcsec": 86.9694929060257,
+        "roi_fov_arcsec": 3.96028427994425,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 10.065
+      },
+      {
+        "pitch_um": 1.0,
+        "full_width_mm": 31.622999999999998,
+        "roi_width_mm": 1.44,
+        "full_fov_arcsec": 43.48474645301285,
+        "roi_fov_arcsec": 1.980142139972125,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 20.13
+      },
+      {
+        "pitch_um": 0.56,
+        "full_width_mm": 17.70888,
+        "roi_width_mm": 0.8064000000000001,
+        "full_fov_arcsec": 24.3514580136872,
+        "roi_fov_arcsec": 1.1088795983843902,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 35.94642857142857
+      },
+      {
+        "pitch_um": 0.25,
+        "full_width_mm": 7.905749999999999,
+        "roi_width_mm": 0.36,
+        "full_fov_arcsec": 10.871186613253213,
+        "roi_fov_arcsec": 0.49503553499303127,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 80.52
+      },
+      {
+        "pitch_um": 0.09999999999999999,
+        "full_width_mm": 3.1622999999999997,
+        "roi_width_mm": 0.14400000000000002,
+        "full_fov_arcsec": 4.348474645301286,
+        "roi_fov_arcsec": 0.19801421399721253,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 201.29999999999998
+      },
+      {
+        "pitch_um": 0.049999999999999996,
+        "full_width_mm": 1.5811499999999998,
+        "roi_width_mm": 0.07200000000000001,
+        "full_fov_arcsec": 2.174237322650643,
+        "roi_fov_arcsec": 0.09900710699860626,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 402.59999999999997
+      },
+      {
+        "pitch_um": 0.01,
+        "full_width_mm": 0.31623,
+        "roi_width_mm": 0.014400000000000001,
+        "full_fov_arcsec": 0.43484746453012857,
+        "roi_fov_arcsec": 0.019801421399721252,
+        "pixel_count_ratio": 482.25990017361113,
+        "full_frame_MB_decimal": 2000.028258,
+        "roi_frame_MB_decimal": 4.1472,
+        "full_rate_GB_s_decimal": 200.0028258,
+        "roi_rate_MB_s_decimal": 414.72,
+        "nyquist_pitch_um_at_550nm_f15": 4.125,
+        "airy_diameter_um_at_550nm_f15": 20.13,
+        "pixels_per_airy_diameter": 2012.9999999999998
+      }
+    ],
+    "mixed_survey_and_science_cadence": [
+      {
+        "survey_fps": 0.1,
+        "science_roi_fps": 100,
+        "aggregate_raw_rate_GB_s_decimal": 0.6143081058,
+        "reduction_vs_full_sensor_at_100fps": 325.5741278874071
+      },
+      {
+        "survey_fps": 1.0,
+        "science_roi_fps": 100,
+        "aggregate_raw_rate_GB_s_decimal": 2.410601058,
+        "reduction_vs_full_sensor_at_100fps": 82.96803203344483
+      },
+      {
+        "survey_fps": 10.0,
+        "science_roi_fps": 100,
+        "aggregate_raw_rate_GB_s_decimal": 20.37353058,
+        "reduction_vs_full_sensor_at_100fps": 9.816797585212646
+      }
+    ]
+  },
+  "stderr": ""
+}

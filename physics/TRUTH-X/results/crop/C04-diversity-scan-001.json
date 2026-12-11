@@ -1,0 +1,6187 @@
+{
+  "status": "simulated_balanced_defocus_sweep",
+  "rows": [
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9173670351181412,
+      "info": 1.1695703416600775e-32
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9182377113729595,
+      "info": 2.4349144917520774e-31
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9171238340511212,
+      "info": 2.4778805752460433e-31
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9172328022564822,
+      "info": 0.11822516981852561
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.918099507088144,
+      "info": 0.17817146867123837
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9169704824758645,
+      "info": 0.1287110151374173
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9168282621155827,
+      "info": 0.4507944134681602
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9176828922266406,
+      "info": 0.6531825426035943
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.916508300835771,
+      "info": 0.4858610464383914
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9161479156547704,
+      "info": 0.941598735250094
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9169818917836927,
+      "info": 1.2942151817256538
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9157309462241291,
+      "info": 1.0009685470969114
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9151826829811777,
+      "info": 1.5226889388667626
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9159866504256772,
+      "info": 1.9797020260323175
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9146279726848489,
+      "info": 1.5949063461087525
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9139200302426574,
+      "info": 2.133359620335487
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9146835856741392,
+      "info": 2.633691782030659
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9131850175733678,
+      "info": 2.2033984289513526
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9123441455429653,
+      "info": 2.7290586967927046
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9130555997232432,
+      "info": 3.2207127131588758
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9113840585487375,
+      "info": 2.7839814761097834
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9104361621537886,
+      "info": 3.281929354308301
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9110823472844503,
+      "info": 3.729642858123756
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9092037373539239,
+      "info": 3.3130675450340026
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9081744268191123,
+      "info": 3.7774134150015066
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9087405561559373,
+      "info": 4.161343453539597
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9066197455424762,
+      "info": 3.780255169328569
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.905534810479262,
+      "info": 4.210093260723142
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9060043965537024,
+      "info": 4.521721622410743
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9036052663830849,
+      "info": 4.183290808337197
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9024910582877829,
+      "info": 4.580193564444605
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9028458946238542,
+      "info": 4.818351071472957
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9001314663329433,
+      "info": 4.524503999240185
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8990151753573844,
+      "info": 4.891081584881347
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.899235384988302,
+      "info": 5.058960598918017
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8961680287287287,
+      "info": 4.808540379468005
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8950778442551587,
+      "info": 5.147647020880599
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8951419966655841,
+      "info": 5.250812608360674
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8916837217113947,
+      "info": 5.041009817190642
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8906488698760793,
+      "info": 5.355324588366043
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8905341662610579,
+      "info": 5.400485029490619
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.886646991887124,
+      "info": 5.227720578431479
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8856976469616736,
+      "info": 5.519541826017029
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8853801719417672,
+      "info": 5.513829756715213
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8810265748392501,
+      "info": 5.374269574331159
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8801936452022175,
+      "info": 5.645430497478365
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8796486814060079,
+      "info": 5.596004585296712
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8747921133502938,
+      "info": 5.485841085986763
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8741069065705848,
+      "info": 5.737693188011313
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8733093068302894,
+      "info": 5.651532138637047
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8679147740730921,
+      "info": 5.567123213780341
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8674085492887953,
+      "info": 5.800556719124228
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8663331596306623,
+      "info": 5.684364751782356
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8603678534068246,
+      "info": 5.622287738927944
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8600712726293154,
+      "info": 5.8377710350306655
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8586933978140503,
+      "info": 5.697945867854186
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8521273634871128,
+      "info": 5.655001620543468
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8520698566070593,
+      "info": 5.852629380453768
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8503657587202482,
+      "info": 5.695263891143713
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.843172589486612,
+      "info": 5.668451991551187
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8433816505295593,
+      "info": 5.8479960530653825
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8413290700676845,
+      "info": 5.678896974272232
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8334866098391275,
+      "info": 5.665374626285632
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8339870443462656,
+      "info": 5.826334189418637
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8315657324159595,
+      "info": 5.651048359455274
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8230567715396568,
+      "info": 5.648080574033326
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.82386991677736,
+      "info": 5.789729571895594
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8210621664446602,
+      "info": 5.613572291829009
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8118751133265816,
+      "info": 5.6184783181104
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8130180543112543,
+      "info": 5.739908375997257
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8098092188190604,
+      "info": 5.567990458401051
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7999387303104012,
+      "info": 5.578090247621516
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8014235353407263,
+      "info": 5.678247762850164
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7978025208660554,
+      "info": 5.515498479900619
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7872500744643225,
+      "info": 5.528062918590807
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7890830739623423,
+      "info": 5.605778664936786
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7850427948139852,
+      "info": 5.456961177048298
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.773817186322719,
+      "info": 5.469170839551301
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7759983182933043,
+      "info": 5.523180287054739
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7715361029527759,
+      "info": 5.392894017349643
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7596538542298226,
+      "info": 5.401813540965912
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7621760985639985,
+      "info": 5.430765993361198
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7572940357399245,
+      "info": 5.323426043876589
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7447796985279427,
+      "info": 5.326005627142618
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.747628620722009,
+      "info": 5.328460710186343
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7423338356061459,
+      "info": 5.248236179810821
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.72922017915625,
+      "info": 5.241359525426794
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7323736018316483,
+      "info": 5.2157713627931654
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7266784539938997,
+      "info": 5.1664491917028075
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7130065262314792,
+      "info": 5.1470610011456275
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7164343441683304,
+      "info": 5.09175544125784
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7103565399835838,
+      "info": 5.076468262562147
+    },
+    {
+      "side": 9,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.6961755942843634,
+      "info": 5.041838718103741
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9173893284178577,
+      "info": 8.259868908316342e-33
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.918208571936915,
+      "info": 5.827044716056066e-32
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9170423053932462,
+      "info": 7.002278720555672e-32
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9172550499041449,
+      "info": 0.11662385205877596
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9180702157189535,
+      "info": 0.17269453690740727
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9168885787198894,
+      "info": 0.1262928808062456
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9168503697682432,
+      "info": 0.4448837598025181
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9176531451494273,
+      "info": 0.6352955513370822
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9164252772692083,
+      "info": 0.4773500046457619
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9161697799484457,
+      "info": 0.9298613502010111
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9169513855295852,
+      "info": 1.2641774211352126
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9156460745114318,
+      "info": 0.9851317294571764
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9152041858328347,
+      "info": 1.5048927999915418
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9159550821406428,
+      "info": 1.9416821462025697
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9145405515390721,
+      "info": 1.572508135982758
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9139410336182618,
+      "info": 2.110207450654052
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9146506535814779,
+      "info": 2.5920094822351296
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.913094383061961,
+      "info": 2.1760909558145993
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9123644868623002,
+      "info": 2.701716273030388
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9130210037941238,
+      "info": 3.178368241278328
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9112895938942273,
+      "info": 2.753481326659605
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9104556504874598,
+      "info": 3.2516492889177226
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9110457901640093,
+      "info": 3.6883359416312196
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9091048820972444,
+      "info": 3.2807952062676446
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9081928400140771,
+      "info": 3.7453161318968893
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9087017443839371,
+      "info": 4.121895191856261
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9065160039455086,
+      "info": 3.7472635662738703
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.905551893326799,
+      "info": 4.177078432472294
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9059630421087833,
+      "info": 4.484445420336652
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.903496214957491,
+      "info": 4.150311769414146
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9025065218225389,
+      "info": 4.54693163159112
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9028017168092577,
+      "info": 4.78329094477582
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9000167603944492,
+      "info": 4.492022403141548
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8990286973485768,
+      "info": 4.8580432495727734
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8991881126649008,
+      "info": 5.026026543461473
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8960474078894674,
+      "info": 4.776861814612014
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8950890709217841,
+      "info": 5.11514450133353
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8950913708254075,
+      "info": 5.2198531863843955
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8915570142375617,
+      "info": 5.010313351309484
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8906574188277374,
+      "info": 5.323551462637471
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8904799429216024,
+      "info": 5.371325139019174
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8865141178648385,
+      "info": 5.198097384513001
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8857031113360483,
+      "info": 5.488606363071919
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8853221253285668,
+      "info": 5.486289854797902
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8808875481079078,
+      "info": 5.34575042675928
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8801955989400513,
+      "info": 5.615381512963618
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8795866073785289,
+      "info": 5.569910158716234
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8746470421796375,
+      "info": 5.4584156905761025
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.874104910739815,
+      "info": 5.708539211922666
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8732430264945735,
+      "info": 5.626718032603066
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8677638605774495,
+      "info": 5.540753715622045
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8674021593420665,
+      "info": 5.772279782095479
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8662625230715678,
+      "info": 5.66067675536103
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.860211391707251,
+      "info": 5.596918126418467
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8600600464539618,
+      "info": 5.810336358162366
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8586182878707338,
+      "info": 5.6752408105455245
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8519657366492654,
+      "info": 5.630564248894071
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8520533632044464,
+      "info": 5.825992043670971
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.850286094720972,
+      "info": 5.6734089134953685
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8430062652788458,
+      "info": 5.644872087828022
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8433594791419072,
+      "info": 5.822105477872484
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.841244811434345,
+      "info": 5.657768325011687
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8333161353712971,
+      "info": 5.642573382697938
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8339588138341721,
+      "info": 5.801137063877413
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8314768820451042,
+      "info": 5.630529903615869
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8228827668582189,
+      "info": 5.625977258182079
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8238352850405971,
+      "info": 5.765171684418235
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8209687737703452,
+      "info": 5.5935538187092515
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8116982640555978,
+      "info": 5.596991705989151
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8129767275392561,
+      "info": 5.715935708664272
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8097113824637872,
+      "info": 5.548365819464903
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7997597794407504,
+      "info": 5.557139601610292
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8013752768777213,
+      "info": 5.654807118478951
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7977003907892513,
+      "info": 5.496163546814152
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7870698134046732,
+      "info": 5.507568678023135
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7890277125753699,
+      "info": 5.582818060026309
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7849365738730557,
+      "info": 5.4378115800864855
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7736364453354171,
+      "info": 5.449055159193352
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7759357556393581,
+      "info": 5.500649333109108
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7714260477995707,
+      "info": 5.373822601668378
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7594734923827033,
+      "info": 5.382000799616017
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7621063156651381,
+      "info": 5.408616513760767
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7571804569854229,
+      "info": 5.304319969852118
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.744600593299059,
+      "info": 5.306423033873841
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7475516832742186,
+      "info": 5.306647903251398
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7422170971980893,
+      "info": 5.228973611094984
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7290432158325452,
+      "info": 5.221937976230997
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7322896641941994,
+      "info": 5.194255925893643
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7265589717657627,
+      "info": 5.146895608400412
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7128325872444771,
+      "info": 5.127736386073416
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7163436519049716,
+      "info": 5.070507196561654
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7102347793484154,
+      "info": 5.056472729006097
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.696005548625971,
+      "info": 5.022553945718081
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9253832868224282,
+      "info": 3.292989472664199e-32
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9257828389769475,
+      "info": 1.4616722141540376e-31
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9255664254268002,
+      "info": 2.169235494117545e-31
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9252869026697358,
+      "info": 0.18034095527536173
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9256804324302998,
+      "info": 0.11905497346714376
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.925452866696408,
+      "info": 0.1678917288985065
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9249966638787457,
+      "info": 0.6618089896948595
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9253719296375587,
+      "info": 0.4541304105470012
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9251105739309354,
+      "info": 0.6212333509279605
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9245093147715966,
+      "info": 1.3134391471353637
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9248534913242153,
+      "info": 0.9491639211506857
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9245347194801071,
+      "info": 1.2451908152812918
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9238194405145412,
+      "info": 2.013440036553073
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9241187527030117,
+      "info": 1.5362719791332433
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9237173305981351,
+      "info": 1.925872742790298
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9229194848460632,
+      "info": 2.6855784333305164
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.923158874675193,
+      "info": 2.154817532871084
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9226473986219488,
+      "info": 2.5860986153428365
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.921799776434314,
+      "info": 3.2940547625416485
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9219626158875938,
+      "info": 2.7602997735592085
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9213110301705848,
+      "info": 3.1862181755156964
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9204485653325075,
+      "info": 3.8273759202078064
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9205164259830463,
+      "info": 3.3248758025604666
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9196916387329527,
+      "info": 3.7116405767485032
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9188520713234426,
+      "info": 4.285985022587794
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.918804560425303,
+      "info": 3.8339462163522167
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9177701745693342,
+      "info": 4.161237823489371
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9169945461976031,
+      "info": 4.6753192400176715
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9168092172860486,
+      "info": 4.281984342402227
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9155253904285955,
+      "info": 4.540034011912061
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9148583521818444,
+      "info": 5.002428691886513
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9145106963447943,
+      "info": 4.669032028805183
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9129341401820384,
+      "info": 4.855318090986744
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9124240588181982,
+      "info": 5.274468403301843
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9118875807679862,
+      "info": 4.998201179229505
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9099717071000737,
+      "info": 5.114776009597761
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9096705605779184,
+      "info": 5.498085812081185
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9089169414985337,
+      "info": 5.274061312777292
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9066121581531665,
+      "info": 5.325672130088309
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9065752173803744,
+      "info": 5.679216275434429
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.905574564299812,
+      "info": 5.501674777974406
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9028287204074739,
+      "info": 5.49454129039819
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9031140199683508,
+      "info": 5.823058171504749
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9018351991594209,
+      "info": 5.686060232991382
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8985941753117066,
+      "info": 5.627118240047963
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8992617817721955,
+      "info": 5.934122985759947
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8976728314696732,
+      "info": 5.831920922052297
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8938812664382972,
+      "info": 5.728371166287369
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8949923584794576,
+      "info": 6.016312494113708
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8930609740678537,
+      "info": 5.943527842516123
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.888663116051945,
+      "info": 5.802575432691412
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8902788960212892,
+      "info": 6.073000948772569
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8879729788452677,
+      "info": 6.024688374332747
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8829136457348011,
+      "info": 5.853397331897013
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8850941071018582,
+      "info": 6.107112093929952
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8823823662271514,
+      "info": 6.078758414322685
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8766079962023826,
+      "info": 5.883973979637491
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8794105757445781,
+      "info": 6.121186504605138
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8762631703942018,
+      "info": 6.108673578410862
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.869722941399763,
+      "info": 5.896983431650507
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8732010886237247,
+      "info": 6.117437484628265
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8695902976706703,
+      "info": 6.116985743463443
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8622372919753652,
+      "info": 5.894702960350744
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8664389912083129,
+      "info": 6.0977950444924085
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8623398950544845,
+      "info": 6.105897518531227
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8541322832908931,
+      "info": 5.87905521268321
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8590985659849263,
+      "info": 6.063937966882872
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8544897254233754,
+      "info": 6.077290828168693
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8453919432412655,
+      "info": 5.851642657780533
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.851155429266551,
+      "info": 6.01731395616572
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8460195455296367,
+      "info": 6.032747735042128
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8360034353279412,
+      "info": 5.813770790246297
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8425869423550253,
+      "info": 5.959147473032492
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8369114825072432,
+      "info": 5.973562599002278
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8259573726522695,
+      "info": 5.766460189712151
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8333726321253626,
+      "info": 5.890434070141258
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8271504042708875,
+      "info": 5.90074508585736
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.81524809877137,
+      "info": 5.710446802614765
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8234946154604965,
+      "info": 5.811918745771566
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8167242788987866,
+      "info": 5.815013685136338
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8038739316857474,
+      "info": 5.646168639853302
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8129380214037353,
+      "info": 5.724053744486642
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.805624517871049,
+      "info": 5.716779521822475
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7918373676030402,
+      "info": 5.573735275033663
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8016914044309531,
+      "info": 5.626927844303538
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7938462978928958,
+      "info": 5.6061206896989475
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7791452415428007,
+      "info": 5.492873703436533
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7897471418911528,
+      "info": 5.520153578940742
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7813888559759306,
+      "info": 5.482748713376048
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7658088423093647,
+      "info": 5.402839631016074
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.777101808436269,
+      "info": 5.40268953275086
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7682557524880199,
+      "info": 5.3459723200916756
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7518439798591878,
+      "info": 5.302276052570104
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9253923063295343,
+      "info": 1.2207537785766049e-32
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9257768210349053,
+      "info": 8.76320289512573e-32
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9255332975663139,
+      "info": 9.147541896990718e-32
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.92529582268726,
+      "info": 0.17482513013888393
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9256743418061077,
+      "info": 0.11745299917141365
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9254196509615557,
+      "info": 0.16347420795744438
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9250052821908127,
+      "info": 0.6437724728927903
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9253656187716195,
+      "info": 0.44821734382897993
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.925077094899698,
+      "info": 0.6063219515518605
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9245174195649285,
+      "info": 1.2830856343966217
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9248468061500141,
+      "info": 0.9374218669135013
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9245008027217474,
+      "info": 1.2190666565527266
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9238268043531858,
+      "info": 1.9749039322627346
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9241115285704382,
+      "info": 1.5184692950571634
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9236828033707657,
+      "info": 1.891406585813145
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9229258591959554,
+      "info": 2.643166390619962
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9231509326589348,
+      "info": 2.1316583282149715
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.922612090623682,
+      "info": 2.546979397607583
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9218048869385119,
+      "info": 3.250771250837862
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9219537596211047,
+      "info": 2.7329521775450947
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9212747743627863,
+      "info": 3.1454293645843534
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9204521080193698,
+      "info": 3.784936680960485
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9205064391454598,
+      "info": 3.2945955585095046
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9196542722512734,
+      "info": 3.671127942992051
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9188537099068546,
+      "info": 4.245233718767756
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9187932049922637,
+      "info": 3.8018573634592827
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9177315397347007,
+      "info": 4.122094636780069
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9169939106011538,
+      "info": 4.636594300231457
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.916796232636195,
+      "info": 4.248990306811824
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9154853358662344,
+      "info": 4.502781624899533
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9148550383882146,
+      "info": 4.965798896600449
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9144957992919426,
+      "info": 4.6358067982486215
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9128925220520464,
+      "info": 4.820133083678026
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9124176301116242,
+      "info": 5.239866730102459
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.911870466565462,
+      "info": 4.965218496876522
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9099283904381128,
+      "info": 5.081642219282544
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9096605502122325,
+      "info": 5.465381381897163
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9088972858370904,
+      "info": 5.2416357046961615
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9065670183147186,
+      "info": 5.294473686184626
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.906561132668573,
+      "info": 5.648252057823557
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9055520262947669,
+      "info": 5.470001253957351
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9027816446038557,
+      "info": 5.465116630478999
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9030953477527525,
+      "info": 5.7936704715587615
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9018094252965893,
+      "info": 5.655247556045808
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8985450642208883,
+      "info": 5.599290221273006
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8992379951978793,
+      "info": 5.9061513278205915
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8976434604540175,
+      "info": 5.802017471822188
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.893830035868597,
+      "info": 5.7019631048307895
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8949629249586221,
+      "info": 5.989604395092287
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8930276424940676,
+      "info": 5.914540843045377
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8886096986320705,
+      "info": 5.77741905593524
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8902432862433076,
+      "info": 6.047413908746405
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8879353275863782,
+      "info": 5.996597775492843
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8828579925995905,
+      "info": 5.82933616536011
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8850518049138363,
+      "info": 6.082514020607219
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.88234004741616,
+      "info": 6.051526696436387
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.876550078640071,
+      "info": 5.8608642010444445
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8793610887009069,
+      "info": 6.097455219119992
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8762158548553364,
+      "info": 6.082252543007202
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8696627524238295,
+      "info": 5.874693347580844
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8731439589810538,
+      "info": 6.094459659983224
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8695376826413985,
+      "info": 6.091321117571379
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8621748477820405,
+      "info": 5.873111751048104
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8663738071250956,
+      "info": 6.075464768452703
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.862281712027444,
+      "info": 6.0809319950759795
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8540676245623455,
+      "info": 5.858051295357645
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8590249726726669,
+      "info": 6.042155030070483
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.854425747929103,
+      "info": 6.0529660062967015
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8453251362543805,
+      "info": 5.8311218471375
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8510731398333949,
+      "info": 5.995981909400213
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8459495966766654,
+      "info": 6.009005310055306
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.835934572829498,
+      "info": 5.793634333820986
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8424957480816148,
+      "info": 5.938171458497742
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.836835442095912,
+      "info": 5.950345076165205
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8258865744632254,
+      "info": 5.746612694250123
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8332724119179836,
+      "info": 5.869718400502126
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8270682153011184,
+      "info": 5.8779962507896375
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8151755120858619,
+      "info": 5.6907940292840316
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8233853442374344,
+      "info": 5.791364181614841
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8166359533001221,
+      "info": 5.792679054070025
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.8037997310342937,
+      "info": 5.626615122758736
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.8128197771872397,
+      "info": 5.703554407900587
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.8055301412952208,
+      "info": 5.694807019640953
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7917617544541985,
+      "info": 5.554181709894191
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.801564373939005,
+      "info": 5.606367722487948
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.793746033424956,
+      "info": 5.584461867006689
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7790684435231583,
+      "info": 5.473214073727035
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.7896116244498846,
+      "info": 5.499402664113197
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7812829466391691,
+      "info": 5.461360917874036
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7657311120280619,
+      "info": 5.382958122916647
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.77695821806492,
+      "info": 5.3815999353287305
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.7681445224401723,
+      "info": 5.324822363096077
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.7517655933301347,
+      "info": 5.2820440453973925
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9548833583937852,
+      "info": 2.794824224744139e-32
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9542657412768278,
+      "info": 2.8469277829604905e-31
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9533041201171308,
+      "info": 3.095066132244723e-31
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9548600331031798,
+      "info": 0.18175037498939653
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9542417194431709,
+      "info": 0.12071619707745691
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9532785827736383,
+      "info": 0.1705879784098082
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9547899217968696,
+      "info": 0.6674625270745403
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9541695127638844,
+      "info": 0.4608035778828667
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.953201813757119,
+      "info": 0.6320125758033864
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9546726167603858,
+      "info": 1.3262184082717787
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9540486962821771,
+      "info": 0.9642807376363665
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9530733406036558,
+      "info": 1.2694211549875034
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9545074337650924,
+      "info": 2.036302387431804
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9538785569997676,
+      "info": 1.563386744702105
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9528923708680902,
+      "info": 1.9688867501136855
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9542934050081242,
+      "info": 2.721581653100923
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9536580867810573,
+      "info": 2.1976315791932906
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9526577846655493,
+      "info": 2.6531685228967032
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.954029269225311,
+      "info": 3.3463750382084023
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9533859724413168,
+      "info": 2.822664640822233
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9523681243302515,
+      "info": 3.282520065362863
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9537134589822829,
+      "info": 3.8993165773627503
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9530605830483483,
+      "info": 3.410773650147437
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9520215812962333,
+      "info": 3.842205613721451
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9533440851618072,
+      "info": 4.3809737316796875
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9526799544853575,
+      "info": 3.9474487549686574
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9516159803399312,
+      "info": 4.330891159157271
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9529189186861559,
+      "info": 4.796892255307332
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9522417713478893,
+      "info": 4.42719404112197
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9511487613636009,
+      "info": 4.753324376833749
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9524353695431031,
+      "info": 5.154201789122543
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9517433462805827,
+      "info": 4.850010990595896
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9506169589416208,
+      "info": 5.116442660959687
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9518904632237524,
+      "info": 5.4600953258774245
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9511815969008104,
+      "info": 5.218893626169414
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9500171798991394,
+      "info": 5.427505571858746
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9512808147301313,
+      "info": 5.721205980610525
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9505530205062237,
+      "info": 5.538215131237364
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9493455792440961,
+      "info": 5.693281070663673
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9506026003703388,
+      "info": 5.943394119662597
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9498536668216911,
+      "info": 5.81276636369091
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.948597834829094,
+      "info": 5.919745871989027
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9498515276284565,
+      "info": 6.131716676345919
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9490791091075955,
+      "info": 6.0472253802601905
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9477691211783101,
+      "info": 6.11202542988415
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9490228034744576,
+      "info": 6.290473969296837
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9482244140249391,
+      "info": 6.245893111247314
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9468540829756793,
+      "info": 6.274439175932203
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.948111101564648,
+      "info": 6.423285870859594
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9472841107319421,
+      "info": 6.4125842450783015
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9458468087728504,
+      "info": 6.41058628424968
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9471105288738213,
+      "info": 6.5331748990835905
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9462521597700326,
+      "info": 6.5506033005205
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9447408055374718,
+      "info": 6.523441201401933
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9460145923942223,
+      "info": 6.6226457554172065
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9451219223823093,
+      "info": 6.662763734438229
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9435289747225957,
+      "info": 6.6154447579231395
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9448161666309807,
+      "info": 6.6937565761513556
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9438861309923544,
+      "info": 6.751425740153697
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9422035905945977,
+      "info": 6.688584823498066
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9435074627161304,
+      "info": 6.748179999217024
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9425368616531018,
+      "info": 6.818539255663961
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9407562816080282,
+      "info": 6.74446444389518
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.942080000050629,
+      "info": 6.78725350514795
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9410655093515397,
+      "info": 6.865685061138051
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9391780156592237,
+      "info": 6.784357239824506
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9405245814628043,
+      "info": 6.812019017942185
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9394627671225106,
+      "info": 6.894110399913733
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9374590900842177,
+      "info": 6.809250544528344
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9388312729391737,
+      "info": 6.823251745821201
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9377186099808209,
+      "info": 6.9047574191655725
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9355891272884396,
+      "info": 6.819876792835044
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9369893890364294,
+      "info": 6.82147782532797
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9358222847224492,
+      "info": 6.898283598598437
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.933557076903937,
+      "info": 6.816733273211582
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9349874851185509,
+      "info": 6.806979508208459
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9337623066701192,
+      "info": 6.875073658613199
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9313512253625117,
+      "info": 6.800089581193193
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9328133575776428,
+      "info": 6.779785285737629
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9315264644433552,
+      "info": 6.835242508243639
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9289592137486595,
+      "info": 6.769980907350639
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9304540531887096,
+      "info": 6.739640211517169
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9291018338161524,
+      "info": 6.7786288613221135
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9263680647531338,
+      "info": 6.726183460566169
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9278958887150326,
+      "info": 6.685948253963372
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9264748016847226,
+      "info": 6.704779553469151
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9235642194853033,
+      "info": 6.668165489824037
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9251244818204438,
+      "info": 6.617672886282584
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9236311011020033,
+      "info": 6.6129259494109585
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9205335848195536,
+      "info": 6.595002873359188
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9221247942564631,
+      "info": 6.533172786918238
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9205558582438272,
+      "info": 6.501957393940909
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9172615918475309,
+      "info": 6.5052410378747485
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9548729010856913,
+      "info": 1.3253747859559481e-32
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9542606190188168,
+      "info": 1.5967693388658839e-31
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.0,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9533067001315718,
+      "info": 1.6486511909772681e-31
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9548495652850991,
+      "info": 0.17622658732138172
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9542365851739139,
+      "info": 0.11911004459825117
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.025,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9532811516882727,
+      "info": 0.16614156445194217
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9547794223711914,
+      "info": 0.6493952256509647
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9541643423177237,
+      "info": 0.4548743211648858
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.05,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9532043491618838,
+      "info": 0.6169889816941869
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9546620643965675,
+      "info": 1.295799441510009
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9540434650630156,
+      "info": 0.9525041360268603
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.07500000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9530758194544753,
+      "info": 1.2430564039217968
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9544968067443622,
+      "info": 1.9976587675460982
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9538732396910667,
+      "info": 1.545527039976365
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.1,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9528947690555085,
+      "info": 1.9340196430820622
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9542826810683311,
+      "info": 2.6790178423256354
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.953652657051649,
+      "info": 2.1743914133933457
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.125,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.952660076570998,
+      "info": 2.6134704054287523
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9540184254063082,
+      "info": 3.302898528517055
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9533804026460866,
+      "info": 2.795213382796713
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.15000000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9523702823663465,
+      "info": 3.240970161707695
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9537024714725388,
+      "info": 3.8566507212810084
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9530548439235595,
+      "info": 3.3803707090733393
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.17500000000000002,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9520235754287634,
+      "info": 3.8007563305146794
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9533329291473165,
+      "info": 4.339973308737878
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9526740148392433,
+      "info": 3.9152237123139644
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.2,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9516177775907952,
+      "info": 4.290650218014379
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9529075682031567,
+      "info": 4.7579089799206296
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9522355977481476,
+      "info": 4.394057019452505
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.225,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9511503252957572,
+      "info": 4.714832387821634
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9524237973365821,
+      "info": 5.117318496178077
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9517369027414986,
+      "info": 4.816643036187737
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.25,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9506182491291422,
+      "info": 5.079897686681866
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9518786406142066,
+      "info": 5.425258500699725
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9511748445738881,
+      "info": 5.185775132585184
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.275,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9500181513875892,
+      "info": 5.392913154078292
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.951268711491549,
+      "info": 5.688296578841469
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9505459173793808,
+      "info": 5.505666188062892
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.30000000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9493461820086231,
+      "info": 5.660545841963277
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9505901846228408,
+      "info": 5.912264395108653
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.949846167433221,
+      "info": 5.7809859146545275
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.325,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9485980132398157,
+      "info": 5.888724657703083
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9498387657494541,
+      "info": 6.102209062590262
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9490711642821783,
+      "info": 6.0163241069142614
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.35000000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9477688134846013,
+      "info": 6.082556856293036
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9490096600325718,
+      "info": 6.262430625312138
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9482159706399532,
+      "info": 6.215919069663477
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.375,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9468532208228764,
+      "info": 6.246359517706174
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9480975392809036,
+      "info": 6.396553358874276
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9472751115231413,
+      "info": 6.383542015369417
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.4,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.945845316766518,
+      "info": 6.383737447180298
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9470965086148251,
+      "info": 6.5076062862151804
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9462425431862721,
+      "info": 6.522467920535643
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.42500000000000004,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9447386008716975,
+      "info": 6.4976742891055075
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9460000732021059,
+      "info": 6.598101314620262
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9451116224994023,
+      "info": 6.635490665959592
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.45,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9435259668897249,
+      "info": 6.590621197661083
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9448011057948242,
+      "info": 6.670103693118324
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9438750774962743,
+      "info": 6.724957908838637
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.47500000000000003,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9421996811943312,
+      "info": 6.664576163916089
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9434918158893824,
+      "info": 6.725292599264562
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9425249799025897,
+      "info": 6.792811971490932
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.5,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9407513642738412,
+      "info": 6.721151439944592
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9420637214186887,
+      "info": 6.765011159815165
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9410527205297432,
+      "info": 6.8406294229924365
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.525,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9391719761195938,
+      "info": 6.761628554635074
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9405076239644363,
+      "info": 6.790305805548352
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9394489884865067,
+      "info": 6.869655631096489
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.55,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9374518063751436,
+      "info": 6.787001233691105
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9388135885447589,
+      "info": 6.80195488863856
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9377037552168135,
+      "info": 6.880832468264617
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.5750000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9355804701322001,
+      "info": 6.798006640547138
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9369709290852655,
+      "info": 6.800486090785685
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9358062644130465,
+      "info": 6.874818266387512
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.6000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9335469102669636,
+      "info": 6.795144991832921
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9349682007164636,
+      "info": 6.7861813343573445
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.933745028878424,
+      "info": 6.851999471585892
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.625,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9313394072026717,
+      "info": 6.778686849473367
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9327932000551076,
+      "info": 6.759066569890327
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9315078354166515,
+      "info": 6.812493551350366
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.65,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9289455969591893,
+      "info": 6.748666200562762
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9304329746184972,
+      "info": 6.718881690238091
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9290817588097874,
+      "info": 6.756142808452104
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.675,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9263524983069713,
+      "info": 6.704855618918411
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9278738424871216,
+      "info": 6.6650224200951484
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9264531859043834,
+      "info": 6.682499198869607
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.7000000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9235465497797148,
+      "info": 6.646716992397482
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9251014232706024,
+      "info": 6.596440482313805
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9236078507600337,
+      "info": 6.590801648576437
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.7250000000000001,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.920513657216788,
+      "info": 6.573316869151365
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0,
+        0
+      ],
+      "capture": 0.9221006813435235,
+      "info": 6.511479205903944
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.5,
+        0.5
+      ],
+      "capture": 0.9205308817225624,
+      "info": 6.479950949388712
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "diversity_waves": 0.75,
+      "offset": [
+        0.875,
+        0.875
+      ],
+      "capture": 0.9172392524028613,
+      "info": 6.483188421102121
+    }
+  ],
+  "peaks": [
+    {
+      "side": 9,
+      "sampling": 4,
+      "info": 5.668451991551187,
+      "diversity_waves": 0.47500000000000003
+    },
+    {
+      "side": 9,
+      "sampling": 8,
+      "info": 5.644872087828022,
+      "diversity_waves": 0.47500000000000003
+    },
+    {
+      "side": 10,
+      "sampling": 4,
+      "info": 5.896983431650507,
+      "diversity_waves": 0.47500000000000003
+    },
+    {
+      "side": 10,
+      "sampling": 8,
+      "info": 5.874693347580844,
+      "diversity_waves": 0.47500000000000003
+    },
+    {
+      "side": 16,
+      "sampling": 4,
+      "info": 6.819876792835044,
+      "diversity_waves": 0.5750000000000001
+    },
+    {
+      "side": 16,
+      "sampling": 8,
+      "info": 6.798006640547138,
+      "diversity_waves": 0.5750000000000001
+    }
+  ],
+  "model": "known focus; monochromatic ideal point source; zero residual curvature; equal photons in opposite diversity images; shared pointing and brightness",
+  "script_sha256": "e9141e64384f1f40a9e376526fbdc84acb5d5f7536f9c37e77cb27fdd03ab779",
+  "dependencies_sha256": {
+    "crop_roi_fourier.py": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87",
+    "crop_roi_spectral_reference.py": "4ecd2c5a24f0d082fcffd199e3a1211bf09dc9b07258d7851946af5af15b0b31"
+  }
+}

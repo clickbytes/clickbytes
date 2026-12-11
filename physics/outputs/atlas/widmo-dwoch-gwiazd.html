@@ -1,0 +1,69 @@
+<section id="atlas-oi-dwa-punkty" lang="pl" aria-labelledby="atlas-oi-title">
+  <style>
+    #atlas-oi-dwa-punkty { display: grid; gap: calc(var(--font-size-base) * .75); }
+    #atlas-oi-dwa-punkty .pole { position: relative; aspect-ratio: 4 / 1; background: var(--muted); border: 1px solid var(--border); }
+    #atlas-oi-dwa-punkty .pole svg { display: block; width: 100%; height: 100%; }
+    #atlas-oi-dwa-punkty .pole span { position: absolute; color: var(--foreground); white-space: nowrap; }
+    #atlas-oi-dwa-punkty .daleko { left: 50%; top: 50%; transform: translate(-50%, calc(-100% - var(--font-size-base))); }
+    #atlas-oi-dwa-punkty .blisko { right: 2%; bottom: 25.4%; transform: translateY(calc(-1 * var(--font-size-base))); }
+    #atlas-oi-dwa-punkty .sterowanie { display: grid; gap: calc(var(--font-size-base) * .25); }
+    #atlas-oi-dwa-punkty .odczyt { display: flex; flex-wrap: wrap; column-gap: var(--font-size-base); justify-content: space-between; }
+  </style>
+  <h2 id="atlas-oi-title">Dwie gwiazdy w jednym celowniku</h2>
+  <div class="pole" role="img" aria-label="Model pola 8 na 2 stopnie. Dalsza gwiazda pośrodku, bliższa na prawo i poniżej. Jasność punktów zależy od wybranej długości fali.">
+    <svg viewBox="0 0 400 100" aria-hidden="true">
+      <defs>
+        <radialGradient id="atlas-oi-plamka">
+          <stop offset="0" stop-color="var(--foreground)"/>
+          <stop offset=".26" stop-color="var(--foreground)" stop-opacity=".85"/>
+          <stop offset="1" stop-color="var(--foreground)" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <g fill="url(#atlas-oi-plamka)">
+        <circle data-far cx="200" cy="50" r="8" opacity=".684"/>
+        <circle data-near cx="364.4" cy="75.4" r="8"/>
+      </g>
+    </svg>
+    <span class="daleko text-small">260 lat świetlnych</span>
+    <span class="blisko text-small">90 lat świetlnych</span>
+  </div>
+  <div class="sterowanie">
+    <div class="odczyt"><label for="atlas-oi-wave">Długość fali</label><output class="tabular-nums" for="atlas-oi-wave" data-wave>130,21085 nm</output></div>
+    <input class="form-range" id="atlas-oi-wave" type="range" min="0" max="29" value="0" step="1" aria-valuetext="130,21085 nanometra">
+  </div>
+  <div class="odczyt"><span>Światło z całego pola względem poziomu poza linią</span><output class="tabular-nums" for="atlas-oi-wave" data-total aria-live="polite">100,0%</output></div>
+</section>
+<script>
+(() => {
+  const root = document.getElementById("atlas-oi-dwa-punkty");
+  const slider = root.querySelector("input");
+  const near = root.querySelector("[data-near]");
+  const far = root.querySelector("[data-far]");
+  const wave = root.querySelector("[data-wave]");
+  const total = root.querySelector("[data-total]");
+  const nearTransmission = [1,.99999,.99996,.99991,.99981,.99966,.99945,.99921,.999,.99888,.99889,.99902,.99923,.99947,.99968,.99982,.99992,.99996,.99999,1,1,1,1,1,1,1,1,1,1,1];
+  const farTransmission = [.99999,.99996,.99989,.99973,.99945,.99901,.99838,.99751,.99522,.98376,.92955,.74944,.40634,.11042,.01371,.00131,.00036,.00086,.00816,.0749,.32867,.68803,.90773,.98091,.99704,.99965,.99997,1,1,1];
+  const nearWeight = .5938915790101037;
+  const formatWave = i => (130.21085 + .00075 * i).toFixed(5).replace(".", ",");
+  function draw(index) {
+    if (!Number.isInteger(index) || index < 0 || index >= nearTransmission.length) return;
+    slider.value = String(index);
+    const distantLight = (1 - nearWeight) * farTransmission[index];
+    near.setAttribute("opacity", nearTransmission[index]);
+    far.setAttribute("opacity", distantLight / nearWeight);
+    wave.textContent = formatWave(index) + " nm";
+    slider.setAttribute("aria-valuetext", wave.textContent);
+    total.textContent = ((distantLight + nearWeight * nearTransmission[index]) * 100).toFixed(1).replace(".", ",") + "%";
+  }
+  function restore(state) { draw(state?.privateContent?.index ?? 0); }
+  slider.addEventListener("input", () => draw(slider.valueAsNumber));
+  slider.addEventListener("change", () => {
+    const index = slider.valueAsNumber;
+    window.openai?.setWidgetState?.({modelContent: {wavelengthNm: Number((130.21085 + .00075 * index).toFixed(5))}, privateContent: {index}})?.catch(() => {});
+  });
+  window.addEventListener("openai:set_globals", event => {
+    if (event.detail?.globals && "widgetState" in event.detail.globals) restore(event.detail.globals.widgetState);
+  });
+  restore(window.openai?.widgetState);
+})();
+</script>

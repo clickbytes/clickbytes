@@ -1,0 +1,140 @@
+{
+  "run_id": "C02-analytical-run-001",
+  "protocol": "CROP-P-0001-draft",
+  "status": "reproduced",
+  "evidence_class": "analytical_reproduction_only",
+  "started_utc": "2026-12-11T13:13:43.660784+00:00",
+  "finished_utc": "2026-12-11T13:13:43.695676+00:00",
+  "command": [
+    "C:\\Users\\ppotepa\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "D:\\Git\\physics\\TRUTH-X\\analysis\\crop_c02_reference.py"
+  ],
+  "working_directory": "D:\\Git\\physics\\TRUTH-X",
+  "python": "3.14.7",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "repository_revision": null,
+  "revision_note": "This workspace is an isolated directory; no project revision is asserted.",
+  "inputs": {
+    "crop_c02_reference.py_sha256": "27a2de7814f9f2daccec008393d260d80171250488e66d3db1bae4cb476b9a91",
+    "record_c02_run.py_sha256": "4ec1b7aa6039512d6fa800beff64a7e00e815ed327e9fdd474b86395721b1ec3",
+    "CROP-P-0001-draft.md_sha256": "7f3f07c6cf1280d52d1a96a20c81f9ce7b53f7cd996e2e5d93184370a8894607"
+  },
+  "return_code": 0,
+  "stdout_json": {
+    "status": "analytical_reproduction_only",
+    "assumptions": {
+      "band_nm": [
+        500,
+        600
+      ],
+      "representative_lambda_nm": 550,
+      "throughput": 0.5,
+      "exposure_s": 3600.0,
+      "target_snr_q": 100.0,
+      "magnitudes_ab": [
+        0,
+        5,
+        10,
+        15,
+        20
+      ],
+      "distance_rows_ly": [
+        10,
+        30,
+        100,
+        300,
+        1000
+      ],
+      "margin_stress_test_rows_ly": [
+        1200,
+        1500
+      ]
+    },
+    "ab_zero_photon_flux_m2_s": 9990983459.763842,
+    "required_diameter_m_by_distance_and_magnitude": {
+      "10": [
+        145.07,
+        312.55,
+        673.38,
+        1450.74,
+        3125.53
+      ],
+      "30": [
+        209.23,
+        450.78,
+        971.18,
+        2092.34,
+        4507.8
+      ],
+      "100": [
+        312.55,
+        673.38,
+        1450.74,
+        3125.53,
+        6733.76
+      ],
+      "300": [
+        450.78,
+        971.18,
+        2092.34,
+        4507.8,
+        9711.76
+      ],
+      "1000": [
+        673.38,
+        1450.74,
+        3125.53,
+        6733.76,
+        14507.44
+      ]
+    },
+    "margin_stress_test_diameter_m_by_distance_and_magnitude": {
+      "1200": [
+        715.57,
+        1541.65,
+        3321.38,
+        7155.69,
+        15416.46
+      ],
+      "1500": [
+        770.82,
+        1660.69,
+        3577.84,
+        7708.23,
+        16606.88
+      ]
+    },
+    "snr_q_at_10m_1000ly_10mag": 3.2751199292055338e-06,
+    "point_source_qfi_per_photon_at_10m_m2": 6797248210116636.0,
+    "snr_from_qfi_derivation_at_10m_1000ly_10mag": 3.275119929205534e-06,
+    "equivalent_calibration_path_budget_10m_1000ly_1pct_m": 1.3212510425307692e-20,
+    "q_zero_curvature_path_m": 0.0,
+    "on_axis_curvature_at_1000ly_for_rho2_25m2_m": 1.3212510425307692e-18,
+    "paraxial_limit_for_same_case_m": 1.3212510425307692e-18,
+    "stable_vs_decimal_path_difference_m": {
+      "stable_q_expression": 1.3212510425307692e-18,
+      "decimal_80_digit_direct_distance": "1.3212510425307692113623413242892920770852689E-18"
+    },
+    "off_axis_stable_vs_decimal_path_difference_m": {
+      "stable_q_expression": -1.7999999999999998,
+      "decimal_80_digit_direct_distance": "-1.7999999999999999322366016150718260401196436762313379545160784"
+    },
+    "off_axis_curvature_residual_after_tilt_m": {
+      "stable_q_expression": 1.1500169074187815e-18,
+      "decimal_80_digit_direct_distance": "1.1500169074187816044034533520538879176499099E-18",
+      "a_m": 1.7999999999999998,
+      "s_m2": 21.76
+    },
+    "calibration_identifiability_control_dimensionless": {
+      "uncalibrated_rank_deficient": true,
+      "calibrated_determinant": 99.99999999999999,
+      "calibrated_q_sigma": 1.004987562112089,
+      "expected_q_sigma": 1.004987562112089,
+      "profiled_delta_per_q": -0.009900990099009903,
+      "calibrated_profile_chi2_at_q_1": 0.9900990099009901,
+      "profile_chi2_at_marginal_one_sigma": 0.9999999999999998,
+      "uncalibrated_profile_chi2_at_any_q": 0.0
+    }
+  },
+  "stderr": ""
+}

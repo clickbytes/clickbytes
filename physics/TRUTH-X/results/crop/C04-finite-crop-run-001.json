@@ -1,0 +1,389 @@
+{
+  "status": "simulated_cpu_finite_crop_sensitivity",
+  "model": {
+    "wavelength_nm": 550,
+    "pupil_grid": 128,
+    "fft_padding": 4,
+    "phase_diversity_edge_waves": 0.125,
+    "pixel_pitch_lambda_over_D": 0.5,
+    "source": "on-axis point source",
+    "noise": "ideal Poisson Fisher",
+    "offset_method": "Continuous pupil tilt; one detector pixel spans 0.5 lambda/D.",
+    "centered_full_plane_fisher_per_input_photon_inv_m2": 8801732280211.828
+  },
+  "crop_offset_sweep": [
+    {
+      "crop_width_lambda_over_D": 2,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "pixel_count": 16,
+      "retained_flux_fraction": 0.7997556454149384,
+      "poisson_fisher_per_input_photon_inv_m2": 2194344934492.6426,
+      "conditional_fisher_per_detected_photon_inv_m2": 1585921484974.0693,
+      "fisher_lost_from_clipping_fraction": 0.7506916974257445
+    },
+    {
+      "crop_width_lambda_over_D": 2,
+      "offset_pixel_xy": [
+        0.25,
+        0.0
+      ],
+      "pixel_count": 16,
+      "retained_flux_fraction": 0.7899273342657943,
+      "poisson_fisher_per_input_photon_inv_m2": 2550560361978.9043,
+      "conditional_fisher_per_detected_photon_inv_m2": 2099641200373.9468,
+      "fisher_lost_from_clipping_fraction": 0.696594059100263
+    },
+    {
+      "crop_width_lambda_over_D": 2,
+      "offset_pixel_xy": [
+        0.5,
+        0.0
+      ],
+      "pixel_count": 16,
+      "retained_flux_fraction": 0.7694318128380693,
+      "poisson_fisher_per_input_photon_inv_m2": 3077905622817.3945,
+      "conditional_fisher_per_detected_photon_inv_m2": 2918692919952.788,
+      "fisher_lost_from_clipping_fraction": 0.6503068345151578
+    },
+    {
+      "crop_width_lambda_over_D": 2,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "pixel_count": 16,
+      "retained_flux_fraction": 0.7392396452795014,
+      "poisson_fisher_per_input_photon_inv_m2": 3977336835762.4077,
+      "conditional_fisher_per_detected_photon_inv_m2": 4367309549460.8384,
+      "fisher_lost_from_clipping_fraction": 0.548118857840711
+    },
+    {
+      "crop_width_lambda_over_D": 4,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "pixel_count": 64,
+      "retained_flux_fraction": 0.9058918526026046,
+      "poisson_fisher_per_input_photon_inv_m2": 8342966543663.484,
+      "conditional_fisher_per_detected_photon_inv_m2": 9185755030711.105,
+      "fisher_lost_from_clipping_fraction": 0.05212220980405724
+    },
+    {
+      "crop_width_lambda_over_D": 4,
+      "offset_pixel_xy": [
+        0.25,
+        0.0
+      ],
+      "pixel_count": 64,
+      "retained_flux_fraction": 0.9043163985631917,
+      "poisson_fisher_per_input_photon_inv_m2": 7957082850242.054,
+      "conditional_fisher_per_detected_photon_inv_m2": 8773682045758.86,
+      "fisher_lost_from_clipping_fraction": 0.05345262751526281
+    },
+    {
+      "crop_width_lambda_over_D": 4,
+      "offset_pixel_xy": [
+        0.5,
+        0.0
+      ],
+      "pixel_count": 64,
+      "retained_flux_fraction": 0.901746163014236,
+      "poisson_fisher_per_input_photon_inv_m2": 8318881237479.977,
+      "conditional_fisher_per_detected_photon_inv_m2": 9196718276561.46,
+      "fisher_lost_from_clipping_fraction": 0.054858637749913064
+    },
+    {
+      "crop_width_lambda_over_D": 4,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "pixel_count": 64,
+      "retained_flux_fraction": 0.8974312863683466,
+      "poisson_fisher_per_input_photon_inv_m2": 8296194752046.168,
+      "conditional_fisher_per_detected_photon_inv_m2": 9210716979808.477,
+      "fisher_lost_from_clipping_fraction": 0.05743614007690556
+    },
+    {
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "pixel_count": 256,
+      "retained_flux_fraction": 0.9541632764440269,
+      "poisson_fisher_per_input_photon_inv_m2": 8786756432575.709,
+      "conditional_fisher_per_detected_photon_inv_m2": 9208525388750.664,
+      "fisher_lost_from_clipping_fraction": 0.0017014659341306748
+    },
+    {
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.25,
+        0.0
+      ],
+      "pixel_count": 256,
+      "retained_flux_fraction": 0.9539248914548077,
+      "poisson_fisher_per_input_photon_inv_m2": 8391667072673.332,
+      "conditional_fisher_per_detected_photon_inv_m2": 8796646561949.184,
+      "fisher_lost_from_clipping_fraction": 0.0017559741552772845
+    },
+    {
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.5,
+        0.0
+      ],
+      "pixel_count": 256,
+      "retained_flux_fraction": 0.9536007283162216,
+      "poisson_fisher_per_input_photon_inv_m2": 8786496177315.157,
+      "conditional_fisher_per_detected_photon_inv_m2": 9213663589794.73,
+      "fisher_lost_from_clipping_fraction": 0.0017310345749700362
+    },
+    {
+      "crop_width_lambda_over_D": 8,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "pixel_count": 256,
+      "retained_flux_fraction": 0.9530051568475151,
+      "poisson_fisher_per_input_photon_inv_m2": 8786241258567.172,
+      "conditional_fisher_per_detected_photon_inv_m2": 9219131926236.87,
+      "fisher_lost_from_clipping_fraction": 0.0017599969132771065
+    },
+    {
+      "crop_width_lambda_over_D": 16,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "pixel_count": 1024,
+      "retained_flux_fraction": 0.9772569677208498,
+      "poisson_fisher_per_input_photon_inv_m2": 8801276626648.213,
+      "conditional_fisher_per_detected_photon_inv_m2": 9006097799902.285,
+      "fisher_lost_from_clipping_fraction": 5.176862339240085e-05
+    },
+    {
+      "crop_width_lambda_over_D": 16,
+      "offset_pixel_xy": [
+        0.25,
+        0.0
+      ],
+      "pixel_count": 1024,
+      "retained_flux_fraction": 0.9772152197556588,
+      "poisson_fisher_per_input_photon_inv_m2": 8405978468194.964,
+      "conditional_fisher_per_detected_photon_inv_m2": 8601967574796.146,
+      "fisher_lost_from_clipping_fraction": 5.353947129282943e-05
+    },
+    {
+      "crop_width_lambda_over_D": 16,
+      "offset_pixel_xy": [
+        0.5,
+        0.0
+      ],
+      "pixel_count": 1024,
+      "retained_flux_fraction": 0.9771634035586347,
+      "poisson_fisher_per_input_photon_inv_m2": 8801276512629.625,
+      "conditional_fisher_per_detected_photon_inv_m2": 9006959934553.465,
+      "fisher_lost_from_clipping_fraction": 5.1781577500742415e-05
+    },
+    {
+      "crop_width_lambda_over_D": 16,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "pixel_count": 1024,
+      "retained_flux_fraction": 0.9770736798710868,
+      "poisson_fisher_per_input_photon_inv_m2": 8801276249038.625,
+      "conditional_fisher_per_detected_photon_inv_m2": 9007786675316.324,
+      "fisher_lost_from_clipping_fraction": 5.181152512856446e-05
+    },
+    {
+      "crop_width_lambda_over_D": 32,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "pixel_count": 4096,
+      "retained_flux_fraction": 0.9887647091397311,
+      "poisson_fisher_per_input_photon_inv_m2": 8801718490283.918,
+      "conditional_fisher_per_detected_photon_inv_m2": 8901731964190.896,
+      "fisher_lost_from_clipping_fraction": 1.5667288518761424e-06
+    },
+    {
+      "crop_width_lambda_over_D": 32,
+      "offset_pixel_xy": [
+        0.25,
+        0.0
+      ],
+      "pixel_count": 4096,
+      "retained_flux_fraction": 0.988759564656573,
+      "poisson_fisher_per_input_photon_inv_m2": 8406414835255.22,
+      "conditional_fisher_per_detected_photon_inv_m2": 8501980725884.365,
+      "fisher_lost_from_clipping_fraction": 1.6307376403679186e-06
+    },
+    {
+      "crop_width_lambda_over_D": 32,
+      "offset_pixel_xy": [
+        0.5,
+        0.0
+      ],
+      "pixel_count": 4096,
+      "retained_flux_fraction": 0.9887534918142198,
+      "poisson_fisher_per_input_photon_inv_m2": 8801718499005.822,
+      "conditional_fisher_per_detected_photon_inv_m2": 8901832962066.928,
+      "fisher_lost_from_clipping_fraction": 1.5657379220934686e-06
+    },
+    {
+      "crop_width_lambda_over_D": 32,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "pixel_count": 4096,
+      "retained_flux_fraction": 0.988741833052406,
+      "poisson_fisher_per_input_photon_inv_m2": 8801718507915.012,
+      "conditional_fisher_per_detected_photon_inv_m2": 8901937936800.39,
+      "fisher_lost_from_clipping_fraction": 1.5647257137763049e-06
+    },
+    {
+      "crop_width_lambda_over_D": 64,
+      "offset_pixel_xy": [
+        0.0,
+        0.0
+      ],
+      "pixel_count": 16384,
+      "retained_flux_fraction": 0.9949098698609322,
+      "poisson_fisher_per_input_photon_inv_m2": 8801731857522.617,
+      "conditional_fisher_per_detected_photon_inv_m2": 8846763031551.422,
+      "fisher_lost_from_clipping_fraction": 4.8023411469699795e-08
+    },
+    {
+      "crop_width_lambda_over_D": 64,
+      "offset_pixel_xy": [
+        0.25,
+        0.0
+      ],
+      "pixel_count": 16384,
+      "retained_flux_fraction": 0.9949093734765078,
+      "poisson_fisher_per_input_photon_inv_m2": 8406428121173.348,
+      "conditional_fisher_per_detected_photon_inv_m2": 8449441068875.58,
+      "fisher_lost_from_clipping_fraction": 5.0290241193629015e-08
+    },
+    {
+      "crop_width_lambda_over_D": 64,
+      "offset_pixel_xy": [
+        0.5,
+        0.0
+      ],
+      "pixel_count": 16384,
+      "retained_flux_fraction": 0.9949086588722582,
+      "poisson_fisher_per_input_photon_inv_m2": 8801731858634.805,
+      "conditional_fisher_per_detected_photon_inv_m2": 8846773800822.438,
+      "fisher_lost_from_clipping_fraction": 4.78970521022859e-08
+    },
+    {
+      "crop_width_lambda_over_D": 64,
+      "offset_pixel_xy": [
+        0.5,
+        0.5
+      ],
+      "pixel_count": 16384,
+      "retained_flux_fraction": 0.9949075440213644,
+      "poisson_fisher_per_input_photon_inv_m2": 8801731859749.805,
+      "conditional_fisher_per_detected_photon_inv_m2": 8846783715258.941,
+      "fisher_lost_from_clipping_fraction": 4.7770372657574e-08
+    }
+  ],
+  "centered_crop_grid_convergence": [
+    {
+      "pupil_grid": 64,
+      "crop_width_lambda_over_D": 4,
+      "retained_flux_fraction": 0.9060470056957681,
+      "fisher_fraction_of_full_plane": 0.9477664781646044
+    },
+    {
+      "pupil_grid": 64,
+      "crop_width_lambda_over_D": 8,
+      "retained_flux_fraction": 0.9541708201482404,
+      "fisher_fraction_of_full_plane": 0.9983038484664662
+    },
+    {
+      "pupil_grid": 64,
+      "crop_width_lambda_over_D": 16,
+      "retained_flux_fraction": 0.9773191369263903,
+      "fisher_fraction_of_full_plane": 0.9999488647313898
+    },
+    {
+      "pupil_grid": 128,
+      "crop_width_lambda_over_D": 4,
+      "retained_flux_fraction": 0.9058918526026046,
+      "fisher_fraction_of_full_plane": 0.9478777901959428
+    },
+    {
+      "pupil_grid": 128,
+      "crop_width_lambda_over_D": 8,
+      "retained_flux_fraction": 0.9541632764440269,
+      "fisher_fraction_of_full_plane": 0.9982985340658693
+    },
+    {
+      "pupil_grid": 128,
+      "crop_width_lambda_over_D": 16,
+      "retained_flux_fraction": 0.9772569677208498,
+      "fisher_fraction_of_full_plane": 0.9999482313766076
+    },
+    {
+      "pupil_grid": 256,
+      "crop_width_lambda_over_D": 4,
+      "retained_flux_fraction": 0.9058317392143538,
+      "fisher_fraction_of_full_plane": 0.9477164255514523
+    },
+    {
+      "pupil_grid": 256,
+      "crop_width_lambda_over_D": 8,
+      "retained_flux_fraction": 0.9541148547029054,
+      "fisher_fraction_of_full_plane": 0.9982899421687359
+    },
+    {
+      "pupil_grid": 256,
+      "crop_width_lambda_over_D": 16,
+      "retained_flux_fraction": 0.9771835084214149,
+      "fisher_fraction_of_full_plane": 0.9999477683242667
+    }
+  ],
+  "focus_calibration_identifiability": [
+    {
+      "calibration_sigma_edge_path_m": null,
+      "fisher_rank": 1,
+      "marginal_sigma_curvature_edge_path_m": null
+    },
+    {
+      "calibration_sigma_edge_path_m": 5.5000000000000004e-09,
+      "fisher_rank": 2,
+      "marginal_sigma_curvature_edge_path_m": 6.750904514275829e-07
+    },
+    {
+      "calibration_sigma_edge_path_m": 5.5e-08,
+      "fisher_rank": 2,
+      "marginal_sigma_curvature_edge_path_m": 6.773048557397899e-07
+    },
+    {
+      "calibration_sigma_edge_path_m": 5.5e-07,
+      "fisher_rank": 2,
+      "marginal_sigma_curvature_edge_path_m": 8.707564915685083e-07
+    }
+  ],
+  "limitations": [
+    "No read noise, background, aberrations, binary companions, or broadband response.",
+    "Pixel integration uses two focal samples per axis.",
+    "Calibration sigma values are illustrative; no real tolerance is inferred.",
+    "Symmetric on-axis pupil and source only."
+  ],
+  "script_sha256": "51ee5a8a0714f16052da444eaa481d186092424a3f4c2b59762331474b343ada"
+}

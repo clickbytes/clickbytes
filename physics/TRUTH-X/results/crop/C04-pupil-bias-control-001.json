@@ -1,0 +1,123 @@
+{
+  "status": "simulated_expected_likelihood_pupil_mismatch",
+  "model": "known focus; matched \u00b10.125-wave phase diversity; true h=0.00473 waves, pointing=(0.5,0.5); directly propagated obstructed generator and clear pupil fit; no randomness, common brightness conditioned out of detected counts",
+  "script_sha256": "bae5963db97b466bf68fa8ca6d9b78f2b1996686982a91ca635c989840dbfc9d",
+  "dependencies_sha256": {
+    "crop_joint_centroid_recovery.py": "32f6779d381fbbaf20fd09aa5434877b5e5bc41b32ac0f9c51765c718d50dd93",
+    "crop_roi_fourier.py": "ecb0430436a776cd8da601835fd8a72c1746f2aeb84365cee14d8781b86fde87"
+  },
+  "rows": [
+    {
+      "side": 10,
+      "obstruction_diameter_ratio": 0,
+      "discrete_aperture_transmission": 1.0,
+      "detected_roi_given_survival": 0.9231546471814719,
+      "success": true,
+      "curvature_boundary_hit": false,
+      "h_bias_waves": 1.0664310948205191e-08,
+      "estimated_xy": [
+        0.4999999911427039,
+        0.49999999114270394
+      ],
+      "kl_per_detected_photon": 1.1604233648943623e-16
+    },
+    {
+      "side": 10,
+      "obstruction_diameter_ratio": 0.1,
+      "discrete_aperture_transmission": 0.9903816320198573,
+      "detected_roi_given_survival": 0.9149545824906489,
+      "success": true,
+      "curvature_boundary_hit": false,
+      "h_bias_waves": 8.78000221083159e-05,
+      "estimated_xy": [
+        0.5001659931757171,
+        0.5001659931757171
+      ],
+      "kl_per_detected_photon": 0.001503529652455836
+    },
+    {
+      "side": 10,
+      "obstruction_diameter_ratio": 0.2,
+      "discrete_aperture_transmission": 0.9593546385355259,
+      "detected_roi_given_survival": 0.9030239128923379,
+      "success": true,
+      "curvature_boundary_hit": false,
+      "h_bias_waves": 0.0011372589352684039,
+      "estimated_xy": [
+        0.5003293324314144,
+        0.5003293324314144
+      ],
+      "kl_per_detected_photon": 0.023453558596113925
+    },
+    {
+      "side": 10,
+      "obstruction_diameter_ratio": 0.3,
+      "discrete_aperture_transmission": 0.910021718895439,
+      "detected_roi_given_survival": 0.8990928134955016,
+      "success": true,
+      "curvature_boundary_hit": true,
+      "h_bias_waves": 0.01527,
+      "estimated_xy": [
+        0.5004532053510776,
+        0.5004532053510776
+      ],
+      "kl_per_detected_photon": 0.09057411327813478
+    },
+    {
+      "side": 16,
+      "obstruction_diameter_ratio": 0,
+      "discrete_aperture_transmission": 1.0,
+      "detected_roi_given_survival": 0.9536571628944956,
+      "success": true,
+      "curvature_boundary_hit": false,
+      "h_bias_waves": -1.8809558771648582e-10,
+      "estimated_xy": [
+        0.4999999999624114,
+        0.4999999999624115
+      ],
+      "kl_per_detected_photon": 8.398384843624293e-17
+    },
+    {
+      "side": 16,
+      "obstruction_diameter_ratio": 0.1,
+      "discrete_aperture_transmission": 0.9903816320198573,
+      "detected_roi_given_survival": 0.9478771858582284,
+      "success": true,
+      "curvature_boundary_hit": false,
+      "h_bias_waves": 0.00010402923714043517,
+      "estimated_xy": [
+        0.4994212755160474,
+        0.49942127551604754
+      ],
+      "kl_per_detected_photon": 0.003125860162178382
+    },
+    {
+      "side": 16,
+      "obstruction_diameter_ratio": 0.2,
+      "discrete_aperture_transmission": 0.9593546385355259,
+      "detected_roi_given_survival": 0.9442875251605964,
+      "success": true,
+      "curvature_boundary_hit": false,
+      "h_bias_waves": 0.0014049340223775157,
+      "estimated_xy": [
+        0.49841988034853024,
+        0.4984198803485302
+      ],
+      "kl_per_detected_photon": 0.03207442758625788
+    },
+    {
+      "side": 16,
+      "obstruction_diameter_ratio": 0.3,
+      "discrete_aperture_transmission": 0.910021718895439,
+      "detected_roi_given_survival": 0.9329884618312327,
+      "success": true,
+      "curvature_boundary_hit": true,
+      "h_bias_waves": 0.01527,
+      "estimated_xy": [
+        0.4996602004904127,
+        0.49966020049041304
+      ],
+      "kl_per_detected_photon": 0.09137102268492914
+    }
+  ]
+}
