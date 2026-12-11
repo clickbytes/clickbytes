@@ -2,6 +2,12 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-11: campaign 001 — PRISM preflight and review handoff
+
+- Time Matters [#45](https://github.com/clickbytes/time-matters/issues/45) records a bounded follow-up of #16, with the frozen protocol, proof, controls and remaining independent review. No upstream registry or version changed.
+- PRISM [main preflight](https://github.com/clickbytes/PRISM/blob/b873434df562fa44d4d4a46d96ac41aca3dd12fe/research/R00/fixture-preflight/RESULT.md): synthetic QCD fixture rank 4→5 with the kaon row, duplicate row stays rank 4, nonlinear solve and finite differences pass. Code blob matched the local executed script. This is R00 preparation, not physical R01 closure or a new physical prediction. Source/covariance and boilerplate gates remain.
+- [Campaign overlay](physics/campaign-2026-12-11/state.json): fixed graph completion 0/53, L00/P01 running, T01 blocked on full upstream gate, T03 provisional review. All scientific claims retain their upstream status.
+
 ## 2026-12-11: master campaign iteration 001 — analytic cone rigidity
 
 - [Protocol](physics/campaign-2026-12-11/T03-PROTOCOL.md) frozen before symbolic execution; [result and proof](physics/campaign-2026-12-11/T03-RESULT.md), [script](physics/campaign-2026-12-11/verify.py), [stdout](physics/campaign-2026-12-11/verify-output.txt). Ten exact symbolic controls passed. Stronger candidate removes entire-mass assumption and permits mixed positive-definite quadratic forms. Independent review and upstream full gate outstanding.

@@ -68,7 +68,13 @@
     },
     "T03": {
       "state": "review",
-      "note": "Provisional proof and local exact controls; independent review and upstream adoption pending. The scheduling hard gate T01 is not met; exploratory extension does not promote T03 to completed."
+      "note": "Provisional proof and local exact controls; independent review and upstream adoption pending. The scheduling hard gate T01 is not met; exploratory extension does not promote T03 to completed.",
+      "issue": "https://github.com/clickbytes/time-matters/issues/45"
+    },
+    "P01": {
+      "state": "running",
+      "note": "R00 numerical environment/fixture preflight passed. Source audit, full boilerplate integration and independent review remain open; P02 hard gate not met.",
+      "artifact": "https://github.com/clickbytes/PRISM/blob/b873434df562fa44d4d4a46d96ac41aca3dd12fe/research/R00/fixture-preflight/RESULT.md"
     }
   },
   "others": "planned/unassessed; preserve baseline graph",
@@ -77,5 +83,17 @@
     "No independent reviewer in this session.",
     "Literature search not comprehensive.",
     "Upstream Time Matters full test/build gates not run."
+  ],
+  "published_mainline": [
+    {
+      "repo": "clickbytes/clickbytes",
+      "sha": "21a300dda1f22888caeb284a4937d85e322aa351",
+      "artifact": "T03 provisional proof and exact controls"
+    },
+    {
+      "repo": "clickbytes/PRISM",
+      "sha": "b873434df562fa44d4d4a46d96ac41aca3dd12fe",
+      "artifact": "R00 synthetic preflight; R00/R01 not closed"
+    }
   ]
 }
