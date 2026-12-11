@@ -2,6 +2,12 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-11: campaign 002 — finite-spectrum no-go extension and QCD scenario envelope
+
+- [T03 multiband candidate](physics/campaign-2026-12-11/T03-MULTIBAND-RESULT.md): analytic conical branch rigidity plus finite periodic spectrum obstruction, arbitrary finite number of bands subject to explicit assumptions. [Protocol](physics/campaign-2026-12-11/T03-MULTIBAND-PROTOCOL.md), ten grouped executed controls, code and stdout archived. No independent review, upstream gate, novelty or D1-077 closure asserted.
+- [PRISM sigma envelope](https://github.com/clickbytes/PRISM/blob/1c888d8cb9a8d889fef2b53825618b8d757c24fc/research/R00/sigma-envelope/RESULT.md): exact response determinant and 194481-point scenario, source-anchored sigma terms but no joint covariance or higher-order QCD validation. R00/R01 remain open.
+- All 22 owner mainline references refreshed in [campaign overlay](physics/campaign-2026-12-11/state.json); full evidence/issue deduplication remains open. 0/53 closed. No unrelated upstream changes.
+
 ## 2026-12-11: campaign 001 — PRISM preflight and review handoff
 
 - Time Matters [#45](https://github.com/clickbytes/time-matters/issues/45) records a bounded follow-up of #16, with the frozen protocol, proof, controls and remaining independent review. No upstream registry or version changed.

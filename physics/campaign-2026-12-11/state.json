@@ -9,7 +9,7 @@
     {
       "repo": "clickbytes/clickbytes",
       "branch": "main",
-      "sha": "e193e8a388dd964272f8922edea1b29bb533b655"
+      "sha": "a7e3d9dce50be3f3a0039c0d031bf7f51a3de08d"
     },
     {
       "repo": "clickbytes/time-matters",
@@ -22,6 +22,51 @@
       "sha": "69425004d1baec92c87928e0598b3451e6bcff36"
     },
     {
+      "repo": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "branch": "main",
+      "sha": "c9946cb371c8ea8a7d79e251bcbbe72737149b00"
+    },
+    {
+      "repo": "clickbytes/MATTER",
+      "branch": "main",
+      "sha": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7"
+    },
+    {
+      "repo": "clickbytes/PRISM",
+      "branch": "main",
+      "sha": "1c888d8cb9a8d889fef2b53825618b8d757c24fc"
+    },
+    {
+      "repo": "clickbytes/GERG",
+      "branch": "main",
+      "sha": "fb958865da5adeff6cd497fa44f8e31014bd3939"
+    },
+    {
+      "repo": "clickbytes/TRUTH",
+      "branch": "main",
+      "sha": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5"
+    },
+    {
+      "repo": "clickbytes/BABE",
+      "branch": "main",
+      "sha": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a"
+    },
+    {
+      "repo": "clickbytes/ASAP",
+      "branch": "main",
+      "sha": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1"
+    },
+    {
+      "repo": "clickbytes/FRACTALS",
+      "branch": "main",
+      "sha": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293"
+    },
+    {
+      "repo": "clickbytes/recurrent-abiogenesis",
+      "branch": "main",
+      "sha": "4d637283051de654c8c49683b509cd9db6d7e199"
+    },
+    {
       "repo": "clickbytes/dessert",
       "branch": "main",
       "sha": "531ad8e064572b3763bff2b9efa262b9f31e762a"
@@ -32,35 +77,50 @@
       "sha": "d17643a4955079bcaeb43b0497193840912726e8"
     },
     {
-      "repo": "clickbytes/GERG",
-      "branch": "main",
-      "sha": "fb958865da5adeff6cd497fa44f8e31014bd3939"
-    },
-    {
-      "repo": "clickbytes/PRISM",
-      "branch": "main",
-      "sha": "c8c46da4d075c7f95a8a1a32891aa7924c93e5cb"
-    },
-    {
-      "repo": "clickbytes/FRACTALS",
-      "branch": "main",
-      "sha": "e8e126cfc314ef2d994a63a89ccc649a0b6d9717"
-    },
-    {
-      "repo": "clickbytes/MATTER",
-      "branch": "main",
-      "sha": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7"
-    },
-    {
       "repo": "clickbytes/SEED-G",
       "branch": "main",
       "sha": "c0584e7f0e127f667127c2bdbb1712d8582d86e6"
+    },
+    {
+      "repo": "clickbytes/NICEIL",
+      "branch": "main",
+      "sha": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37"
+    },
+    {
+      "repo": "clickbytes/FORMULA-OF-LIFE",
+      "branch": "main",
+      "sha": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168"
+    },
+    {
+      "repo": "clickbytes/origins-of-organization",
+      "branch": "main",
+      "sha": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1"
+    },
+    {
+      "repo": "clickbytes/quasars",
+      "branch": "main",
+      "sha": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e"
+    },
+    {
+      "repo": "clickbytes/mass-confusion",
+      "branch": "main",
+      "sha": "02534cb51fda9150e8c7dae99a30a82f09aadac7"
+    },
+    {
+      "repo": "clickbytes/NOVA-X",
+      "branch": "main",
+      "sha": "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac"
+    },
+    {
+      "repo": "clickbytes/time-will-tell",
+      "branch": "main",
+      "sha": "20898983deef264bc65042683a1efd1ddfb96b86"
     }
   ],
   "task_state": {
     "L00": {
       "state": "running",
-      "note": "First ten repository heads refreshed; full 22-owner inventory and deduplication not yet completed."
+      "note": "All 22 owner mainline refs identified; exact upstream evidence/claim/issue deduplication and gate audit still incomplete. Lab and PRISM commits in this campaign intentionally advance the pins."
     },
     "T01": {
       "state": "blocked",
@@ -68,13 +128,14 @@
     },
     "T03": {
       "state": "review",
-      "note": "Provisional proof and local exact controls; independent review and upstream adoption pending. The scheduling hard gate T01 is not met; exploratory extension does not promote T03 to completed.",
-      "issue": "https://github.com/clickbytes/time-matters/issues/45"
+      "note": "Multiband conical branch proof candidate and ten grouped checks recorded; T01 hard gate and independent review remain outstanding. Not a completed task.",
+      "issue": "https://github.com/clickbytes/time-matters/issues/45",
+      "artifact": "physics/campaign-2026-12-11/T03-MULTIBAND-RESULT.md"
     },
     "P01": {
       "state": "running",
-      "note": "R00 numerical environment/fixture preflight passed. Source audit, full boilerplate integration and independent review remain open; P02 hard gate not met.",
-      "artifact": "https://github.com/clickbytes/PRISM/blob/b873434df562fa44d4d4a46d96ac41aca3dd12fe/research/R00/fixture-preflight/RESULT.md"
+      "note": "Source-anchored sigma-term scenario robustness test passed 194481 points. Other parameters still fixtures/scenarios, no empirical covariance, full source and boilerplate gates pending.",
+      "artifact": "https://github.com/clickbytes/PRISM/blob/1c888d8cb9a8d889fef2b53825618b8d757c24fc/research/R00/sigma-envelope/RESULT.md"
     }
   },
   "others": "planned/unassessed; preserve baseline graph",
@@ -94,6 +155,11 @@
       "repo": "clickbytes/PRISM",
       "sha": "b873434df562fa44d4d4a46d96ac41aca3dd12fe",
       "artifact": "R00 synthetic preflight; R00/R01 not closed"
+    },
+    {
+      "repo": "clickbytes/PRISM",
+      "sha": "1c888d8cb9a8d889fef2b53825618b8d757c24fc",
+      "artifact": "R00 exact determinant and source-anchored scenario test; not R01 closure"
     }
   ]
 }

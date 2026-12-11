@@ -1,0 +1,12 @@
+PASS: general conical Hessian rank and adjugate numerator
+PASS: Euler contraction degree 2
+PASS: Euler contraction degree 3
+PASS: Euler contraction degree 4
+PASS: Euler contraction degree 5
+PASS: direct-sum branch v=1, w=1, leading det(Hess omega) along k=m: -0.25
+PASS: direct-sum branch v=2, w=2, leading det(Hess omega) along k=m: -4
+PASS: sign +1, increments strictly monotone, first=10.321908878, last=10.770561155, limit=10.7707214685
+PASS: sign -1, increments strictly monotone, first=-6.55199769373, last=-7.00064997073, limit=-7.00081028416
+PASS: constant-rate degenerate and nonperiodic continuum controls
+Python 3.13.5 SymPy 1.14.0 NumPy 2.3.5
+All 10 grouped controls passed; illustrative numerical monotonicity checks do not prove the theorem.
