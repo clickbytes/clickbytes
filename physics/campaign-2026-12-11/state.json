@@ -1,0 +1,81 @@
+{
+  "schema": "clickbytes-campaign-overlay/1",
+  "date": "2026-12-11",
+  "graph_base": "e193e8a388dd964272f8922edea1b29bb533b655",
+  "fixed_tasks": 53,
+  "closed_tasks": 0,
+  "mainline_instruction": "Work on main/default mainline; preserve author decisions and test gates. SEED uses master.",
+  "checked_heads": [
+    {
+      "repo": "clickbytes/clickbytes",
+      "branch": "main",
+      "sha": "e193e8a388dd964272f8922edea1b29bb533b655"
+    },
+    {
+      "repo": "clickbytes/time-matters",
+      "branch": "main",
+      "sha": "d5a13735bbb0a6959e480645c4eba931214e0908"
+    },
+    {
+      "repo": "clickbytes/SEED",
+      "branch": "master",
+      "sha": "69425004d1baec92c87928e0598b3451e6bcff36"
+    },
+    {
+      "repo": "clickbytes/dessert",
+      "branch": "main",
+      "sha": "531ad8e064572b3763bff2b9efa262b9f31e762a"
+    },
+    {
+      "repo": "clickbytes/AVED",
+      "branch": "main",
+      "sha": "d17643a4955079bcaeb43b0497193840912726e8"
+    },
+    {
+      "repo": "clickbytes/GERG",
+      "branch": "main",
+      "sha": "fb958865da5adeff6cd497fa44f8e31014bd3939"
+    },
+    {
+      "repo": "clickbytes/PRISM",
+      "branch": "main",
+      "sha": "c8c46da4d075c7f95a8a1a32891aa7924c93e5cb"
+    },
+    {
+      "repo": "clickbytes/FRACTALS",
+      "branch": "main",
+      "sha": "e8e126cfc314ef2d994a63a89ccc649a0b6d9717"
+    },
+    {
+      "repo": "clickbytes/MATTER",
+      "branch": "main",
+      "sha": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7"
+    },
+    {
+      "repo": "clickbytes/SEED-G",
+      "branch": "main",
+      "sha": "c0584e7f0e127f667127c2bdbb1712d8582d86e6"
+    }
+  ],
+  "task_state": {
+    "L00": {
+      "state": "running",
+      "note": "First ten repository heads refreshed; full 22-owner inventory and deduplication not yet completed."
+    },
+    "T01": {
+      "state": "blocked",
+      "note": "Symbolic premise reproduction passed. Required upstream suite unavailable; no task closure."
+    },
+    "T03": {
+      "state": "review",
+      "note": "Provisional proof and local exact controls; independent review and upstream adoption pending. The scheduling hard gate T01 is not met; exploratory extension does not promote T03 to completed."
+    }
+  },
+  "others": "planned/unassessed; preserve baseline graph",
+  "known_blockers": [
+    "No DNS access to github.com from execution container; connector used for reading/writing.",
+    "No independent reviewer in this session.",
+    "Literature search not comprehensive.",
+    "Upstream Time Matters full test/build gates not run."
+  ]
+}

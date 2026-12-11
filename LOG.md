@@ -2,6 +2,11 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-11: master campaign iteration 001 — analytic cone rigidity
+
+- [Protocol](physics/campaign-2026-12-11/T03-PROTOCOL.md) frozen before symbolic execution; [result and proof](physics/campaign-2026-12-11/T03-RESULT.md), [script](physics/campaign-2026-12-11/verify.py), [stdout](physics/campaign-2026-12-11/verify-output.txt). Ten exact symbolic controls passed. Stronger candidate removes entire-mass assumption and permits mixed positive-definite quadratic forms. Independent review and upstream full gate outstanding.
+- [Campaign overlay](physics/campaign-2026-12-11/state.json) records selected refreshed heads and blocked/review states. No task closure, no upstream claim promotion. Owner directed mainline work; Time Matters main remains untouched because its mandatory full test/build gate could not be run.
+
 ## 2026-12-11: master research graph across the laboratory
 
 - [Master graph plan](physics/MASTER_GRAPH_PLAN.md) and [machine-readable DAG](physics/MASTER_GRAPH.json): 53 proposed work packets, 91 prerequisite edges, seven planning waves. Named owners, deliverables and stop conditions; priority on the independent D1-127 extension audit, matching/criticality and observation-led reconstruction. Actual model mutations retain D6 independently of scheduling.

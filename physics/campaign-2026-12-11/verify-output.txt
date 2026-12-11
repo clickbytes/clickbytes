@@ -1,0 +1,11 @@
+PASS general symmetric 2x2 adjugate identity
+PASS Hessian composition identity (arccos numerator follows by substitution)
+PASS D1-127 exact Laurent half-trace, all symbolic coin factors
+PASS D1-127 zero-mass axis; v0=2, rest axis cos(m) by commuting coins
+PASS degree 3: leading correction = -5*2*1 h; cone control
+PASS degree 4: leading correction = -5*3*2 h; cone control
+PASS degree 5: leading correction = -5*4*3 h; cone control
+PASS degree 6: leading correction = -5*5*4 h; cone control
+PASS lattice control N_4 = -k^2 m^2; degenerate cos(m) control N=0
+PASS complex momentum shift identity; Im Q shift = 2 L sqrt(det A) m
+All 10 grouped symbolic control checks passed; no upstream test suite run.
