@@ -7,7 +7,7 @@ Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po
 - Zarchiwizowano i zweryfikowano SHA-256 dla 1 083 ignorowanych plików (162 911 544 bajty). Manifest: `physics/_worktree-archive-20261211/manifest.json`. Archiwum pozostaje lokalne.
 - Usunięto 24 worktree z grup clean/runs/sources po weryfikacji kopii oraz czyste checkouty opisane w dzienniku wcześniejszego wykonania. Nie usuwano gałęzi.
 - Inwentarz TRUTH ma cztery zarejestrowane worktree. Wszystkie są zmienione; dwa są na gałęziach `work/hwr-integration` i `work/hwr-source-capture`, dwa mają detached HEAD. Zostają zachowane do czasu osobnego przeglądu zmian i danych.
-- PR #45 (`integration/projects-20261211`) dodaje osiem istniejących projektów jako submoduły. CI `compile` przechodzi, PR jest otwarty i mergeable. Checkout PR został przesunięty na najnowszy `main`, a plan i graf są dodawane w osobnym commicie. Nie scalać bez osobnej dyspozycji.
+- PR #45 (`integration/projects-20261211`) dodaje osiem istniejących projektów jako submoduły. Poprzedni commit przeszedł CI `compile`; po dodaniu planu i grafu nowy przebieg jest w kolejce. PR jest otwarty i mergeable. Nie scalać bez osobnej dyspozycji.
 - PR #42 (`integration/lab-physics-20261211`) pozostaje osobnym wątkiem integracyjnym. Przed kolejną zmianą należy odświeżyć status obu PR i gałęzi bazowej.
 - Root `D:/Git` ma niezapisane zmiany gitlinków oraz nowe katalogi projektów. Nie wolno ich nadpisywać przez checkout, reset ani czyszczenie. Repo bez opublikowanego celu (w tym MIDDLE-GROUND-FEVER, GLITCHES, big-unknown i lab/aipu) zachować lokalnie; nie tworzyć repozytoriów.
 

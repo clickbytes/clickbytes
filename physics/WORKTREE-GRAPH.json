@@ -44,7 +44,7 @@
       "repository": "clickbytes/clickbytes",
       "pull_request": 45,
       "url": "https://github.com/clickbytes/clickbytes/pull/45",
-      "ci": "compile: success",
+      "ci": "latest head: compile queued; preceding head: success",
       "state": "open-do-not-merge"
     },
     "global_root": "dirty-preserve",
