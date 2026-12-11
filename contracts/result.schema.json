@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clickbytes/clickbytes/blob/main/contracts/result.schema.json",
+  "title": "Clickbytes experiment result",
+  "description": "A result tied to a frozen experiment protocol, immutable source revision and evidence records.",
+  "type": "object",
+  "required": ["schema_version", "id", "experiment", "outcome", "source", "evidence"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+/.+$"},
+    "experiment": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+/.+$"},
+    "outcome": {"type": "string", "enum": ["supports", "refutes", "inconclusive", "failed", "not-run"]},
+    "summary": {"type": "string"},
+    "source": {"$ref": "#/$defs/source"},
+    "evidence": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+/.+$"}},
+    "data": {"type": "array", "items": {"type": "object", "required": ["uri", "sha256"], "properties": {"uri": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}, "additionalProperties": false}}
+  },
+  "additionalProperties": false,
+  "$defs": {"source": {"type": "object", "required": ["repository", "revision"], "properties": {"repository": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+$"}, "revision": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"}, "path": {"type": "string"}}, "additionalProperties": false}}
+}

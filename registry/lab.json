@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "repository": "clickbytes/clickbytes",
+  "path": ".",
+  "role": "Project registry and top-level laboratory coordination",
+  "owns": ["project-graph", "laboratory-registry", "unification-roadmap"]
+}

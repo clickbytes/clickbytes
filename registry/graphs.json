@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "graphs": [
+    {"id": "project", "name": "Project Graph", "owner": "clickbytes", "represents": "Project responsibility and declared repository dependencies"},
+    {"id": "research", "name": "Research Graph", "owner": "clickbytes and LINKZ", "represents": "Research questions, tasks and experiments"},
+    {"id": "scientific", "name": "Scientific Graph", "owner": "SEED-G", "represents": "Formulas, equivalences, approximations and scientific dependencies"},
+    {"id": "evidence", "name": "Evidence Graph", "owner": "LINKZ", "represents": "Evidence provenance, independence and freshness"},
+    {"id": "model-genealogy", "name": "Model Genealogy", "owner": "domain projects", "represents": "Evolution of domain hypotheses and models"}
+  ]
+}

@@ -13,6 +13,7 @@ Back to [all domains](../STATUS.md).
 | [RELIVE](https://github.com/clickbytes/RELIVE) | `systems/RELIVE` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
 | [powershellx](https://github.com/clickbytes/powershellx) | `systems/powershellx` | – | 6 | 0 | 0 | 0 | 2026-12-09 |
 | [UUL](https://github.com/clickbytes/UUL) | `systems/UUL` | – | 12 | 0 | 0 | 0 | 2026-12-10 |
+| [POSTPAPER](https://github.com/clickbytes/POSTPAPER) | `systems/POSTPAPER` | – | 8 | 4 | 0 | 0 | 2026-12-09 |
 
 ## [MOSAIC](https://github.com/clickbytes/MOSAIC)
 
@@ -54,6 +55,14 @@ Back to [all domains](../STATUS.md).
 > The project takes Windows 10 IoT Enterprise LTSC as a baseline and asks what Windows would look like if every edition were composed ahead of time: one small base plus packages, assembled for the device and the person. It answers with a capability map that rates each capability's difficulty on the baseline, from D0 inbox to D4 impossible, and the strength of its evidence. Five research tracks feed the map: editions, a Unified User Layer, unified settings, the developer layer, and trust.
 
 - **Open questions (5):** Do clean-image, Windows 11 and participant comparisons confirm the current findings?; Will installed LocalSystem guardian testing with a separate standard child account be completed?; Will a browser extension and native messaging host be built and tested as a third ULL client?; …
+
+## [POSTPAPER](https://github.com/clickbytes/POSTPAPER)
+
+*digital ecosystem for official documents.*
+
+> Official documents should not have to become paper by default. POSTPAPER proposes two complementary layers—trusted digital documents (ODDF) and an optional personal e-paper reader (EIRENE ONE)—with a phone or computer able to provide the same core service. EIRENE is a hypothetical corporation that could supply and coordinate technology, not an operating postal authority or trust provider.
+
+- **Open questions (5):** Whether a different last mile in Poland with the designated operator and appropriate authorities is viable.; What total route weight, route frequency and staffing effects would follow from replacing physical letters.; What worker outcomes and lifecycle effects the proposed transition would produce.; …
 
 ## Notes
 

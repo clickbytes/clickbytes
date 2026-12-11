@@ -1,0 +1,1043 @@
+{
+  "schema_version": 1,
+  "generated_from": [
+    "domains.json",
+    "relations.toml",
+    "registry/programmes.json",
+    "registry/responsibilities.json",
+    "registry/ownership.json",
+    "registry/integrations.json",
+    "registry/graphs.json"
+  ],
+  "graphs": {
+    "project": {
+      "nodes": [
+        {
+          "id": "SEED",
+          "path": "physics/SEED",
+          "domain": "physics",
+          "responsibility": "Search for fundamental physical parameters.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "dessert",
+          "path": "physics/dessert",
+          "domain": "physics",
+          "responsibility": "Unknown physics between the top-quark and Planck scales.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "AVED",
+          "path": "physics/AVED",
+          "domain": "physics",
+          "responsibility": "Scalar-field models, vacuum and the early universe.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "path": "physics/THEORY-OF-OBJECTIVITY",
+          "domain": "physics",
+          "responsibility": "Invariants and formal synthesis.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "time-matters",
+          "path": "physics/time-matters",
+          "domain": "physics",
+          "responsibility": "Relational description of time and matter.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "time-matters-paradox-studies",
+          "path": "physics/time-matters-paradox-studies",
+          "domain": "physics",
+          "responsibility": "Analysis of specific paradoxes and time measurements.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "time-will-tell",
+          "path": "physics/time-will-tell",
+          "domain": "physics",
+          "responsibility": "Hypotheses about the source of quantum randomness.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "mass-confusion",
+          "path": "physics/mass-confusion",
+          "domain": "physics",
+          "responsibility": "Applying time and mass models to physical anomalies.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "NICEIL",
+          "path": "physics/NICEIL",
+          "domain": "physics",
+          "responsibility": "Structure, stability and transformations of atomic nuclei.",
+          "primary_programme": "P02"
+        },
+        {
+          "id": "SEED-G",
+          "path": "physics/SEED-G",
+          "domain": "physics",
+          "responsibility": "Genealogy of formulas, constants and dependencies.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "PRISM",
+          "path": "physics/PRISM",
+          "domain": "physics",
+          "responsibility": "Parameter identifiability and experiment design.",
+          "primary_programme": "P01"
+        },
+        {
+          "id": "ASAP",
+          "path": "physics/ASAP",
+          "domain": "physics",
+          "responsibility": "Information distortion in measurements.",
+          "primary_programme": "P03"
+        },
+        {
+          "id": "TRUTH",
+          "path": "physics/TRUTH",
+          "domain": "physics",
+          "responsibility": "Design of instruments, detectors and measurement materials.",
+          "primary_programme": "P03"
+        },
+        {
+          "id": "ASAP-SPACE-FINGERPRINTS",
+          "path": "physics/ASAP-FINGERPRINT",
+          "domain": "physics",
+          "responsibility": "Spectral fingerprint reference data and visualisation.",
+          "primary_programme": "P03"
+        },
+        {
+          "id": "quasars",
+          "path": "astrophysics/quasars",
+          "domain": "astrophysics",
+          "responsibility": "Black-hole evolution, accretion and quasars.",
+          "primary_programme": "P02"
+        },
+        {
+          "id": "GERG",
+          "path": "astrophysics/GERG",
+          "domain": "astrophysics",
+          "responsibility": "Reconstruction of galactic environments.",
+          "primary_programme": "P03"
+        },
+        {
+          "id": "BABE",
+          "path": "astrophysics/BABE",
+          "domain": "astrophysics",
+          "responsibility": "Physical models of matter-population evolution.",
+          "primary_programme": "P02"
+        },
+        {
+          "id": "recurrent-abiogenesis",
+          "path": "origins/recurrent-abiogenesis",
+          "domain": "origins",
+          "responsibility": "Umbrella hypothesis of recurrent abiogenesis.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "recurrent-abiogenesis-supplement",
+          "path": "origins/recurrent-abiogenesis-supplement",
+          "domain": "origins",
+          "responsibility": "Supplementary publications and materials.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "lifeform-wannabies",
+          "path": "origins/lifeform-wannabies",
+          "domain": "origins",
+          "responsibility": "Catalogue and analysis of natural structures.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "fate-of-carbon",
+          "path": "origins/fate-of-carbon",
+          "domain": "origins",
+          "responsibility": "Chemical transformation pathways of carbon.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "half-life-3",
+          "path": "origins/half-life-3",
+          "domain": "origins",
+          "responsibility": "Isotopic dating and the origin of matter.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "half-life-3-demo",
+          "path": "origins/half-life-3-demo",
+          "domain": "origins",
+          "responsibility": "Visualization of isotope data.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "reasoning-trail",
+          "path": "origins/reasoning-trail",
+          "domain": "origins",
+          "responsibility": "Visualization of the research reasoning process.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "origins-of-organization",
+          "path": "origins/origins-of-organization",
+          "domain": "origins",
+          "responsibility": "Mechanisms of organization, transport and inheritance.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "FORMULA-OF-LIFE",
+          "path": "origins/FORMULA-OF-LIFE",
+          "domain": "origins",
+          "responsibility": "Mathematical synthesis of organization mechanisms.",
+          "primary_programme": "P04"
+        },
+        {
+          "id": "NOVA",
+          "path": "computation/NOVA",
+          "domain": "computation",
+          "responsibility": "REL, semantics, instructions and execution machine.",
+          "primary_programme": "P05"
+        },
+        {
+          "id": "NOVA-X",
+          "path": "computation/NOVA-X",
+          "domain": "computation",
+          "responsibility": "Experimental computing architectures.",
+          "primary_programme": "P05"
+        },
+        {
+          "id": "MATTER",
+          "path": "computation/MATTER",
+          "domain": "computation",
+          "responsibility": "Representation of relations, context and knowledge.",
+          "primary_programme": "P05"
+        },
+        {
+          "id": "FRACTALS",
+          "path": "computation/FRACTALS",
+          "domain": "computation",
+          "responsibility": "Multiscale CPU/CUDA simulation engine.",
+          "primary_programme": "P02"
+        },
+        {
+          "id": "LAMB",
+          "path": "computation/LAMB",
+          "domain": "computation",
+          "responsibility": "Executable language for AI agents.",
+          "primary_programme": "P06"
+        },
+        {
+          "id": "MOSAIC",
+          "path": "systems/MOSAIC",
+          "domain": "systems",
+          "responsibility": "Optimization of modular hardware boundaries.",
+          "primary_programme": "P05"
+        },
+        {
+          "id": "SENSILICA",
+          "path": "systems/SENSILICA",
+          "domain": "systems",
+          "responsibility": "Sensory-processing architectures.",
+          "primary_programme": "P05"
+        },
+        {
+          "id": "RELIVE",
+          "path": "systems/RELIVE",
+          "domain": "systems",
+          "responsibility": "Hardware initialization, updating and lifecycle.",
+          "primary_programme": "P07"
+        },
+        {
+          "id": "powershellx",
+          "path": "systems/powershellx",
+          "domain": "systems",
+          "responsibility": "Typed system-management interface.",
+          "primary_programme": "P07"
+        },
+        {
+          "id": "UUL",
+          "path": "systems/UUL",
+          "domain": "systems",
+          "responsibility": "Operating-system architecture and user layer.",
+          "primary_programme": "P07"
+        },
+        {
+          "id": "POSTPAPER",
+          "path": "systems/POSTPAPER",
+          "domain": "systems",
+          "responsibility": "Digital ecosystem for official documents.",
+          "primary_programme": "P07"
+        },
+        {
+          "id": "md-squared",
+          "path": "tooling/md-squared",
+          "domain": "tooling",
+          "responsibility": "Umbrella specification for the MD² format.",
+          "primary_programme": "P06"
+        },
+        {
+          "id": "md2-commonmark-spec",
+          "path": "tooling/md2-commonmark-spec",
+          "domain": "tooling",
+          "responsibility": "MD² syntax specification and conformance tests.",
+          "primary_programme": "P06"
+        },
+        {
+          "id": "md2-llms-txt",
+          "path": "tooling/md2-llms-txt",
+          "domain": "tooling",
+          "responsibility": "Documentation view for language models.",
+          "primary_programme": "P06"
+        },
+        {
+          "id": "md2-markdown-rs",
+          "path": "tooling/md2-markdown-rs",
+          "domain": "tooling",
+          "responsibility": "MD² parser.",
+          "primary_programme": "P06"
+        },
+        {
+          "id": "md2-repomix",
+          "path": "tooling/md2-repomix",
+          "domain": "tooling",
+          "responsibility": "Preparation of repository context.",
+          "primary_programme": "P06"
+        },
+        {
+          "id": "clickbytes.github.io",
+          "path": "tooling/clickbytes.github.io",
+          "domain": "tooling",
+          "responsibility": "Publication infrastructure.",
+          "primary_programme": "P08"
+        },
+        {
+          "id": "research-boilerplate",
+          "path": "lab/research-boilerplate",
+          "domain": "lab",
+          "responsibility": "Shared standard for research documentation, experiments and validation.",
+          "primary_programme": "P08"
+        },
+        {
+          "id": "model-context-language",
+          "path": "lab/model-context-language",
+          "domain": "lab",
+          "responsibility": "Optimized context representation for language models.",
+          "primary_programme": "P06"
+        },
+        {
+          "id": "prompt-syntax-operators",
+          "path": "tooling/prompt-operators",
+          "domain": "lab",
+          "responsibility": "Syntax for instruction operators.",
+          "primary_programme": "P06"
+        },
+        {
+          "id": "LINKZ",
+          "path": "lab/LINKZ",
+          "domain": "lab",
+          "responsibility": "Knowledge exchange and collaboration among projects.",
+          "primary_programme": "P08"
+        },
+        {
+          "id": "clickbytes",
+          "path": ".",
+          "domain": "laboratory-root",
+          "responsibility": "Project registry and top-level laboratory coordination.",
+          "primary_programme": "P08"
+        }
+      ],
+      "edges": [
+        {
+          "from": "dessert",
+          "to": "SEED",
+          "kind": "continues",
+          "status": "declared",
+          "note": "A fork by shared history from SEED commit b99c7de, with SEED as a read-only submodule. SEED states the condition; DESSERT studies what it assumes.",
+          "evidence": "dessert:PROVENANCE.md"
+        },
+        {
+          "from": "quasars",
+          "to": "SEED",
+          "kind": "spin-off-of",
+          "status": "declared",
+          "note": "Started from the owner's question inside SEED and moved to its own repository.",
+          "evidence": "quasars:README.md"
+        },
+        {
+          "from": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "to": "SEED",
+          "kind": "imports",
+          "status": "declared",
+          "note": "Takes SEED's row E1 and the running of the Higgs self-coupling (change 5, the renormalisation scale); its proposition D3 reproduces E1.",
+          "evidence": "SPECIAL-THEORY-OF-OBJECTIVITY:docs/bridges.md"
+        },
+        {
+          "from": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "to": "dessert",
+          "kind": "imports",
+          "status": "declared",
+          "note": "Its D4 shows that the FOUNDATION conditions F1 and F2 select couplings with one scalar and one heavy neutrino and predict no observable; DESSERT studies which third condition could.",
+          "evidence": "SPECIAL-THEORY-OF-OBJECTIVITY:proofs/desert.py"
+        },
+        {
+          "from": "time-matters",
+          "to": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "kind": "part-of",
+          "status": "declared",
+          "note": "The parent proposal holds this repository as a submodule and takes its results on time, units and clocks (changes 2 to 4); the two hold each other, so a clone is never recursive.",
+          "evidence": "time-matters:WORKFLOW.md"
+        },
+        {
+          "from": "mass-confusion",
+          "to": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "kind": "sibling-of",
+          "status": "declared",
+          "note": "Held as a submodule of the proposal; its translation is named correspondence there (Q-0006).",
+          "evidence": "SPECIAL-THEORY-OF-OBJECTIVITY:.gitmodules"
+        },
+        {
+          "from": "quasars",
+          "to": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "kind": "sibling-of",
+          "status": "declared",
+          "note": "Held as a submodule of the proposal; no results flow either way yet.",
+          "evidence": "SPECIAL-THEORY-OF-OBJECTIVITY:.gitmodules"
+        },
+        {
+          "from": "mass-confusion",
+          "to": "time-matters",
+          "kind": "imports",
+          "status": "declared",
+          "note": "Takes its C-0001 (clock rates belong to matter; a convention while every kind of matter shares one scale) from time-matters D3-001.",
+          "evidence": "mass-confusion:README.md"
+        },
+        {
+          "from": "mass-confusion",
+          "to": "SEED",
+          "kind": "imports",
+          "status": "declared",
+          "note": "Reads SEED's rows E1, E12 and E14 as secondary sources (S-0015) and the owner's lambda as the working core of its context.",
+          "evidence": "mass-confusion:sources/S-0015.md"
+        },
+        {
+          "from": "mass-confusion",
+          "to": "dessert",
+          "kind": "imports",
+          "status": "declared",
+          "note": "Q-0008 imports the closing reports of DESSERT's studies on dark matter (P4), neutrinos (P5) and one resident (P9); all three are closed.",
+          "evidence": "mass-confusion:questions/Q-0008.md"
+        },
+        {
+          "from": "time-matters",
+          "to": "SEED",
+          "kind": "imports",
+          "status": "declared",
+          "note": "Relies on SEED for the change of renormalisation scale (issue 36).",
+          "evidence": "time-matters:WORKFLOW.md"
+        },
+        {
+          "from": "time-matters",
+          "to": "dessert",
+          "kind": "sibling-of",
+          "status": "declared",
+          "note": "Siblings through SEED; no direct link between the two programmes.",
+          "evidence": "time-matters:WORKFLOW.md"
+        },
+        {
+          "from": "time-matters",
+          "to": "quasars",
+          "kind": "sibling-of",
+          "status": "declared",
+          "note": "Siblings through SEED; no direct link between the two programmes.",
+          "evidence": "time-matters:WORKFLOW.md"
+        },
+        {
+          "from": "time-matters-paradox-studies",
+          "to": "time-matters",
+          "kind": "applies",
+          "status": "declared",
+          "note": "Checks timing paradoxes (OPERA against LVD, MINOS) with the relational model of time.",
+          "evidence": "time-matters:WORKFLOW.md"
+        },
+        {
+          "from": "NOVA-X",
+          "to": "NOVA",
+          "kind": "continues",
+          "status": "declared",
+          "note": "The independent experimental continuation of NOVA; NOVA keeps the stable semantics.",
+          "evidence": "NOVA-X:README.md"
+        },
+        {
+          "from": "NOVA-X",
+          "to": "MATTER",
+          "kind": "sibling-of",
+          "status": "declared",
+          "note": "A division of responsibility: MATTER holds contextual physical representations, NOVA-X the cheaper execution.",
+          "evidence": "NOVA-X:README.md"
+        },
+        {
+          "from": "MATTER",
+          "to": "NOVA",
+          "kind": "depends-on",
+          "status": "declared",
+          "note": "Uses NOVA's bounded relational machine as a pinned submodule (vendor/NOVA) and does not test it.",
+          "evidence": "MATTER:README.md"
+        },
+        {
+          "from": "BABE",
+          "to": "quasars",
+          "kind": "sibling-of",
+          "status": "proposed",
+          "note": "Both ask how the earliest massive black holes formed (BABE's C-0017 against the earliest observed quasars).",
+          "evidence": "BABE:README.md"
+        },
+        {
+          "from": "mass-confusion",
+          "to": "quasars",
+          "kind": "sibling-of",
+          "status": "proposed",
+          "note": "Its fourth paradox is matter that has collapsed into black holes; its T-0004 asks whether the quasars repository is the home of that work.",
+          "evidence": "mass-confusion:tasks/T-0004.md"
+        },
+        {
+          "from": "GERG",
+          "to": "BABE",
+          "kind": "sibling-of",
+          "status": "proposed",
+          "note": "Both reconstruct the state of matter on galactic scales from observations; GERG names BABE only as a language precedent today.",
+          "evidence": "GERG:README.md"
+        },
+        {
+          "from": "AVED",
+          "to": "dessert",
+          "kind": "imports",
+          "status": "proposed",
+          "note": "AVED holds dessert as a read-only submodule and takes its meter D, the ledger and P10 (SMASH) as inputs.",
+          "evidence": "AVED:.gitmodules"
+        },
+        {
+          "from": "AVED",
+          "to": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "kind": "imports",
+          "status": "proposed",
+          "note": "AVED holds SPECIAL-THEORY-OF-OBJECTIVITY as a read-only submodule (not recursive).",
+          "evidence": "AVED:.gitmodules"
+        },
+        {
+          "from": "time-will-tell",
+          "to": "time-matters",
+          "kind": "imports",
+          "status": "proposed",
+          "note": "Candidate A, the rest phase of a massive particle (D1-071, D1-099); a submodule on version/0.1.",
+          "evidence": "time-will-tell:docs/ROADMAP.md"
+        },
+        {
+          "from": "time-will-tell",
+          "to": "dessert",
+          "kind": "imports",
+          "status": "proposed",
+          "note": "Candidate B, the axion phase; P10 leaves the axion mass free. A submodule on version/0.1.",
+          "evidence": "time-will-tell:docs/ROADMAP.md"
+        },
+        {
+          "from": "time-will-tell",
+          "to": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "kind": "imports",
+          "status": "proposed",
+          "note": "The Compton phase (P1) and the bounds on ultralight fields (O6, N7 to N10). A submodule on version/0.1.",
+          "evidence": "time-will-tell:docs/ROADMAP.md"
+        },
+        {
+          "from": "time-will-tell",
+          "to": "quasars",
+          "kind": "imports",
+          "status": "proposed",
+          "note": "The epochs of the quasar light used by cosmic Bell tests. A submodule on version/0.1.",
+          "evidence": "time-will-tell:docs/ROADMAP.md"
+        },
+        {
+          "from": "half-life-3-demo",
+          "to": "half-life-3",
+          "kind": "part-of",
+          "status": "proposed",
+          "note": "The popular, interactive view of half-life-3's radiocarbon census.",
+          "evidence": "half-life-3-demo:README.md"
+        },
+        {
+          "from": "recurrent-abiogenesis-supplement",
+          "to": "recurrent-abiogenesis",
+          "kind": "part-of",
+          "status": "proposed",
+          "note": "The supplementary photogranule study of the recurrent-abiogenesis paper.",
+          "evidence": "recurrent-abiogenesis-supplement:research/tasks.md"
+        },
+        {
+          "from": "md2-commonmark-spec",
+          "to": "md-squared",
+          "kind": "part-of",
+          "status": "proposed",
+          "note": "An MD² fork listed in md-squared's README.",
+          "evidence": "md-squared:README.md"
+        },
+        {
+          "from": "md2-llms-txt",
+          "to": "md-squared",
+          "kind": "part-of",
+          "status": "proposed",
+          "note": "An MD² fork listed in md-squared's README.",
+          "evidence": "md-squared:README.md"
+        },
+        {
+          "from": "md2-markdown-rs",
+          "to": "md-squared",
+          "kind": "part-of",
+          "status": "proposed",
+          "note": "An MD² fork listed in md-squared's README.",
+          "evidence": "md-squared:README.md"
+        },
+        {
+          "from": "md2-repomix",
+          "to": "md-squared",
+          "kind": "part-of",
+          "status": "proposed",
+          "note": "An MD² fork listed in md-squared's README.",
+          "evidence": "md-squared:README.md"
+        }
+      ]
+    },
+    "research": {
+      "nodes": [
+        {
+          "id": "X01",
+          "question": "Can a shared model reduce the number of independent parameters without reducing predictive ability?"
+        },
+        {
+          "id": "X02",
+          "question": "Can the relations among time, mass, energy and invariants be independently validated?"
+        },
+        {
+          "id": "X03",
+          "question": "Can isotope transformations be simulated while controlling physical conservation and convergence?"
+        },
+        {
+          "id": "X04",
+          "question": "Can an initial state be reconstructed after generating synthetic observations and applying measurement distortion?"
+        },
+        {
+          "id": "X05",
+          "question": "Can a quantitative model assess persistence of matter organization?"
+        },
+        {
+          "id": "X06",
+          "question": "How do classical and experimental architectures compare on identical simulation tasks?"
+        },
+        {
+          "id": "X07",
+          "question": "Can spectroscopic data processing be optimized while preserving measurement quality?"
+        },
+        {
+          "id": "X08",
+          "question": "How does total execution cost compare for identical language-model tasks?"
+        },
+        {
+          "id": "X09",
+          "question": "Can knowledge be exchanged without losing context, assumptions or evidence provenance?"
+        },
+        {
+          "id": "X10",
+          "question": "Does coordination reduce duplicated research compared with independently working agents?"
+        },
+        {
+          "id": "X11",
+          "question": "Can typed management demonstrate hardware inventory and configuration workflows?"
+        },
+        {
+          "id": "X12",
+          "question": "Can documents interoperate while preserving content and provenance?"
+        }
+      ],
+      "edges": [
+        {
+          "from": "X01",
+          "to": "SEED",
+          "kind": "participant"
+        },
+        {
+          "from": "X01",
+          "to": "dessert",
+          "kind": "participant"
+        },
+        {
+          "from": "X01",
+          "to": "AVED",
+          "kind": "participant"
+        },
+        {
+          "from": "X01",
+          "to": "PRISM",
+          "kind": "participant"
+        },
+        {
+          "from": "X02",
+          "to": "time-matters",
+          "kind": "participant"
+        },
+        {
+          "from": "X02",
+          "to": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "kind": "participant"
+        },
+        {
+          "from": "X02",
+          "to": "MATTER",
+          "kind": "participant"
+        },
+        {
+          "from": "X03",
+          "to": "NICEIL",
+          "kind": "participant"
+        },
+        {
+          "from": "X03",
+          "to": "BABE",
+          "kind": "participant"
+        },
+        {
+          "from": "X03",
+          "to": "FRACTALS",
+          "kind": "participant"
+        },
+        {
+          "from": "X04",
+          "to": "FRACTALS",
+          "kind": "participant"
+        },
+        {
+          "from": "X04",
+          "to": "GERG",
+          "kind": "participant"
+        },
+        {
+          "from": "X04",
+          "to": "ASAP",
+          "kind": "participant"
+        },
+        {
+          "from": "X04",
+          "to": "TRUTH",
+          "kind": "participant"
+        },
+        {
+          "from": "X05",
+          "to": "fate-of-carbon",
+          "kind": "participant"
+        },
+        {
+          "from": "X05",
+          "to": "half-life-3",
+          "kind": "participant"
+        },
+        {
+          "from": "X05",
+          "to": "origins-of-organization",
+          "kind": "participant"
+        },
+        {
+          "from": "X05",
+          "to": "FORMULA-OF-LIFE",
+          "kind": "participant"
+        },
+        {
+          "from": "X06",
+          "to": "NOVA",
+          "kind": "participant"
+        },
+        {
+          "from": "X06",
+          "to": "NOVA-X",
+          "kind": "participant"
+        },
+        {
+          "from": "X06",
+          "to": "MOSAIC",
+          "kind": "participant"
+        },
+        {
+          "from": "X06",
+          "to": "FRACTALS",
+          "kind": "participant"
+        },
+        {
+          "from": "X07",
+          "to": "SENSILICA",
+          "kind": "participant"
+        },
+        {
+          "from": "X07",
+          "to": "TRUTH",
+          "kind": "participant"
+        },
+        {
+          "from": "X07",
+          "to": "MOSAIC",
+          "kind": "participant"
+        },
+        {
+          "from": "X08",
+          "to": "LAMB",
+          "kind": "participant"
+        },
+        {
+          "from": "X08",
+          "to": "model-context-language",
+          "kind": "participant"
+        },
+        {
+          "from": "X08",
+          "to": "prompt-syntax-operators",
+          "kind": "participant"
+        },
+        {
+          "from": "X08",
+          "to": "md-squared",
+          "kind": "participant"
+        },
+        {
+          "from": "X09",
+          "to": "MATTER",
+          "kind": "participant"
+        },
+        {
+          "from": "X09",
+          "to": "LINKZ",
+          "kind": "participant"
+        },
+        {
+          "from": "X09",
+          "to": "research-boilerplate",
+          "kind": "participant"
+        },
+        {
+          "from": "X10",
+          "to": "LINKZ",
+          "kind": "participant"
+        },
+        {
+          "from": "X10",
+          "to": "clickbytes",
+          "kind": "participant"
+        },
+        {
+          "from": "X11",
+          "to": "UUL",
+          "kind": "participant"
+        },
+        {
+          "from": "X11",
+          "to": "powershellx",
+          "kind": "participant"
+        },
+        {
+          "from": "X11",
+          "to": "RELIVE",
+          "kind": "participant"
+        },
+        {
+          "from": "X12",
+          "to": "POSTPAPER",
+          "kind": "participant"
+        },
+        {
+          "from": "X12",
+          "to": "md-squared",
+          "kind": "participant"
+        }
+      ]
+    },
+    "scientific": {
+      "nodes": [],
+      "edges": [],
+      "state": "awaiting project exports"
+    },
+    "evidence": {
+      "nodes": [],
+      "edges": [],
+      "state": "awaiting evidence records"
+    },
+    "model-genealogy": {
+      "nodes": [],
+      "edges": [],
+      "state": "awaiting model records"
+    }
+  },
+  "mechanism_ownership": [
+    {
+      "mechanism": "Formula genealogy",
+      "owner": "SEED-G",
+      "consumers": [
+        "SEED",
+        "PRISM",
+        "AVED",
+        "SPECIAL-THEORY-OF-OBJECTIVITY"
+      ]
+    },
+    {
+      "mechanism": "Parameter identifiability",
+      "owner": "PRISM",
+      "consumers": [
+        "SEED-G",
+        "GERG",
+        "ASAP",
+        "TRUTH"
+      ]
+    },
+    {
+      "mechanism": "Relational computation",
+      "owner": "NOVA",
+      "consumers": [
+        "MATTER",
+        "NOVA-X"
+      ]
+    },
+    {
+      "mechanism": "Contextual relations",
+      "owner": "MATTER",
+      "consumers": [
+        "LINKZ",
+        "SEED-G",
+        "FRACTALS"
+      ]
+    },
+    {
+      "mechanism": "Nuclear models",
+      "owner": "NICEIL",
+      "consumers": [
+        "BABE",
+        "FRACTALS",
+        "TRUTH"
+      ]
+    },
+    {
+      "mechanism": "Matter population evolution",
+      "owner": "BABE",
+      "consumers": [
+        "FRACTALS"
+      ]
+    },
+    {
+      "mechanism": "Multiscale simulation",
+      "owner": "FRACTALS",
+      "consumers": [
+        "BABE",
+        "GERG",
+        "origins-of-organization"
+      ]
+    },
+    {
+      "mechanism": "Measurement distortion",
+      "owner": "ASAP",
+      "consumers": [
+        "GERG",
+        "TRUTH"
+      ]
+    },
+    {
+      "mechanism": "Galaxy reconstruction",
+      "owner": "GERG",
+      "consumers": [
+        "TRUTH",
+        "ASAP"
+      ]
+    },
+    {
+      "mechanism": "Instrument models",
+      "owner": "TRUTH",
+      "consumers": [
+        "GERG",
+        "ASAP",
+        "SENSILICA"
+      ]
+    },
+    {
+      "mechanism": "Isotope data for matter organization",
+      "owner": "half-life-3",
+      "consumers": [
+        "fate-of-carbon",
+        "FORMULA-OF-LIFE"
+      ]
+    },
+    {
+      "mechanism": "LLM instruction syntax",
+      "owner": "prompt-syntax-operators",
+      "consumers": [
+        "model-context-language",
+        "LAMB"
+      ]
+    },
+    {
+      "mechanism": "LLM context benchmarks",
+      "owner": "model-context-language",
+      "consumers": [
+        "LAMB",
+        "md-squared"
+      ]
+    },
+    {
+      "mechanism": "Architecture optimization",
+      "owner": "MOSAIC",
+      "consumers": [
+        "NOVA-X",
+        "SENSILICA"
+      ]
+    },
+    {
+      "mechanism": "Research result exchange",
+      "owner": "LINKZ",
+      "consumers": [
+        "all programmes"
+      ]
+    },
+    {
+      "mechanism": "Research record format",
+      "owner": "research-boilerplate",
+      "consumers": [
+        "all programmes"
+      ]
+    }
+  ],
+  "graph_owners": [
+    {
+      "id": "project",
+      "name": "Project Graph",
+      "owner": "clickbytes",
+      "represents": "Project responsibility and declared repository dependencies"
+    },
+    {
+      "id": "research",
+      "name": "Research Graph",
+      "owner": "clickbytes and LINKZ",
+      "represents": "Research questions, tasks and experiments"
+    },
+    {
+      "id": "scientific",
+      "name": "Scientific Graph",
+      "owner": "SEED-G",
+      "represents": "Formulas, equivalences, approximations and scientific dependencies"
+    },
+    {
+      "id": "evidence",
+      "name": "Evidence Graph",
+      "owner": "LINKZ",
+      "represents": "Evidence provenance, independence and freshness"
+    },
+    {
+      "id": "model-genealogy",
+      "name": "Model Genealogy",
+      "owner": "domain projects",
+      "represents": "Evolution of domain hypotheses and models"
+    }
+  ]
+}

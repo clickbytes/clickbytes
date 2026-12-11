@@ -8,15 +8,20 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
-| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-08 |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.14.0 | 54 | 5 | 0 | 1 | 2026-12-09 |
+| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-11 |
+| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-11 |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.14.0 | 54 | 5 | 0 | 2 | 2026-12-09 |
 | [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 1 | 0 | 2026-12-09 |
-| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 26 | 2026-12-09 |
+| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 27 | 2026-12-09 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-09 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-09 |
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 0 | 0 | 2026-12-09 |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-09 |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | – | – | – | 0 | 0 | 2026-12-11 |
+| [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | – | – | 0 | 0 | 2026-12-11 |
+| [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | – | 11 | 1 | 0 | 0 | 2026-12-10 |
+| [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | – | 8 | 0 | 0 | 0 | 2026-12-11 |
+| [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS) | `physics/ASAP-FINGERPRINT` | – | – | – | 0 | 0 | 2026-12-11 |
 
 ## [SEED](https://github.com/clickbytes/SEED)
 
@@ -100,6 +105,43 @@ Back to [all domains](../STATUS.md).
 
 - **Last decision** (I-0003, 2026-12-06): Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership.
 - **Open questions (4):** What is the hypothesis, stated so that an observation could refute it?; Does the explicit M_d pilot distinguish its analytic controls across dimensions and projections?; Do the M_d pilot diagnostics remain stable across sample counts, seeds, projections, and an expanded dimension range?; …
+
+## [SEED-G](https://github.com/clickbytes/SEED-G)
+
+*genealogy of formulas, constants and dependencies.*
+
+- **Git submodules:** SEED, AVED
+- *Not read by the index yet.*
+
+## [PRISM](https://github.com/clickbytes/PRISM)
+
+*parameter identifiability and experiment design.*
+
+- **Git submodules:** FRACTALS, SEED, SEED-G, MATTER, BABE, NICEIL, TRUTH, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, mass-confusion, dessert, AVED, ASAP, research-boilerplate
+- *Not read by the index yet.*
+
+## [ASAP](https://github.com/clickbytes/ASAP)
+
+*measurement distortion and information recovery.*
+
+> ASAP proposes that, given the cosmological redshift of an observed region, one can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations. It tests this against a null of fixed dimensionless nuclear observables at matched state and environment, with cosmic-epoch depe…
+
+- **Open questions (5):** Can the unified redshift-conditioned predictive reconstruction (P0) be validated with calibrated predictive distributions and held-out spec…; Can a sky direction or fingerprint be resolved with a specified directional statistic, injected known signals and independent sky regions o…; Do H2 or H3 hold under matched-state measurements with controlled charge, temperature, transport and production?; …
+- **Git submodules:** NICEIL, BABE, SEED, SPECIAL-THEORY-OF-OBJECTIVITY, MATTER, time-matters, mass-confusion, GERG, half-life-3, fate-of-carbon, FORMULA-OF-LIFE, dessert, time-will-tell, NOVA, quasars, time-matters-paradox-studies
+
+## [TRUTH](https://github.com/clickbytes/TRUTH)
+
+*instruments, detectors and measurement materials.*
+
+> TRUTH proposes two primary development tracks: H, a calibrated spatially resolved instrument intended to reduce error in predefined line fluxes, wavelengths and regional quantities at matched resources, and M, computational discovery of atomic, isotopic, molecular or condensed-matter states that improve named measurements. A gated F subtrack examines field-sensitive matter and causal limits, with the long-range holy grail of detecting fresh information earlier than a vacuum light signal. The re…
+
+- **Open questions (5):** Q-0006: Is there a consistent specified alternative causal model with an operational fresh-information prediction?; Q-0007: Which architecture is Pareto-optimal at matched resources, and can an independent group reproduce it?; Q-0003: Can measured isotope shifts and molecular spectra be predicted with calibrated uncertainty on held-out families?; …
+
+## [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS)
+
+*interactive oxygen atlas for spectral fingerprints.*
+
+- *Not read by the index yet.*
 
 ## Notes
 

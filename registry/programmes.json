@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "source": "Master Unification Plan supplied 2026-12-11",
+  "programmes": [
+    {
+      "id": "P01",
+      "name": "Fundamental Physics",
+      "repositories": [
+        "SEED",
+        "SEED-G",
+        "dessert",
+        "AVED",
+        "PRISM",
+        "SPECIAL-THEORY-OF-OBJECTIVITY",
+        "time-matters",
+        "mass-confusion",
+        "time-matters-paradox-studies",
+        "time-will-tell"
+      ]
+    },
+    {
+      "id": "P02",
+      "name": "Matter & Cosmic Evolution",
+      "repositories": [
+        "NICEIL",
+        "BABE",
+        "FRACTALS",
+        "quasars"
+      ]
+    },
+    {
+      "id": "P03",
+      "name": "Observation & Reconstruction",
+      "repositories": [
+        "ASAP",
+        "GERG",
+        "TRUTH",
+        "ASAP-SPACE-FINGERPRINTS"
+      ]
+    },
+    {
+      "id": "P04",
+      "name": "Origins of Life",
+      "repositories": [
+        "recurrent-abiogenesis",
+        "recurrent-abiogenesis-supplement",
+        "lifeform-wannabies",
+        "fate-of-carbon",
+        "half-life-3",
+        "half-life-3-demo",
+        "origins-of-organization",
+        "FORMULA-OF-LIFE",
+        "reasoning-trail"
+      ]
+    },
+    {
+      "id": "P05",
+      "name": "Computational Architecture",
+      "repositories": [
+        "NOVA",
+        "NOVA-X",
+        "MATTER",
+        "MOSAIC",
+        "SENSILICA"
+      ]
+    },
+    {
+      "id": "P06",
+      "name": "AI Languages & Documents",
+      "repositories": [
+        "LAMB",
+        "model-context-language",
+        "prompt-syntax-operators",
+        "md-squared",
+        "md2-commonmark-spec",
+        "md2-markdown-rs",
+        "md2-repomix",
+        "md2-llms-txt"
+      ]
+    },
+    {
+      "id": "P07",
+      "name": "Systems & Applied Technology",
+      "repositories": [
+        "RELIVE",
+        "UUL",
+        "powershellx",
+        "POSTPAPER"
+      ]
+    },
+    {
+      "id": "P08",
+      "name": "Laboratory Infrastructure",
+      "repositories": [
+        "clickbytes",
+        "LINKZ",
+        "research-boilerplate",
+        "clickbytes.github.io"
+      ]
+    }
+  ]
+}

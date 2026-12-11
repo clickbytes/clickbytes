@@ -1,0 +1,261 @@
+{
+  "root": "D:/Git",
+  "snapshot_date": "2026-12-11",
+  "execution_status": {
+    "archive": {
+      "path": "physics/_worktree-archive-20261211",
+      "manifest": "physics/_worktree-archive-20261211/manifest.json",
+      "files_sha256_verified": 1083,
+      "bytes": 162911544,
+      "status": "verified-local",
+      "manifest_entries_verified": 1083,
+      "total_bytes_verified": 162911544,
+      "missing_files": 0,
+      "hash_or_size_mismatches": 0
+    },
+    "pruned_worktrees": {
+      "status": "historical-clean-runs-sources-removed",
+      "count": 24,
+      "branches_deleted": false,
+      "additional_checkout_paths": 2,
+      "removed_candidate_paths_verified_absent": 26
+    },
+    "active_truth_worktrees": [
+      {
+        "path": "physics/TRUTH",
+        "head": "50643db7d8650d2089e5938e7fe93232dffb29ef",
+        "branch": "work/hwr-integration",
+        "tracked_changes": 11,
+        "untracked": 119,
+        "staged": 0,
+        "remote_head_matches": true,
+        "status": "preserve; package hashes consistent; conflicts with alternate astro snapshot"
+      },
+      {
+        "path": "physics/TRUTH-astro",
+        "head": "9ba532e740af546a7ff101d69bacc2f96a7a132f",
+        "branch": "work/hwr-astro-propagation",
+        "tracked_changes": 3,
+        "untracked": 10,
+        "remote_head_matches": true,
+        "status": "preserve; local freeze hashes consistent; differs from TRUTH"
+      },
+      {
+        "path": "physics/truth-hwr-sources",
+        "head": "fd136de",
+        "branch": "work/hwr-source-capture",
+        "staged": 48,
+        "staged_and_modified": 7,
+        "untracked": 56,
+        "remote_branch_exists": false,
+        "status": "preserve; stale partial index; do not publish"
+      },
+      {
+        "path": "physics/truth-next-controls",
+        "head": "4495a5a",
+        "branch": null,
+        "untracked": 9,
+        "ancestor_of_origin_main": true,
+        "status": "preserve-local; source terms prohibit redistribution"
+      }
+    ],
+    "integration": {
+      "repository": "clickbytes/clickbytes",
+      "pull_request": 45,
+      "url": "https://github.com/clickbytes/clickbytes/pull/45",
+      "ci": "latest head: compile queued; preceding head: success",
+      "state": "open-do-not-merge"
+    },
+    "submodules": {
+      "domains_gitmodules_paths": "43/43-match",
+      "direct_gitlinks_initialized": "43/43-at-pinned-sha",
+      "recursive_graph": "incomplete-after-repeated-nested-expansion-and-index-lock; bounded-audit-needed"
+    },
+    "global_root": "dirty-preserve",
+    "completion": "partial-blocked"
+  },
+  "groups": {
+    "active": [
+      "physics/TRUTH-astro",
+      "physics/truth-hwr-sources",
+      "physics/truth-next-controls",
+      "physics/TRUTH"
+    ],
+    "canonical": [
+      "physics/time-will-tell",
+      "time-will-tell",
+      "physics/SEED",
+      "."
+    ],
+    "local": [
+      "physics/MIDDLE-GROUND-FEVER",
+      "physics/GLITCHES",
+      "physics/big-unknown",
+      "lab/aipu"
+    ],
+    "removed_clean_candidates": [
+      "physics/truth-coverage",
+      "physics/truth-run-archive",
+      "physics/truth-run-region",
+      "physics/truth-run-context",
+      "physics/truth-giza-c1",
+      "physics/SEED/out/seed-flavour-rl",
+      "_archive/physics-integration-20261211"
+    ],
+    "removed_run_candidates": [
+      "physics/truth-epoch-overlap",
+      "physics/truth-integration-clock",
+      "physics/truth-next-solar",
+      "physics/truth-next-sources",
+      "physics/truth-paired-hour-report",
+      "physics/truth-paired-loss",
+      "physics/truth-paired-power",
+      "physics/truth-reference-tail",
+      "physics/truth-reset-cadence",
+      "physics/truth-run-hi",
+      "physics/truth-run-spectra",
+      "physics/truth-transit-clock",
+      "physics/truth-next-card-data",
+      "physics/truth-next-value",
+      "physics/truth-paired-card",
+      "physics/truth-run-app",
+      "physics/truth-tasks"
+    ],
+    "removed_source_candidates": [
+      "physics/truth-next-holdings",
+      "physics/truth-next-proxy"
+    ],
+    "integration_checkout": [
+      "_work/integration-final"
+    ]
+  },
+  "tasks": [
+    {
+      "id": "I",
+      "depends_on": [],
+      "owner": "koordynator",
+      "scope": "lab, physics i powiązane katalogi robocze",
+      "action": "Odśwież inwentarz. Grupuj po git-common-dir, także dla zagnieżdżonych repozytoriów i submodułów. Dla każdej ścieżki zapisz HEAD, gałąź, blokadę, status, ignorowane pliki i potwierdzony zdalny ref zawierający HEAD.",
+      "done_when": "Każdy zarejestrowany worktree ma dokładnie jeden wpis. Nowe katalogi otrzymują osobny przydział."
+    },
+    {
+      "id": "C",
+      "depends_on": [
+        "I"
+      ],
+      "owner": "agent Git",
+      "scope": "clean",
+      "action": "Sprawdź po jednym katalogu. Zidentyfikuj aktywnego użytkownika lub proces. Oddziel cache kompilacji od danych. Checkout PR #42 zostaw dostępny do końca weryfikacji integracji.",
+      "done_when": "Lista kandydatów zawiera SHA, dowód publikacji i spis wszystkiego, co zniknie."
+    },
+    {
+      "id": "R",
+      "depends_on": [
+        "I"
+      ],
+      "owner": "agent danych",
+      "scope": "runs",
+      "action": "Dla jednego worktree policz bajty i SHA-256 każdego ignorowanego wyniku. Znajdź drugą kopię lub skopiuj do lokalnego archiwum poza usuwanym drzewem. Zachowaj ścieżki względne. Porównaj manifesty i wykonaj próbę odczytu.",
+      "done_when": "Każdy wynik ma zweryfikowaną kopię. Zmienny lub nieczytelny plik blokuje tylko ten katalog."
+    },
+    {
+      "id": "S",
+      "depends_on": [
+        "I"
+      ],
+      "owner": "agent źródeł",
+      "scope": "sources",
+      "action": "Zabezpiecz odpowiedzi P-0032 i P-0037 wraz z metadanymi. Powiąż pliki z protokołem i potwierdź zgodność bajtów lokalnej kopii.",
+      "done_when": "Odtwarzalny lokalny zestaw z manifestem. Dane objęte ograniczeniami pozostają lokalne."
+    },
+    {
+      "id": "H",
+      "depends_on": [
+        "I"
+      ],
+      "owner": "agent TRUTH",
+      "scope": "active",
+      "action": "Rozdziel prace astro, Gaia, integrację HWR i P-0034. Dla Gaia wyznacz zakończoną partię z jej producentem. Sprawdź wejścia weryfikatora package.json, pilot-input.json i pilot-propagation.json. Uruchom testy na dokładnym commicie.",
+      "done_when": "Każda partia ma wynik testów i ref albo jawny brak wejścia. P-0034 ma lokalną kopię zgodną z zasadami źródła."
+    },
+    {
+      "id": "P",
+      "depends_on": [
+        "I"
+      ],
+      "owner": "agent submodułów",
+      "scope": "canonical + local oraz domains.json",
+      "action": "Porównaj domains.json, .gitmodules i gitlinki gałęzi integracyjnej. Potwierdź dostępność każdego SHA. Sprawdź kanoniczną ścieżkę time-will-tell oraz 11 zależności MIDDLE-GROUND-FEVER. Zachowaj projekty bez celu publikacji lokalnie.",
+      "done_when": "Tabela projekt → ścieżka → URL → SHA → wynik. Osobno lista projektów lokalnych. Bez tworzenia repozytoriów."
+    },
+    {
+      "id": "A",
+      "depends_on": [
+        "I"
+      ],
+      "owner": "agent dokumentacji",
+      "scope": "physics/ALIGNMENT.md, lab/CONCLUSIONS.md, AVED i PR #42",
+      "action": "Zweryfikuj wersję AVED, aktualny wynik porównania SMASH i status otwartych pytań. Porównaj opublikowane gałęzie SEED, SEED-G i dessert z wersjami przypiętymi w integracji.",
+      "done_when": "Każda rozbieżność ma źródło i decyzję: świadome przypięcie, poprawka albo otwarte pytanie.",
+      "status": "separate PR #42 analysis from PR #45 pin review"
+    },
+    {
+      "id": "V",
+      "depends_on": [
+        "H",
+        "P",
+        "A"
+      ],
+      "owner": "integrator",
+      "scope": "independent integration checkout; PR #45 for project pins, PR #42 separately for lab/physics",
+      "action": "Check status and CI for PR #45 and PR #42 separately. Reproduce 43 direct submodules at pinned SHAs. Report nested-recursion limits. Apply only agreed fixes. Run repository identity guard before commit or push.",
+      "done_when": "Raport dla dokładnego SHA z wynikiem checkoutu, testów i listą otwartych blokad."
+    },
+    {
+      "id": "Q",
+      "depends_on": [
+        "C",
+        "R",
+        "S",
+        "V"
+      ],
+      "owner": "koordynator",
+      "scope": "wyłącznie lista kandydatów",
+      "action": "Zbierz wyniki per katalog. Przedstaw właścicielowi pełne ścieżki, odzyskiwalny SHA i miejsce kopii danych. Oznacz zachowaj, gotowy lub zablokowany.",
+      "done_when": "Zatwierdzona imienna lista katalogów do usunięcia. Brak decyzji oznacza pozostawienie katalogu."
+    },
+    {
+      "id": "D",
+      "depends_on": [
+        "Q"
+      ],
+      "owner": "jeden operator Git",
+      "scope": "tylko zatwierdzone ścieżki",
+      "action": "Tuż przed operacją powtórz kontrolę HEAD, statusu, ignorowanych plików i kopii. Usuń przez git worktree remove z repozytorium właściciela. Przy odmowie Git lub zmianie stanu zatrzymaj ten element. Bez force, usuwania gałęzi i ręcznego kasowania katalogów.",
+      "done_when": "Ponowny worktree list potwierdza zakres. Kanoniczne ścieżki i zachowane katalogi nadal działają."
+    },
+    {
+      "id": "Z",
+      "depends_on": [
+        "D"
+      ],
+      "owner": "koordynator",
+      "scope": "lab i physics",
+      "action": "Porównaj rejestr z inwentarzem początkowym. Sprawdź submoduły oraz odtworzenie przykładowego wyniku z archiwum.",
+      "done_when": "Raport końcowy podaje usunięte i zachowane ścieżki, przyczyny blokad, zdalne SHA i lokalizacje manifestów."
+    }
+  ],
+  "task_status": {
+    "I": "partial; current worktrees inventoried, historical paths verified absent",
+    "C": "done for the 26 listed paths; status snapshots preserved",
+    "R": "verified; all 1083 archived files match size and SHA-256",
+    "S": "partial; source snapshots present but no publishable complete package from source worktree",
+    "H": "blocked; two divergent valid astro snapshots need owner selection; restricted P-0034 remains local",
+    "P": "43/43 direct pins and domains mapping verified; recursive graph incomplete",
+    "A": "partial; PR42 separated from PR45; documentation consistency review remains",
+    "V": "partial; PR45 updated and open; PR42 separate; recursive graph incomplete",
+    "Q": "blocked for remaining active worktrees",
+    "D": "historical cleanup complete for 24 TRUTH + 2 auxiliary paths",
+    "Z": "partial; archive integrity and direct submodules verified; active snapshots unresolved"
+  }
+}

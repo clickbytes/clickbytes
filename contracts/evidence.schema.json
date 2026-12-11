@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/clickbytes/clickbytes/blob/main/contracts/evidence.schema.json",
+  "title": "Clickbytes evidence record",
+  "description": "Portable evidence metadata. It records provenance without asserting that evidence is independent or sufficient.",
+  "type": "object",
+  "required": ["schema_version", "id", "type", "source", "references", "independent_roots"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+/.+$"},
+    "type": {"type": "string", "minLength": 1},
+    "source": {"$ref": "#/$defs/source"},
+    "references": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "independent_roots": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false,
+  "$defs": {"source": {"type": "object", "required": ["repository", "revision"], "properties": {"repository": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+$"}, "revision": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"}, "path": {"type": "string"}}, "additionalProperties": false}}
+}
