@@ -6,12 +6,12 @@ One file per domain, in the domain's folder. The workspace is this repository wi
 
 | Domain | Projects | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Fundamental physics](physics/STATUS.md) | 9 | 354 | 10 | 2 | 47 | 2026-12-09 |
-| [Astrophysics and cosmic structure](astrophysics/STATUS.md) | 3 | 115 | 5 | 0 | 0 | 2026-12-09 |
+| [Fundamental physics](physics/STATUS.md) | 13 | 373 | 11 | 2 | 47 | 2026-12-11 |
+| [Astrophysics and cosmic structure](astrophysics/STATUS.md) | 3 | 115 | 5 | 0 | 0 | 2026-12-11 |
 | [Origins of life and organised matter](origins/STATUS.md) | 9 | 292 | 10 | 6 | 43 | 2026-12-09 |
 | [Computation and relational formalisms](computation/STATUS.md) | 3 | 108 | 3 | 0 | 17 | 2026-12-09 |
 | [Hardware and systems](systems/STATUS.md) | 5 | 93 | 1 | 0 | 0 | 2026-12-10 |
 | [Documents and AI tooling](tooling/STATUS.md) | 5 | 0 | 0 | 0 | 0 | 2026-12-07 |
-| [Lab infrastructure](lab/STATUS.md) | 1 | 0 | 0 | 0 | 0 | 2026-12-09 |
+| [Lab infrastructure](lab/STATUS.md) | 3 | 23 | 0 | 0 | 0 | 2026-12-11 |
 
-**Public repositories in no domain** (add them to domains.json): ASAP, LAMB, LINKZ, POSTPAPER, TRUTH, clickbytes.github.io, model-context-language, prompt-syntax-operators
+**Public repositories in no domain** (add them to domains.json): FRACTALS, LAMB, LINKZ, POSTPAPER, PRISM, clickbytes.github.io

@@ -8,7 +8,26 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [model-context-language](https://github.com/clickbytes/model-context-language) | `lab/model-context-language` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
+| [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators) | `lab/prompt-operators` | – | 11 | 0 | 0 | 0 | 2026-12-10 |
 | [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | – | – | – | 0 | 0 | 2026-12-09 |
+
+## [model-context-language](https://github.com/clickbytes/model-context-language)
+
+*representation of instructions and data for language models.*
+
+> Model Context Language studies whether a metaprompt can carry a person's or an agent's intent in fewer tokens while preserving the answer. It starts with an ordinary English instruction, expresses the same job with operators or a small program, and compares what the model returns. It measures instruction fidelity, context footprint and transfer across model families.
+
+- **Open questions (5):** Whether listing the stop codes, costing eight input tokens, recovers the S27 answers remains open.; Answer accuracy, provider billing and cache effects for the operator batch token savings remain open.; Model answers in the 1,440-message joint matrix await the pilot.; …
+- **Git submodules:** prompt-syntax-operators
+
+## [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators)
+
+*prompt syntax operators and aliases.*
+
+> An instruction can end with readable names, compact ASCII aliases, or both, and the parser normalizes them into the same representation. In a shared task and model profile, a taught brevity suffix can reduce output length while preserving required content. Its total token advantage over an equivalent English instruction depends on how often the legend is supplied.
+
+- **Open questions (5):** Q-0001: What is the hypothesis, stated so that an observation could refute it? (proposed, needs author); Q-0002: Does taught brevity compress complete answers? (proposed, needs data); Q-0003: When does shorthand recover its teaching cost? (proposed, needs data); …
 
 ## [research-boilerplate](https://github.com/clickbytes/research-boilerplate)
 

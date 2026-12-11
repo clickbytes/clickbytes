@@ -23,6 +23,10 @@ The inputs of the Standard Model, the desert up to the Planck scale, time carrie
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | paradoxes of time and motion read through HRCM | applies time-matters | – |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | is quantum randomness ignorance of a phase | imports dessert (proposed); imports quasars (proposed); imports SPECIAL-THEORY-OF-OBJECTIVITY (proposed); imports time-matters (proposed) | – |
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | clock rates assigned to matter, and the standing paradoxes of physics | imports dessert; imports SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; imports time-matters; sibling of quasars (proposed) | – |
+| [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | age-dependent stability of atomic populations | – | NICEIL, BABE, SEED, SPECIAL-THEORY-OF-OBJECTIVITY, MATTER, time-matters, mass-confusion, GERG, half-life-3, fate-of-carbon, FORMULA-OF-LIFE, dessert, time-will-tell, NOVA, quasars, time-matters-paradox-studies |
+| [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS) | `physics/ASAP-FINGERPRINT` | interactive oxygen atlas | – | – |
+| [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | tracer reconstruction using tunable hyperspectroscopy | – | – |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | generative genealogy of physical laws | – | SEED, AVED |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | nuclear interactions: separation-energy landscape of mass models | – | – |
 
 ### [Astrophysics and cosmic structure](astrophysics/STATUS.md)
@@ -91,6 +95,8 @@ The template every research compendium starts from. The index itself is this rep
 
 | Project | Folder | What it asks | Relations | Submodules |
 | --- | --- | --- | --- | --- |
+| [model-context-language](https://github.com/clickbytes/model-context-language) | `lab/model-context-language` | representation of instructions and data for language models | – | prompt-syntax-operators |
+| [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators) | `lab/prompt-operators` | prompt syntax operators and aliases | – | – |
 | [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | the template of a research compendium | – | – |
 
 <!-- domains:end -->
