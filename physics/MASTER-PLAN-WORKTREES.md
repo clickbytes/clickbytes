@@ -5,8 +5,8 @@ Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po
 ## Stan wykonania (2026-12-11, odświeżono po merge)
 
 - PR #45 i PR #42 mają stan `MERGED`; ostatni test stanu PR: #45 scalony 18:33:55 UTC, #42 scalony 18:34:48 UTC. Nie ma już otwartych integracyjnych PR-ów do tych zmian.
-- Główny rejestr obejmuje 47 zainicjalizowanych submodułów, a `domains.json` i `.gitmodules` przechodzą walidację. Migawka audytu root `main` `eb8a67b` wykazała 27 lokalnych HEAD różniących się od gitlinków rodzica i 6 checkoutów ze zmianami plików. Szczegóły migawki: `_work/audits/submodule-pin-audit.json`.
-- W 27 różniących się pinach lokalny przegląd remote-tracking refs nie wykazał checkoutu ahead of upstream: 5 HEAD zgadza się z upstream, 17 jest 1–69 commitów behind, a 5 nie ma upstreamu, lecz HEAD jest osiągalny z zapamiętanego zdalnego refa. To nie potwierdza aktualności refs ani właściwego celu naukowego; przed zmianą pinu odświeżyć remote i sprawdzić default branch/tag.
+- Główny rejestr obejmuje 47 zainicjalizowanych submodułów, a `domains.json` i `.gitmodules` przechodzą walidację. Migawka pinów na root `main` `ec9962e` wykazała 27 lokalnych HEAD różniących się od gitlinków rodzica i 6 checkoutów ze zmianami plików. Szczegóły: `_work/audits/submodule-pin-audit.json`.
+- Po pobraniu origin refs 21 z tych HEAD-ów jest za default branchem; 6 branch-headów wyprzedza default branch i nie ma PR-ów: SEED (1 commit, default `master`), dessert (21), mass-confusion (51), recurrent-abiogenesis-supplement (8), fate-of-carbon (2) i PRISM (9). Trzy mają lokalne zmiany plików. Supplement obejmuje 238 zmienionych ścieżek i ponad 452 tys. dodanych linii, dlatego wymaga osobnego przeglądu.
 - Zarchiwizowano i zweryfikowano SHA-256 dla 1 083 ignorowanych plików (162 911 544 bajty). Manifest: `physics/_worktree-archive-20261211/manifest.json`. Archiwum pozostaje lokalne.
 - Historyczne 24 clean/run/source worktree TRUTH oraz dwa dodatkowe checkouty zostały usunięte z pierwotnych ścieżek; gałęzi nie usuwano. Trzy aktywne drzewa TRUTH przeniesiono jako worktree pod `_work/physics/TRUTH/`; kanoniczne `physics/TRUTH` pozostało na miejscu.
 - Aktualny `git worktree list` TRUTH pokazuje cztery worktree: `physics/TRUTH` (130 zmian statusu: 1 staged, 10 unstaged, 119 untracked), `_work/physics/TRUTH/TRUTH-astro` (13: 1/2/10), `_work/physics/TRUTH/truth-hwr-sources` (111: 55 staged, 7 unstaged, 56 untracked) oraz `_work/physics/TRUTH/truth-next-controls` (9 untracked). Wszystkie stany pozostają rozdzielone; nie scalać ich automatycznie.
@@ -16,7 +16,7 @@ Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po
 
 ### Następne kroki i blokady
 
-1. Dla każdej z 27 różnic pinu ustalić, czy to zamierzony commit, gałąź robocza, tag czy błąd. Zacząć od checkoutów z zabrudzonymi plikami; nie zmieniać gitlinku, dopóki nie ma kompletnej decyzji.
+1. Dla sześciu branch-headów wyprzedzających default branch wykonać osobny przegląd, uruchomić wymagane CI i dopiero potem tworzyć PR-y; nie łączyć lokalnych dirty files z commitami branchy. Następnie sklasyfikować pozostałe 21 różnic pinu jako historyczne lub przypadkowe.
 2. Dokończyć ograniczony audyt zależności rekurencyjnych: deduplikować pary repo/commit i wykrywać cykle, nie uruchamiać nieograniczonego `git submodule update --recursive`.
 3. Rozstrzygnąć rozdzielone prace TRUTH przez przegląd wyników i provenance. Sama relokacja do `_work` jest wykonana; wybór kanonicznego wyniku pozostaje otwarty. P-0034 zostaje lokalne.
 4. Uzgodnić rozbieżności dokumentacji i pinów ze źródłami oraz autorami zmian. Nie przypinać automatycznie ruchomych gałęzi do ich najnowszego SHA.

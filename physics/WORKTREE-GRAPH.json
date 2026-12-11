@@ -104,18 +104,104 @@
           69
         ],
         "no_tracking_upstream_but_head_reachable_from_cached_remote_ref": 5,
-        "warning": "remote-tracking refs were not fetched during this audit; confirm freshness and default branch before pin changes"
-      }
+        "warning": "This comparison uses tracking branch refs after fetch; branch-to-default differences are listed separately."
+      },
+      "default_branch_divergences": [
+        {
+          "repo": "physics/SEED",
+          "branch": "test-protocol-todo",
+          "default_branch": "master",
+          "ahead": 1,
+          "behind": 9,
+          "commits_ahead": 1,
+          "changed_paths": 4,
+          "insertions": 65,
+          "deletions": 0,
+          "dirty_entries": 0,
+          "open_or_merged_prs": 0
+        },
+        {
+          "repo": "physics/dessert",
+          "branch": "big-unknown",
+          "default_branch": "main",
+          "ahead": 21,
+          "behind": 2,
+          "commits_ahead": 21,
+          "changed_paths": 111,
+          "insertions": 42004,
+          "deletions": 0,
+          "binary_paths": 1,
+          "dirty_entries": 0,
+          "open_or_merged_prs": 0
+        },
+        {
+          "repo": "physics/mass-confusion",
+          "branch": "version/0.1",
+          "default_branch": "main",
+          "ahead": 51,
+          "behind": 9,
+          "commits_ahead": 51,
+          "changed_paths": 45,
+          "insertions": 876,
+          "deletions": 48,
+          "dirty_entries": 1,
+          "open_or_merged_prs": 0
+        },
+        {
+          "repo": "origins/recurrent-abiogenesis-supplement",
+          "branch": "version/v0.3",
+          "default_branch": "main",
+          "ahead": 8,
+          "behind": 9,
+          "commits_ahead": 8,
+          "changed_paths": 238,
+          "insertions": 452119,
+          "deletions": 81,
+          "dirty_entries": 206,
+          "open_or_merged_prs": 0
+        },
+        {
+          "repo": "origins/fate-of-carbon",
+          "branch": "research/supplement-review",
+          "default_branch": "main",
+          "ahead": 2,
+          "behind": 20,
+          "commits_ahead": 2,
+          "changed_paths": 9,
+          "insertions": 219,
+          "deletions": 3,
+          "dirty_entries": 7,
+          "open_or_merged_prs": 0
+        },
+        {
+          "repo": "physics/PRISM",
+          "branch": "research/R02-source-audit",
+          "default_branch": "main",
+          "ahead": 9,
+          "behind": 4,
+          "commits_ahead": 9,
+          "changed_paths": 65,
+          "insertions": 4502,
+          "deletions": 7,
+          "dirty_entries": 0,
+          "open_or_merged_prs": 0
+        }
+      ],
+      "heads_behind_default_only": 21,
+      "divergent_heads_without_pr": 6,
+      "dirty_divergent_heads": 3,
+      "fetch_completed_utc": "2026-12-11T19:31:30.409576+00:00",
+      "fetch_failures": 0
     },
     "global_root": {
-      "head": "eb8a67baed8474fb22b0aaa17bc6fec760f14045",
+      "head": "ec9962edb646bb758d191507ebf500780c55de87",
       "branch": "main",
       "status": "dirty-preserve",
       "local_pin_mismatches": 27,
       "dirty_submodules": 6,
       "unregistered_local_repo": "computation/aipu-fabric"
     },
-    "completion": "partial; direct registry verified, pin reconciliation, duplicate checkout cleanup, and recursive audit remain"
+    "completion": "partial; direct registry verified; six branch-only updates, 27 gitlink differences, local changes, and recursive audit remain"
   },
   "groups": {
     "active": [
@@ -184,6 +270,14 @@
         "target": "_work/astrophysics/BABE-atlas-orchestration",
         "reason": "Windows reports source directory in use; retry after release and preserve its local extra file"
       }
+    ],
+    "branch_divergences": [
+      "physics/SEED",
+      "physics/dessert",
+      "physics/mass-confusion",
+      "origins/recurrent-abiogenesis-supplement",
+      "origins/fate-of-carbon",
+      "physics/PRISM"
     ]
   },
   "tasks": [
@@ -308,13 +402,13 @@
     "R": "verified; all 1083 archived files match size and SHA-256",
     "S": "partial; TRUTH source and restricted snapshots remain separate and preserved",
     "H": "open; four dirty/distinct worktrees require independent scientific review",
-    "P": "partial; 47/47 initialized and paths match; 27 pin differences require triage; recursive graph incomplete",
+    "P": "partial; 47/47 direct submodules initialized and paths match; 27 pin differences; six branch heads ahead of default, no PRs, three dirty; recursive graph incomplete",
     "A": "partial; historical integration PR review complete; remaining domain/pin consistency review needed",
-    "V": "integration PRs #42 and #45 merged; recursive graph and local pin audit remain",
+    "V": "integration PRs #42 and #45 merged; six unreviewed branch divergences have no PR; recursive graph incomplete",
     "Q": "open for duplicate checkout, pin and data decisions",
     "D": "historical cleanup complete for 24 TRUTH + 2 auxiliary paths; current extra BABE clone remains",
     "Z": "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
   },
-  "audit_updated_utc": "2026-12-11T19:16:45.293080+00:00",
-  "root_head": "eb8a67baed8474fb22b0aaa17bc6fec760f14045"
+  "audit_updated_utc": "2026-12-11T19:31:30.409576+00:00",
+  "root_head": "ec9962edb646bb758d191507ebf500780c55de87"
 }
