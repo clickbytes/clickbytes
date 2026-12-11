@@ -11,7 +11,7 @@ Migawka macierzy w `WORKTREE-GRAPH.json` obejmuje wszystkie 47 zarejestrowanych 
 | D3 | 6 | Lokalnie zmieniony checkout albo gałąź wyprzedzająca default branch | Zabezpieczyć diff; przejrzeć pliki, autorstwo, historię, CI i stan PR. Gałąź SEED `master` pozostaje poprawnym wyjątkiem. |
 | D4 | 3 | Ponad 20 wpisów statusu w checkoutcie | Inwentaryzacja plik po pliku, oddzielenie staged/unstaged/untracked, potwierdzenie kopii i provenance; bez merge, resetu ani czyszczenia do czasu ręcznej decyzji. |
 
-Suma i przypisania repozytoriów są zapisane w `workspace_risk_summary` i `workspace_risk_matrix` w grafie JSON. Repozytorium z kilkoma przesłankami dostaje najwyższy poziom. D4 obecnie obejmuje TRUTH, recurrent-abiogenesis-supplement i UUL. D3 obejmuje checkouty z lokalnym stanem lub gałęzią ahead; sprawdź dokładny powód per ścieżka w macierzy.
+Suma i przypisania repozytoriów są zapisane w `workspace_risk_summary` i `workspace_risk_matrix` w grafie JSON. Repozytorium z kilkoma przesłankami dostaje najwyższy poziom. Bieżące D4 obejmuje TRUTH (130 wpisów: 0 staged, 11 zmienionych tracked, 119 untracked), recurrent-abiogenesis-supplement (206: 0, 15, 191) i UUL (58: 0, 11, 47). Wykaz ścieżek z `git status --porcelain` znajduje się wyłącznie lokalnie w `_work/audits/d4-file-inventory.json`; graf zawiera tylko zagregowany podział. D3 obejmuje checkouty z lokalnym stanem lub gałęzią ahead; sprawdź dokładny powód per ścieżka w macierzy.
 
 ### Kolejność wykonania
 

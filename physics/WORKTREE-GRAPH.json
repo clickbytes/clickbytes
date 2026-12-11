@@ -302,9 +302,9 @@
 
                                      ],
                       "owner":  "koordynator",
-                      "scope":  "lab, physics i powiÄ…zane katalogi robocze",
-                      "action":  "OdÅ›wieÅ¼ inwentarz. Grupuj po git-common-dir, takÅ¼e dla zagnieÅ¼dÅ¼onych repozytoriÃ³w i submoduÅ‚Ã³w. Dla kaÅ¼dej Å›cieÅ¼ki zapisz HEAD, gaÅ‚Ä…Åº, blokadÄ™, status, ignorowane pliki i potwierdzony zdalny ref zawierajÄ…cy HEAD.",
-                      "done_when":  "KaÅ¼dy zarejestrowany worktree ma dokÅ‚adnie jeden wpis. Nowe katalogi otrzymujÄ… osobny przydziaÅ‚."
+                      "scope":  "lab, physics i powiÃ„â€¦zane katalogi robocze",
+                      "action":  "OdÃ…â€ºwieÃ…Â¼ inwentarz. Grupuj po git-common-dir, takÃ…Â¼e dla zagnieÃ…Â¼dÃ…Â¼onych repozytoriÃƒÂ³w i submoduÃ…â€šÃƒÂ³w. Dla kaÃ…Â¼dej Ã…â€ºcieÃ…Â¼ki zapisz HEAD, gaÃ…â€šÃ„â€¦Ã…Âº, blokadÃ„â„¢, status, ignorowane pliki i potwierdzony zdalny ref zawierajÃ„â€¦cy HEAD.",
+                      "done_when":  "KaÃ…Â¼dy zarejestrowany worktree ma dokÃ…â€šadnie jeden wpis. Nowe katalogi otrzymujÃ„â€¦ osobny przydziaÃ…â€š."
                   },
                   {
                       "id":  "C",
@@ -314,7 +314,7 @@
                       "owner":  "agent Git",
                       "scope":  "clean",
                       "action":  "Review any remaining candidate checkout. Identify active processes and separate caches from research data. The historical PR #42 checkout is no longer needed for integration; preserve any current local work.",
-                      "done_when":  "Lista kandydatÃ³w zawiera SHA, dowÃ³d publikacji i spis wszystkiego, co zniknie."
+                      "done_when":  "Lista kandydatÃƒÂ³w zawiera SHA, dowÃƒÂ³d publikacji i spis wszystkiego, co zniknie."
                   },
                   {
                       "id":  "R",
@@ -323,18 +323,18 @@
                                      ],
                       "owner":  "agent danych",
                       "scope":  "runs",
-                      "action":  "Dla jednego worktree policz bajty i SHA-256 kaÅ¼dego ignorowanego wyniku. ZnajdÅº drugÄ… kopiÄ™ lub skopiuj do lokalnego archiwum poza usuwanym drzewem. Zachowaj Å›cieÅ¼ki wzglÄ™dne. PorÃ³wnaj manifesty i wykonaj prÃ³bÄ™ odczytu.",
-                      "done_when":  "KaÅ¼dy wynik ma zweryfikowanÄ… kopiÄ™. Zmienny lub nieczytelny plik blokuje tylko ten katalog."
+                      "action":  "Dla jednego worktree policz bajty i SHA-256 kaÃ…Â¼dego ignorowanego wyniku. ZnajdÃ…Âº drugÃ„â€¦ kopiÃ„â„¢ lub skopiuj do lokalnego archiwum poza usuwanym drzewem. Zachowaj Ã…â€ºcieÃ…Â¼ki wzglÃ„â„¢dne. PorÃƒÂ³wnaj manifesty i wykonaj prÃƒÂ³bÃ„â„¢ odczytu.",
+                      "done_when":  "KaÃ…Â¼dy wynik ma zweryfikowanÃ„â€¦ kopiÃ„â„¢. Zmienny lub nieczytelny plik blokuje tylko ten katalog."
                   },
                   {
                       "id":  "S",
                       "depends_on":  [
                                          "I"
                                      ],
-                      "owner":  "agent ÅºrÃ³deÅ‚",
+                      "owner":  "agent Ã…ÂºrÃƒÂ³deÃ…â€š",
                       "scope":  "sources",
-                      "action":  "Zabezpiecz odpowiedzi P-0032 i P-0037 wraz z metadanymi. PowiÄ…Å¼ pliki z protokoÅ‚em i potwierdÅº zgodnoÅ›Ä‡ bajtÃ³w lokalnej kopii.",
-                      "done_when":  "Odtwarzalny lokalny zestaw z manifestem. Dane objÄ™te ograniczeniami pozostajÄ… lokalne."
+                      "action":  "Zabezpiecz odpowiedzi P-0032 i P-0037 wraz z metadanymi. PowiÃ„â€¦Ã…Â¼ pliki z protokoÃ…â€šem i potwierdÃ…Âº zgodnoÃ…â€ºÃ„â€¡ bajtÃƒÂ³w lokalnej kopii.",
+                      "done_when":  "Odtwarzalny lokalny zestaw z manifestem. Dane objÃ„â„¢te ograniczeniami pozostajÃ„â€¦ lokalne."
                   },
                   {
                       "id":  "H",
@@ -343,18 +343,18 @@
                                      ],
                       "owner":  "agent TRUTH",
                       "scope":  "active",
-                      "action":  "Rozdziel prace astro, Gaia, integracjÄ™ HWR i P-0034. Dla Gaia wyznacz zakoÅ„czonÄ… partiÄ™ z jej producentem. SprawdÅº wejÅ›cia weryfikatora package.json, pilot-input.json i pilot-propagation.json. Uruchom testy na dokÅ‚adnym commicie.",
-                      "done_when":  "KaÅ¼da partia ma wynik testÃ³w i ref albo jawny brak wejÅ›cia. P-0034 ma lokalnÄ… kopiÄ™ zgodnÄ… z zasadami ÅºrÃ³dÅ‚a."
+                      "action":  "Rozdziel prace astro, Gaia, integracjÃ„â„¢ HWR i P-0034. Dla Gaia wyznacz zakoÃ…â€žczonÃ„â€¦ partiÃ„â„¢ z jej producentem. SprawdÃ…Âº wejÃ…â€ºcia weryfikatora package.json, pilot-input.json i pilot-propagation.json. Uruchom testy na dokÃ…â€šadnym commicie.",
+                      "done_when":  "KaÃ…Â¼da partia ma wynik testÃƒÂ³w i ref albo jawny brak wejÃ…â€ºcia. P-0034 ma lokalnÃ„â€¦ kopiÃ„â„¢ zgodnÃ„â€¦ z zasadami Ã…ÂºrÃƒÂ³dÃ…â€ša."
                   },
                   {
                       "id":  "P",
                       "depends_on":  [
                                          "I"
                                      ],
-                      "owner":  "agent submoduÅ‚Ã³w",
+                      "owner":  "agent submoduÃ…â€šÃƒÂ³w",
                       "scope":  "canonical + local oraz domains.json",
                       "action":  "Compare domains.json, .gitmodules and gitlinks on current main. Confirm all 47 SHAs, classify 27 local pin differences, inspect time-will-tell and MIDDLE-GROUND-FEVER dependencies, and preserve local projects.",
-                      "done_when":  "Tabela projekt â†’ Å›cieÅ¼ka â†’ URL â†’ SHA â†’ wynik. Osobno lista projektÃ³w lokalnych. Bez tworzenia repozytoriÃ³w."
+                      "done_when":  "Tabela projekt Ã¢â€ â€™ Ã…â€ºcieÃ…Â¼ka Ã¢â€ â€™ URL Ã¢â€ â€™ SHA Ã¢â€ â€™ wynik. Osobno lista projektÃƒÂ³w lokalnych. Bez tworzenia repozytoriÃƒÂ³w."
                   },
                   {
                       "id":  "A",
@@ -363,8 +363,8 @@
                                      ],
                       "owner":  "agent dokumentacji",
                       "scope":  "physics/ALIGNMENT.md, lab/CONCLUSIONS.md, AVED and current project pins",
-                      "action":  "Zweryfikuj wersjÄ™ AVED, aktualny wynik porÃ³wnania SMASH i status otwartych pytaÅ„. PorÃ³wnaj opublikowane gaÅ‚Ä™zie SEED, SEED-G i dessert z wersjami przypiÄ™tymi w integracji.",
-                      "done_when":  "KaÅ¼da rozbieÅ¼noÅ›Ä‡ ma ÅºrÃ³dÅ‚o i decyzjÄ™: Å›wiadome przypiÄ™cie, poprawka albo otwarte pytanie.",
+                      "action":  "Zweryfikuj wersjÃ„â„¢ AVED, aktualny wynik porÃƒÂ³wnania SMASH i status otwartych pytaÃ…â€ž. PorÃƒÂ³wnaj opublikowane gaÃ…â€šÃ„â„¢zie SEED, SEED-G i dessert z wersjami przypiÃ„â„¢tymi w integracji.",
+                      "done_when":  "KaÃ…Â¼da rozbieÃ…Â¼noÃ…â€ºÃ„â€¡ ma Ã…ÂºrÃƒÂ³dÃ…â€šo i decyzjÃ„â„¢: Ã…â€ºwiadome przypiÃ„â„¢cie, poprawka albo otwarte pytanie.",
                       "status":  "partial; review remaining documentary/pin discrepancies"
                   },
                   {
@@ -377,7 +377,7 @@
                       "owner":  "integrator",
                       "scope":  "current main and separate active TRUTH worktrees",
                       "action":  "Confirm remote main and CI. Reproduce 47 direct submodules at the selected SHA. Report recursive dependency limits. Apply only agreed fixes and run repository identity guard before writes.",
-                      "done_when":  "Raport dla dokÅ‚adnego SHA z wynikiem checkoutu, testÃ³w i listÄ… otwartych blokad."
+                      "done_when":  "Raport dla dokÃ…â€šadnego SHA z wynikiem checkoutu, testÃƒÂ³w i listÃ„â€¦ otwartych blokad."
                   },
                   {
                       "id":  "Q",
@@ -388,9 +388,9 @@
                                          "V"
                                      ],
                       "owner":  "koordynator",
-                      "scope":  "wyÅ‚Ä…cznie lista kandydatÃ³w",
-                      "action":  "Zbierz wyniki per katalog. Przedstaw wÅ‚aÅ›cicielowi peÅ‚ne Å›cieÅ¼ki, odzyskiwalny SHA i miejsce kopii danych. Oznacz zachowaj, gotowy lub zablokowany.",
-                      "done_when":  "Zatwierdzona imienna lista katalogÃ³w do usuniÄ™cia. Brak decyzji oznacza pozostawienie katalogu."
+                      "scope":  "wyÃ…â€šÃ„â€¦cznie lista kandydatÃƒÂ³w",
+                      "action":  "Zbierz wyniki per katalog. Przedstaw wÃ…â€šaÃ…â€ºcicielowi peÃ…â€šne Ã…â€ºcieÃ…Â¼ki, odzyskiwalny SHA i miejsce kopii danych. Oznacz zachowaj, gotowy lub zablokowany.",
+                      "done_when":  "Zatwierdzona imienna lista katalogÃƒÂ³w do usuniÃ„â„¢cia. Brak decyzji oznacza pozostawienie katalogu."
                   },
                   {
                       "id":  "D",
@@ -398,9 +398,9 @@
                                          "Q"
                                      ],
                       "owner":  "jeden operator Git",
-                      "scope":  "tylko zatwierdzone Å›cieÅ¼ki",
-                      "action":  "TuÅ¼ przed operacjÄ… powtÃ³rz kontrolÄ™ HEAD, statusu, ignorowanych plikÃ³w i kopii. UsuÅ„ przez git worktree remove z repozytorium wÅ‚aÅ›ciciela. Przy odmowie Git lub zmianie stanu zatrzymaj ten element. Bez force, usuwania gaÅ‚Ä™zi i rÄ™cznego kasowania katalogÃ³w.",
-                      "done_when":  "Ponowny worktree list potwierdza zakres. Kanoniczne Å›cieÅ¼ki i zachowane katalogi nadal dziaÅ‚ajÄ…."
+                      "scope":  "tylko zatwierdzone Ã…â€ºcieÃ…Â¼ki",
+                      "action":  "TuÃ…Â¼ przed operacjÃ„â€¦ powtÃƒÂ³rz kontrolÃ„â„¢ HEAD, statusu, ignorowanych plikÃƒÂ³w i kopii. UsuÃ…â€ž przez git worktree remove z repozytorium wÃ…â€šaÃ…â€ºciciela. Przy odmowie Git lub zmianie stanu zatrzymaj ten element. Bez force, usuwania gaÃ…â€šÃ„â„¢zi i rÃ„â„¢cznego kasowania katalogÃƒÂ³w.",
+                      "done_when":  "Ponowny worktree list potwierdza zakres. Kanoniczne Ã…â€ºcieÃ…Â¼ki i zachowane katalogi nadal dziaÃ…â€šajÃ„â€¦."
                   },
                   {
                       "id":  "Z",
@@ -409,8 +409,8 @@
                                      ],
                       "owner":  "koordynator",
                       "scope":  "lab i physics",
-                      "action":  "PorÃ³wnaj rejestr z inwentarzem poczÄ…tkowym. SprawdÅº submoduÅ‚y oraz odtworzenie przykÅ‚adowego wyniku z archiwum.",
-                      "done_when":  "Raport koÅ„cowy podaje usuniÄ™te i zachowane Å›cieÅ¼ki, przyczyny blokad, zdalne SHA i lokalizacje manifestÃ³w."
+                      "action":  "PorÃƒÂ³wnaj rejestr z inwentarzem poczÃ„â€¦tkowym. SprawdÃ…Âº submoduÃ…â€šy oraz odtworzenie przykÃ…â€šadowego wyniku z archiwum.",
+                      "done_when":  "Raport koÃ…â€žcowy podaje usuniÃ„â„¢te i zachowane Ã…â€ºcieÃ…Â¼ki, przyczyny blokad, zdalne SHA i lokalizacje manifestÃƒÂ³w."
                   }
               ],
     "task_status":  {
@@ -426,7 +426,7 @@
                         "D":  "historical cleanup complete for 24 TRUTH + 2 auxiliary paths; current extra BABE clone remains",
                         "Z":  "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
                     },
-    "audit_updated_utc":  "2026-12-11T19:36:12.300042+00:00",
+    "audit_updated_utc":  "2026-12-11T19:43:23.5127496Z",
     "root_head":  "13c8cbbc36d84523d915b64846f5c1af323b0656",
     "workspace_risk_policy":  {
                                   "source":  "_work/audits/submodule-pin-audit.json",
@@ -643,7 +643,14 @@
                                       "behind_default":  9,
                                       "status_entries":  206,
                                       "depth":  "D4",
-                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge"
+                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge",
+                                      "live_status_breakdown":  {
+                                                                    "staged":  0,
+                                                                    "unstaged":  15,
+                                                                    "untracked":  191,
+                                                                    "captured_utc":  "2026-12-11T19:43:23.5127496Z",
+                                                                    "inventory":  "_work/audits/d4-file-inventory.json"
+                                                                }
                                   },
                                   {
                                       "path":  "origins/lifeform-wannabies",
@@ -853,7 +860,14 @@
                                       "behind_default":  null,
                                       "status_entries":  58,
                                       "depth":  "D4",
-                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge"
+                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge",
+                                      "live_status_breakdown":  {
+                                                                    "staged":  0,
+                                                                    "unstaged":  11,
+                                                                    "untracked":  47,
+                                                                    "captured_utc":  "2026-12-11T19:43:23.5127496Z",
+                                                                    "inventory":  "_work/audits/d4-file-inventory.json"
+                                                                }
                                   },
                                   {
                                       "path":  "tooling/md-squared",
@@ -979,7 +993,14 @@
                                       "behind_default":  null,
                                       "status_entries":  130,
                                       "depth":  "D4",
-                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge"
+                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge",
+                                      "live_status_breakdown":  {
+                                                                    "staged":  0,
+                                                                    "unstaged":  11,
+                                                                    "untracked":  119,
+                                                                    "captured_utc":  "2026-12-11T19:43:23.5127496Z",
+                                                                    "inventory":  "_work/audits/d4-file-inventory.json"
+                                                                }
                                   },
                                   {
                                       "path":  "physics/SEED-G",
