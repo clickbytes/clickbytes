@@ -9,7 +9,7 @@
     {
       "repo": "clickbytes/clickbytes",
       "branch": "main",
-      "sha": "a7e3d9dce50be3f3a0039c0d031bf7f51a3de08d"
+      "sha": "43b0be7c8d7cd44ce075a921cf792cdc3bb6095b"
     },
     {
       "repo": "clickbytes/time-matters",
@@ -120,7 +120,7 @@
   "task_state": {
     "L00": {
       "state": "running",
-      "note": "All 22 owner mainline refs identified; exact upstream evidence/claim/issue deduplication and gate audit still incomplete. Lab and PRISM commits in this campaign intentionally advance the pins."
+      "note": "22 owner refs previously verified; full cross-source/issue deduplication remains open. Campaign 003 read pinned SEED/DESSERT/AVED sources, including C-0058 and T-0022. No task closure."
     },
     "T01": {
       "state": "blocked",
@@ -128,14 +128,19 @@
     },
     "T03": {
       "state": "review",
-      "note": "Multiband conical branch proof candidate and ten grouped checks recorded; T01 hard gate and independent review remain outstanding. Not a completed task.",
+      "note": "Campaign 003 adds C² wedge characteristic rigidity, conditional finite Hermitian-pencil obstruction, explicit affine and smooth nonanalytic escape controls. Independent review/T01 mandatory gate still outstanding.",
       "issue": "https://github.com/clickbytes/time-matters/issues/45",
-      "artifact": "physics/campaign-2026-12-11/T03-MULTIBAND-RESULT.md"
+      "artifact": "physics/campaign-2026-12-11/T03-PENCIL-RESULT.md"
     },
     "P01": {
       "state": "running",
       "note": "Source-anchored sigma-term scenario robustness test passed 194481 points. Other parameters still fixtures/scenarios, no empirical covariance, full source and boilerplate gates pending.",
       "artifact": "https://github.com/clickbytes/PRISM/blob/1c888d8cb9a8d889fef2b53825618b8d757c24fc/research/R00/sigma-envelope/RESULT.md"
+    },
+    "H01": {
+      "state": "running",
+      "note": "Lab-side definition and identifiability preflight; C-0058 already covers nondegenerate tilt and local expansion. Explicit V3 matrix Schur-complement control, coordinate transformation and rank check; not a new RG computation. Full alignment and L00 gate still outstanding.",
+      "artifact": "physics/campaign-2026-12-11/H01-CRITICALITY-RESULT.md"
     }
   },
   "others": "planned/unassessed; preserve baseline graph",

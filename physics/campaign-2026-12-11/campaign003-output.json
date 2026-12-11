@@ -1,0 +1,75 @@
+{
+  "status": "PASS_BOUNDED_CONTROLS",
+  "checks": [
+    "homogeneous phase Hessian determinant",
+    "fixed-v derivative equals Hessian determinant / omega_kk",
+    "period increment inverse-momentum degree 1",
+    "period increment inverse-momentum degree 2",
+    "period increment inverse-momentum degree 3",
+    "period increment inverse-momentum degree 4",
+    "three-band top branch asymptotic coefficient",
+    "pencil is noncommuting",
+    "nonaffine top pencil branch increments are increasing",
+    "top branch increments approach 4pi from below",
+    "affine periodic escape rate",
+    "smooth periodic escape exactly matches local cone in declared window",
+    "smooth periodic escape matches across cells",
+    "regular envelope eliminates t* leaving one condition",
+    "fixed endpoint conditions can have rank two",
+    "quartic matrix expression order 2",
+    "interior minimum and envelope order 2",
+    "Schur envelope curvature order 2",
+    "log tilt pole order 2",
+    "quartic matrix expression order 4",
+    "interior minimum and envelope order 4",
+    "Schur envelope curvature order 4",
+    "log tilt pole order 4",
+    "minimizer strictly interior on declared interval",
+    "same double zero and local tilt constant but additional term",
+    "finite coupling redefinition beta chain rule",
+    "untransformed numerical zero condition not invariant"
+  ],
+  "check_count": 27,
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "pencil_characteristic": "-2*t**2*y - t*y**2 - 2*t + y**3 - 5*y",
+  "pencil_increments": {
+    "first": 10.908473774996363,
+    "last": 12.565443729819265,
+    "limit": 12.566370614359172
+  },
+  "criticality": [
+    {
+      "order": 2,
+      "fixed_direction_curvature": "52/25",
+      "envelope_curvature": "2",
+      "minimum": "t**2",
+      "log_tilt": "2/t"
+    },
+    {
+      "order": 4,
+      "fixed_direction_curvature": "2/25",
+      "envelope_curvature": "0",
+      "minimum": "t**4",
+      "log_tilt": "4/t"
+    }
+  ],
+  "local_tilt_scenarios": [
+    {
+      "t": 1,
+      "delta_log_tilt": 0.002
+    },
+    {
+      "t": 3,
+      "delta_log_tilt": 0.006
+    },
+    {
+      "t": 5,
+      "delta_log_tilt": 0.01
+    }
+  ],
+  "upstream_tests_run": false
+}
