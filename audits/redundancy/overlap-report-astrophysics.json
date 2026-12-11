@@ -1,0 +1,7 @@
+{
+  "method": "TF-IDF cosine similarity over normalized English question and responsibility text; generic template questions are excluded",
+  "threshold": 0.42,
+  "records_compared": 20,
+  "interpretation": "Candidates for human review. Similarity does not establish duplicate research or shared evidence.",
+  "candidates": []
+}
