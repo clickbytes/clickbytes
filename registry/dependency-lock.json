@@ -234,8 +234,8 @@
     {
       "path": "physics/SEED",
       "url": "https://github.com/clickbytes/SEED.git",
-      "parent_pin": "69425004d1baec92c87928e0598b3451e6bcff36",
-      "checked_out_revision": "69425004d1baec92c87928e0598b3451e6bcff36",
+      "parent_pin": "d52415943c928275dd2272ad2275470bfbcd32da",
+      "checked_out_revision": "d52415943c928275dd2272ad2275470bfbcd32da",
       "checked_out_branch": "detached",
       "checkout_state": "matches_parent_pin",
       "submodule_status": "matched"

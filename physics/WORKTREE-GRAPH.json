@@ -426,8 +426,8 @@
                         "D":  "historical cleanup complete for 24 TRUTH + 2 auxiliary paths; current extra BABE clone remains",
                         "Z":  "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
                     },
-    "audit_updated_utc":  "2026-12-11T19:43:23.5127496Z",
-    "root_head":  "cc6f5de60931590ee5364b3b21881974592c0a8a",
+    "audit_updated_utc":  "2026-12-11T19:55:47Z",
+    "root_head":  "99996f7d903812c1fc74c6bf518444237a1e9b1b",
     "workspace_risk_policy":  {
                                   "source":  "_work/audits/submodule-pin-audit.json",
                                   "source_root_head":  "ec9962edb646bb758d191507ebf500780c55de87",
@@ -441,27 +441,27 @@
                               },
     "workspace_risk_summary":  {
                                    "repositories":  47,
-                                   "D1":  18,
+                                   "D1":  19,
                                    "D2":  20,
-                                   "D3":  6,
+                                   "D3":  5,
                                    "D4":  3,
-                                   "pin_mismatches":  27,
+                                   "pin_mismatches":  26,
                                    "dirty":  6
                                },
     "workspace_risk_matrix":  [
                                   {
                                       "path":  "physics/SEED",
                                       "domain":  "physics",
-                                      "pin":  "69425004d1baec92c87928e0598b3451e6bcff36",
-                                      "head":  "83bb856316002f5ccd5479a1004a2fc154c4afa0",
-                                      "branch":  "test-protocol-todo",
+                                      "pin":  "d52415943c928275dd2272ad2275470bfbcd32da",
+                                      "head":  "d52415943c928275dd2272ad2275470bfbcd32da",
+                                      "branch":  "detached",
                                       "default_branch":  "master",
-                                      "pin_matches":  false,
-                                      "ahead_of_default":  1,
-                                      "behind_default":  9,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  0,
                                       "status_entries":  0,
-                                      "depth":  "D3",
-                                      "reason":  "branch is ahead of default; review history, diff, and PR state"
+                                      "depth":  "D1",
+                                      "reason":  "PR #198 merged into master; checkout matches the updated parent pin"
                                   },
                                   {
                                       "path":  "physics/dessert",
@@ -1138,11 +1138,13 @@
                                         "ahead":  1,
                                         "behind":  9,
                                         "working_tree":  "clean",
-                                        "pr":  "none",
+                                        "pr":  "#198 merged at d52415943c928275dd2272ad2275470bfbcd32da",
+                                        "merge_commit":  "d52415943c928275dd2272ad2275470bfbcd32da",
+                                        "status":  "merged",
                                         "ci":  "no Actions run found",
                                         "merge_preview":  "clean",
                                         "blocker":  "one zero-byte experiment-output file",
-                                        "next":  "Review empty artifact; if intentional, open PR against master and run repository checks."
+                                        "next":  "Merged via PR #198. The zero-byte output remains empty and is not result evidence."
                                     },
                                     {
                                         "repository":  "physics/dessert",

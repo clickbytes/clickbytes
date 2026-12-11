@@ -6,9 +6,9 @@ Migawka macierzy w `WORKTREE-GRAPH.json` obejmuje wszystkie 47 zarejestrowanych 
 
 | Poziom | Liczba | Kryterium | Wymagany przegląd |
 | --- | ---: | --- | --- |
-| D1 | 18 | Czysty checkout zgodny z pinem rodzica | Zachować jako punkt odniesienia; sprawdzić tylko, gdy zmieni się pin lub zależność. |
+| D1 | 19 | Czysty checkout zgodny z pinem rodzica | Zachować jako punkt odniesienia; sprawdzić tylko, gdy zmieni się pin lub zależność. |
 | D2 | 20 | Czysty checkout, ale HEAD różni się od pinu rodzica | Ustalić, czy pin jest nieaktualny, czy checkout pomocniczy; porównać commit i historię przed aktualizacją. |
-| D3 | 6 | Lokalnie zmieniony checkout albo gałąź wyprzedzająca default branch | Zabezpieczyć diff; przejrzeć pliki, autorstwo, historię, CI i stan PR. Gałąź SEED `master` pozostaje poprawnym wyjątkiem. |
+| D3 | 5 | Lokalnie zmieniony checkout albo gałąź wyprzedzająca default branch | Zabezpieczyć diff; przejrzeć pliki, autorstwo, historię, CI i stan PR. Gałąź SEED `master` pozostaje poprawnym wyjątkiem. |
 | D4 | 3 | Ponad 20 wpisów statusu w checkoutcie | Inwentaryzacja plik po pliku, oddzielenie staged/unstaged/untracked, potwierdzenie kopii i provenance; bez merge, resetu ani czyszczenia do czasu ręcznej decyzji. |
 
 Suma i przypisania repozytoriów są zapisane w `workspace_risk_summary` i `workspace_risk_matrix` w grafie JSON. Repozytorium z kilkoma przesłankami dostaje najwyższy poziom. Bieżące D4 obejmuje TRUTH (130 wpisów: 0 staged, 11 zmienionych tracked, 119 untracked), recurrent-abiogenesis-supplement (206: 0, 15, 191) i UUL (58: 0, 11, 47). Wykaz ścieżek z `git status --porcelain` znajduje się wyłącznie lokalnie w `_work/audits/d4-file-inventory.json`; graf zawiera tylko zagregowany podział. D3 obejmuje checkouty z lokalnym stanem lub gałęzią ahead; sprawdź dokładny powód per ścieżka w macierzy.
@@ -29,22 +29,22 @@ Sprawdzono gałęzie bez PR wskazane w audycie pinów. Wyniki porównania i blok
 
 | Repozytorium / gałąź | Ahead / behind | Kontrola scalania i pracy | Następny krok |
 | --- | ---: | --- | --- |
-| SEED `test-protocol-todo` | 1 / 9 | Brak konfliktu; brak CI; jeden pusty plik wyniku | Sprawdzić pusty artefakt, potem PR do `master` i kontrole repozytorium. |
+| SEED `test-protocol-todo` | 1 / 9 | PR #198 scalony do `master` 2026-12-11; pusty plik pozostał pusty | Parent gitlink zaktualizowano do merge commit `d524159`; pusty plik nie jest wynikiem eksperymentu. |
 | dessert `big-unknown` | 21 / 2 | Konflikty w 5 plikach rejestrowych/studium; 111 zmienionych ścieżek | Rozwiązać konflikty, przejrzeć dane i odtwarzalność przed PR. |
 | mass-confusion `version/0.1` | 53 / 9 | Zdalna gałąź wyprzedza lokalny checkout o 2 commity; lokalny default był nieaktualny | Odświeżyć refy, audytować 45 ścieżek i zagnieżdżone piny, uruchomić udokumentowane testy. |
 | PRISM `research/R02-source-audit` | 9 / 4 | Brak workflow CI; dane R01 i diagnostyka R02; kowariancja fizyczna nadal zablokowana | Sprawdzić provenance; zachować jawny stan BLOCKED; ponowić próbę scalania na świeżym base. |
 | recurrent-abiogenesis-supplement `version/v0.3` | 8 / 9 | Konflikty `AGENTS.md` i `CLAUDE.md`; 238 ścieżek; checkout ma 206 lokalnych zmian; CI HEAD przeszedł | Oddzielić i zachować pracę lokalną; domknąć kryteria naukowe/release przed scaleniem. |
 | fate-of-carbon `research/supplement-review` | 2 / 20 | Konflikty w 5 plikach; lokalne narzędzia nie należą do branch CI; CI HEAD przeszedł | Zachować prerejestrację, sprawdzić konflikty i lokalne narzędzia osobno. |
 
-W chwili audytu nie było PR dla żadnej z tych gałęzi. Czysty merge-preview nie jest sam w sobie akceptacją naukową; preview oparty na nieaktualnym default ref jest nieważny i trzeba go wykonać ponownie. Nie wykonuj automatycznego merge ani nie publikuj lokalnych, niezatwierdzonych plików w ramach PR z istniejącego branch-head.
+W chwili pierwszego audytu nie było PR dla żadnej gałęzi; później SEED scalono jako PR #198. Pozostałe pięć nadal nie ma PR. Czysty merge-preview nie jest sam w sobie akceptacją naukową; preview oparty na nieaktualnym default ref jest nieważny i trzeba go wykonać ponownie. Nie publikuj lokalnych, niezatwierdzonych plików w ramach PR z istniejącego branch-head.
 
 Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po usunięciu zbędnych worktree. Początkowy audyt obejmował 7 czystych kandydatów, 19 katalogów z ignorowanymi danymi i aktywne prace TRUTH. Wykonane sprzątanie usunęło te zatwierdzone wcześniej czyste/run/source worktree; pliki ignorowane zebrano w lokalnym archiwum. Aktualny stan wykonania i wyjątki zapisuje sekcja poniżej oraz `WORKTREE-GRAPH.json`. Nie należy traktować historycznych ścieżek jako nadal istniejących.
 
 ## Stan wykonania (2026-12-11, odświeżono po merge)
 
 - PR #45 i PR #42 mają stan `MERGED`; ostatni test stanu PR: #45 scalony 18:33:55 UTC, #42 scalony 18:34:48 UTC. Nie ma już otwartych integracyjnych PR-ów do tych zmian.
-- Główny rejestr obejmuje 47 zainicjalizowanych submodułów, a `domains.json` i `.gitmodules` przechodzą walidację. Migawka pinów na root `main` `13c8cbb` wykazała 27 lokalnych HEAD różniących się od gitlinków rodzica i 6 checkoutów ze zmianami plików. Szczegóły: `_work/audits/submodule-pin-audit.json`.
-- Po pobraniu origin refs 21 z tych HEAD-ów jest za default branchem; 6 branch-headów wyprzedza default branch i nie ma PR-ów: SEED (1 commit, default `master`), dessert (21), mass-confusion (51), recurrent-abiogenesis-supplement (8), fate-of-carbon (2) i PRISM (9). Trzy mają lokalne zmiany plików. Supplement obejmuje 238 zmienionych ścieżek i ponad 452 tys. dodanych linii, dlatego wymaga osobnego przeglądu.
+- Główny rejestr obejmuje 47 zainicjalizowanych submodułów, a `domains.json` i `.gitmodules` przechodzą walidację. Bazowa migawka pinów w `_work/audits/submodule-pin-audit.json` (root `ec9962e`) wykazała 27 różnic gitlinków i 6 dirty checkoutów. Po scaleniu SEED #198 i zaktualizowaniu jego gitlinku bieżąca macierz zawiera 26 różnic pinów, 6 dirty checkoutów oraz 19/20/5/3 repozytoriów na poziomach D1/D2/D3/D4.
+- Z pięciu nadal otwartych gałęzi ahead: dessert ma 21 commitów, mass-confusion 53, supplement 8, fate-of-carbon 2, PRISM 9. Trzy mają lokalne zmiany plików. Supplement obejmuje 238 zmienionych ścieżek i ponad 452 tys. dodanych linii, dlatego wymaga osobnego przeglądu.
 - Zarchiwizowano i zweryfikowano SHA-256 dla 1 083 ignorowanych plików (162 911 544 bajty). Manifest: `physics/_worktree-archive-20261211/manifest.json`. Archiwum pozostaje lokalne.
 - Historyczne 24 clean/run/source worktree TRUTH oraz dwa dodatkowe checkouty zostały usunięte z pierwotnych ścieżek; gałęzi nie usuwano. Trzy aktywne drzewa TRUTH przeniesiono jako worktree pod `_work/physics/TRUTH/`; kanoniczne `physics/TRUTH` pozostało na miejscu.
 - Aktualny `git worktree list` TRUTH pokazuje cztery worktree: `physics/TRUTH` (130 zmian statusu: 1 staged, 10 unstaged, 119 untracked), `_work/physics/TRUTH/TRUTH-astro` (13: 1/2/10), `_work/physics/TRUTH/truth-hwr-sources` (111: 55 staged, 7 unstaged, 56 untracked) oraz `_work/physics/TRUTH/truth-next-controls` (9 untracked). Wszystkie stany pozostają rozdzielone; nie scalać ich automatycznie.
@@ -62,7 +62,7 @@ Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po
 5. Po zwolnieniu blokady Windows przenieść dodatkowy klon `physics/BABE` do `_work/astrophysics/`; porównać go z kopią w `_work/physics/BABE` i zachować dodatkowy plik widoczny dla repo nadrzędnego.
 6. Zweryfikować raporty hashów i referencji, oznaczyć scratch/output z retencją, a potem uzgodnić kolejne ścieżki i piny.
 
-**Aktualny wynik:** integracyjne PR-y zostały scalone, worktree TRUTH są sklasyfikowane i rozdzielone, a dwie błędne/niejednoznaczne ścieżki przeniesiono. Pełna spójność nadal nie jest potwierdzona: do rozstrzygnięcia pozostają 27 gitlinków, sześć dirty checkoutów, pełny graf zależności oraz lokalne dane i duplikaty.
+**Aktualny wynik:** integracyjne PR-y i SEED #198 zostały scalone, worktree TRUTH są sklasyfikowane i rozdzielone, a trzy błędne/niejednoznaczne ścieżki przeniesiono. Pełna spójność nadal nie jest potwierdzona: do rozstrzygnięcia pozostają 26 gitlinków, pięć gałęzi ahead, sześć dirty checkoutów, pełny graf zależności oraz lokalne dane i duplikaty.
 
 ## Graf wykonania
 
