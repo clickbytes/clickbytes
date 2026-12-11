@@ -1,429 +1,1111 @@
 {
-  "root": "D:/Git",
-  "snapshot_date": "2026-12-11",
-  "execution_status": {
-    "archive": {
-      "path": "physics/_worktree-archive-20261211",
-      "manifest": "physics/_worktree-archive-20261211/manifest.json",
-      "files_sha256_verified": 1083,
-      "bytes": 162911544,
-      "status": "verified-local",
-      "manifest_entries_verified": 1083,
-      "total_bytes_verified": 162911544,
-      "missing_files": 0,
-      "hash_or_size_mismatches": 0
-    },
-    "pruned_worktrees": {
-      "status": "historical-clean-runs-sources-removed",
-      "count": 24,
-      "branches_deleted": false,
-      "additional_checkout_paths": 2,
-      "removed_candidate_paths_verified_absent": 26,
-      "additional_clean_integration_worktrees_removed": 4,
-      "removed_paths_verified_absent": [
-        "_work/merge-lab-42",
-        "_work/merge-published-dessert",
-        "_work/merge-published-quasars",
-        "_work/merge-published-seed"
-      ]
-    },
-    "active_truth_worktrees": [
-      {
-        "path": "physics/TRUTH",
-        "head": "50643db7d8650d2089e5938e7fe93232dffb29ef",
-        "branch": "work/hwr-integration",
-        "staged": 1,
-        "tracked_changes": 10,
-        "untracked": 119,
-        "status_entries": 130,
-        "upstream": "origin/work/hwr-integration",
-        "status": "preserve; keep separate from the alternate astro snapshot"
-      },
-      {
-        "path": "_work/physics/TRUTH/TRUTH-astro",
-        "head": "9ba532e740af546a7ff101d69bacc2f96a7a132f",
-        "branch": null,
-        "staged": 1,
-        "tracked_changes": 2,
-        "untracked": 10,
-        "status_entries": 13,
-        "status": "preserve; detached snapshot distinct from canonical TRUTH"
-      },
-      {
-        "path": "_work/physics/TRUTH/truth-hwr-sources",
-        "head": "fd136de",
-        "branch": "work/hwr-source-capture",
-        "staged": 55,
-        "staged_and_modified": 7,
-        "unstaged": 7,
-        "untracked": 56,
-        "status_entries": 111,
-        "status": "preserve; staged source capture and follow-up changes must remain together"
-      },
-      {
-        "path": "_work/physics/TRUTH/truth-next-controls",
-        "head": "4495a5a",
-        "branch": null,
-        "staged": 0,
-        "tracked_changes": 0,
-        "untracked": 9,
-        "status_entries": 9,
-        "status": "preserve-local; P-0034 source terms prohibit redistribution"
-      }
-    ],
-    "integration": {
-      "repository": "clickbytes/clickbytes",
-      "pull_requests": [
-        {
-          "number": 45,
-          "url": "https://github.com/clickbytes/clickbytes/pull/45",
-          "head_branch": "integration/projects-20261211",
-          "base_branch": "main",
-          "state": "MERGED",
-          "merged_at": "2026-12-11T18:33:55Z",
-          "merge_commit": "e7808f397ccec861aab2fd1777e0d091a40ea5c6"
-        },
-        {
-          "number": 42,
-          "url": "https://github.com/clickbytes/clickbytes/pull/42",
-          "head_branch": "integration/lab-physics-20261211",
-          "base_branch": "main",
-          "state": "MERGED",
-          "merged_at": "2026-12-11T18:34:48Z",
-          "merge_commit": "350198592df0770e3916dc9f36b14bec8a5d3d95"
-        }
-      ],
-      "state": "both integration PRs merged"
-    },
-    "submodules": {
-      "domains_gitmodules_paths": "47/47-match",
-      "direct_gitlinks_initialized": "47/47-initialized",
-      "local_heads_differ_from_parent_pins": 27,
-      "dirty_submodule_checkouts": 6,
-      "pin_audit": "_work/audits/submodule-pin-audit.json",
-      "recursive_graph": "incomplete-after-repeated-nested-expansion-and-index-lock; bounded-audit-needed",
-      "local_upstream_comparison": {
-        "ahead_of_upstream": 0,
-        "at_upstream_sha": 5,
-        "behind_upstream": 17,
-        "behind_range_commits": [
-          1,
-          69
-        ],
-        "no_tracking_upstream_but_head_reachable_from_cached_remote_ref": 5,
-        "warning": "This comparison uses tracking branch refs after fetch; branch-to-default differences are listed separately."
-      },
-      "default_branch_divergences": [
-        {
-          "repo": "physics/SEED",
-          "branch": "test-protocol-todo",
-          "default_branch": "master",
-          "ahead": 1,
-          "behind": 9,
-          "commits_ahead": 1,
-          "changed_paths": 4,
-          "insertions": 65,
-          "deletions": 0,
-          "dirty_entries": 0,
-          "open_or_merged_prs": 0
-        },
-        {
-          "repo": "physics/dessert",
-          "branch": "big-unknown",
-          "default_branch": "main",
-          "ahead": 21,
-          "behind": 2,
-          "commits_ahead": 21,
-          "changed_paths": 111,
-          "insertions": 42004,
-          "deletions": 0,
-          "binary_paths": 1,
-          "dirty_entries": 0,
-          "open_or_merged_prs": 0
-        },
-        {
-          "repo": "physics/mass-confusion",
-          "branch": "version/0.1",
-          "default_branch": "main",
-          "ahead": 51,
-          "behind": 9,
-          "commits_ahead": 51,
-          "changed_paths": 45,
-          "insertions": 876,
-          "deletions": 48,
-          "dirty_entries": 1,
-          "open_or_merged_prs": 0
-        },
-        {
-          "repo": "origins/recurrent-abiogenesis-supplement",
-          "branch": "version/v0.3",
-          "default_branch": "main",
-          "ahead": 8,
-          "behind": 9,
-          "commits_ahead": 8,
-          "changed_paths": 238,
-          "insertions": 452119,
-          "deletions": 81,
-          "dirty_entries": 206,
-          "open_or_merged_prs": 0
-        },
-        {
-          "repo": "origins/fate-of-carbon",
-          "branch": "research/supplement-review",
-          "default_branch": "main",
-          "ahead": 2,
-          "behind": 20,
-          "commits_ahead": 2,
-          "changed_paths": 9,
-          "insertions": 219,
-          "deletions": 3,
-          "dirty_entries": 7,
-          "open_or_merged_prs": 0
-        },
-        {
-          "repo": "physics/PRISM",
-          "branch": "research/R02-source-audit",
-          "default_branch": "main",
-          "ahead": 9,
-          "behind": 4,
-          "commits_ahead": 9,
-          "changed_paths": 65,
-          "insertions": 4502,
-          "deletions": 7,
-          "dirty_entries": 0,
-          "open_or_merged_prs": 0
-        }
-      ],
-      "heads_behind_default_only": 21,
-      "divergent_heads_without_pr": 6,
-      "dirty_divergent_heads": 3,
-      "fetch_completed_utc": "2026-12-11T19:31:30.409576+00:00",
-      "fetch_failures": 0
-    },
-    "global_root": {
-      "head": "13c8cbbc36d84523d915b64846f5c1af323b0656",
-      "branch": "main",
-      "status": "dirty-preserve",
-      "local_pin_mismatches": 27,
-      "dirty_submodules": 6,
-      "unregistered_local_repo": "computation/aipu-fabric"
-    },
-    "completion": "partial; direct registry verified; six branch-only updates, 27 gitlink differences, local changes, and recursive audit remain",
-    "archived_integrations": [
-      {
-        "path": "_archive/merged-integrations/integration-final",
-        "head": "b66b473f3730c94a5e84cb686373fdd20350a147",
-        "branch": "integration/projects-20261211",
-        "status": "clean; HEAD is an ancestor of origin/main"
-      }
-    ]
-  },
-  "groups": {
-    "active": [
-      "physics/TRUTH",
-      "_work/physics/TRUTH/TRUTH-astro",
-      "_work/physics/TRUTH/truth-hwr-sources",
-      "_work/physics/TRUTH/truth-next-controls"
-    ],
-    "canonical": [
-      "physics/time-will-tell",
-      "physics/SEED",
-      "."
-    ],
-    "local": [
-      "physics/MIDDLE-GROUND-FEVER",
-      "physics/GLITCHES",
-      "physics/big-unknown",
-      "computation/aipu-fabric"
-    ],
-    "removed_clean_candidates": [
-      "physics/truth-coverage",
-      "physics/truth-run-archive",
-      "physics/truth-run-region",
-      "physics/truth-run-context",
-      "physics/truth-giza-c1",
-      "physics/SEED/out/seed-flavour-rl",
-      "_archive/physics-integration-20261211"
-    ],
-    "removed_run_candidates": [
-      "physics/truth-epoch-overlap",
-      "physics/truth-integration-clock",
-      "physics/truth-next-solar",
-      "physics/truth-next-sources",
-      "physics/truth-paired-hour-report",
-      "physics/truth-paired-loss",
-      "physics/truth-paired-power",
-      "physics/truth-reference-tail",
-      "physics/truth-reset-cadence",
-      "physics/truth-run-hi",
-      "physics/truth-run-spectra",
-      "physics/truth-transit-clock",
-      "physics/truth-next-card-data",
-      "physics/truth-next-value",
-      "physics/truth-paired-card",
-      "physics/truth-run-app",
-      "physics/truth-tasks"
-    ],
-    "removed_source_candidates": [
-      "physics/truth-next-holdings",
-      "physics/truth-next-proxy"
-    ],
-    "integration_checkout": [
-      "_archive/merged-integrations/integration-final"
-    ],
-    "additional_checkouts": [
-      "_work/physics/time-will-tell",
-      "_work/lab/prompt-operators",
-      "_work/origins/lifeform-wannabies",
-      "_work/systems/RELIVE",
-      "_work/origins/recurrent-abiogenesis",
-      "_work/physics/BABE"
-    ],
-    "blocked_moves": [
-      {
-        "source": "physics/BABE",
-        "target": "_work/astrophysics/BABE-atlas-orchestration",
-        "reason": "Windows reports source directory in use; retry after release and preserve its local extra file"
-      }
-    ],
-    "branch_divergences": [
-      "physics/SEED",
-      "physics/dessert",
-      "physics/mass-confusion",
-      "origins/recurrent-abiogenesis-supplement",
-      "origins/fate-of-carbon",
-      "physics/PRISM"
-    ]
-  },
-  "tasks": [
-    {
-      "id": "I",
-      "depends_on": [],
-      "owner": "koordynator",
-      "scope": "lab, physics i powiązane katalogi robocze",
-      "action": "Odśwież inwentarz. Grupuj po git-common-dir, także dla zagnieżdżonych repozytoriów i submodułów. Dla każdej ścieżki zapisz HEAD, gałąź, blokadę, status, ignorowane pliki i potwierdzony zdalny ref zawierający HEAD.",
-      "done_when": "Każdy zarejestrowany worktree ma dokładnie jeden wpis. Nowe katalogi otrzymują osobny przydział."
-    },
-    {
-      "id": "C",
-      "depends_on": [
-        "I"
-      ],
-      "owner": "agent Git",
-      "scope": "clean",
-      "action": "Review any remaining candidate checkout. Identify active processes and separate caches from research data. The historical PR #42 checkout is no longer needed for integration; preserve any current local work.",
-      "done_when": "Lista kandydatów zawiera SHA, dowód publikacji i spis wszystkiego, co zniknie."
-    },
-    {
-      "id": "R",
-      "depends_on": [
-        "I"
-      ],
-      "owner": "agent danych",
-      "scope": "runs",
-      "action": "Dla jednego worktree policz bajty i SHA-256 każdego ignorowanego wyniku. Znajdź drugą kopię lub skopiuj do lokalnego archiwum poza usuwanym drzewem. Zachowaj ścieżki względne. Porównaj manifesty i wykonaj próbę odczytu.",
-      "done_when": "Każdy wynik ma zweryfikowaną kopię. Zmienny lub nieczytelny plik blokuje tylko ten katalog."
-    },
-    {
-      "id": "S",
-      "depends_on": [
-        "I"
-      ],
-      "owner": "agent źródeł",
-      "scope": "sources",
-      "action": "Zabezpiecz odpowiedzi P-0032 i P-0037 wraz z metadanymi. Powiąż pliki z protokołem i potwierdź zgodność bajtów lokalnej kopii.",
-      "done_when": "Odtwarzalny lokalny zestaw z manifestem. Dane objęte ograniczeniami pozostają lokalne."
-    },
-    {
-      "id": "H",
-      "depends_on": [
-        "I"
-      ],
-      "owner": "agent TRUTH",
-      "scope": "active",
-      "action": "Rozdziel prace astro, Gaia, integrację HWR i P-0034. Dla Gaia wyznacz zakończoną partię z jej producentem. Sprawdź wejścia weryfikatora package.json, pilot-input.json i pilot-propagation.json. Uruchom testy na dokładnym commicie.",
-      "done_when": "Każda partia ma wynik testów i ref albo jawny brak wejścia. P-0034 ma lokalną kopię zgodną z zasadami źródła."
-    },
-    {
-      "id": "P",
-      "depends_on": [
-        "I"
-      ],
-      "owner": "agent submodułów",
-      "scope": "canonical + local oraz domains.json",
-      "action": "Compare domains.json, .gitmodules and gitlinks on current main. Confirm all 47 SHAs, classify 27 local pin differences, inspect time-will-tell and MIDDLE-GROUND-FEVER dependencies, and preserve local projects.",
-      "done_when": "Tabela projekt → ścieżka → URL → SHA → wynik. Osobno lista projektów lokalnych. Bez tworzenia repozytoriów."
-    },
-    {
-      "id": "A",
-      "depends_on": [
-        "I"
-      ],
-      "owner": "agent dokumentacji",
-      "scope": "physics/ALIGNMENT.md, lab/CONCLUSIONS.md, AVED and current project pins",
-      "action": "Zweryfikuj wersję AVED, aktualny wynik porównania SMASH i status otwartych pytań. Porównaj opublikowane gałęzie SEED, SEED-G i dessert z wersjami przypiętymi w integracji.",
-      "done_when": "Każda rozbieżność ma źródło i decyzję: świadome przypięcie, poprawka albo otwarte pytanie.",
-      "status": "partial; review remaining documentary/pin discrepancies"
-    },
-    {
-      "id": "V",
-      "depends_on": [
-        "H",
-        "P",
-        "A"
-      ],
-      "owner": "integrator",
-      "scope": "current main and separate active TRUTH worktrees",
-      "action": "Confirm remote main and CI. Reproduce 47 direct submodules at the selected SHA. Report recursive dependency limits. Apply only agreed fixes and run repository identity guard before writes.",
-      "done_when": "Raport dla dokładnego SHA z wynikiem checkoutu, testów i listą otwartych blokad."
-    },
-    {
-      "id": "Q",
-      "depends_on": [
-        "C",
-        "R",
-        "S",
-        "V"
-      ],
-      "owner": "koordynator",
-      "scope": "wyłącznie lista kandydatów",
-      "action": "Zbierz wyniki per katalog. Przedstaw właścicielowi pełne ścieżki, odzyskiwalny SHA i miejsce kopii danych. Oznacz zachowaj, gotowy lub zablokowany.",
-      "done_when": "Zatwierdzona imienna lista katalogów do usunięcia. Brak decyzji oznacza pozostawienie katalogu."
-    },
-    {
-      "id": "D",
-      "depends_on": [
-        "Q"
-      ],
-      "owner": "jeden operator Git",
-      "scope": "tylko zatwierdzone ścieżki",
-      "action": "Tuż przed operacją powtórz kontrolę HEAD, statusu, ignorowanych plików i kopii. Usuń przez git worktree remove z repozytorium właściciela. Przy odmowie Git lub zmianie stanu zatrzymaj ten element. Bez force, usuwania gałęzi i ręcznego kasowania katalogów.",
-      "done_when": "Ponowny worktree list potwierdza zakres. Kanoniczne ścieżki i zachowane katalogi nadal działają."
-    },
-    {
-      "id": "Z",
-      "depends_on": [
-        "D"
-      ],
-      "owner": "koordynator",
-      "scope": "lab i physics",
-      "action": "Porównaj rejestr z inwentarzem początkowym. Sprawdź submoduły oraz odtworzenie przykładowego wyniku z archiwum.",
-      "done_when": "Raport końcowy podaje usunięte i zachowane ścieżki, przyczyny blokad, zdalne SHA i lokalizacje manifestów."
-    }
-  ],
-  "task_status": {
-    "I": "partial; root inventory, direct submodules and current TRUTH worktrees recorded; refresh as state changes",
-    "C": "partial; four clean merged-integration worktrees removed without deleting branches; physics/BABE remains locked; one dirty audit clone preserved",
-    "R": "verified; all 1083 archived files match size and SHA-256",
-    "S": "partial; TRUTH source and restricted snapshots remain separate and preserved",
-    "H": "open; four dirty/distinct worktrees require independent scientific review",
-    "P": "partial; 47/47 direct submodules initialized and paths match; 27 pin differences; six branch heads ahead of default, no PRs, three dirty; recursive graph incomplete",
-    "A": "partial; historical integration PR review complete; remaining domain/pin consistency review needed",
-    "V": "integration PRs #42 and #45 merged; six unreviewed branch divergences have no PR; recursive graph incomplete",
-    "Q": "open for duplicate checkout, pin and data decisions",
-    "D": "historical cleanup complete for 24 TRUTH + 2 auxiliary paths; current extra BABE clone remains",
-    "Z": "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
-  },
-  "audit_updated_utc": "2026-12-11T19:36:12.300042+00:00",
-  "root_head": "13c8cbbc36d84523d915b64846f5c1af323b0656"
+    "root":  "D:/Git",
+    "snapshot_date":  "2026-12-11",
+    "execution_status":  {
+                             "archive":  {
+                                             "path":  "physics/_worktree-archive-20261211",
+                                             "manifest":  "physics/_worktree-archive-20261211/manifest.json",
+                                             "files_sha256_verified":  1083,
+                                             "bytes":  162911544,
+                                             "status":  "verified-local",
+                                             "manifest_entries_verified":  1083,
+                                             "total_bytes_verified":  162911544,
+                                             "missing_files":  0,
+                                             "hash_or_size_mismatches":  0
+                                         },
+                             "pruned_worktrees":  {
+                                                      "status":  "historical-clean-runs-sources-removed",
+                                                      "count":  24,
+                                                      "branches_deleted":  false,
+                                                      "additional_checkout_paths":  2,
+                                                      "removed_candidate_paths_verified_absent":  26,
+                                                      "additional_clean_integration_worktrees_removed":  4,
+                                                      "removed_paths_verified_absent":  [
+                                                                                            "_work/merge-lab-42",
+                                                                                            "_work/merge-published-dessert",
+                                                                                            "_work/merge-published-quasars",
+                                                                                            "_work/merge-published-seed"
+                                                                                        ]
+                                                  },
+                             "active_truth_worktrees":  [
+                                                            {
+                                                                "path":  "physics/TRUTH",
+                                                                "head":  "50643db7d8650d2089e5938e7fe93232dffb29ef",
+                                                                "branch":  "work/hwr-integration",
+                                                                "staged":  1,
+                                                                "tracked_changes":  10,
+                                                                "untracked":  119,
+                                                                "status_entries":  130,
+                                                                "upstream":  "origin/work/hwr-integration",
+                                                                "status":  "preserve; keep separate from the alternate astro snapshot"
+                                                            },
+                                                            {
+                                                                "path":  "_work/physics/TRUTH/TRUTH-astro",
+                                                                "head":  "9ba532e740af546a7ff101d69bacc2f96a7a132f",
+                                                                "branch":  null,
+                                                                "staged":  1,
+                                                                "tracked_changes":  2,
+                                                                "untracked":  10,
+                                                                "status_entries":  13,
+                                                                "status":  "preserve; detached snapshot distinct from canonical TRUTH"
+                                                            },
+                                                            {
+                                                                "path":  "_work/physics/TRUTH/truth-hwr-sources",
+                                                                "head":  "fd136de",
+                                                                "branch":  "work/hwr-source-capture",
+                                                                "staged":  55,
+                                                                "staged_and_modified":  7,
+                                                                "unstaged":  7,
+                                                                "untracked":  56,
+                                                                "status_entries":  111,
+                                                                "status":  "preserve; staged source capture and follow-up changes must remain together"
+                                                            },
+                                                            {
+                                                                "path":  "_work/physics/TRUTH/truth-next-controls",
+                                                                "head":  "4495a5a",
+                                                                "branch":  null,
+                                                                "staged":  0,
+                                                                "tracked_changes":  0,
+                                                                "untracked":  9,
+                                                                "status_entries":  9,
+                                                                "status":  "preserve-local; P-0034 source terms prohibit redistribution"
+                                                            }
+                                                        ],
+                             "integration":  {
+                                                 "repository":  "clickbytes/clickbytes",
+                                                 "pull_requests":  [
+                                                                       {
+                                                                           "number":  45,
+                                                                           "url":  "https://github.com/clickbytes/clickbytes/pull/45",
+                                                                           "head_branch":  "integration/projects-20261211",
+                                                                           "base_branch":  "main",
+                                                                           "state":  "MERGED",
+                                                                           "merged_at":  "2026-12-11T18:33:55Z",
+                                                                           "merge_commit":  "e7808f397ccec861aab2fd1777e0d091a40ea5c6"
+                                                                       },
+                                                                       {
+                                                                           "number":  42,
+                                                                           "url":  "https://github.com/clickbytes/clickbytes/pull/42",
+                                                                           "head_branch":  "integration/lab-physics-20261211",
+                                                                           "base_branch":  "main",
+                                                                           "state":  "MERGED",
+                                                                           "merged_at":  "2026-12-11T18:34:48Z",
+                                                                           "merge_commit":  "350198592df0770e3916dc9f36b14bec8a5d3d95"
+                                                                       }
+                                                                   ],
+                                                 "state":  "both integration PRs merged"
+                                             },
+                             "submodules":  {
+                                                "domains_gitmodules_paths":  "47/47-match",
+                                                "direct_gitlinks_initialized":  "47/47-initialized",
+                                                "local_heads_differ_from_parent_pins":  27,
+                                                "dirty_submodule_checkouts":  6,
+                                                "pin_audit":  "_work/audits/submodule-pin-audit.json",
+                                                "recursive_graph":  "incomplete-after-repeated-nested-expansion-and-index-lock; bounded-audit-needed",
+                                                "local_upstream_comparison":  {
+                                                                                  "ahead_of_upstream":  0,
+                                                                                  "at_upstream_sha":  5,
+                                                                                  "behind_upstream":  17,
+                                                                                  "behind_range_commits":  [
+                                                                                                               1,
+                                                                                                               69
+                                                                                                           ],
+                                                                                  "no_tracking_upstream_but_head_reachable_from_cached_remote_ref":  5,
+                                                                                  "warning":  "This comparison uses tracking branch refs after fetch; branch-to-default differences are listed separately."
+                                                                              },
+                                                "default_branch_divergences":  [
+                                                                                   {
+                                                                                       "repo":  "physics/SEED",
+                                                                                       "branch":  "test-protocol-todo",
+                                                                                       "default_branch":  "master",
+                                                                                       "ahead":  1,
+                                                                                       "behind":  9,
+                                                                                       "commits_ahead":  1,
+                                                                                       "changed_paths":  4,
+                                                                                       "insertions":  65,
+                                                                                       "deletions":  0,
+                                                                                       "dirty_entries":  0,
+                                                                                       "open_or_merged_prs":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "repo":  "physics/dessert",
+                                                                                       "branch":  "big-unknown",
+                                                                                       "default_branch":  "main",
+                                                                                       "ahead":  21,
+                                                                                       "behind":  2,
+                                                                                       "commits_ahead":  21,
+                                                                                       "changed_paths":  111,
+                                                                                       "insertions":  42004,
+                                                                                       "deletions":  0,
+                                                                                       "binary_paths":  1,
+                                                                                       "dirty_entries":  0,
+                                                                                       "open_or_merged_prs":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "repo":  "physics/mass-confusion",
+                                                                                       "branch":  "version/0.1",
+                                                                                       "default_branch":  "main",
+                                                                                       "ahead":  51,
+                                                                                       "behind":  9,
+                                                                                       "commits_ahead":  51,
+                                                                                       "changed_paths":  45,
+                                                                                       "insertions":  876,
+                                                                                       "deletions":  48,
+                                                                                       "dirty_entries":  1,
+                                                                                       "open_or_merged_prs":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "repo":  "origins/recurrent-abiogenesis-supplement",
+                                                                                       "branch":  "version/v0.3",
+                                                                                       "default_branch":  "main",
+                                                                                       "ahead":  8,
+                                                                                       "behind":  9,
+                                                                                       "commits_ahead":  8,
+                                                                                       "changed_paths":  238,
+                                                                                       "insertions":  452119,
+                                                                                       "deletions":  81,
+                                                                                       "dirty_entries":  206,
+                                                                                       "open_or_merged_prs":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "repo":  "origins/fate-of-carbon",
+                                                                                       "branch":  "research/supplement-review",
+                                                                                       "default_branch":  "main",
+                                                                                       "ahead":  2,
+                                                                                       "behind":  20,
+                                                                                       "commits_ahead":  2,
+                                                                                       "changed_paths":  9,
+                                                                                       "insertions":  219,
+                                                                                       "deletions":  3,
+                                                                                       "dirty_entries":  7,
+                                                                                       "open_or_merged_prs":  0
+                                                                                   },
+                                                                                   {
+                                                                                       "repo":  "physics/PRISM",
+                                                                                       "branch":  "research/R02-source-audit",
+                                                                                       "default_branch":  "main",
+                                                                                       "ahead":  9,
+                                                                                       "behind":  4,
+                                                                                       "commits_ahead":  9,
+                                                                                       "changed_paths":  65,
+                                                                                       "insertions":  4502,
+                                                                                       "deletions":  7,
+                                                                                       "dirty_entries":  0,
+                                                                                       "open_or_merged_prs":  0
+                                                                                   }
+                                                                               ],
+                                                "heads_behind_default_only":  21,
+                                                "divergent_heads_without_pr":  6,
+                                                "dirty_divergent_heads":  3,
+                                                "fetch_completed_utc":  "2026-12-11T19:31:30.409576+00:00",
+                                                "fetch_failures":  0
+                                            },
+                             "global_root":  {
+                                                 "head":  "13c8cbbc36d84523d915b64846f5c1af323b0656",
+                                                 "branch":  "main",
+                                                 "status":  "dirty-preserve",
+                                                 "local_pin_mismatches":  27,
+                                                 "dirty_submodules":  6,
+                                                 "unregistered_local_repo":  "computation/aipu-fabric"
+                                             },
+                             "completion":  "partial; direct registry verified; six branch-only updates, 27 gitlink differences, local changes, and recursive audit remain",
+                             "archived_integrations":  [
+                                                           {
+                                                               "path":  "_archive/merged-integrations/integration-final",
+                                                               "head":  "b66b473f3730c94a5e84cb686373fdd20350a147",
+                                                               "branch":  "integration/projects-20261211",
+                                                               "status":  "clean; HEAD is an ancestor of origin/main"
+                                                           }
+                                                       ]
+                         },
+    "groups":  {
+                   "active":  [
+                                  "physics/TRUTH",
+                                  "_work/physics/TRUTH/TRUTH-astro",
+                                  "_work/physics/TRUTH/truth-hwr-sources",
+                                  "_work/physics/TRUTH/truth-next-controls"
+                              ],
+                   "canonical":  [
+                                     "physics/time-will-tell",
+                                     "physics/SEED",
+                                     "."
+                                 ],
+                   "local":  [
+                                 "physics/MIDDLE-GROUND-FEVER",
+                                 "physics/GLITCHES",
+                                 "physics/big-unknown",
+                                 "computation/aipu-fabric"
+                             ],
+                   "removed_clean_candidates":  [
+                                                    "physics/truth-coverage",
+                                                    "physics/truth-run-archive",
+                                                    "physics/truth-run-region",
+                                                    "physics/truth-run-context",
+                                                    "physics/truth-giza-c1",
+                                                    "physics/SEED/out/seed-flavour-rl",
+                                                    "_archive/physics-integration-20261211"
+                                                ],
+                   "removed_run_candidates":  [
+                                                  "physics/truth-epoch-overlap",
+                                                  "physics/truth-integration-clock",
+                                                  "physics/truth-next-solar",
+                                                  "physics/truth-next-sources",
+                                                  "physics/truth-paired-hour-report",
+                                                  "physics/truth-paired-loss",
+                                                  "physics/truth-paired-power",
+                                                  "physics/truth-reference-tail",
+                                                  "physics/truth-reset-cadence",
+                                                  "physics/truth-run-hi",
+                                                  "physics/truth-run-spectra",
+                                                  "physics/truth-transit-clock",
+                                                  "physics/truth-next-card-data",
+                                                  "physics/truth-next-value",
+                                                  "physics/truth-paired-card",
+                                                  "physics/truth-run-app",
+                                                  "physics/truth-tasks"
+                                              ],
+                   "removed_source_candidates":  [
+                                                     "physics/truth-next-holdings",
+                                                     "physics/truth-next-proxy"
+                                                 ],
+                   "integration_checkout":  [
+                                                "_archive/merged-integrations/integration-final"
+                                            ],
+                   "additional_checkouts":  [
+                                                "_work/physics/time-will-tell",
+                                                "_work/lab/prompt-operators",
+                                                "_work/origins/lifeform-wannabies",
+                                                "_work/systems/RELIVE",
+                                                "_work/origins/recurrent-abiogenesis",
+                                                "_work/physics/BABE"
+                                            ],
+                   "blocked_moves":  [
+                                         {
+                                             "source":  "physics/BABE",
+                                             "target":  "_work/astrophysics/BABE-atlas-orchestration",
+                                             "reason":  "Windows reports source directory in use; retry after release and preserve its local extra file"
+                                         }
+                                     ],
+                   "branch_divergences":  [
+                                              "physics/SEED",
+                                              "physics/dessert",
+                                              "physics/mass-confusion",
+                                              "origins/recurrent-abiogenesis-supplement",
+                                              "origins/fate-of-carbon",
+                                              "physics/PRISM"
+                                          ]
+               },
+    "tasks":  [
+                  {
+                      "id":  "I",
+                      "depends_on":  [
+
+                                     ],
+                      "owner":  "koordynator",
+                      "scope":  "lab, physics i powiÄ…zane katalogi robocze",
+                      "action":  "OdÅ›wieÅ¼ inwentarz. Grupuj po git-common-dir, takÅ¼e dla zagnieÅ¼dÅ¼onych repozytoriÃ³w i submoduÅ‚Ã³w. Dla kaÅ¼dej Å›cieÅ¼ki zapisz HEAD, gaÅ‚Ä…Åº, blokadÄ™, status, ignorowane pliki i potwierdzony zdalny ref zawierajÄ…cy HEAD.",
+                      "done_when":  "KaÅ¼dy zarejestrowany worktree ma dokÅ‚adnie jeden wpis. Nowe katalogi otrzymujÄ… osobny przydziaÅ‚."
+                  },
+                  {
+                      "id":  "C",
+                      "depends_on":  [
+                                         "I"
+                                     ],
+                      "owner":  "agent Git",
+                      "scope":  "clean",
+                      "action":  "Review any remaining candidate checkout. Identify active processes and separate caches from research data. The historical PR #42 checkout is no longer needed for integration; preserve any current local work.",
+                      "done_when":  "Lista kandydatÃ³w zawiera SHA, dowÃ³d publikacji i spis wszystkiego, co zniknie."
+                  },
+                  {
+                      "id":  "R",
+                      "depends_on":  [
+                                         "I"
+                                     ],
+                      "owner":  "agent danych",
+                      "scope":  "runs",
+                      "action":  "Dla jednego worktree policz bajty i SHA-256 kaÅ¼dego ignorowanego wyniku. ZnajdÅº drugÄ… kopiÄ™ lub skopiuj do lokalnego archiwum poza usuwanym drzewem. Zachowaj Å›cieÅ¼ki wzglÄ™dne. PorÃ³wnaj manifesty i wykonaj prÃ³bÄ™ odczytu.",
+                      "done_when":  "KaÅ¼dy wynik ma zweryfikowanÄ… kopiÄ™. Zmienny lub nieczytelny plik blokuje tylko ten katalog."
+                  },
+                  {
+                      "id":  "S",
+                      "depends_on":  [
+                                         "I"
+                                     ],
+                      "owner":  "agent ÅºrÃ³deÅ‚",
+                      "scope":  "sources",
+                      "action":  "Zabezpiecz odpowiedzi P-0032 i P-0037 wraz z metadanymi. PowiÄ…Å¼ pliki z protokoÅ‚em i potwierdÅº zgodnoÅ›Ä‡ bajtÃ³w lokalnej kopii.",
+                      "done_when":  "Odtwarzalny lokalny zestaw z manifestem. Dane objÄ™te ograniczeniami pozostajÄ… lokalne."
+                  },
+                  {
+                      "id":  "H",
+                      "depends_on":  [
+                                         "I"
+                                     ],
+                      "owner":  "agent TRUTH",
+                      "scope":  "active",
+                      "action":  "Rozdziel prace astro, Gaia, integracjÄ™ HWR i P-0034. Dla Gaia wyznacz zakoÅ„czonÄ… partiÄ™ z jej producentem. SprawdÅº wejÅ›cia weryfikatora package.json, pilot-input.json i pilot-propagation.json. Uruchom testy na dokÅ‚adnym commicie.",
+                      "done_when":  "KaÅ¼da partia ma wynik testÃ³w i ref albo jawny brak wejÅ›cia. P-0034 ma lokalnÄ… kopiÄ™ zgodnÄ… z zasadami ÅºrÃ³dÅ‚a."
+                  },
+                  {
+                      "id":  "P",
+                      "depends_on":  [
+                                         "I"
+                                     ],
+                      "owner":  "agent submoduÅ‚Ã³w",
+                      "scope":  "canonical + local oraz domains.json",
+                      "action":  "Compare domains.json, .gitmodules and gitlinks on current main. Confirm all 47 SHAs, classify 27 local pin differences, inspect time-will-tell and MIDDLE-GROUND-FEVER dependencies, and preserve local projects.",
+                      "done_when":  "Tabela projekt â†’ Å›cieÅ¼ka â†’ URL â†’ SHA â†’ wynik. Osobno lista projektÃ³w lokalnych. Bez tworzenia repozytoriÃ³w."
+                  },
+                  {
+                      "id":  "A",
+                      "depends_on":  [
+                                         "I"
+                                     ],
+                      "owner":  "agent dokumentacji",
+                      "scope":  "physics/ALIGNMENT.md, lab/CONCLUSIONS.md, AVED and current project pins",
+                      "action":  "Zweryfikuj wersjÄ™ AVED, aktualny wynik porÃ³wnania SMASH i status otwartych pytaÅ„. PorÃ³wnaj opublikowane gaÅ‚Ä™zie SEED, SEED-G i dessert z wersjami przypiÄ™tymi w integracji.",
+                      "done_when":  "KaÅ¼da rozbieÅ¼noÅ›Ä‡ ma ÅºrÃ³dÅ‚o i decyzjÄ™: Å›wiadome przypiÄ™cie, poprawka albo otwarte pytanie.",
+                      "status":  "partial; review remaining documentary/pin discrepancies"
+                  },
+                  {
+                      "id":  "V",
+                      "depends_on":  [
+                                         "H",
+                                         "P",
+                                         "A"
+                                     ],
+                      "owner":  "integrator",
+                      "scope":  "current main and separate active TRUTH worktrees",
+                      "action":  "Confirm remote main and CI. Reproduce 47 direct submodules at the selected SHA. Report recursive dependency limits. Apply only agreed fixes and run repository identity guard before writes.",
+                      "done_when":  "Raport dla dokÅ‚adnego SHA z wynikiem checkoutu, testÃ³w i listÄ… otwartych blokad."
+                  },
+                  {
+                      "id":  "Q",
+                      "depends_on":  [
+                                         "C",
+                                         "R",
+                                         "S",
+                                         "V"
+                                     ],
+                      "owner":  "koordynator",
+                      "scope":  "wyÅ‚Ä…cznie lista kandydatÃ³w",
+                      "action":  "Zbierz wyniki per katalog. Przedstaw wÅ‚aÅ›cicielowi peÅ‚ne Å›cieÅ¼ki, odzyskiwalny SHA i miejsce kopii danych. Oznacz zachowaj, gotowy lub zablokowany.",
+                      "done_when":  "Zatwierdzona imienna lista katalogÃ³w do usuniÄ™cia. Brak decyzji oznacza pozostawienie katalogu."
+                  },
+                  {
+                      "id":  "D",
+                      "depends_on":  [
+                                         "Q"
+                                     ],
+                      "owner":  "jeden operator Git",
+                      "scope":  "tylko zatwierdzone Å›cieÅ¼ki",
+                      "action":  "TuÅ¼ przed operacjÄ… powtÃ³rz kontrolÄ™ HEAD, statusu, ignorowanych plikÃ³w i kopii. UsuÅ„ przez git worktree remove z repozytorium wÅ‚aÅ›ciciela. Przy odmowie Git lub zmianie stanu zatrzymaj ten element. Bez force, usuwania gaÅ‚Ä™zi i rÄ™cznego kasowania katalogÃ³w.",
+                      "done_when":  "Ponowny worktree list potwierdza zakres. Kanoniczne Å›cieÅ¼ki i zachowane katalogi nadal dziaÅ‚ajÄ…."
+                  },
+                  {
+                      "id":  "Z",
+                      "depends_on":  [
+                                         "D"
+                                     ],
+                      "owner":  "koordynator",
+                      "scope":  "lab i physics",
+                      "action":  "PorÃ³wnaj rejestr z inwentarzem poczÄ…tkowym. SprawdÅº submoduÅ‚y oraz odtworzenie przykÅ‚adowego wyniku z archiwum.",
+                      "done_when":  "Raport koÅ„cowy podaje usuniÄ™te i zachowane Å›cieÅ¼ki, przyczyny blokad, zdalne SHA i lokalizacje manifestÃ³w."
+                  }
+              ],
+    "task_status":  {
+                        "I":  "partial; root inventory, direct submodules and current TRUTH worktrees recorded; refresh as state changes",
+                        "C":  "partial; four clean merged-integration worktrees removed without deleting branches; physics/BABE remains locked; one dirty audit clone preserved",
+                        "R":  "verified; all 1083 archived files match size and SHA-256",
+                        "S":  "partial; TRUTH source and restricted snapshots remain separate and preserved",
+                        "H":  "open; four dirty/distinct worktrees require independent scientific review",
+                        "P":  "partial; 47/47 direct submodules initialized and paths match; 27 pin differences; six branch heads ahead of default, no PRs, three dirty; recursive graph incomplete",
+                        "A":  "partial; historical integration PR review complete; remaining domain/pin consistency review needed",
+                        "V":  "integration PRs #42 and #45 merged; six unreviewed branch divergences have no PR; recursive graph incomplete",
+                        "Q":  "open for duplicate checkout, pin and data decisions",
+                        "D":  "historical cleanup complete for 24 TRUTH + 2 auxiliary paths; current extra BABE clone remains",
+                        "Z":  "partial; direct registry and archive integrity checked; pin mapping and active snapshots remain unresolved"
+                    },
+    "audit_updated_utc":  "2026-12-11T19:36:12.300042+00:00",
+    "root_head":  "13c8cbbc36d84523d915b64846f5c1af323b0656",
+    "workspace_risk_policy":  {
+                                  "source":  "_work/audits/submodule-pin-audit.json",
+                                  "source_root_head":  "ec9962edb646bb758d191507ebf500780c55de87",
+                                  "levels":  {
+                                                 "D1":  "clean and matches parent pin",
+                                                 "D2":  "clean pin mismatch",
+                                                 "D3":  "dirty checkout or branch ahead of default",
+                                                 "D4":  "more than 20 changed/untracked status entries"
+                                             },
+                                  "note":  "Prioritize preservation and review depth; do not auto-merge branches or move pins."
+                              },
+    "workspace_risk_summary":  {
+                                   "repositories":  47,
+                                   "D1":  18,
+                                   "D2":  20,
+                                   "D3":  6,
+                                   "D4":  3,
+                                   "pin_mismatches":  27,
+                                   "dirty":  6
+                               },
+    "workspace_risk_matrix":  [
+                                  {
+                                      "path":  "physics/SEED",
+                                      "domain":  "physics",
+                                      "pin":  "69425004d1baec92c87928e0598b3451e6bcff36",
+                                      "head":  "83bb856316002f5ccd5479a1004a2fc154c4afa0",
+                                      "branch":  "test-protocol-todo",
+                                      "default_branch":  "master",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  1,
+                                      "behind_default":  9,
+                                      "status_entries":  0,
+                                      "depth":  "D3",
+                                      "reason":  "branch is ahead of default; review history, diff, and PR state"
+                                  },
+                                  {
+                                      "path":  "physics/dessert",
+                                      "domain":  "physics",
+                                      "pin":  "531ad8e064572b3763bff2b9efa262b9f31e762a",
+                                      "head":  "81789b50aebfd56a7cdd445c9676792376217fdf",
+                                      "branch":  "big-unknown",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  21,
+                                      "behind_default":  2,
+                                      "status_entries":  0,
+                                      "depth":  "D3",
+                                      "reason":  "branch is ahead of default; review history, diff, and PR state"
+                                  },
+                                  {
+                                      "path":  "physics/AVED",
+                                      "domain":  "physics",
+                                      "pin":  "d17643a4955079bcaeb43b0497193840912726e8",
+                                      "head":  "d17643a4955079bcaeb43b0497193840912726e8",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "physics/THEORY-OF-OBJECTIVITY",
+                                      "domain":  "physics",
+                                      "pin":  "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+                                      "head":  "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "physics/time-matters",
+                                      "domain":  "physics",
+                                      "pin":  "d5a13735bbb0a6959e480645c4eba931214e0908",
+                                      "head":  "948b42ad519396cf4159a238c9572fbd5f827576",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  4,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "physics/time-matters-paradox-studies",
+                                      "domain":  "physics",
+                                      "pin":  "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
+                                      "head":  "fe16c7b3f6fd3e79e2b41f8272cd9db8e0dcfb3f",
+                                      "branch":  "version/0.3",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  9,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "physics/time-will-tell",
+                                      "domain":  "physics",
+                                      "pin":  "20898983deef264bc65042683a1efd1ddfb96b86",
+                                      "head":  "8c7ce437fc6770009056af555396e1cc3677ad10",
+                                      "branch":  "(detached)",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "physics/mass-confusion",
+                                      "domain":  "physics",
+                                      "pin":  "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+                                      "head":  "9cdc54145b6ad0dd11b09acd8c9b7e990b848f1f",
+                                      "branch":  "version/0.1",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  51,
+                                      "behind_default":  9,
+                                      "status_entries":  1,
+                                      "depth":  "D3",
+                                      "reason":  "branch is ahead of default; review history, diff, and PR state"
+                                  },
+                                  {
+                                      "path":  "physics/NICEIL",
+                                      "domain":  "physics",
+                                      "pin":  "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+                                      "head":  "7c674a72634701f81b4ed2e2a9246410c21a1f79",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  2,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "astrophysics/quasars",
+                                      "domain":  "astrophysics",
+                                      "pin":  "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+                                      "head":  "c3b380051f648c1def64b2adc16512b35ae51c4c",
+                                      "branch":  "iter-3d-literature",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  4,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "astrophysics/GERG",
+                                      "domain":  "astrophysics",
+                                      "pin":  "fb958865da5adeff6cd497fa44f8e31014bd3939",
+                                      "head":  "60e0df0f32ebc834c2f6a71b1b9a79799a2a174c",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  2,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "astrophysics/BABE",
+                                      "domain":  "astrophysics",
+                                      "pin":  "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+                                      "head":  "5b125bc0c07e5284edc23965d15fd794762716e2",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "origins/recurrent-abiogenesis",
+                                      "domain":  "origins",
+                                      "pin":  "4d637283051de654c8c49683b509cd9db6d7e199",
+                                      "head":  "577cc2808296938817860196bd6954e53b6f520c",
+                                      "branch":  "(detached)",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "origins/recurrent-abiogenesis-supplement",
+                                      "domain":  "origins",
+                                      "pin":  "53d6c6b6d9b0011d456dcea05cc93923dbc8b74a",
+                                      "head":  "f04e7422acd7155e80c25ea7332ce6bfac5e29cf",
+                                      "branch":  "version/v0.3",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  8,
+                                      "behind_default":  9,
+                                      "status_entries":  206,
+                                      "depth":  "D4",
+                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge"
+                                  },
+                                  {
+                                      "path":  "origins/lifeform-wannabies",
+                                      "domain":  "origins",
+                                      "pin":  "2f436f2a38fcc695bba410653a48744425a57473",
+                                      "head":  "ffcbfc5be2adb0f3c25423c67d29832dcde2550e",
+                                      "branch":  "(detached)",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "origins/fate-of-carbon",
+                                      "domain":  "origins",
+                                      "pin":  "112cec555a2523753485e613dda26c601eee5651",
+                                      "head":  "c3cae0d8c5dd194541cf162a5e27ac31fed6b510",
+                                      "branch":  "research/supplement-review",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  2,
+                                      "behind_default":  20,
+                                      "status_entries":  7,
+                                      "depth":  "D3",
+                                      "reason":  "branch is ahead of default; review history, diff, and PR state"
+                                  },
+                                  {
+                                      "path":  "origins/half-life-3",
+                                      "domain":  "origins",
+                                      "pin":  "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
+                                      "head":  "742004da3eedbb578716c27d95865fe6c097e6c3",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "origins/half-life-3-demo",
+                                      "domain":  "origins",
+                                      "pin":  "a1233e4ffbfcebc3c3e8551c81e50b0c34d5917d",
+                                      "head":  "f0328e2ab218812d01cea11836886ac1a51b9020",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "origins/reasoning-trail",
+                                      "domain":  "origins",
+                                      "pin":  "e0613ab2c57e59143d9c1d988b708fefcaaaba7f",
+                                      "head":  "96fdb201ec1fe5c9df23bcfb1f9b96f5c4aca499",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "origins/origins-of-organization",
+                                      "domain":  "origins",
+                                      "pin":  "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+                                      "head":  "7eb73aed8ab06aa130589b0d7594865f4e7a761c",
+                                      "branch":  "tooling/cross-project-findings",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  69,
+                                      "status_entries":  7,
+                                      "depth":  "D3",
+                                      "reason":  "working tree has local changes; preserve before pin or branch actions"
+                                  },
+                                  {
+                                      "path":  "origins/FORMULA-OF-LIFE",
+                                      "domain":  "origins",
+                                      "pin":  "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
+                                      "head":  "3fc20073beeb97d860663a259b36b970fadd8914",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  2,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "computation/NOVA",
+                                      "domain":  "computation",
+                                      "pin":  "bbbd836535425d0eae35e9b9288137d500b7ef91",
+                                      "head":  "5e6eeb9bd3b2f26028be299f1eb59fb1355a8975",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  2,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "computation/NOVA-X",
+                                      "domain":  "computation",
+                                      "pin":  "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac",
+                                      "head":  "dbb548de7076b85d0195130ffcfe7f892f4159bf",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  2,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "computation/MATTER",
+                                      "domain":  "computation",
+                                      "pin":  "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+                                      "head":  "085534e86d0b36ae0a66dfe65c97a07ce590c74b",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  2,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "systems/MOSAIC",
+                                      "domain":  "systems",
+                                      "pin":  "f60a9ca472b1fc8933517e81327eaaad5b92ad79",
+                                      "head":  "0bc54db0b95e026c47a5a55d0efdf1703a6a8b30",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "systems/SENSILICA",
+                                      "domain":  "systems",
+                                      "pin":  "d18de46ca23df6b5f97f47e65cc36a4e580f3ede",
+                                      "head":  "6bbdce21d34ff29dccb9a30d565db7ddf068638c",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "systems/RELIVE",
+                                      "domain":  "systems",
+                                      "pin":  "7e87dc6c23cd08654e363a2ece202f935cfdff03",
+                                      "head":  "907cfe4bce13b3601e1c7a80b2cf6768a779931c",
+                                      "branch":  "(detached)",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "systems/powershellx",
+                                      "domain":  "systems",
+                                      "pin":  "e95c4ec0812d2182de29de6ea61a4a34fe6afad7",
+                                      "head":  "4d2e86fdf527b98ab9edf49dfc4d2b1555f88556",
+                                      "branch":  "main",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  0,
+                                      "behind_default":  1,
+                                      "status_entries":  0,
+                                      "depth":  "D2",
+                                      "reason":  "checkout differs from parent gitlink; establish intended revision"
+                                  },
+                                  {
+                                      "path":  "systems/UUL",
+                                      "domain":  "systems",
+                                      "pin":  "8332586d8eab664e60289144a8ec1fe22afe3488",
+                                      "head":  "8332586d8eab664e60289144a8ec1fe22afe3488",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  58,
+                                      "depth":  "D4",
+                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge"
+                                  },
+                                  {
+                                      "path":  "tooling/md-squared",
+                                      "domain":  "tooling",
+                                      "pin":  "57c1d3e52260a4ea702e3f2dce9f1da4d902e13f",
+                                      "head":  "57c1d3e52260a4ea702e3f2dce9f1da4d902e13f",
+                                      "branch":  "md2",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "tooling/md2-commonmark-spec",
+                                      "domain":  "tooling",
+                                      "pin":  "8a5f7646e9f67c3004f023d262b3e6b596afc2ed",
+                                      "head":  "8a5f7646e9f67c3004f023d262b3e6b596afc2ed",
+                                      "branch":  "master",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "tooling/md2-llms-txt",
+                                      "domain":  "tooling",
+                                      "pin":  "005066e8407ace48dc533f188e85133ae4623242",
+                                      "head":  "005066e8407ace48dc533f188e85133ae4623242",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "tooling/md2-markdown-rs",
+                                      "domain":  "tooling",
+                                      "pin":  "1506572f9b406431402928f3a8b3df0b4ae2d8f5",
+                                      "head":  "1506572f9b406431402928f3a8b3df0b4ae2d8f5",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "tooling/md2-repomix",
+                                      "domain":  "tooling",
+                                      "pin":  "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+                                      "head":  "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "lab/research-boilerplate",
+                                      "domain":  "lab",
+                                      "pin":  "6a4b5c47813bae2562486289996d2f348b4a77fe",
+                                      "head":  "6a4b5c47813bae2562486289996d2f348b4a77fe",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "physics/ASAP",
+                                      "domain":  "physics",
+                                      "pin":  "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+                                      "head":  "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "physics/ASAP-FINGERPRINT",
+                                      "domain":  "physics",
+                                      "pin":  "59f710fd39d5f9e0dfd48a2e9a5038e94164fb97",
+                                      "head":  "59f710fd39d5f9e0dfd48a2e9a5038e94164fb97",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "physics/TRUTH",
+                                      "domain":  "physics",
+                                      "pin":  "50643db7d8650d2089e5938e7fe93232dffb29ef",
+                                      "head":  "50643db7d8650d2089e5938e7fe93232dffb29ef",
+                                      "branch":  "work/hwr-integration",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  130,
+                                      "depth":  "D4",
+                                      "reason":  "large dirty checkout; preserve and inspect file-level state before any merge"
+                                  },
+                                  {
+                                      "path":  "physics/SEED-G",
+                                      "domain":  "physics",
+                                      "pin":  "9abe0a040759998020603ea1e21ef4f871fb4132",
+                                      "head":  "9abe0a040759998020603ea1e21ef4f871fb4132",
+                                      "branch":  "version/0.1",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "physics/PRISM",
+                                      "domain":  "physics",
+                                      "pin":  "c7ac51bfdee837bb7955cf5224f8c1ef1527cf30",
+                                      "head":  "25d95b19d1bfacfc1e650570379980110b510920",
+                                      "branch":  "research/R02-source-audit",
+                                      "default_branch":  "main",
+                                      "pin_matches":  false,
+                                      "ahead_of_default":  9,
+                                      "behind_default":  4,
+                                      "status_entries":  0,
+                                      "depth":  "D3",
+                                      "reason":  "branch is ahead of default; review history, diff, and PR state"
+                                  },
+                                  {
+                                      "path":  "computation/LAMB",
+                                      "domain":  "computation",
+                                      "pin":  "a7215a81d4ee4fee7157271aa063ae729ce6606b",
+                                      "head":  "a7215a81d4ee4fee7157271aa063ae729ce6606b",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "lab/model-context-language",
+                                      "domain":  "lab",
+                                      "pin":  "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
+                                      "head":  "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "tooling/prompt-operators",
+                                      "domain":  "tooling",
+                                      "pin":  "a4f0e3195452689faf69ee22f029cf0d0566fcb9",
+                                      "head":  "a4f0e3195452689faf69ee22f029cf0d0566fcb9",
+                                      "branch":  "(detached)",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "computation/FRACTALS",
+                                      "domain":  "computation",
+                                      "pin":  "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+                                      "head":  "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "lab/LINKZ",
+                                      "domain":  "lab",
+                                      "pin":  "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+                                      "head":  "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "systems/POSTPAPER",
+                                      "domain":  "systems",
+                                      "pin":  "e76375630c4515b3feea2026bf7e5c8fb20e348a",
+                                      "head":  "e76375630c4515b3feea2026bf7e5c8fb20e348a",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  },
+                                  {
+                                      "path":  "tooling/clickbytes.github.io",
+                                      "domain":  "tooling",
+                                      "pin":  "5c3bbf6e294bbb59554253e9df318b919eed8aaf",
+                                      "head":  "5c3bbf6e294bbb59554253e9df318b919eed8aaf",
+                                      "branch":  "main",
+                                      "default_branch":  null,
+                                      "pin_matches":  true,
+                                      "ahead_of_default":  null,
+                                      "behind_default":  null,
+                                      "status_entries":  0,
+                                      "depth":  "D1",
+                                      "reason":  "clean checkout at parent pin"
+                                  }
+                              ]
 }

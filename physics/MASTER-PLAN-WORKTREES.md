@@ -1,5 +1,28 @@
 # Plan uporządkowania lab i physics
 
+## Priorytety przeglądu zależne od ryzyka
+
+Migawka macierzy w `WORKTREE-GRAPH.json` obejmuje wszystkie 47 zarejestrowanych submodułów, także repozytoria z innych domen, bo są częścią tego samego checkoutu nadrzędnego. Źródłem szczegółów pinów i stanu checkoutów jest `_work/audits/submodule-pin-audit.json` (stan z 2026-12-11, root SHA zapisany w polu `workspace_risk_policy.source_root_head`). Ta klasyfikacja jest kolejką audytu, a nie zgodą na zmianę historii ani gitlinków.
+
+| Poziom | Liczba | Kryterium | Wymagany przegląd |
+| --- | ---: | --- | --- |
+| D1 | 18 | Czysty checkout zgodny z pinem rodzica | Zachować jako punkt odniesienia; sprawdzić tylko, gdy zmieni się pin lub zależność. |
+| D2 | 20 | Czysty checkout, ale HEAD różni się od pinu rodzica | Ustalić, czy pin jest nieaktualny, czy checkout pomocniczy; porównać commit i historię przed aktualizacją. |
+| D3 | 6 | Lokalnie zmieniony checkout albo gałąź wyprzedzająca default branch | Zabezpieczyć diff; przejrzeć pliki, autorstwo, historię, CI i stan PR. Gałąź SEED `master` pozostaje poprawnym wyjątkiem. |
+| D4 | 3 | Ponad 20 wpisów statusu w checkoutcie | Inwentaryzacja plik po pliku, oddzielenie staged/unstaged/untracked, potwierdzenie kopii i provenance; bez merge, resetu ani czyszczenia do czasu ręcznej decyzji. |
+
+Suma i przypisania repozytoriów są zapisane w `workspace_risk_summary` i `workspace_risk_matrix` w grafie JSON. Repozytorium z kilkoma przesłankami dostaje najwyższy poziom. D4 obecnie obejmuje TRUTH, recurrent-abiogenesis-supplement i UUL. D3 obejmuje checkouty z lokalnym stanem lub gałęzią ahead; sprawdź dokładny powód per ścieżka w macierzy.
+
+### Kolejność wykonania
+
+1. D4: zabezpieczyć i rozdzielić lokalne prace, następnie przeglądać zawartość bez zmian historii.
+2. D3: przeprowadzić audyt gałęzi i plików; dla gałęzi ahead przygotować osobne decyzje PR/merge po CI.
+3. D2: uzgodnić każdy gitlink z właścicielem i historią; aktualizować tylko potwierdzony commit.
+4. D1: pozostawić bez zmian i wykorzystać jako stabilny punkt odniesienia.
+5. Po każdej zatwierdzonej zmianie przebudować macierz, graf zależności i walidatory. Nie łączyć automatycznie hipotez ani implementacji referencyjnych.
+
+Graf jest migawką audytu. Odśwież go po zmianie checkoutów, pinów, gałęzi lub stanu lokalnego; nie interpretuj jego daty jako stanu bieżącego bez ponownego odczytu Git.
+
 Celem jest odtwarzalny checkout projektów i możliwość odzyskania wyników po usunięciu zbędnych worktree. Początkowy audyt obejmował 7 czystych kandydatów, 19 katalogów z ignorowanymi danymi i aktywne prace TRUTH. Wykonane sprzątanie usunęło te zatwierdzone wcześniej czyste/run/source worktree; pliki ignorowane zebrano w lokalnym archiwum. Aktualny stan wykonania i wyjątki zapisuje sekcja poniżej oraz `WORKTREE-GRAPH.json`. Nie należy traktować historycznych ścieżek jako nadal istniejących.
 
 ## Stan wykonania (2026-12-11, odświeżono po merge)
