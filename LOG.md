@@ -2,6 +2,12 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-11: cross-programme physics audit and candidate clock no-go extension
+
+- [Research audit](physics/RESEARCH-AUDIT-2026-12-11.md): inspected central findings, key public research records and selected proofs; distinguished established physics, restricted mathematical results, model predictions and unresolved problems. No major open-problem solution asserted.
+- [Candidate analytic extension of D1-127](physics/UNIVERSAL-CLOCK-NO-GO.md): isolate entire analyticity, momentum periodicity, rest normalization and a nondegenerate cone; proof sketch and review controls. D1-077 remains open. Novelty and independent verification pending.
+- Cross-programme observability synthesis and proposed review priorities recorded. No changes to upstream claims, seals, submodule pins or existing work queue. No solver or upstream test suite rerun during this documentation pass.
+
 ## 2026-12-08 (evening): vacuum discharge worked; pull requests closed
 
 - THEORY-OF-OBJECTIVITY: PRs #4 (DESI DR2 in decision-o5), #2 (CONTRIBUTORS.md) and #1 (related projects block, taken out of draft) reviewed and merged. Work on `main`: [`docs/discharge-plan.md`](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/blob/main/docs/discharge-plan.md) (the tree with status), `docs/discharge-literature.md`, `proofs/discharge.py` (H13, H14, rate, percolation, P0; 116 tests pass). Commit b5c07db.
