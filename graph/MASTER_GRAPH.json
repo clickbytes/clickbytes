@@ -314,6 +314,13 @@
           "primary_programme": "P08"
         },
         {
+          "id": "prompt-syntax-operators",
+          "path": "tooling/prompt-operators",
+          "domain": "tooling",
+          "responsibility": "Syntax for instruction operators.",
+          "primary_programme": "P06"
+        },
+        {
           "id": "research-boilerplate",
           "path": "lab/research-boilerplate",
           "domain": "lab",
@@ -325,13 +332,6 @@
           "path": "lab/model-context-language",
           "domain": "lab",
           "responsibility": "Optimized context representation for language models.",
-          "primary_programme": "P06"
-        },
-        {
-          "id": "prompt-syntax-operators",
-          "path": "tooling/prompt-operators",
-          "domain": "lab",
-          "responsibility": "Syntax for instruction operators.",
           "primary_programme": "P06"
         },
         {
