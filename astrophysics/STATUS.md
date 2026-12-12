@@ -16,6 +16,8 @@ Back to [all domains](../STATUS.md).
 
 *is the quasar the last stage of a black hole's life.*
 
+- **Revision mismatch.** Findings read at `18f9eb418e67d0e824d6f4829ea042e7e0402467`. Catalog pin `85e8605fa86dcecd07a6855603e6f53f1fa83f8e`.
+
 > The project proposes to test whether the quasar is the final stage of a black hole's life, separating 'final' into end of existence, last luminous stage, and end of the growth phase. It registers R1, H_A/R2, H_B/R3, H_C (C1 and C2), H_D and H0, with predictions and kill conditions written before the tests. It treats the alternatives as a fuel-set phase that may relight versus a strong final stage.
 
 - **Open questions (5):** Does the Soltan link (P2) hold once iteration 3 checks the literature with DOIs?; Does the mass cutoff (T1) hold when a virial-mass catalogue is reachable?; Do the reactivation cases (tidal disruptions, changing-look nuclei) survive full citation?; …

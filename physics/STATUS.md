@@ -9,7 +9,7 @@ Back to [all domains](../STATUS.md).
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-11 |
-| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-11 |
+| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-12 |
 | [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.14.0 | 54 | 5 | 0 | 2 | 2026-12-09 |
 | [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 1 | 0 | 2026-12-09 |
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 27 | 2026-12-09 |
@@ -18,7 +18,7 @@ Back to [all domains](../STATUS.md).
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 1 | 0 | 2026-12-12 |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-09 |
 | [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | 0.1.0 (in progress) | 2 | 0 | 0 | 0 | 2026-12-11 |
-| [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
+| [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | 11 | 0 | 0 | 0 | 2026-12-12 |
 | [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | – | 11 | 1 | 0 | 0 | 2026-12-10 |
 | [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
 | [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS) | `physics/ASAP-FINGERPRINT` | – | – | – | 0 | 0 | 2026-12-11 |
@@ -36,9 +36,11 @@ Back to [all domains](../STATUS.md).
 
 *is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter.*
 
-> The project treats the absence of new physics between the top quark (173 GeV) and the Planck scale (10^19 GeV) as a single budget: λ(M_Pl) = λ_SM(M_Pl) + D, with "the desert is empty" meaning |D| < B = 0.0019. If λ vanishes at the Planck scale, the top-quark mass becomes a meter for D. It names FOUNDATION as λ(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2), and asks which residents can supply D and whether the condition can be tested.
+- **Revision mismatch.** Findings read at `9f2a832b389cfe9fda0745d3052cb4eccacff1e4`. Catalog pin `531ad8e064572b3763bff2b9efa262b9f31e762a`.
 
-- **Open questions (5):** Whether λ(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2) actually hold, and whether F2 should be demanded at all.; Whether a future threshold scan of top-quark pairs confirms the positive meter reading or misses E14, and by what size and sign.; Which admissible filler is indicated—the vacuum-value singlet, the SMASH axion, or the scalaron—since the data do not choose.; …
+> The project takes the hidden assumption that the desert between the top quark and the Planck scale is empty and writes it as λ(M_Pl) = λ_SM(M_Pl) + D, with 'empty' meaning |D| < B = 0.0019. It proposes that if the FOUNDATION condition λ(M_Pl) = 0 (F1) holds, the top-quark mass becomes a meter for D, and it asks which residents can supply the required transfer and what can and cannot be tested. FOUNDATION is presented as a working hypothesis of 7 December 2026, not established physics.
+
+- **Open questions (5):** Whether F2 should be demanded at all, since it adds nothing once F1 is met.; The sign of the Higgs-inflation jump (1412.3811 eq. 15) and the scalaron coupling.; Whether the axion is indicated, since it is admissible but the data do not choose among fillers.; …
 - **Relations:** imported by mass-confusion; continues SEED; imported by SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED
 
@@ -110,6 +112,8 @@ Back to [all domains](../STATUS.md).
 
 *genealogy of formulas, constants and dependencies.*
 
+- **Revision mismatch.** Findings read at `c0584e7f0e127f667127c2bdbb1712d8582d86e6`. Catalog pin `9abe0a040759998020603ea1e21ef4f871fb4132`.
+
 > SEED-G investigates whether a context-aware map of physical equations, quantities, constants and observations can expose valid derivations, distinguish them from misleading similarities, and make the independent information required by each prediction explicit. Its first operational conjecture is C-0002, tested on a bounded corpus under the protocol in `experiments/R01/PLAN.md` after that protocol is frozen. If the instrument works, the programme asks whether shared rules reduce total descripti…
 
 - **Open questions (4):** Can a typed multi-premise map retain known physical relations and reject misleading connections?; Which historical SEED candidate was recalled, and which inputs were hidden in its decoders?; Do shared typed rules reduce held-out description cost beyond simpler baselines?; …
@@ -119,9 +123,11 @@ Back to [all domains](../STATUS.md).
 
 *parameter identifiability and experiment design.*
 
-> PRISM proposes to test H0, that apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance, against H1, that a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline. It also considers H2, that scale-dependent identifiability reveals useful blind directions without new fundamental physics, and H3, that no stable reduction exists wit…
+- **Revision mismatch.** Findings read at `7370d2c0afe66c3bbf1dcd7be0ac9c8a0feb8ef2`. Catalog pin `0e1f9429df6359a77e59238c7598cd3512f067af`.
 
-- **Open questions (4):** Can a documented physical-point dataset supply compatible joint QCD response and calibration covariance?; Which exact representation equivalences survive scale flow?; Does any reduced physical mechanism beat existing baselines on independent data?; …
+> PRISM tests whether apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), or whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than a matched baseline (H1). It also asks whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2), and allows that no stable reduction exists within the…
+
+- **Open questions (5):** Can a documented physical-point dataset supply compatible joint QCD response and calibration covariance?; What immutable source path, revision and distinct mapping establish QCD-001/002 ancestry?; Q-0002: which exact representation equivalences survive scale flow?; …
 - **Git submodules:** FRACTALS, SEED, SEED-G, MATTER, BABE, NICEIL, TRUTH, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, mass-confusion, dessert, AVED, ASAP, research-boilerplate
 
 ## [ASAP](https://github.com/clickbytes/ASAP)
@@ -136,6 +142,8 @@ Back to [all domains](../STATUS.md).
 ## [TRUTH](https://github.com/clickbytes/TRUTH)
 
 *instruments, detectors and measurement materials.*
+
+- **Revision mismatch.** Findings read at `fd136de73c56f5c652c0d8c9f3189bf4a91003b5`. Catalog pin `50643db7d8650d2089e5938e7fe93232dffb29ef`.
 
 > TRUTH proposes to identify what information about matter must be recovered, design an instrument or material to preserve it, and test the result against known truth, strong baselines and independent calibration. It pursues two primary development tracks—existing hardware and computational discovery of matter—with a gated frontier subtrack on field-sensitive matter, causality and signal speed. The owner's long-range aspiration is a material that detects genuinely new information before a vacuum…
 

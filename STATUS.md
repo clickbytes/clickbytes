@@ -6,7 +6,7 @@ One file per domain, in the domain's folder. The workspace is this repository wi
 
 | Domain | Projects | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Fundamental physics](physics/STATUS.md) | 14 | 391 | 11 | 3 | 49 | 2026-12-12 |
+| [Fundamental physics](physics/STATUS.md) | 14 | 390 | 11 | 3 | 49 | 2026-12-12 |
 | [Astrophysics and cosmic structure](astrophysics/STATUS.md) | 3 | 115 | 6 | 0 | 0 | 2026-12-11 |
 | [Origins of life and organised matter](origins/STATUS.md) | 9 | 292 | 10 | 6 | 43 | 2026-12-09 |
 | [Computation and relational formalisms](computation/STATUS.md) | 5 | 116 | 3 | 0 | 17 | 2026-12-11 |
@@ -14,4 +14,4 @@ One file per domain, in the domain's folder. The workspace is this repository wi
 | [Documents and AI tooling](tooling/STATUS.md) | 8 | 27 | 0 | 0 | 0 | 2026-12-11 |
 | [Lab infrastructure](lab/STATUS.md) | 2 | 12 | 0 | 0 | 0 | 2026-12-09 |
 
-**Public repositories in no domain** (add them to domains.json): DFID, FEVER, omnithreads
+**Public repositories in no domain** (add them to domains.json): AMPERES, DFID, FEVER, omnithreads

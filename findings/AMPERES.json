@@ -1,0 +1,151 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "AMPERES",
+  "repository": "https://github.com/clickbytes/AMPERES",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "AMPERES asks whether closed, rechargeable cycles of material states, not restricted to conventional electrode/electrolyte architecture, can outperform matched reference devices in useful electrical output per external volume at fixed geometry and identical electrical service, with defensible cost, supply, manufacturability, lifetime and safety. It proposes a constraint-aware inverse search for the minimum jointly realizable property changes needed to cross a threshold, or a bounded no-go for a specified model class. Conventional lithium-ion is a control and an eligible winner, and no branch has been validated.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "C-0003",
+      "path": "claims/C-0003.md",
+      "title": "Net delivery is bounded at one quarter of initial reversible work in the tied first-order class",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Within the registered first-order class, with hold time at least the positive discharge window, equal constant first-order leakage and delivery rates, one homogeneous initial inventory, ideal collection and nonnegative additive work costs, net delivery cannot exceed one quarter of initial reversible work. The repository records a derivation and an independent methods review, and notes that distinct rate laws or time-dependent gating are alternatives beyond the stated assumptions."
+    },
+    {
+      "id": "C-0002",
+      "path": "claims/C-0002.md",
+      "title": "Equal observations can arise from different immediate terminal suppliers under the selected projection",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the four-phase, integer-J modeled routing of the R01 I-0002 pilot, constructs F01 and F02 have equal observations but different immediate terminal suppliers; the observation includes phase, B occupancy, terminal input and output and outgoing heat. Full ledgers distinguish the constructed suppliers, but the observation alone does not, and no experimental identification is asserted."
+    },
+    {
+      "id": "Q-0001",
+      "path": "questions/Q-0001.md",
+      "title": "The R00 prior-art audit narrowed the question without a priority determination",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Q-0001 was closed for the bounded R00 prior-art search on 2026-12-12 by D-0003; the narrowed test is incremental net delivery from timed access versus continuous access with matched inventories. The repository records no priority determination."
+    },
+    {
+      "id": "C-0001",
+      "path": "claims/C-0001.md",
+      "title": "The architecture-neutral inverse-search route remains an open conjecture with unknown novelty",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A bounded architecture-neutral inverse search may identify an unresolved route to improved matched-service storage. The repository records it as an open conjecture with unknown novelty and no evidence of a new device; R00 establishes overlap on inverse property targeting, no held-out predictive comparison exists, and the conjecture stays open."
+    },
+    {
+      "id": "R03",
+      "path": "STATUS.md",
+      "title": "R03 is blocked because no screened candidate supplied an eligible trace",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "R03 is blocked: arithmetic checks passed, but none of the screened candidates supplied an eligible trace, so no matched denominator or delivered-energy index was established. Q-0006 and T-0004 remain open, and R04 cannot begin."
+    },
+    {
+      "id": "Q-0006",
+      "path": "questions/Q-0006.md",
+      "title": "A matched terminal-work comparison denominator remains open",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Which controls support a matched terminal-work comparison remains open. R03 after D-0005 requires reproducible analytic controls plus reference, high-energy and alternative service traces with known conditions, uncertainty and independent reconstruction within frozen tolerances; I-0004 did not establish a matched denominator and no delivered-energy index is defined."
+    },
+    {
+      "id": "F-07",
+      "path": "README.md",
+      "title": "The nominal 18650 anchor is 10.8 Wh in a 17.72 cm³ bounding-cylinder envelope",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The initial nominal anchor is the Molicel INR-18650-P30B: 3 Ah, 3.6 V, 10.8 Wh nominal, maximum 18.6 mm diameter, 65.2 mm height and 47 g mass, with a bounding-cylinder volume of about 17.72 cm³ (approximately 610 Wh/L using that envelope). The repository states this is not a measured duty-cycle result or the best commercial energy cell, and that real benchmarking also needs a high-energy 18650 comparator and calibrated matched measurements."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "A-E is defined as 100 times the delivered-energy ratio, with 3,000/4,500/6,000 mAh as targets",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "At identical geometry and electrical service, the repository defines A-E = 100 × delivered Wh / reference delivered Wh, with the reference at 100; 150 means 50% more delivered energy, not 150% round-trip efficiency. Nominal equivalents at 3.6 V map 3,000, 4,500 and 6,000 mAh to 10.8, 16.2 and 21.6 Wh, and the repository calls these targets, not predictions."
+    },
+    {
+      "id": "F-09",
+      "path": "STATUS.md",
+      "title": "Scientific progress is recorded as 3 of 12 accepted stages with no validated device",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "As of 2026-12-12 the repository records scientific progress as 3/12 accepted stages: R00 narrowed the question, R01 established a synthetic ambiguity counterexample and R02 bounds one first-order model. It states that no validated device, performance advantage, material ranking or priority claim exists, and that R03 is blocked."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Q-0004 — Is the proposed graph search superior to matched baselines?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0005 — Can any surviving cycle close inventory, deliver net useful electricity and beat a matched high-energy reference after safety and lifecycle constraints?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Q-0006 — Which controls support a matched terminal-work comparison, given the blocked R03 and no matched denominator?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Actual rate laws, switching costs and H6 originality remain open.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Joint material feasibility and other mechanisms remain open beyond the first-order class.",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "947129636c1e1d2d0a88d601da5041d2edbf2b40",
+    "generator": 3,
+    "name": "AMPERES",
+    "url": "https://github.com/clickbytes/AMPERES",
+    "description": "",
+    "pushed": "2026-12-12",
+    "stale": false,
+    "read_sha": "947129636c1e1d2d0a88d601da5041d2edbf2b40"
+  }
+}

@@ -173,6 +173,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
+| [AMPERES](https://github.com/clickbytes/AMPERES) | – | 9 | 0 | 2026-12-12 | summary |
 | [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | – | 11 | 1 | 2026-12-10 | summary |
 | [AVED](https://github.com/clickbytes/AVED) | 0.14.0 | 54 | 5 | 2026-12-09 | project |
 | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-09 | project |
@@ -189,7 +190,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | 0.2.0 | 13 | 0 | 2026-12-09 | project |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | – | 11 | 1 | 2026-12-09 | summary |
 | [POSTPAPER](https://github.com/clickbytes/POSTPAPER) | – | 8 | 4 | 2026-12-09 | summary |
-| [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM) | – | 12 | 0 | 2026-12-11 | summary |
+| [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM) | – | 11 | 0 | 2026-12-12 | summary |
 | [RELIVE](https://github.com/clickbytes/RELIVE) | – | 12 | 0 | 2026-12-09 | summary |
 | [SEED and FOUNDATION](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-11 | summary |
 | [SEED-G](https://github.com/clickbytes/SEED-G) | 0.1.0 (in progress) | 2 | 0 | 2026-12-11 | project |
@@ -197,7 +198,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 12 | 0 | 2026-12-09 | summary |
 | [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH) | – | 12 | 0 | 2026-12-11 | summary |
 | [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | – | 4 | 0 | 2026-12-09 | summary |
-| [DESSERT](https://github.com/clickbytes/dessert) | – | 10 | 2 | 2026-12-08 | summary |
+| [DESSERT](https://github.com/clickbytes/dessert) | – | 10 | 2 | 2026-12-12 | summary |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.2.0 | 76 | 3 | 2026-12-09 | project |
 | [Half-Life 3](https://github.com/clickbytes/half-life-3) | 0.7.0 | 32 | 1 | 2026-12-09 | project |
 | [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | – | 12 | 0 | 2026-12-09 | summary |
@@ -215,6 +216,17 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.66 | 246 | 2 | 2026-12-09 | project |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | 0.3.0 | 6 | 0 | 2026-12-09 | project |
 | [Time Will Tell](https://github.com/clickbytes/time-will-tell) | 0.1.0 (in progress) | 0 | 0 | 2026-12-09 | project |
+
+### [AMPERES](https://github.com/clickbytes/AMPERES)
+
+> AMPERES asks whether closed, rechargeable cycles of material states, not restricted to conventional electrode/electrolyte architecture, can outperform matched reference devices in useful electrical output per external volume at fixed geometry and identical electrical service, with defensible cost, supply, manufacturability, lifetime and safety. It proposes a constraint-aware inverse search for the minimum jointly realizable property changes needed to cross a threshold, or a bounded no-go for a specified model class. Conventional lithium-ion is a control and an eligible winner, and no branch has been validated.
+
+- [C-0003](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0003.md) · supported · Net delivery is bounded at one quarter of initial reversible work in the tied first-order class
+- [C-0002](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0002.md) · supported · Equal observations can arise from different immediate terminal suppliers under the selected projection
+- [Q-0001](https://github.com/clickbytes/AMPERES/blob/HEAD/questions/Q-0001.md) · supported · The R00 prior-art audit narrowed the question without a priority determination
+- [C-0001](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0001.md) · open · The architecture-neutral inverse-search route remains an open conjecture with unknown novelty
+- [R03](https://github.com/clickbytes/AMPERES/blob/HEAD/STATUS.md) · open · R03 is blocked because no screened candidate supplied an eligible trace
+- *This entry is a machine summary of the repository, not computed from records.*
 
 ### [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP)
 
@@ -254,13 +266,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [DFID — Deep Field Interpolation Device](https://github.com/clickbytes/DFID)
 
-> DFID proposes a conceptual computational observatory that combines calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. It aims to reconstruct matter at available emission epochs, estimate a state on a declared common time slice, and select the next observation that most improves a scientific question. A reference-epoch reconstruction of distant matter is a model-conditioned forecast, not an observation of the distant present.
+> DFID is a conceptual computational observatory combining calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. A reference-epoch reconstruction of distant matter is proposed as a model-conditioned forecast, not an observation of the distant present. The repository states that no DFID observatory has been built and no validated remote-present prediction system or new physical law is asserted.
 
-- [F-01](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · No DFID observatory, validated remote-present prediction system or new physical law is asserted
+- [F-01](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · open · No DFID observatory or validated remote-present prediction system exists
 - [F-02](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · A one-light-year cube at 1,000 light-years spans one year of emission epochs
-- [F-03](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · The proposed 8D+F voxel has eight information domains, not eight spacetime dimensions
-- [F-04](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · Matter-state temporal distortion is a proposed engineering label, not a new force
-- [F-05](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · Distortion is divided into acquisition, propagation, inference and evolution/reference-epoch families
+- [MSTD](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · MSTD is a proposed label for a reference-epoch mismatch from physical evolution
+- [F-04](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · Distortion is divided into acquisition, propagation, inference and evolution families
+- [F-05](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · The time-indexed voxel has eight information domains, not eight spacetime dimensions
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [FEVER](https://github.com/clickbytes/FEVER)
@@ -383,13 +395,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM)
 
-> PRISM proposes to test H0, that apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance, against H1, that a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline. It also considers H2, that scale-dependent identifiability reveals useful blind directions without new fundamental physics, and H3, that no stable reduction exists within the tested class. It describes eight BABE domains as descriptors and FRACTALS scale flow as not physical time, with no preferred number of parameters imposed.
+> PRISM tests whether apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), or whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than a matched baseline (H1). It also asks whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2), and allows that no stable reduction exists within the tested class (H3).
 
-- [I-0002](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · Kaon row raises the synthetic QCD model rank from four to five.
-- [R01](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · Independent R01 numerical checks reproduce the deposits within stated tolerances.
-- [I-0001](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · R00 accepted a scoped record-to-report workflow after clean-checkout replay.
-- [R00 (2)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/dependency-audit.md) · supported · All 14 direct dependency pins matched their locked commits.
-- [R00 (3)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/fixture-preflight/RESULT.md) · supported · Synthetic fixture preflight passed its frozen numerical gates.
+- [R01](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · The R01 synthetic pilot was accepted: the kaon row raised rank from four to five.
+- [R00](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · The R00 record-to-report workflow was accepted after clean-checkout replay and validation checks.
+- [F-03](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · The independent reviewer reproduced both numerical deposits and checked the Jacobians and null directions.
+- [R00 (2)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/fixture-preflight/RESULT.md) · supported · The R00 synthetic fixture preflight passed its frozen numerical gates.
+- [R00 (3)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/sigma-envelope/RESULT.md) · supported · The R00 source-anchored sigma-term sensitivity envelope passed for the declared surrogate and scenario box.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [RELIVE](https://github.com/clickbytes/RELIVE)
@@ -467,14 +479,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [DESSERT](https://github.com/clickbytes/dessert)
 
-> The project treats the absence of new physics between the top quark (173 GeV) and the Planck scale (10^19 GeV) as a single budget: λ(M_Pl) = λ_SM(M_Pl) + D, with "the desert is empty" meaning |D| < B = 0.0019. If λ vanishes at the Planck scale, the top-quark mass becomes a meter for D. It names FOUNDATION as λ(M_Pl) = 0 (F1) and β_λ(M_Pl) = 0 (F2), and asks which residents can supply D and whether the condition can be tested.
+> The project takes the hidden assumption that the desert between the top quark and the Planck scale is empty and writes it as λ(M_Pl) = λ_SM(M_Pl) + D, with 'empty' meaning |D| < B = 0.0019. It proposes that if the FOUNDATION condition λ(M_Pl) = 0 (F1) holds, the top-quark mass becomes a meter for D, and it asks which residents can supply the required transfer and what can and cannot be tested. FOUNDATION is presented as a working hypothesis of 7 December 2026, not established physics.
 
-- [P4, P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · The simplest Higgs-tied dark-matter filler at 702 GeV is ruled out.
-- [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · The GAMBIT comparison fails its scale gate and validates nothing.
-- [P7](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The top-mass meter reads positive with the 2026 PDG average.
-- [P9, P10](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The second FOUNDATION condition adds no constraint on a resident.
-- [P10](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · SMASH can fill the budget over a wide range of Peccei-Quinn scales.
-- **Overturned:** [P4, P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) The simplest Higgs-tied dark-matter filler at 702 GeV is ruled out.; [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) The GAMBIT comparison fails its scale gate and validates nothing.
+- [P4, P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · A Higgs-tied dark-matter particle at 702 GeV is ruled out.
+- [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · The GAMBIT comparison agrees in size but fails the minimum-scale gate.
+- [P7](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · With the 2026 PDG top mass the meter reads about +0.010.
+- [P2](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The instrument reproduces six of six printed transfers.
+- [P3, P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · Bosons can fill the budget; heavy neutrinos cannot.
+- **Overturned:** [P4, P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) A Higgs-tied dark-matter particle at 702 GeV is ruled out.; [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) The GAMBIT comparison agrees in size but fails the minimum-scale gate.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon)

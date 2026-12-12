@@ -5,140 +5,129 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "PRISM proposes to test H0, that apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance, against H1, that a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline. It also considers H2, that scale-dependent identifiability reveals useful blind directions without new fundamental physics, and H3, that no stable reduction exists within the tested class. It describes eight BABE domains as descriptors and FRACTALS scale flow as not physical time, with no preferred number of parameters imposed.",
+  "hypothesis": "PRISM tests whether apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), or whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than a matched baseline (H1). It also asks whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2), and allows that no stable reduction exists within the tested class (H3).",
   "counts": null,
   "claims": [
     {
-      "id": "I-0002",
-      "path": "STATUS.md",
-      "title": "Kaon row raises the synthetic QCD model rank from four to five.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The accepted synthetic R01 pilot found that the kaon row raised rank from four to five in the baseline and all six stress scenarios, while a duplicate row preserved rank four. Shared covariance preserved the information matrix within 2.23e-16."
-    },
-    {
       "id": "R01",
       "path": "STATUS.md",
-      "title": "Independent R01 numerical checks reproduce the deposits within stated tolerances.",
+      "title": "The R01 synthetic pilot was accepted: the kaon row raised rank from four to five.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The independent reviewer reproduced both numerical deposits byte for byte and verified the nonlinear solutions by eliminating the constraints. Finite-difference and analytic Jacobians differed by at most 1.16e-10, each native null residual passed 1e-10, the analytic matrix applied to the independently estimated direction gave 1.205e-10, and the largest constrained nonlinear residual was 3.34e-16."
-    },
-    {
-      "id": "I-0001",
-      "path": "STATUS.md",
-      "title": "R00 accepted a scoped record-to-report workflow after clean-checkout replay.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "R00 was accepted after clean-checkout replay, stale-report detection and malformed-record rejection, with the decisions applying to the pinned workflow and the frozen synthetic model."
+      "statement": "The kaon row raised rank from four to five in the baseline and all six stress scenarios, while a duplicate row preserved rank four. Shared covariance preserved the information matrix within 2.23e-16."
     },
     {
       "id": "R00",
-      "path": "research/R00/physics-audit.md",
-      "title": "QCD-001/002 ancestry remains unresolved.",
+      "path": "STATUS.md",
+      "title": "The R00 record-to-report workflow was accepted after clean-checkout replay and validation checks.",
       "type": "summary",
-      "status": "open",
+      "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The FRACTALS pin describes published QCD tables as a prospective input but contains no match for the pilot labels or its distinctive constants; the search covered only the pinned tree and excluded nested dependencies and other revisions. The audit states that QCD-001/002 ancestry remains unresolved and that the original conversation, source covariance matrix and independent physical benchmark have unknown identifiers."
+      "statement": "R00 was accepted after clean-checkout replay, stale-report detection and malformed-record rejection. All 14 direct dependency pins matched, but the FRACTALS pin did not substantiate the QCD-001/002 attribution."
+    },
+    {
+      "id": "F-03",
+      "path": "STATUS.md",
+      "title": "The independent reviewer reproduced both numerical deposits and checked the Jacobians and null directions.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The independent reviewer reproduced both numerical deposits byte for byte and verified the nonlinear solutions by eliminating the constraints. The finite-difference and analytic Jacobians differed by at most 1.16e-10, each native null residual passed 1e-10, the analytic matrix applied to the independently estimated direction gave 1.205e-10, and the largest constrained nonlinear residual was 3.34e-16."
     },
     {
       "id": "R00 (2)",
-      "path": "research/R00/dependency-audit.md",
-      "title": "All 14 direct dependency pins matched their locked commits.",
+      "path": "research/R00/fixture-preflight/RESULT.md",
+      "title": "The R00 synthetic fixture preflight passed its frozen numerical gates.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "At PRISM commit c8c46da4d075c7f95a8a1a32891aa7924c93e5cb, all 14 direct paths in the lock were present as mode 160000; for each row the locked SHA, parent gitlink and initialized checkout HEAD agreed, and every lock URL matched the corresponding .gitmodules URL. Scope ended at each direct gitlink."
+      "statement": "The fixture preflight was a PASS for the synthetic fixture only: J4 rank was 4, J5 rank after the kaon row was 5, the duplicate-row negative control stayed at rank 4, the null residual infinity norm was 5.23e-16, and the maximum derivative absolute error over the step sweep was 8.61e-7. The coefficients were the original synthetic fixture, not measured QCD inputs, and the result did not close R00 or R01."
     },
     {
       "id": "R00 (3)",
-      "path": "research/R00/fixture-preflight/RESULT.md",
-      "title": "Synthetic fixture preflight passed its frozen numerical gates.",
+      "path": "research/R00/sigma-envelope/RESULT.md",
+      "title": "The R00 source-anchored sigma-term sensitivity envelope passed for the declared surrogate and scenario box.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The preflight passed with J4 rank 4, J5 rank 5 after the kaon row, duplicate-row negative control rank 4, null residual infinity norm 5.23e-16, and maximum derivative absolute error 8.61e-7 across the step sweep. The repository labels this a synthetic fixture only, not closure of R00 or R01."
+      "statement": "A 194481-point scenario and exact determinant passed for the declared leading-order surrogate and scenario box, not for empirical identifiability. The values sigma_piN = 43.7 ± 3.6 MeV and sigma_s = 28.6 ± 9.3 MeV were verified in the Agadjanov abstract, while r = 27.33 and k = 0.93299 remained fixture values; no empirical covariance or higher-order response validation was obtained."
     },
     {
       "id": "R00 (4)",
-      "path": "research/R00/sigma-envelope/RESULT.md",
-      "title": "Source-anchored sigma-term envelope passed only for its declared surrogate and scenario box.",
+      "path": "research/R00/dependency-audit.md",
+      "title": "All 14 direct dependency checkouts matched the lock, parent gitlinks and gitmodules URLs.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "A 194481-point scenario and exact determinant passed; the published sigma terms used were sigma_piN = 43.7 ± 3.6 MeV and sigma_s = 28.6 ± 9.3 MeV, while r=27.33 and k=0.93299 remained fixture values. The repository states this is not empirical identifiability, and no joint sigma covariance, consistently matched chiral/EM response or independent physical response data were obtained."
+      "statement": "All 14 direct paths in the lock were present as mode 160000 in the parent tree. For each row the locked SHA, parent gitlink and initialized checkout HEAD agreed, and every lock URL matched the corresponding URL in .gitmodules."
     },
     {
-      "id": "T-0001",
-      "path": "research/R02/data-availability-audit.md",
-      "title": "The required joint physical data package remains missing from inspected public sources.",
+      "id": "R00 (5)",
+      "path": "research/R00/physics-audit.md",
+      "title": "The QCD-001/002 attribution to FRACTALS remains unresolved.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The expanded public-source audit did not locate a public, aligned data package spanning the sigma terms, quark-mass ratio, neutron-proton QCD/QED split and shared calibration inputs. The repository states this is a finding about the inspected material, does not show that no custodian could provide the data on request, and leaves T-0001 unsatisfied."
+      "statement": "The pinned FRACTALS tree contained no match for the pilot labels or its distinctive constants, including 0.04654, 0.93299, 27.33 and kaon. The repository states that QCD-001/002 ancestry remains unresolved, and that the original conversation, a source covariance matrix and an independent physical benchmark have unknown identifiers."
     },
     {
-      "id": "T-0001 (2)",
-      "path": "research/R02/source-scout.md",
-      "title": "Two primary calculations supply marginals but not the complete joint covariance.",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Agadjanov et al. 2023, CLS N_f=2+1, supplies light and strange nucleon response with simultaneous fits accounting for sigma-term and lattice-spacing correlations, and Borsanyi et al. 2015 reports total, QCD and QED neutron-proton splitting with 2000-bootstrap statistical errors and AIC histogram systematics. Neither source supplies the complete public joint physical covariance needed to normalize and combine the R01 response coefficients."
-    },
-    {
-      "id": "T-0001 (3)",
-      "path": "research/R02/split-covariance-result.md",
-      "title": "Rounded QCD/QED split errors yield a conditional covariance diagnostic, not an empirical covariance.",
+      "id": "R02",
+      "path": "research/R02/data-availability-audit.md",
+      "title": "The expanded public-source audit did not locate a public, aligned data package for the needed inputs.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Assuming the total T and its components Q and E refer to the same paired distribution and obey T=Q+E, the repository derives Cov(Q,E)=(s_T^2−s_Q^2−s_E^2)/2 and a conditional correlation. The corrected interval analysis was independently reviewed and accepted as a conditional diagnostic, but it is not an empirical covariance or a PRISM physical result."
+      "statement": "The audit did not locate a public, aligned data package spanning the sigma terms, quark-mass ratio, neutron-proton QCD/QED split and shared calibration inputs. The repository states this is a finding about the inspected material, not proof that no custodian could provide the data on request."
+    },
+    {
+      "id": "R02 (2)",
+      "path": "research/R02/source-scout.md",
+      "title": "Two primary calculations supply marginal observables but not the complete public joint physical covariance.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Agadjanov et al. 2023 reports simultaneous fits that account for sigma-term and lattice-spacing correlations, but no published covariance matrix or paired bootstrap draws were found in the inspected paper. Borsanyi et al. 2015 reports total, QCD and QED neutron-proton splitting with bootstrap statistical errors and AIC histogram systematics, with the split convention-defined at linear order, but neither source supplies the complete public joint physical covariance needed for R01 normalization and combination."
+    },
+    {
+      "id": "F-10",
+      "path": "research/R02/split-covariance-result.md",
+      "title": "The rounded QCD/QED split errors give only a conditional covariance diagnostic.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Assuming the total and its two components refer to the same paired distribution and obey T = Q + E, the calculation uses Cov(Q,E) = (s_T^2 - s_Q^2 - s_E^2)/2 and rho_QE = Cov(Q,E)/(s_Q s_E). The corrected interval analysis was independently reviewed and accepted only as a conditional diagnostic, not as an empirical covariance or a PRISM physical result."
     },
     {
       "id": "Q-0001",
       "path": "questions/Q-0001.md",
-      "title": "Physical identifiability remains unresolved despite the synthetic Q-0001 closure.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Q-0001 is marked answered by I-0002 and C-0001 after the synthetic rank and nonlinear checks, but the repository says T-0001 carries the unresolved physical covariance. The source audit also records that the original conversation, source covariance matrix and independent physical benchmark have unknown identifiers."
-    },
-    {
-      "id": "F-12",
-      "path": "STATUS.md",
-      "title": "Two of twelve fixed stages are accepted.",
+      "title": "Q-0001's synthetic rank and nonlinear checks are closed, while physical covariance remains unresolved.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The laboratory status records 2 of 12 fixed stages accepted (16.7%) and says the programme hypothesis is unchanged, with the decisions applying to the pinned workflow and the frozen synthetic model."
+      "statement": "I-0002 closes the synthetic rank and nonlinear checks for Q-0001, with C-0001 also recorded as answering it. T-0001 carries the unresolved physical covariance, so the repository distinguishes the toy local rank result from physical identifiability."
     }
   ],
   "overturned": [],
@@ -151,29 +140,34 @@
     },
     {
       "id": "",
-      "title": "Which exact representation equivalences survive scale flow?",
+      "title": "What immutable source path, revision and distinct mapping establish QCD-001/002 ancestry?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does any reduced physical mechanism beat existing baselines on independent data?",
+      "title": "Q-0002: which exact representation equivalences survive scale flow?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can a public, aligned data package be found or provided for the sigma terms, quark-mass ratio, neutron-proton split and shared calibration inputs?",
+      "title": "Q-0003: does any reduced physical mechanism beat existing baselines on independent data?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Can a kaon observable lift the QCD local blind direction in a physical, not only synthetic, setting?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "0e1f9429df6359a77e59238c7598cd3512f067af",
+    "sha": "7370d2c0afe66c3bbf1dcd7be0ac9c8a0feb8ef2",
     "generator": 3,
     "name": "PRISM",
     "url": "https://github.com/clickbytes/PRISM",
     "description": "",
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-12",
     "stale": false,
-    "read_sha": "0e1f9429df6359a77e59238c7598cd3512f067af"
+    "read_sha": "7370d2c0afe66c3bbf1dcd7be0ac9c8a0feb8ef2"
   }
 }
