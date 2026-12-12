@@ -5,140 +5,140 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass.",
+  "hypothesis": "Behind the measured constants of physics there may be a short list of inputs, the SEED (28, or 33 with the cosmological ones). Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION (λ_H = β_λ = 0), which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.",
   "counts": null,
   "claims": [
     {
-      "id": "E1, E14",
+      "id": "E1",
       "path": "README.md",
-      "title": "The FOUNDATION's F1 condition yields sealed top-mass predictions of 170.97 ± 0.48 GeV and m_t(m_t) = 161.44 ± 0.29 GeV.",
+      "title": "The FOUNDATION in the Standard Model predicts a critical top pole mass of 170.97 ± 0.48 GeV",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Row E1 seals the top pole mass at 170.97 ± 0.48 GeV (171.15 with four-loop QCD), and the repository reports the measured Monte Carlo mass above it at T = 2.12. Row E14 seals the short-distance mass m_t(m_t) = 161.44 ± 0.29 GeV. Both are to be decided by a threshold scan of top pairs."
+      "statement": "With an empty desert, imposing λ_H(M_Pl) = 0 in the Standard Model predicts a critical top pole mass of 170.97 ± 0.48 GeV at three loops, or 171.15 GeV with four-loop QCD. The measured Monte Carlo mass sits above it (T = 2.12, row E1), and the short-distance mass is m_t(m_t) = 161.44 ± 0.29 GeV (E14). The row was sealed before any scan and awaits a threshold scan of top pairs."
     },
     {
       "id": "F2",
       "path": "README.md",
-      "title": "F2 is not met: the beta function of the Higgs quartic remains positive.",
+      "title": "F2 is not met: β_λ is positive at the critical top mass",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "At 170.97 GeV, beta_lambda = +1.3×10^-4 in the Standard Model alone; with a resident that meets F1 at the measured top mass, beta_lambda = +7.0×10^-5 at every mass of the resident, seven standard errors above zero. F2 therefore adds no condition on the resident, so F1 and F2 predict no mass for one resident."
+      "statement": "At 170.97 GeV the Standard Model alone gives β_λ = +1.3·10⁻⁴; with a resident that meets F1 at the measured top mass, β_λ = +7.0·10⁻⁵ at every mass of the resident, seven standard errors above zero. F2 therefore adds no condition on the resident, so F1 and F2 predict no mass for one resident. The repository records this as imported and recomputed in DESSERT (P9, P10), not here."
     },
     {
-      "id": "F-03",
+      "id": "P3–P10",
+      "path": "README.md",
+      "title": "The desert behind the FOUNDATION is open, with a budget of 0.0019 in λ_H",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The empty desert behind E1, E2, E5, E13 and E14 is written as one budget B = 0.0019 in λ_H, with the top mass as its meter. The meter reads a positive transfer of about +0.010 (five budgets); bosons can supply it, fermions cannot. The simplest dark-matter filler is excluded, a singlet with a vacuum value and the SMASH field both fit, and the data do not choose between them (the axion included)."
+    },
+    {
+      "id": "SEED-10",
       "path": "handoff.md",
-      "title": "No seed candidate has met the programme's three conditions.",
+      "title": "No SEED candidate has yet met the three conditions",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The handoff states that no seed was found: no candidate meets net gain above 10 bits, a sealed prediction that came true, and robustness. The best combined candidate scores -8.15 bits in the best case, and the sealed rows would earn +9.6 bits net, below the bar."
+      "statement": "No candidate meets the three conditions of docs/seed-framework.md: net gain above 10 bits, a sealed prediction that came true, and robustness. The best combined candidate, the SEED-10 form, scores −8.15 bits in the best case (iteration 155), below the 10-bit bar."
     },
     {
-      "id": "F-04",
+      "id": "iteration 104",
       "path": "README.md",
-      "title": "The desert assumption behind E1, E2, E5, E13 and E14 is open.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The numbers assume nothing lives between the top quark and M_Pl; this is written as a budget B = 0.0019 in lambda_H with the top mass as its meter, and the meter reads a positive transfer of about +0.010, five budgets. Bosons can supply it and fermions cannot; the simplest dark-matter filler is excluded, while a singlet with a vacuum value and the SMASH field both fit and the data do not choose between them, the axion included."
-    },
-    {
-      "id": "F-05",
-      "path": "README.md",
-      "title": "The three gauge couplings miss a common point by 77 sigma in the Standard Model alone.",
+      "title": "The three gauge couplings do not meet in the Standard Model alone (77σ)",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Iteration 104 reports that the three gauge couplings miss a common point by 77 sigma in the Standard Model alone; supersymmetric partners at 1 to 3 TeV would meet it and have not been found."
-    },
-    {
-      "id": "F005",
-      "path": "findings/F005-laws-are-compressible-by-shared-pieces.md",
-      "title": "The laws of an independent corpus are compressible by a small dictionary of shared pieces (within source).",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A greedy dictionary of 11 pieces of at least 4 nodes shortens the 100-formula Feynman corpus by 826 bits (9.3% of 8,841 bits), against 4 bits (95% interval 1-18) for relabelled corpora. After removing repeats and formulas with nothing of their own, 74 formulas still compress by 355 bits (5.2%) against 8 (6-16) for the null. The result is narrowed to the Feynman-Lectures set: the dictionary saves nothing on 20 bonus formulas from other books (0 of 488 nodes; null 0)."
-    },
-    {
-      "id": "F008",
-      "path": "README.md",
-      "title": "Most pi nodes in the formulas are explained by sphere, cycle or Gaussian rules written before the count.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository reports that 56% of pi nodes are explained by rules written first, with permutation p = 0.0019 (100,000 permutations: 0.0012), holding with the authors' units."
-    },
-    {
-      "id": "F006",
-      "path": "findings/F006-limit-relations-between-laws.md",
-      "title": "Exact limit relations between laws are sparse and were not replicated on QUDT.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "In the 120 Feynman and bonus formulas, taking a variable to zero or infinity gives another formula in 4 cases (3 distinct relations); the finder recall is 20/21 and relabelled copies give 0. On QUDT the count is 0 links against 5.1 expected, while a third source gives 2 links, both a law and its generalisation."
+      "statement": "In the Standard Model alone the three gauge couplings miss a common point by 77σ (iteration 104). Supersymmetric partners at 1 to 3 TeV would meet it, and have not been found."
     },
     {
       "id": "F003",
       "path": "findings/F003-no-short-formula-for-codata-ratios.md",
-      "title": "No short formula reproduces the precise CODATA mass ratios.",
+      "title": "No short formula reproduces the precise CODATA mass ratios",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "No formula of up to 4 leaves from {1..9, pi, e} with +, -, *, /, ^ matches any of 22 precise dimensionless CODATA nucleon and lepton ratios, or 28 pairwise products and quotients of six of them, within 3 sigma. Planted 4-leaf formulas are recovered 95% of the time; below about 10^-5 relative precision the search cannot find a 3-leaf formula (recall 70% at 10^-5, 5% at 10^-3)."
+      "statement": "No formula of up to 4 leaves from {1..9, π, e} with +, -, *, /, ^ matches any of 22 precise dimensionless CODATA nucleon and lepton ratios, or 28 pairwise products and quotients of six of them, within 3σ. Planted 4-leaf formulas are recovered 95% of the time when the target is known to 1e-8 or better, but below about 1e-5 relative precision the meter cannot find a 3-leaf formula (recall 70% at 1e-5, 5% at 1e-3). A GPU run to 6 leaves found no formula of up to 5 leaves within 3σ for the 22 ratios known to 1e-9 or better (chance expectation 0.09)."
+    },
+    {
+      "id": "F005",
+      "path": "findings/F005-laws-are-compressible-by-shared-pieces.md",
+      "title": "Laws are compressible by shared pieces within one source only",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Written as expression trees, the 100 Feynman formulas compress by 826 bits (9.3% of 8,841 bits) with a greedy dictionary of 11 pieces of at least 4 nodes, while relabelled corpora give 4 bits (95% interval 1–18). After removing formulas that repeat an earlier template and formulas that contain nothing of their own, 74 formulas still compress by 355 bits (5.2%) against 8 (6–16) for the null. The result holds within the Feynman-Lectures set only: a dictionary learned on it saves 0 of 488 nodes on 20 bonus formulas from other books."
+    },
+    {
+      "id": "F006",
+      "path": "findings/F006-limit-relations-between-laws.md",
+      "title": "Exact limit relations exist sparsely in one corpus and did not replicate on QUDT",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Among the 120 formulas of the Feynman and bonus sets, taking one variable to zero or infinity gives exactly another formula in 4 cases (3 distinct relations), and the finder recall is 20/21. The result was not reproduced on QUDT (0 links against 5.1 expected) and replicated only weakly on the Wikipedia list of Constantin et al. (2 links, both a law and its generalisation)."
+    },
+    {
+      "id": "F008",
+      "path": "README.md",
+      "title": "π in a formula is mostly a sphere, a cycle or a Gaussian",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Of the π nodes, 56% are explained by rules written before the check, with permutation p = 0.0019 (0.0012 over 100,000 permutations). The result holds with the authors' units."
+    },
+    {
+      "id": "F007",
+      "path": "README.md",
+      "title": "Formulas have simple symmetries, weakly",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Exchange symmetry is present in 23 of 57 formulas, against 9.9 for shuffled formulas. The result holds with the authors' units, is described as weak, and is undecided on QUDT."
     },
     {
       "id": "F004",
       "path": "findings/F004-shared-forms-are-domain-specific.md",
-      "title": "Shared functional forms are domain-specific, not cross-domain.",
+      "title": "Shared functional forms are domain-specific, not cross-domain",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "At 166 equations, 25 analogy classes span two or more domains, equal to the shuffled-label null of 25.0 ± 0.9; classes are more concentrated in single domains (0.746 distinct domains per member against 0.829 ± 0.029), lower than shuffled in 96% of 200 subsamples."
+      "statement": "The number of analogy classes spanning two or more domains is 25 at 166 equations, equal to its null with shuffled domain labels (25.0 ± 0.9). Classes are more concentrated in single domains than chance (mean distinct domains per member 0.746 against 0.829 ± 0.029), and the concentration persists with 4 laws per domain (lower than shuffled in 96% of 200 subsamples)."
     },
     {
       "id": "F001",
       "path": "findings/F001-units-fix-most-physics-laws.md",
-      "title": "F001's claim that units fix most physics laws was withdrawn after an independent-corpus test.",
+      "title": "Units do not fix most physics laws (withdrawn)",
       "type": "summary",
       "status": "refuted",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The original corpus gave 102 of 166 laws (61%) unit-fixed and 6 of 31 (19%) in the chemistry, biology and economics corpus, with one-sided p = 1.4e-05. On the 100 Feynman equations the unit-fixed share is 26%, below a vocabulary null of 40% (95% interval 31-50%) and below it at n = 3 to 6, so F001 was withdrawn as stated."
-    },
-    {
-      "id": "F007",
-      "path": "README.md",
-      "title": "Formula exchange symmetry is above the shuffled-formula baseline but is weak and undecided on QUDT.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Exchange symmetry is found in 23 of 57 formulas against 9.9 for shuffled formulas. The repository calls the result holding with the authors' units, weak, and undecided on QUDT."
+      "statement": "On the 100 Feynman equations the unit-fixed share is 26%, below a vocabulary null of 40% (95% interval 31–50%) and below it at every number of quantities where the null is nonzero (n = 3 to 6). The original 61% figure reflected the short, curated laws of the repository's own 166-equation corpus; the finding is withdrawn as stated."
     }
   ],
   "overturned": [
@@ -148,39 +148,39 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Whether any seed candidate can meet the three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness.",
+      "title": "Does any SEED candidate meet the three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness?",
       "needs": []
     },
     {
       "id": "",
-      "title": "What populates the desert below the Planck scale, or whether it is empty, and which candidate the data select.",
+      "title": "Is the desert below the Planck scale empty, and which candidate (a singlet, SMASH, or the axion) fills it?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Which form of the FOUNDATION is correct, given that F2 is not met in the Standard Model alone.",
+      "title": "Is F2 (β_λ = 0) met, and do F1 and F2 predict any mass for a resident?",
       "needs": []
     },
     {
       "id": "",
-      "title": "The neutrino ordering, sum and CP phase, on which E6, E7, E8 and E15 differ.",
+      "title": "Which neutrino ordering, Σm and δ_CP are correct, given that E6, E7, E8 and E15 make different predictions?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Whether the gauge couplings meet with new physics and what fixes the hierarchy and the cosmological term.",
+      "title": "What is the instability scale, given that DESSERT's engine gives 1.48×10¹¹ GeV at SMASH's inputs while SMASH prints 6.5×10¹² GeV?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "69425004d1baec92c87928e0598b3451e6bcff36",
+    "sha": "d52415943c928275dd2272ad2275470bfbcd32da",
     "generator": 3,
     "name": "SEED",
     "url": "https://github.com/clickbytes/SEED",
     "description": "",
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-11",
     "stale": false,
-    "read_sha": "69425004d1baec92c87928e0598b3451e6bcff36"
+    "read_sha": "d52415943c928275dd2272ad2275470bfbcd32da"
   }
 }

@@ -52,9 +52,7 @@ Back to [all domains](../STATUS.md).
 
 *Unified User Layer of Windows AOT (empty).*
 
-> The project takes Windows 10 IoT Enterprise LTSC as a baseline and asks what Windows would look like if every edition were composed ahead of time: one small base plus packages, assembled for the device and the person. It answers with a capability map that rates each capability's difficulty on the baseline, from D0 inbox to D4 impossible, and the strength of its evidence. Five research tracks feed the map: editions, a Unified User Layer, unified settings, the developer layer, and trust.
-
-- **Open questions (5):** Do clean-image, Windows 11 and participant comparisons confirm the current findings?; Will installed LocalSystem guardian testing with a separate standard child account be completed?; Will a browser extension and native messaging host be built and tested as a third ULL client?; …
+- *Historical status only. Live data unavailable.*
 
 ## [POSTPAPER](https://github.com/clickbytes/POSTPAPER)
 

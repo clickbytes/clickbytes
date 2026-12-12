@@ -15,7 +15,7 @@ Back to [all domains](../STATUS.md).
 | [md2-repomix](https://github.com/clickbytes/md2-repomix) | `tooling/md2-repomix` | – | – | – | 0 | 0 | 2026-12-06 |
 | [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | `tooling/clickbytes.github.io` | – | 4 | 0 | 0 | 0 | 2026-12-09 |
 | [prompt-syntax-operators](https://github.com/clickbytes/prompt-syntax-operators) | `tooling/prompt-operators` | – | 11 | 0 | 0 | 0 | 2026-12-10 |
-| [model-context-language](https://github.com/clickbytes/model-context-language) | `tooling/model-context-language` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
+| [model-context-language](https://github.com/clickbytes/model-context-language) | `tooling/model-context-language` | – | 11 | 1 | 0 | 0 | 2026-12-11 |
 
 ## [md-squared](https://github.com/clickbytes/md-squared)
 
@@ -71,9 +71,9 @@ Back to [all domains](../STATUS.md).
 
 *context representation and benchmarking for language models.*
 
-> Model Context Language studies whether a metaprompt can carry a person's or an agent's intent in fewer tokens while preserving the answer. It starts with an ordinary English instruction, expresses the same job with operators or a small program, and compares what the model returns. It measures instruction fidelity, context footprint and transfer across model families.
+> MCL proposes representing an instruction, its task data and the requested answer in compact notation - English, locally defined operators, small metaprompt programs, structured task data or compact record references - so a model completes the intended task at lower total cost, counting full input, all output and failed attempts. It holds that shorter notation only helps when it preserves the decision. Comparisons use known answers, paired cases and counterfactuals.
 
-- **Open questions (5):** Whether listing the stop codes, costing eight input tokens, recovers the S27 answers remains open.; Answer accuracy, provider billing and cache effects for the operator batch token savings remain open.; Model answers in the 1,440-message joint matrix await the pilot.; …
+- **Open questions (5):** Does MCL transfer to a second model family? H10 produced zero task answers after transport failures, so no second-family accuracy estimate…; Do the S45 record-ID gains generalize beyond the local synthetic pilot with one checkpoint per model?; Can a model reliably choose the correct row in a row-reference codec, given that S44 numeric indices were unreliable?; …
 - **Git submodules:** prompt-syntax-operators
 
 ## Notes

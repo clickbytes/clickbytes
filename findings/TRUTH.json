@@ -5,96 +5,140 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "TRUTH proposes two primary development tracks: H, a calibrated spatially resolved instrument intended to reduce error in predefined line fluxes, wavelengths and regional quantities at matched resources, and M, computational discovery of atomic, isotopic, molecular or condensed-matter states that improve named measurements. A gated F subtrack examines field-sensitive matter and causal limits, with the long-range holy grail of detecting fresh information earlier than a vacuum light signal. The repository states that no result is claimed and that under standard relativistic local quantum field theory the holy-grail capability is not possible.",
+  "hypothesis": "TRUTH proposes two primary development tracks—calibrated existing hardware and computational discovery of matter—with a gated frontier subtrack on causal limits. It aims to identify what information must be recovered, design instruments or materials to preserve it, and test results against known truth, strong baselines and independent calibration. Its long-range aspiration is a material that detects genuinely new information before a vacuum light signal arrives; the repository states no known element, isotope, molecule, entanglement protocol or fast-light medium is known to do this, and that failure of this branch is a valid result.",
   "counts": null,
   "claims": [
     {
-      "id": "I-0002",
-      "path": "README.md",
-      "title": "The H track reports 414 configurations and 13,248 synthetic trials.",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The README reports 414 configurations and 13,248 synthetic trials for the existing-hardware track; stronger calibrated estimators, real detector effects, independent spectra and a final evaluation split remain open."
-    },
-    {
-      "id": "I-0003",
-      "path": "README.md",
-      "title": "A CO rotational isotope shift is derived from two measured ¹³CO hyperfine components and a ¹²CO line.",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The M track reports a CO rotational isotope shift from two measured ¹³CO hyperfine components and a ¹²CO line; the fit-derived catalogue comparison is recorded separately, while empirical uncertainty of the ¹²CO input, independent replication and response of a usable material remain open."
-    },
-    {
-      "id": "I-0004",
-      "path": "README.md",
-      "title": "The F track reports 36 deterministic receiver traces with a sham, a delayed signal and a causal reshaping filter.",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The F track reports 36 deterministic receiver traces using a sham, a delayed signal and a causal reshaping filter; independent physical timing, source choices and detector calibration remain open."
-    },
-    {
-      "id": "H-F02",
-      "path": "HYPOTHESIS.md",
-      "title": "No candidate is established for detecting fresh information outside the vacuum-light cone.",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "H-F02 proposes that a specified alternative causal model could permit decoding fresh, freely chosen information outside the ordinary vacuum-light cone, but the repository states that no candidate is established and that this is the holy grail, not a premise or expected deliverable."
-    },
-    {
-      "id": "F-05",
-      "path": "analysis/Truth.Profile/README.md",
-      "title": "A local microprofile measured 1,656 timed runs at 152.610 ms wall time.",
+      "id": "TRUTH-001",
+      "path": "FINDING.MD",
+      "title": "Two PHANGS-MUSE/CADC downloads reproduced an identical NGC 628 cutout and spectrum",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Measured on 2026-12-10 in .NET 10 Release: wall 152.610 ms over four serial repeats per configuration (1,656 timed Run calls after 10 warmups), with generation 0.361 ms, observation 65.917 ms, fit 85.600 ms and scoring 0.432 ms; the repository calls this a local microprofile, not instrument runtime or scientific performance."
+      "statement": "From two downloads of the same PHANGS-MUSE/CADC product, the repository reports an identical NGC 628 cutout and spectrum covering 705 pixels and 57 channels. No aperture pixel fell in a catalogued nebula. The finding is recorded as archival observation and technical replication."
     },
     {
-      "id": "I-0005",
-      "path": "README.md",
-      "title": "The CPU/GPU comparison includes paired CPU timings and an isolated GPU pixel benchmark.",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The H track's CPU/GPU comparison includes paired end-to-end CPU timings and an isolated GPU pixel benchmark; the acceleration experiment does not run the full Poisson observation/calibration/score pipeline and does not establish a full-model GPU speedup."
-    },
-    {
-      "id": "F-07",
-      "path": "analysis/Truth.Acceleration/README.md",
-      "title": "The isolated GPU experiment covers 1,656 trials but profiles only pixel kernels.",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The experiment builds 414 distinct configurations × 4 input realizations (1,656 trials; 138 configurations per arm) with 2 spatial channels × 241 spectral bins per trial, but it profiles only expected-count spectral-cube and line-window kernels and does not establish a full-model GPU speedup."
-    },
-    {
-      "id": "P-0005",
-      "path": "analysis/Truth.CentroidBaseline/README.md",
-      "title": "P-0005 uses a frozen 512/512 seed split and six OLS models; no evaluation outcome is in the provided text.",
+      "id": "TRUTH-002",
+      "path": "FINDING.MD",
+      "title": "CO rotator-model deviation changed sign under tabulated atomic masses",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The frozen P-0005 synthetic development study fits exactly six OLS affine prior-aware centroid models on 512 training seeds, freezes the coefficients with hashes, and evaluates them on a disjoint 512-seed split; no evaluation outcome is reported in the provided text."
+      "statement": "Replacing total mass numbers with tabulated atomic masses changed the simple CO rotator model deviation from +27.06 to −109.01 ppm. The repository states that interpretation of the ¹²CO line uncertainty remains unresolved."
+    },
+    {
+      "id": "TRUTH-003",
+      "path": "FINDING.MD",
+      "title": "Receiver threshold correction reduced early alarms in simulation",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For a 32-tick delay and 0.25 noise, threshold correction reduced early alarms from 6341 to 82 across 8192 histories. For the same noise history, the early decision remained identical for both source signs."
+    },
+    {
+      "id": "TRUTH-005",
+      "path": "FINDING.MD",
+      "title": "100-world catalogue and TRAPPIST-1 e spectra were verified",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The 100-world catalogue comprises 49 host groups, and one NASA table had exact-name matches for 5 of 94 exoplanets. For TRAPPIST-1 e, four spectra were verified, each with 67 channels."
+    },
+    {
+      "id": "TRUTH-007",
+      "path": "FINDING.MD",
+      "title": "H I sightline audit found no endpoints within 1 or 4 light-years of the Sun",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Among 164 sightlines, 0 ended within 1 or 4 ly of the Sun and 23 within 16 ly. Adding a direction term changed RMSE by −0.00224 dex on 34 held-out targets, with a 95% interval from −0.03718 to +0.02659 dex that includes zero."
+    },
+    {
+      "id": "TRUTH-008",
+      "path": "FINDING.MD",
+      "title": "Synthetic controls showed projection and transport degeneracies",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A sphere and a disk had identical 2-D projections despite poor 3-D agreement. In a separate control, identical C and CO concentration histories arose from both conversion and transport; adding a CO inflow measurement raised accuracy from 50% to 95.56% in simulation."
+    },
+    {
+      "id": "TRUTH-009",
+      "path": "FINDING.MD",
+      "title": "Context-learned selection rule failed its deployment criterion",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A context-learned rule gained 16.39 percentage points under stable conditions but lost 12.97 percentage points after a condition change relative to a common learned rule. The repository states that the deployment criterion was not met."
+    },
+    {
+      "id": "TRUTH-010",
+      "path": "FINDING.MD",
+      "title": "Return-rule test reduced but did not eliminate post-change loss",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Control trials reduced the learned policy’s loss after a condition change by 11.06 percentage points, at a cost in the stable scenario. Relative to the common rule, loss after the change was still 2.27 percentage points against a 2-point threshold."
+    },
+    {
+      "id": "TRUTH-006",
+      "path": "FINDING.MD",
+      "title": "Hypothetical 3.3 µm contrast forecast did not reach the 100 ppm gate",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For a hypothetical contrast at 3.3 µm, thresholds were 116–163 ppm depending on the assumed noise correlation. The 100 ppm gate was not reached, and methane detectability remains open."
+    },
+    {
+      "id": "TRUTH-013",
+      "path": "FINDING.MD",
+      "title": "Two-band TRAPPIST-1 e repeat audit did not settle inter-channel correlations",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Two disjoint pairs of TRAPPIST-1 e visits, after continuum-background removal, gave a statistic of 6.142 on 8 degrees of freedom. The p=0.631 value for the diagonal-error hypothesis does not settle correlations between channels."
+    },
+    {
+      "id": "C-H039",
+      "path": "claims/paired-visit-readiness.md",
+      "title": "Six of 14 archived joint leads match the 11.30 h two-visit APT charge within ±10%",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Six of 14 archived joint leads match the 11.30 h two-visit APT charge within ±10%, and four independent e visits give at most two nonoverlapping blocks. The repository labels this reproduced archived metadata arithmetic, not measured elapsed exposure. It also states that the paired comparison remains unresolved."
+    },
+    {
+      "id": "C-0001",
+      "path": "claims/development.md",
+      "title": "All eight CPU worker limits produced identical ordered trial bytes",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On the recorded workstation, all eight CPU worker limits produced identical ordered trial bytes for the registered public spectrograph grid. The grid contained 414 configurations and 32 repeat indices; twenty-four timing runs and one warm-up had the same digest. The comparator was the serial FP64 executable."
     }
   ],
   "overturned": [],
@@ -107,34 +151,34 @@
     },
     {
       "id": "",
-      "title": "Q-0007: Which architecture is Pareto-optimal at matched resources, and can an independent group reproduce it?",
+      "title": "Q-0039: Does frozen repeat programme 1331 contain enough independent archived visits for a matched b/e versus e+e comparison?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0003: Can measured isotope shifts and molecular spectra be predicted with calibrated uncertainty on held-out families?",
+      "title": "Q-0040: How many independent paired blocks would the archive comparison need under the predeclared synthetic error model?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0001: At fixed total photon/time budget, which extra reference channel improves held-out line estimation?",
+      "title": "Q-0042: Can native archive clocks support two forecast transit windows, or do clock, coverage and overlap prevent a timing-only lead?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0005: Can a specific hypothesized field be coupled to a measurable differential clock or spectral observable without violating current bounds?",
+      "title": "Q-0044: Does a continuous paired loss materially improve discrimination over the exact sign baseline under equal true MSE?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "9f0f1611bb5bc85c3d0f594fb66f0404d213b392",
+    "sha": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
     "generator": 3,
     "name": "TRUTH",
     "url": "https://github.com/clickbytes/TRUTH",
     "description": "",
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-11",
     "stale": false,
-    "read_sha": "9f0f1611bb5bc85c3d0f594fb66f0404d213b392"
+    "read_sha": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5"
   }
 }

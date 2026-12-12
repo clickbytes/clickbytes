@@ -5,172 +5,172 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The project asks whether the quasar is the final stage of a black hole's life, separating three readings of 'final' (end of existence, last luminous stage, end of the growth phase), and registers predictions and kill conditions before testing. It assembles a catalogue of black holes and quasars with the provenance of every mass. The repository favours the reading that the quasar is not the final stage but a phase of fuelled growth, followed by dormancy that can end.",
+  "hypothesis": "The project asks whether a quasar is the final stage of a black hole's life and separates three readings of 'final': end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing. The README's conditional discussion excludes the strong 'final stage' claim at abstract level and favours 'a phase set by fuel'.",
   "counts": null,
   "claims": [
     {
       "id": "R1",
       "path": "README.md",
-      "title": "R1, the claim that the quasar phase is the end of the hole, is excluded by constants",
+      "title": "R1 is excluded: the quasar phase is about 1e-87 of the Hawking lifetime of a 1e9 solar-mass hole.",
       "type": "summary",
       "status": "refuted",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "A quasar phase of 1e8 yr is 5e-87 of the 2.1e94 yr Hawking lifetime of a 1e9 Msun hole, and 5e-78 for a 1e6 Msun hole. The repository calls this an order-of-magnitude derivation with no greybody factors."
+      "statement": "From constants alone, a quasar phase of 1e8 yr is 5e-87 of a Hawking lifetime of 2.1e94 yr for a 1e9 Msun hole (1e6 Msun: 5e-78). The repository calls this an order-of-magnitude derivation with no greybody factors."
     },
     {
-      "id": "H_A",
+      "id": "F-02",
       "path": "README.md",
-      "title": "H_A/R2, the last luminous stage claim that the hole stays dark for ever, is excluded as stated",
-      "type": "summary",
-      "status": "refuted",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository excludes the strong reading that after the quasar phase the hole stays dark for ever, based on an abstract-level reading: tidal disruptions and changing-look nuclei show dormant holes relight."
-    },
-    {
-      "id": "H_B",
-      "path": "README.md",
-      "title": "H_B/R3, the phase-set-by-fuel reading, is supported at abstract level",
+      "title": "Catalogue v0.1 combines 977 objects with published masses and 748,718 SDSS quasars with an Eddington floor.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository supports the claim that a hole is luminous while fed, dark when starved, may relight, and that above a maximum mass no luminous disc forms (King). It labels this support abstract-level and says the Soltan link P2 is still to do."
+      "statement": "The README states 977 objects with published masses and 748,718 SDSS quasars with an Eddington floor on mass. The class table lists 877 GW stellar holes (594 components, 283 remnants), 5 other stellar holes, 50 dynamical supermassive holes, and 44 reverberation quasars."
+    },
+    {
+      "id": "F-03",
+      "path": "README.md",
+      "title": "The largest Eddington floor in DR16Q is 7.2e10 Msun, but it does not test the mass cutoff.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Among 748,718 DR16Q quasars, the largest Eddington floor is 7.2e10 Msun; 4 exceed 5e10 and none exceeds 2.7e11 (King's limits are memory values). The floor is uncertain by 0.3 to 0.4 dex and the sample is flux limited, so the repository says this does not test the cutoff."
     },
     {
       "id": "F-04",
       "path": "README.md",
-      "title": "Catalogue v0.1 holds 977 objects with published masses and 748,718 SDSS quasars with an Eddington floor",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The README states 977 objects with published masses and 748,718 SDSS DR16Q quasars with a floor on mass. The class table lists 877 gravitational-wave stellar holes (594 components, 283 remnants), 5 other stellar holes, 50 dynamical supermassive holes, and 44 reverberation quasars."
-    },
-    {
-      "id": "3.2",
-      "path": "README.md",
-      "title": "The DR16Q Eddington floor reaches 7.2e10 Msun but does not test the mass cutoff",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The largest Eddington floor among DR16Q quasars is 7.2e10 Msun; 4 quasars exceed 5e10 and none exceeds 2.7e11. The floor is uncertain by 0.3 to 0.4 dex and the sample is flux limited, so the repository says this does not test the cutoff; King's limits are memory values."
-    },
-    {
-      "id": "3.3",
-      "path": "README.md",
-      "title": "SDSS-RM reverberation quasars have a median log(L/L_Edd) of -1.05",
+      "title": "SDSS-RM reverberation quasars sit at a median log(L/L_Edd) of -1.05.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The SDSS-RM reverberation quasars sit at median log(L/L_Edd) = -1.05 (16 to 84%: -1.74 to -0.40, n = 44). Dormant holes such as Sgr A* (about 1e-9, memory) are not in a quasar survey by construction, so the gap is selection, not physics."
+      "statement": "SDSS-RM reverberation quasars have a median log(L/L_Edd) of -1.05 (16th to 84th percentile: -1.74 to -0.40, n = 44). Dormant holes such as Sgr A* (about 1e-9, memory) are not in a quasar survey by construction, so the gap is selection, not physics."
+    },
+    {
+      "id": "H_A/R2",
+      "path": "README.md",
+      "title": "The strong 'last luminous stage' claim is excluded as stated because dormant holes relight.",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H_A/R2, that after the quasar phase the hole stays dark forever, is excluded as stated by iteration 3b's abstract-level reading: dormant holes do relight (tidal disruptions, changing-look nuclei). The README says these are memory-level statements until iteration 3 reads and cites them."
+    },
+    {
+      "id": "H_B/R3",
+      "path": "README.md",
+      "title": "'A phase set by fuel' is supported at abstract level, with the Soltan link still to do.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "H_B/R3 proposes that a hole is luminous while fed, dark when starved, and may relight, and that above a maximum mass no luminous disc forms (King); the repository marks it supported at abstract level. The Soltan link (P2) is still to do."
     },
     {
       "id": "H_C1",
       "path": "README.md",
-      "title": "H_C1, a star torn apart outside the horizon relighting a dormant hole, is supported provisionally",
+      "title": "A star torn apart outside the horizon can relight a dormant hole, provisionally.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository records H_C1 as supported provisionally from tidal-disruption evidence, with titles verified."
+      "statement": "H_C1 is supported provisionally by tidal disruptions, with titles verified. The repository reports no numerical result for it."
     },
     {
       "id": "H_C2",
       "path": "README.md",
-      "title": "H_C2, matter returning from inside the horizon, is excluded as quasar fuel for the Planck-star version but open for primordial holes",
+      "title": "Matter returning from inside the horizon is excluded as quasar fuel in the Planck-star version and open for primordial holes.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository excludes H_C2 as quasar fuel by timescale in the Planck-star version, while the primordial-hole case remains open."
-    },
-    {
-      "id": "F-09",
-      "path": "README.md",
-      "title": "The literature check separating the last luminous stage from a phase that can relight is not yet done",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository says this test is a literature check not yet done. It reads the key abstracts as showing that dormant holes relight, but calls these memory-level statements until iteration 3 reads and cites them."
+      "statement": "H_C2 proposes that matter returns from inside the horizon (a bounce). The repository excludes it as quasar fuel by timescale in the Planck-star version but leaves it open for primordial holes."
     },
     {
       "id": "H_D",
       "path": "README.md",
-      "title": "H_D, the singularity has an inverse, is registered as a research direction with no test yet",
+      "title": "The inverse-singularity idea is a registered research direction with no test yet.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository registers H_D (white hole, past singularity, bounce, new universe) as a research direction and says there is no test until a source gives a number."
+      "statement": "H_D proposes that the singularity has an inverse (white hole, past singularity, bounce, new universe). It is registered as a research direction, with no test until a source gives a number."
     },
     {
       "id": "H0",
       "path": "README.md",
-      "title": "H0, no common engine-plus-fuel axis, has been tested only descriptively",
+      "title": "The no-common-engine hypothesis is tested only descriptively.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository lists H0 as the idea that there is no common engine-plus-fuel axis and that the objects are different kinds, tested only descriptively."
+      "statement": "H0, that there is no common engine-plus-fuel axis and the objects are different kinds, is tested only descriptively in section 3.3. No result is reported."
+    },
+    {
+      "id": "P2",
+      "path": "README.md",
+      "title": "The Soltan argument is not checked, so its 'quasars as an early stage' implication remains memory-level.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README says the Soltan argument (not yet checked here) would make quasars an early stage of most massive holes; these are memory-level statements until iteration 3 reads and cites them."
     }
   ],
   "overturned": [
     "R1",
-    "H_A"
+    "H_A/R2"
   ],
   "last_iteration": null,
   "open_questions": [
     {
       "id": "",
-      "title": "Can the P1 and P2 literature check be completed with DOIs checked?",
+      "title": "Does the Soltan argument make quasars an early stage of most massive holes? (P2 not yet checked.)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does the Soltan argument make quasars an early stage of most massive holes?",
+      "title": "Do the reactivation cases hold up under citation, including DOIs? (iteration 3 literature check.)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can a virial-mass catalogue, including Wu and Shen 2022, be obtained to test the mass cutoff?",
+      "title": "Does a maximum mass exist above which no luminous disc forms? (T1, pending a reachable virial-mass catalogue.)",
       "needs": []
     },
     {
       "id": "",
-      "title": "What do the G0 controls and cold bodies (T2) show?",
+      "title": "Can matter returning from inside the horizon fuel quasars for primordial black holes? (H_C2 open.)",
       "needs": []
     },
     {
       "id": "",
-      "title": "What should the planned cosmic timeline contain?",
+      "title": "Does the singularity have an inverse, and what source can give a number to test it? (H_D.)",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+    "sha": "18f9eb418e67d0e824d6f4829ea042e7e0402467",
     "generator": 3,
     "name": "quasars",
     "url": "https://github.com/clickbytes/quasars",
     "description": "From singularity to silence: are quasars the final stage of a black hole's life? Atlas of black holes and quasars, registered hypothesis, cosmic timeline (spin-off of clickbytes/seed)",
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-11",
     "stale": false,
-    "read_sha": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e"
+    "read_sha": "18f9eb418e67d0e824d6f4829ea042e7e0402467"
   }
 }

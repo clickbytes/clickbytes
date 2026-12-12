@@ -15,21 +15,21 @@ Back to [all domains](../STATUS.md).
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 27 | 2026-12-09 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-09 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-09 |
-| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 0 | 0 | 2026-12-09 |
+| [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 1 | 0 | 2026-12-12 |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-09 |
-| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | – | – | – | 0 | 0 | 2026-12-11 |
-| [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | – | – | 0 | 0 | 2026-12-11 |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | 0.1.0 (in progress) | 2 | 0 | 0 | 0 | 2026-12-11 |
+| [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
 | [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | – | 11 | 1 | 0 | 0 | 2026-12-10 |
-| [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | – | 8 | 0 | 0 | 0 | 2026-12-11 |
+| [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
 | [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS) | `physics/ASAP-FINGERPRINT` | – | – | – | 0 | 0 | 2026-12-11 |
 
 ## [SEED](https://github.com/clickbytes/SEED)
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED (28, or 33 with the cosmological ones). Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION (λ_H = β_λ = 0), which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
 
-- **Open questions (5):** Whether any seed candidate can meet the three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness.; What populates the desert below the Planck scale, or whether it is empty, and which candidate the data select.; Which form of the FOUNDATION is correct, given that F2 is not met in the Standard Model alone.; …
+- **Open questions (5):** Does any SEED candidate meet the three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness?; Is the desert below the Planck scale empty, and which candidate (a singlet, SMASH, or the axion) fills it?; Is F2 (β_λ = 0) met, and do F1 and F2 predict any mass for a resident?; …
 - **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
@@ -110,15 +110,19 @@ Back to [all domains](../STATUS.md).
 
 *genealogy of formulas, constants and dependencies.*
 
+> SEED-G investigates whether a context-aware map of physical equations, quantities, constants and observations can expose valid derivations, distinguish them from misleading similarities, and make the independent information required by each prediction explicit. Its first operational conjecture is C-0002, tested on a bounded corpus under the protocol in `experiments/R01/PLAN.md` after that protocol is frozen. If the instrument works, the programme asks whether shared rules reduce total descripti…
+
+- **Open questions (4):** Can a typed multi-premise map retain known physical relations and reject misleading connections?; Which historical SEED candidate was recalled, and which inputs were hidden in its decoders?; Do shared typed rules reduce held-out description cost beyond simpler baselines?; …
 - **Git submodules:** SEED, AVED
-- *Not read by the index yet.*
 
 ## [PRISM](https://github.com/clickbytes/PRISM)
 
 *parameter identifiability and experiment design.*
 
+> PRISM tests whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline (H1), and whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2). These are set against the null that apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), and against the possibility that no…
+
+- **Open questions (5):** Can a documented physical-point dataset supply compatible joint QCD response and calibration covariance?; Can a kaon observable lift the QCD local blind direction in physical identifiability, beyond the synthetic pilot?; Which exact representation equivalences survive scale flow?; …
 - **Git submodules:** FRACTALS, SEED, SEED-G, MATTER, BABE, NICEIL, TRUTH, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, mass-confusion, dessert, AVED, ASAP, research-boilerplate
-- *Not read by the index yet.*
 
 ## [ASAP](https://github.com/clickbytes/ASAP)
 
@@ -133,15 +137,15 @@ Back to [all domains](../STATUS.md).
 
 *instruments, detectors and measurement materials.*
 
-> TRUTH proposes two primary development tracks: H, a calibrated spatially resolved instrument intended to reduce error in predefined line fluxes, wavelengths and regional quantities at matched resources, and M, computational discovery of atomic, isotopic, molecular or condensed-matter states that improve named measurements. A gated F subtrack examines field-sensitive matter and causal limits, with the long-range holy grail of detecting fresh information earlier than a vacuum light signal. The re…
+> TRUTH proposes two primary development tracks—calibrated existing hardware and computational discovery of matter—with a gated frontier subtrack on causal limits. It aims to identify what information must be recovered, design instruments or materials to preserve it, and test results against known truth, strong baselines and independent calibration. Its long-range aspiration is a material that detects genuinely new information before a vacuum light signal arrives; the repository states no known e…
 
-- **Open questions (5):** Q-0006: Is there a consistent specified alternative causal model with an operational fresh-information prediction?; Q-0007: Which architecture is Pareto-optimal at matched resources, and can an independent group reproduce it?; Q-0003: Can measured isotope shifts and molecular spectra be predicted with calibrated uncertainty on held-out families?; …
+- **Open questions (5):** Q-0006: Is there a consistent specified alternative causal model with an operational fresh-information prediction?; Q-0039: Does frozen repeat programme 1331 contain enough independent archived visits for a matched b/e versus e+e comparison?; Q-0040: How many independent paired blocks would the archive comparison need under the predeclared synthetic error model?; …
 
 ## [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS)
 
 *interactive oxygen atlas for spectral fingerprints.*
 
-- *Not read by the index yet.*
+- *Historical status only. Live data unavailable.*
 
 ## Notes
 

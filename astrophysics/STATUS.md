@@ -8,7 +8,7 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 2 | 0 | 0 | 2026-12-09 |
+| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 2 | 0 | 0 | 2026-12-11 |
 | [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 0 | 0 | 2026-12-09 |
 | [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-11 |
 
@@ -16,9 +16,9 @@ Back to [all domains](../STATUS.md).
 
 *is the quasar the last stage of a black hole's life.*
 
-> The project asks whether the quasar is the final stage of a black hole's life, separating three readings of 'final' (end of existence, last luminous stage, end of the growth phase), and registers predictions and kill conditions before testing. It assembles a catalogue of black holes and quasars with the provenance of every mass. The repository favours the reading that the quasar is not the final stage but a phase of fuelled growth, followed by dormancy that can end.
+> The project asks whether a quasar is the final stage of a black hole's life and separates three readings of 'final': end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing. The README's conditional discussion excludes the strong 'final stage' claim at abstract level and favours 'a phase set by fuel'.
 
-- **Open questions (5):** Can the P1 and P2 literature check be completed with DOIs checked?; Does the Soltan argument make quasars an early stage of most massive holes?; Can a virial-mass catalogue, including Wu and Shen 2022, be obtained to test the mass cutoff?; …
+- **Open questions (5):** Does the Soltan argument make quasars an early stage of most massive holes? (P2 not yet checked.); Do the reactivation cases hold up under citation, including DOIs? (iteration 3 literature check.); Does a maximum mass exist above which no luminous disc forms? (T1, pending a reachable virial-mass catalogue.); …
 - **Relations:** spin-off of SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed)
 
 ## [GERG](https://github.com/clickbytes/GERG)

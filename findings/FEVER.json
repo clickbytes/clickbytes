@@ -1,0 +1,25 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "FEVER",
+  "repository": "https://github.com/clickbytes/FEVER",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": null,
+  "counts": null,
+  "claims": [],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [],
+  "source": "plain",
+  "_index": {
+    "sha": "",
+    "generator": 3,
+    "name": "FEVER",
+    "url": "https://github.com/clickbytes/FEVER",
+    "description": "",
+    "pushed": "2026-12-11",
+    "stale": false,
+    "read_sha": ""
+  }
+}
