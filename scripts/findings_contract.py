@@ -17,9 +17,9 @@ def identifier(value):
 def validate_export(doc):
     """Return the original document, preserving extensions. Errors omit payload data."""
     require(isinstance(doc, dict) and doc.keys() >= set(KEYS) and doc["schema"] == SCHEMA)
-    for key in ("title", "repository", "state"):
+    for key in ("title", "repository"):
         require(isinstance(doc[key], str))
-    for key in ("version", "hypothesis"):
+    for key in ("version", "hypothesis", "state"):
         require(doc[key] is None or isinstance(doc[key], str))
     release = doc["released"]
     if release is not None:

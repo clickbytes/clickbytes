@@ -12,6 +12,8 @@ class LabScopeTests(unittest.TestCase):
         names = fetch.catalog()
         scope = json.loads((fetch.ROOT / "registry/public-scope.json").read_bytes())
         self.assertEqual(len(allowed(names, scope, False)), 46)
+        self.assertEqual(scope["all_project_count"], len(names))
+        self.assertEqual(scope["public_all_project_count"], len(allowed(names, scope, True)))
         self.assertEqual(allowed(names, scope, True), set(names) - {"UUL"})
         self.assertEqual(len(allowed(names, scope, True)), 45)
 

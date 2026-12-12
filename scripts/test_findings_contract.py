@@ -16,7 +16,7 @@ def fixture():
 
 class ExportTest(unittest.TestCase):
     def test_preservation(self):
-        for doc in (fixture(), dict(fixture(), extra={}, last_iteration={"id": "I", "new": 1},
+        for doc in (fixture(), dict(fixture(), state=None, extra={}, last_iteration={"id": "I", "new": 1},
                                     released={"date": "2026", "version": "1"})):
             original = copy.deepcopy(doc)
             self.assertIs(validate_export(doc), doc)

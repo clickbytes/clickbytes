@@ -19,7 +19,7 @@ This document records the proposed federation of independent Clickbytes research
 
 ## Eight programmes
 
-The programme assignments and mechanism owners are recorded in the JSON registries. The supplied proposal covers 47 core repositories including the coordinating `clickbytes` repository. The inventory also retains the already registered `ASAP-SPACE-FINGERPRINTS` submodule as an explicit P03 extension, producing 48 registered repositories. See `registry/public-scope.json` for the boundary.
+The [scope registry](registry/public-scope.json) covers 48 registrations. The 47 core repositories include the coordinator. The restricted P03 extension brings the workspace to 47 gitlinks. Both checkout selections omit the extension. An authorized `lab get all` selects 46 core projects. `lab get all --public-only` selects 45. See the [architecture review](lab/reviews/architecture-followup.md) for access boundaries, dependency checks and research gates.
 
 ## Interoperability layers
 
@@ -47,7 +47,7 @@ These are candidates for shared contracts, not mandatory runtime dependencies. P
 
 ## Acceptance criteria
 
-- All 47 planned public repositories have one primary programme and a registered source path.
+- All 48 registrations have one primary programme and a registered source path.
 - New shared results identify an immutable repository revision and evidence provenance.
 - No experimental implementation becomes a required dependency of every project.
 - Project, research, scientific, evidence and model-genealogy graphs remain distinct.

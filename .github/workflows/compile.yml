@@ -59,6 +59,9 @@ jobs:
           python -B -m unittest discover -s scripts -p 'test_status*.py'
           python -B -m unittest discover -s scripts -p 'test_findings*.py'
           python -B -m unittest discover -s scripts -p 'test_contract*.py'
+          python -B -m unittest discover -s scripts -p 'test_export_import.py'
+          python -B -m unittest discover -s scripts -p 'test_claim_status.py'
+          python -B -m unittest discover -s scripts -p 'test_source_record.py'
 
       - uses: actions/setup-node@v4
         if: github.event_name != 'pull_request'
@@ -131,6 +134,9 @@ jobs:
             python -B -m unittest discover -s scripts -p 'test_status*.py'
             python -B -m unittest discover -s scripts -p 'test_findings*.py'
             python -B -m unittest discover -s scripts -p 'test_contract*.py'
+            python -B -m unittest discover -s scripts -p 'test_export_import.py'
+            python -B -m unittest discover -s scripts -p 'test_claim_status.py'
+            python -B -m unittest discover -s scripts -p 'test_source_record.py'
             python scripts/compile.py --no-llm
             python scripts/status.py --pin
           done

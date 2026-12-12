@@ -25,16 +25,22 @@ jobs:
         with:
           python-version: '3.14.7'
       - name: Validate registry before fetching
-        run: python scripts/lab_cli.py audit
+        run: python -B scripts/lab_cli.py audit --public-only
+      - name: Reject missing dependency links before fetching
+        run: python -B -m unittest discover -s scripts -p "test_lab_snapshot.py"
+      - name: Verify public eligibility of named consumers and providers
+        run: python -B physics/dependencies/replay.py --check-public
       - name: Initialize recovery fixture
-        run: python scripts/lab_cli.py get SEED
+        run: python scripts/lab_cli.py get SEED --public-only
       - name: Replay child-free profiles
         run: |
           python scripts/lab_cli.py get ASAP --profile manifest
           python scripts/lab_cli.py get FRACTALS --profile schedule
           python scripts/lab_cli.py get LINKZ --profile docs
           python scripts/lab_cli.py get SEED-G --profile integrations
-          python physics/dependencies/replay.py
+          python -B physics/dependencies/replay.py
+      - name: Check replay safeguards and workflow ordering
+        run: python -B -m unittest discover -s physics/dependencies
       - name: Unit and recovery tests
         run: python -B -m unittest discover -s scripts -p "test_lab*.py"
       - name: Check minimal PRISM profiles and repeatability
@@ -53,7 +59,7 @@ jobs:
           python tooling/model-context-language/experiments/build_archived_examples.py --check
           python scripts/lab_cli.py get MATTER --profile q0002
           python scripts/lab_cli.py get AVED --profile engine
-          python scripts/lab_cli.py audit
+          python scripts/lab_cli.py audit --public-only
       - name: Linux NOVA control
         if: runner.os == 'Linux'
         run: python computation/MATTER/analysis/q0002/run.py
@@ -78,6 +84,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
+          submodules: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.14'
@@ -85,7 +92,7 @@ jobs:
           python scripts/lab_cli.py get physics --public-only
           python scripts/lab_cli.py get all --public-only
           python scripts/lab_cli.py get all --public-only
-          python scripts/lab_cli.py audit
+          python scripts/lab_cli.py audit --public-only
           python physics/dependencies/audit.py --check --public-only
           python -m unittest discover -s physics/dependencies
           python physics/dependencies/replay.py
