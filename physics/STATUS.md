@@ -27,9 +27,9 @@ Back to [all domains](../STATUS.md).
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED (28, or 33 with the cosmological ones). Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION (λ_H = β_λ = 0), which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes predictions down before they are tested.
 
-- **Open questions (5):** Does any SEED candidate meet the three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness?; Is the desert below the Planck scale empty, and which candidate (a singlet, SMASH, or the axion) fills it?; Is F2 (β_λ = 0) met, and do F1 and F2 predict any mass for a resident?; …
+- **Open questions (5):** Whether any seed candidate meets the three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness.; Whether the desert between the top quark and M_Pl is empty, and which filler, if any, is right.; What fixes the hierarchy v/M_Pl and the cosmological term.; …
 - **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
@@ -119,9 +119,9 @@ Back to [all domains](../STATUS.md).
 
 *parameter identifiability and experiment design.*
 
-> PRISM tests whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline (H1), and whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2). These are set against the null that apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), and against the possibility that no…
+> PRISM proposes to test H0, that apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance, against H1, that a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline. It also considers H2, that scale-dependent identifiability reveals useful blind directions without new fundamental physics, and H3, that no stable reduction exists wit…
 
-- **Open questions (5):** Can a documented physical-point dataset supply compatible joint QCD response and calibration covariance?; Can a kaon observable lift the QCD local blind direction in physical identifiability, beyond the synthetic pilot?; Which exact representation equivalences survive scale flow?; …
+- **Open questions (4):** Can a documented physical-point dataset supply compatible joint QCD response and calibration covariance?; Which exact representation equivalences survive scale flow?; Does any reduced physical mechanism beat existing baselines on independent data?; …
 - **Git submodules:** FRACTALS, SEED, SEED-G, MATTER, BABE, NICEIL, TRUTH, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, mass-confusion, dessert, AVED, ASAP, research-boilerplate
 
 ## [ASAP](https://github.com/clickbytes/ASAP)
@@ -137,9 +137,9 @@ Back to [all domains](../STATUS.md).
 
 *instruments, detectors and measurement materials.*
 
-> TRUTH proposes two primary development tracks—calibrated existing hardware and computational discovery of matter—with a gated frontier subtrack on causal limits. It aims to identify what information must be recovered, design instruments or materials to preserve it, and test results against known truth, strong baselines and independent calibration. Its long-range aspiration is a material that detects genuinely new information before a vacuum light signal arrives; the repository states no known e…
+> TRUTH proposes to identify what information about matter must be recovered, design an instrument or material to preserve it, and test the result against known truth, strong baselines and independent calibration. It pursues two primary development tracks—existing hardware and computational discovery of matter—with a gated frontier subtrack on field-sensitive matter, causality and signal speed. The owner's long-range aspiration is a material that detects genuinely new information before a vacuum…
 
-- **Open questions (5):** Q-0006: Is there a consistent specified alternative causal model with an operational fresh-information prediction?; Q-0039: Does frozen repeat programme 1331 contain enough independent archived visits for a matched b/e versus e+e comparison?; Q-0040: How many independent paired blocks would the archive comparison need under the predeclared synthetic error model?; …
+- **Open questions (5):** Can measured isotope shifts and molecular spectra be predicted with calibrated uncertainty on held-out families? (Q-0003); What is the correct uncertainty definition for ¹²CO lines, and how does a more accurate model compare? (TRUTH-002); Is there a consistent specified alternative causal model with an operational fresh-information prediction? (Q-0006); …
 
 ## [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS)
 

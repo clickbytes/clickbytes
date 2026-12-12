@@ -5,140 +5,140 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "DFID proposes a conceptual computational observatory that combines calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. A reference-epoch reconstruction of distant matter is treated as a model-conditioned forecast, not an observation of the distant present. The repository states that no observatory has been built and no validated remote-present prediction system or new physical law is asserted.",
+  "hypothesis": "DFID proposes a conceptual computational observatory that combines calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. It aims to reconstruct matter at available emission epochs, estimate a state on a declared common time slice, and select the next observation that most improves a scientific question. A reference-epoch reconstruction of distant matter is a model-conditioned forecast, not an observation of the distant present.",
   "counts": null,
   "claims": [
     {
-      "id": "v0.2",
+      "id": "F-01",
       "path": "README.md",
-      "title": "No DFID observatory has been built and no validated remote-present prediction system or new physical law is asserted.",
+      "title": "No DFID observatory, validated remote-present prediction system or new physical law is asserted",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository labels itself Concept v0.2, dated 2026-12-12, and states that no DFID observatory has been built, no validated remote-present prediction system exists, and no new physical law is asserted. It presents DFID as an instrument concept, a representation contract and an inference workflow."
+      "statement": "The repository labels itself Concept v0.2 dated 2026-12-12 and states that no DFID observatory has been built and that no validated remote-present prediction system or new physical law is asserted."
     },
     {
       "id": "F-02",
       "path": "README.md",
-      "title": "A reference-epoch reconstruction of distant matter is a model-conditioned forecast, not an observation of the distant present.",
+      "title": "A one-light-year cube at 1,000 light-years spans one year of emission epochs",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The README states that DFID's reference-epoch reconstruction of distant matter is a model-conditioned forecast and not an observation of the distant present. It also says a reconstruction can never silently become a direct measurement and that a missing field is not a measured zero."
+      "statement": "In the fictional static flat example, the near and far face centres of a one-light-year cube centred 1,000 light-years away emitted their light at about -999.5 and -1000.5 years; the emission epochs differ by one year, and the transverse angular width is about 1/1000 radian, or 3.44 arcminutes. The text calls this illustrative geometry, not an astronomical observation."
     },
     {
       "id": "F-03",
       "path": "README.md",
-      "title": "In the static flat example, a one-light-year cube at 1,000 light-years spans one year of emission epoch and about 3.44 arcminutes.",
+      "title": "The proposed 8D+F voxel has eight information domains, not eight spacetime dimensions",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "For a fictional cube one light-year on a side centred 1,000 light-years away with one axis along the line of sight, at reception t=0 the near and far face centres emitted at about −999.5 and −1000.5 years, a one-year epoch difference. The centre is seen about a millennium in the past, and the transverse angular width is approximately 1/1000 radian, or 3.44 arcminutes; the text calls this the geometry of a requested reconstruction support, not evidence that the depth has been measured."
+      "statement": "DFID adopts the proposed FRACTALS 8D+F contract V(r,t) = {G, C, Q, P, M, I, T, K; F}, covering geometry, causality, quantum, energy/momentum, composition, interactions, thermodynamics, kinetics/history and hierarchy. The repository states these are eight information domains, not eight spacetime dimensions."
     },
     {
       "id": "F-04",
       "path": "README.md",
-      "title": "ASAP and TRUTH records do not directly measure MSTD or validate a millennial forecast.",
+      "title": "Matter-state temporal distortion is a proposed engineering label, not a new force",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The README states that ASAP reports specific pipeline and sample-selection differences and TRUTH reports archival and synthetic controls, but those records do not directly measure matter-state temporal distortion (MSTD) or validate a millennial forecast."
+      "statement": "Matter-state temporal distortion (MSTD) is described as a proposed DFID engineering label for a reference-epoch mismatch caused by actual physical evolution. The repository states it is not a new physical force, a universal aging law or an instrumental error."
     },
     {
-      "id": "MSTD",
+      "id": "F-05",
       "path": "README.md",
-      "title": "Matter-state temporal distortion (MSTD) is a proposed engineering label, not a new force or universal aging law.",
+      "title": "Distortion is divided into acquisition, propagation, inference and evolution/reference-epoch families",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "DFID defines MSTD as a proposed engineering label for a reference-epoch mismatch caused by actual physical evolution, and states it is not a new physical force, a universal aging law or an instrumental error. The epoch difference is defined as Δq_evol = q(s_ref) − q(s_em), which differs from measurement error against an independent reference."
+      "statement": "DFID groups distortion mechanisms into acquisition, propagation, inference, and evolution/reference-epoch families, each with stated mechanisms and responses. The repository allows that mechanisms can be coupled and that the categories are not statistically independent."
     },
     {
-      "id": "8D+F",
+      "id": "F-06",
       "path": "README.md",
-      "title": "The proposed FRACTALS 8D+F voxel contract has eight information domains, not eight spacetime dimensions.",
+      "title": "Epoch difference is defined as a model-dependent difference between inferred or modelled states",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "DFID adopts the proposed FRACTALS 8D+F contract V(r,t) = {G,C,Q,P,M,I,T,K;F}, where G, C, Q, P, M, I, T and K denote geometry, causality, quantum, energy/momentum, composition, interactions, thermodynamics and kinetics/history, and F denotes hierarchy. The text states these are eight information domains, not eight spacetime dimensions."
+      "statement": "For a declared quantity q the repository defines Δq_evol = q(s_ref) − q(s_em), which it distinguishes from measurement error against an independent reference. It states that both require units, reference, covariance and model uncertainty."
     },
     {
-      "id": "F-07",
+      "id": "E01-E08",
       "path": "README.md",
-      "title": "DFID's architecture has five cooperating layers, of which the first four define the science.",
+      "title": "DFID adds an eight-category crosswalk for epoch mismatch",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The five layers are observation (TRUTH, ASAP, SENSILICA), reconstruction (GERG, MATTER, PRISM), temporal evolution (FRACTALS, BABE, NICEIL), fingerprint mapping (GERG, ASAP, PRISM) and computational fabric (NOVA-X, MOSAIC and optional quantum experiments). The first four define the science and the fifth provides resources for it."
+      "statement": "DFID adds a local descriptive crosswalk for epoch mismatch: E01 nuclear/decay, E02 chemical, E03 thermal/phase, E04 ionization/EM, E05 motion/transport, E06 stellar/population, E07 atmospheric/geophysical and E08 environmental forcing. The repository notes that a changing abundance may result from transport or new production rather than decay."
     },
     {
-      "id": "RAW/OBS/LC/REF/HIST/FORE/FP",
+      "id": "F-08",
       "path": "README.md",
-      "title": "DFID separates seven data products and keeps the raw detector record immutable.",
+      "title": "Decay is illustrated with a closed-population formula and synthetic half-lives",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The products are RAW (recorded detector data), OBS (calibrated), LC (inferred latent state at retarded emission times), REF (model-evolved to a reference slice), HIST (retrodicted), FORE (forecast) and FP (derived features, coverage and uncertainty). The raw record is immutable, and effective spatial resolution must be recorded separately from computational cell size."
+      "statement": "For a closed parent population with constant decay rate and no production or transport, the repository gives N(τ+Δτ) = N(τ)e^(−λΔτ) = N(τ)2^(−Δτ/T1/2). In the static example Δτ ≈ 1000 years, and the half-lives used are described as purely synthetic illustrations."
     },
     {
-      "id": "E01–E08",
+      "id": "F-09",
       "path": "README.md",
-      "title": "DFID adds an E01–E08 epoch-mismatch crosswalk to TRUTH's D01–D14 distortion register.",
+      "title": "ASAP and TRUTH records do not directly measure MSTD or validate a millennial forecast",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "TRUTH maintains a D01–D14 register, and DFID adds a local descriptive crosswalk: E01 nuclear/decay, E02 chemical, E03 thermal/phase, E04 ionization/EM, E05 motion/transport, E06 stellar/population, E07 atmospheric/geophysical and E08 environmental forcing. The text says mechanisms can be coupled and the categories are not statistically independent."
+      "statement": "The repository states that ASAP reports specific pipeline and sample-selection differences and TRUTH reports archival and synthetic controls. It states those records do not directly measure MSTD or validate a millennial forecast."
     },
     {
       "id": "F-10",
       "path": "README.md",
-      "title": "An integral-field spectrograph yields two angular dimensions and a spectral dimension, not three spatial coordinates.",
+      "title": "Redshift is not a unique geometric distance and Doppler measurements do not identify distance in general",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The README states that an integral-field spectrograph samples a spectrum for each angular spatial element, producing two angular dimensions and a spectral dimension, not directly three spatial coordinates. A wavelength channel is not a depth coordinate, and different physical structures may yield the same projected intensity."
+      "statement": "The repository states that redshift is not a unique geometric distance and that even precise Doppler measurements do not identify distance in general. It also states that correlated observations do not count as independent tracers."
     },
     {
       "id": "F-11",
       "path": "README.md",
-      "title": "Precise Doppler measurements do not identify distance in general, and correlated observations do not count as independent tracers.",
+      "title": "DFID is presented as an instrument concept, representation contract and inference workflow",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The text states that even precise Doppler measurements do not identify distance in general, and that correlated observations do not count as independent tracers. Complementary data listed include distance-tagged absorption, parallax, stellar extinction, radial velocity components, polarization and repeated observations."
+      "statement": "The repository describes DFID as an instrument concept, a representation contract and an inference workflow, not a substitute for existing astronomy or a claim that the proposed combination is unprecedented. The first four of its five layers define the science and the fifth provides computational resources."
     },
     {
       "id": "F-12",
       "path": "README.md",
-      "title": "Synthetic half-lives illustrate exponential decay over a proper-time interval of about 1,000 years in the static example.",
+      "title": "Some target properties may remain unknown regardless of computational power",
       "type": "summary",
-      "status": "reported",
+      "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "For a closed parent population with constant decay rate and no production or transport, the text gives N(τ+Δτ)=N(τ)e^{−λΔτ}=N(τ)2^{−Δτ/T1/2}, and in the static example Δτ≈1,000 years if motion and gravity corrections are negligible. The text calls these purely synthetic half-lives and also states that no universal half-life is assigned to all matter."
+      "statement": "The repository poses that some properties can remain unknown however powerful the computer, because an exposure samples radiation rather than every constituent of matter. It states that a reconstruction must retain the observation’s epoch, calibration and incomplete coverage."
     }
   ],
   "overturned": [],
@@ -151,22 +151,22 @@
     },
     {
       "id": "",
+      "title": "Which target properties can remain unknown regardless of computational power?",
+      "needs": []
+    },
+    {
+      "id": "",
       "title": "How should different sampled emission times within a volume be aligned to one historical epoch?",
       "needs": []
     },
     {
       "id": "",
-      "title": "How should matter changes between a historical epoch and a desired reference epoch be modelled?",
+      "title": "How can actual physical evolution be distinguished from measurement and inference distortion?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Which next observation most improves the particular scientific question?",
-      "needs": []
-    },
-    {
-      "id": "",
-      "title": "Can a validated remote-present prediction system be built and demonstrated, given that none exists?",
+      "title": "Which next observation most improves a particular scientific question?",
       "needs": []
     }
   ],

@@ -5,140 +5,140 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "TRUTH proposes two primary development tracks—calibrated existing hardware and computational discovery of matter—with a gated frontier subtrack on causal limits. It aims to identify what information must be recovered, design instruments or materials to preserve it, and test results against known truth, strong baselines and independent calibration. Its long-range aspiration is a material that detects genuinely new information before a vacuum light signal arrives; the repository states no known element, isotope, molecule, entanglement protocol or fast-light medium is known to do this, and that failure of this branch is a valid result.",
+  "hypothesis": "TRUTH proposes to identify what information about matter must be recovered, design an instrument or material to preserve it, and test the result against known truth, strong baselines and independent calibration. It pursues two primary development tracks—existing hardware and computational discovery of matter—with a gated frontier subtrack on field-sensitive matter, causality and signal speed. The owner's long-range aspiration is a material that detects genuinely new information before a vacuum light signal arrives; the repository states this is not possible under standard relativistic local quantum field theory and that no known system is known to do it.",
   "counts": null,
   "claims": [
     {
       "id": "TRUTH-001",
       "path": "FINDING.MD",
-      "title": "Two PHANGS-MUSE/CADC downloads reproduced an identical NGC 628 cutout and spectrum",
+      "title": "Two archival downloads reproduced the same NGC 628 cutout and spectrum, and no aperture pixel fell in a catalogued nebula.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "From two downloads of the same PHANGS-MUSE/CADC product, the repository reports an identical NGC 628 cutout and spectrum covering 705 pixels and 57 channels. No aperture pixel fell in a catalogued nebula. The finding is recorded as archival observation and technical replication."
+      "statement": "From two downloads of the same PHANGS-MUSE/CADC product, the repository reports an identical NGC 628 cutout and spectrum covering 705 pixels and 57 channels. The catalogue footprint check found all 705 pixels outside the segmented nebular regions."
     },
     {
       "id": "TRUTH-002",
       "path": "FINDING.MD",
-      "title": "CO rotator-model deviation changed sign under tabulated atomic masses",
+      "title": "CO rotator model deviation changed from +27.06 to −109.01 ppm when mass convention changed.",
       "type": "summary",
-      "status": "open",
+      "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Replacing total mass numbers with tabulated atomic masses changed the simple CO rotator model deviation from +27.06 to −109.01 ppm. The repository states that interpretation of the ¹²CO line uncertainty remains unresolved."
+      "statement": "Replacing total mass numbers with array atomic masses changed the simple CO rotator model's deviation from +27.06 to −109.01 ppm. The repository states that the interpretation of ¹²CO line uncertainty remains unresolved."
     },
     {
       "id": "TRUTH-003",
       "path": "FINDING.MD",
-      "title": "Receiver threshold correction reduced early alarms in simulation",
+      "title": "Receiver threshold correction cut early false alarms from 6,341 to 82 in 8,192 noise histories.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "For a 32-tick delay and 0.25 noise, threshold correction reduced early alarms from 6341 to 82 across 8192 histories. For the same noise history, the early decision remained identical for both source signs."
+      "statement": "For a 32-tick delay and noise level 0.25, the threshold correction reduced early alarms from 6,341 to 82 out of 8,192 histories. On the same noise history, the early decision remained identical for both source signs."
+    },
+    {
+      "id": "TRUTH-004",
+      "path": "FINDING.MD",
+      "title": "A 12-thread limit met the 3% threshold for a 10,240-trial load; 16 threads were slightly faster.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For a 10,240-trial load, the 12-thread limit gave 0.1895 s against 0.1855 s for 16 threads and met the 3% threshold. The first series with the wrong order was retained as a deviation."
     },
     {
       "id": "TRUTH-005",
       "path": "FINDING.MD",
-      "title": "100-world catalogue and TRAPPIST-1 e spectra were verified",
+      "title": "The 100-world catalogue spans 49 host groups; 5 of 94 exoplanets had exact NASA name matches, and TRAPPIST-1 e has four 67-channel spectra.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The 100-world catalogue comprises 49 host groups, and one NASA table had exact-name matches for 5 of 94 exoplanets. For TRAPPIST-1 e, four spectra were verified, each with 67 channels."
-    },
-    {
-      "id": "TRUTH-007",
-      "path": "FINDING.MD",
-      "title": "H I sightline audit found no endpoints within 1 or 4 light-years of the Sun",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Among 164 sightlines, 0 ended within 1 or 4 ly of the Sun and 23 within 16 ly. Adding a direction term changed RMSE by −0.00224 dex on 34 held-out targets, with a 95% interval from −0.03718 to +0.02659 dex that includes zero."
-    },
-    {
-      "id": "TRUTH-008",
-      "path": "FINDING.MD",
-      "title": "Synthetic controls showed projection and transport degeneracies",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A sphere and a disk had identical 2-D projections despite poor 3-D agreement. In a separate control, identical C and CO concentration histories arose from both conversion and transport; adding a CO inflow measurement raised accuracy from 50% to 95.56% in simulation."
-    },
-    {
-      "id": "TRUTH-009",
-      "path": "FINDING.MD",
-      "title": "Context-learned selection rule failed its deployment criterion",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A context-learned rule gained 16.39 percentage points under stable conditions but lost 12.97 percentage points after a condition change relative to a common learned rule. The repository states that the deployment criterion was not met."
-    },
-    {
-      "id": "TRUTH-010",
-      "path": "FINDING.MD",
-      "title": "Return-rule test reduced but did not eliminate post-change loss",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Control trials reduced the learned policy’s loss after a condition change by 11.06 percentage points, at a cost in the stable scenario. Relative to the common rule, loss after the change was still 2.27 percentage points against a 2-point threshold."
+      "statement": "The catalogue comprises 100 worlds in 49 host groups. One NASA table yielded exact-name matches for 5 of 94 exoplanets, and four TRAPPIST-1 e spectra were verified, each with 67 channels."
     },
     {
       "id": "TRUTH-006",
       "path": "FINDING.MD",
-      "title": "Hypothetical 3.3 µm contrast forecast did not reach the 100 ppm gate",
+      "title": "Methane-contrast forecast at 3.3 µm gave 116–163 ppm thresholds and did not reach the 100 ppm gate.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "For a hypothetical contrast at 3.3 µm, thresholds were 116–163 ppm depending on the assumed noise correlation. The 100 ppm gate was not reached, and methane detectability remains open."
+      "statement": "For a hypothetical contrast at 3.3 µm, the forecast thresholds were 116–163 ppm depending on the assumed noise correlation. The 100 ppm gate was not reached, and methane detectability remains open."
+    },
+    {
+      "id": "TRUTH-007",
+      "path": "FINDING.MD",
+      "title": "A Galactic-direction term did not improve held-out H I column-density prediction; the 95% interval included zero.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In a set of 164 sightlines, 0 ended within 1 or 4 ly of the Sun and 23 within 16 ly. Adding direction changed RMSE by −0.00224 dex on 34 held-out targets, with a 95% interval from −0.03718 to +0.02659 dex that includes zero."
+    },
+    {
+      "id": "TRUTH-008",
+      "path": "FINDING.MD",
+      "title": "Synthetic controls showed projection and transport degeneracies; adding CO inflow raised accuracy from 50% to 95.56%.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A sphere and a disk had identical 2D projections despite only small 3D agreement. In a separate control, identical C and CO concentration histories arose from both conversion and transport, and adding a CO inflow measurement raised accuracy from 50% to 95.56% in simulation."
+    },
+    {
+      "id": "TRUTH-009",
+      "path": "FINDING.MD",
+      "title": "A context-learned selection rule gained 16.39 points in stable conditions but lost 12.97 points after a condition change; the deployment criterion was not met.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The context-learned rule gained 16.39 percentage points under stable conditions and lost 12.97 percentage points after conditions changed relative to the common learned rule. The repository states that the deployment criterion was not met."
+    },
+    {
+      "id": "TRUTH-010",
+      "path": "FINDING.MD",
+      "title": "Return-rule controls reduced post-change loss by 11.06 points but still missed the 2-point threshold.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Control trials reduced the learned policy's loss after a condition change by 11.06 percentage points, at a cost in the stable scenario. Relative to the common rule, post-change loss remained 2.27 percentage points against a 2-percentage-point threshold."
     },
     {
       "id": "TRUTH-013",
       "path": "FINDING.MD",
-      "title": "Two-band TRAPPIST-1 e repeat audit did not settle inter-channel correlations",
+      "title": "Two disjoint TRAPPIST-1 e visit pairs gave statistic 6.142 on 8 degrees of freedom; channel correlations remain unsettled.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Two disjoint pairs of TRAPPIST-1 e visits, after continuum-background removal, gave a statistic of 6.142 on 8 degrees of freedom. The p=0.631 value for the diagonal-error hypothesis does not settle correlations between channels."
-    },
-    {
-      "id": "C-H039",
-      "path": "claims/paired-visit-readiness.md",
-      "title": "Six of 14 archived joint leads match the 11.30 h two-visit APT charge within ±10%",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Six of 14 archived joint leads match the 11.30 h two-visit APT charge within ±10%, and four independent e visits give at most two nonoverlapping blocks. The repository labels this reproduced archived metadata arithmetic, not measured elapsed exposure. It also states that the paired comparison remains unresolved."
+      "statement": "After removing continuum background, two disjoint pairs of TRAPPIST-1 e visits gave a statistic of 6.142 on 8 degrees of freedom. The p=0.631 for the diagonal-error hypothesis does not settle correlations between channels."
     },
     {
       "id": "C-0001",
       "path": "claims/development.md",
-      "title": "All eight CPU worker limits produced identical ordered trial bytes",
+      "title": "All eight CPU worker limits produced identical ordered trial bytes on the recorded workstation.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "On the recorded workstation, all eight CPU worker limits produced identical ordered trial bytes for the registered public spectrograph grid. The grid contained 414 configurations and 32 repeat indices; twenty-four timing runs and one warm-up had the same digest. The comparator was the serial FP64 executable."
+      "statement": "For the registered public spectrograph grid of 414 configurations and 32 repeat indices, all eight CPU worker limits produced identical ordered trial bytes against the serial FP64 executable; 24 timing runs and one warm-up had the same digest. This finite deterministic comparison has no sampling error for byte equality, while runtime varies with CPU, storage and other load."
     }
   ],
   "overturned": [],
@@ -146,27 +146,27 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Q-0006: Is there a consistent specified alternative causal model with an operational fresh-information prediction?",
+      "title": "Can measured isotope shifts and molecular spectra be predicted with calibrated uncertainty on held-out families? (Q-0003)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0039: Does frozen repeat programme 1331 contain enough independent archived visits for a matched b/e versus e+e comparison?",
+      "title": "What is the correct uncertainty definition for ¹²CO lines, and how does a more accurate model compare? (TRUTH-002)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0040: How many independent paired blocks would the archive comparison need under the predeclared synthetic error model?",
+      "title": "Is there a consistent specified alternative causal model with an operational fresh-information prediction? (Q-0006)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0042: Can native archive clocks support two forecast transit windows, or do clock, coverage and overlap prevent a timing-only lead?",
+      "title": "Which architecture is Pareto-optimal at matched resources, and can an independent group reproduce it? (Q-0007)",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0044: Does a continuous paired loss materially improve discrimination over the exact sign baseline under equal true MSE?",
+      "title": "Does the paired-visit comparison resolve, and what independent calibration or covariance estimate is needed? (README, I-0048)",
       "needs": []
     }
   ],

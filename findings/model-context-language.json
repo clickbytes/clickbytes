@@ -5,170 +5,168 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "MCL proposes representing an instruction, its task data and the requested answer in compact notation - English, locally defined operators, small metaprompt programs, structured task data or compact record references - so a model completes the intended task at lower total cost, counting full input, all output and failed attempts. It holds that shorter notation only helps when it preserves the decision. Comparisons use known answers, paired cases and counterfactuals.",
+  "hypothesis": "MCL proposes that how an instruction, its data and the requested answer are represented can let a language model complete the intended task at a lower total cost, counting the full input, every generated output and failed attempts. It compares English, locally defined operators, small metaprompt programs, structured task data and compact record references using known answers and paired counterfactual cases. Shorter notation only helps when it preserves the decision.",
   "counts": null,
   "claims": [
     {
-      "id": "S45",
-      "path": "README.md",
-      "title": "Record-ID replies improved Gemma's exact answers and cut tokens, but not Qwen's",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "S45 tested 20 answer-keyed tasks in five record types, each with two row orders. Gemma-4-E2B answered 30/40 exact with record IDs versus 4/40 with full JSON, preserved 14/20 reordered pairs versus 2/20, and used 15.0% fewer tokens; Qwen3.5-4B answered 10/40 in both formats and preserved 5/20 pairs, with 6.0% fewer tokens. The repository calls this a local pilot on synthetic records with one checkpoint per model, so the rates do not establish performance on unseen or real tasks."
-    },
-    {
       "id": "S46",
       "path": "README.md",
-      "title": "Full definitions changed individual task outcomes by rendering and model",
+      "title": "Four renderings differed on paired tasks and transfer payloads.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "In S46, Qwen's ASCII rendering passed 4/8 development pairs and 3/8 transfer pairs, versus 3/8 and 2/8 for English; on Gemma the program rendering passed 1/8 pairs in each split. Both payload sets and the reserved fixture shift were fixed before measurement, and all 256 first answers were archived. The repository describes these as small, greedy comparisons whose accuracy and cost vary by task, model and rendering."
+      "statement": "Eight tasks with four renderings and both development and transfer payloads were measured, and all 256 first answers are archived. Qwen's ASCII rendering passed 4/8 development pairs and 3/8 transfer pairs, versus 3/8 and 2/8 for English, while on Gemma the program rendering passed 1/8 pairs in each split. The repository describes these as small, greedy comparisons whose accuracy and cost vary by task, model and rendering."
     },
     {
-      "id": "S15",
-      "path": "results/dual-read-continuation.pl.md",
-      "title": "Bundling two reads of one history preserved answers at lower input cost",
+      "id": "S45",
+      "path": "README.md",
+      "title": "Record-ID replies helped Gemma but not Qwen across five record types.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "On 12 reserved histories, the bundled LAST instruction preserved both answers on both tested models. Grouping the operations reduced mean input from 109.83 to 66.50 tokens per job, with the saving attributed to sending shared instructions and data once."
-    },
-    {
-      "id": "S43",
-      "path": "results/known-answer.pl.md",
-      "title": "No MCL clause order beat the English control on both models",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "With up to three submissions per problem, the return-decision-source (RDS) order solved 3/6 cases on Gemma in 13 calls but 0/6 on Qwen in 18 calls. The English control solved 2/6 on each model in 14 calls, and no MCL order exceeded it on both models in this pilot."
+      "statement": "20 answer-keyed tasks in five record types, each with a row-order pair, compared full JSON with record-ID replies. Qwen3.5-4B scored 10/40 exact answers in both formats and 5/20 correct row-order pairs, while Gemma-4-E2B scored 4/40 with full JSON and 30/40 with record IDs, with 2/20 versus 14/20 correct pairs. Record IDs changed total tokens by -6.0% on Qwen and -15.0% on Gemma; the repository calls this a local pilot on synthetic records with one checkpoint per model."
     },
     {
       "id": "S44",
       "path": "README.md",
-      "title": "Numeric row indices were unreliable; existing train IDs were encodable",
+      "title": "A numeric row index was unreliable as a compact reply.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "S44 found the numeric row index unreliable: in ten questions Gemma always returned 1, including when the table order changed, and Qwen returned an index outside the four available rows eight times. Asking for an existing train ID returned valid outputs in all 20 follow-up calls, while exact selections were 4/10 on Qwen and 2/10 on Gemma."
+      "statement": "In ten questions Gemma always returned 1, including when the table order changed, and Qwen returned an index outside the four available rows eight times. Asking for an existing train ID returned valid outputs in all twenty follow-up calls. Exact selections were 4/10 on Qwen and 2/10 on Gemma."
     },
     {
-      "id": "S27",
-      "path": "results/input-gates.pl.md",
-      "title": "Compact [gate tree] reduced tokens but also exact traversal accuracy",
+      "id": "S43",
+      "path": "results/known-answer.pl.md",
+      "title": "No MCL clause order beat the English control on both models in the pilot.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "English solved 6/6 traversal jobs versus 3/6 for compact [gate tree] on both profiles, while cost fell from 251.50 to 175.50 tokens per job. On the transfer graphs the compact form produced the exact patch list on 6/6 (GPT-6 Luna) and 5/6 (GPT-5.6 Luna), against 3/6 and 3/6 for the exact stop code."
+      "statement": "On Gemma the result-decision-source order solved three of six cases in 13 calls, while the same order on Qwen used 18 calls and solved none. The English instruction solved two cases in 14 calls on each model. No MCL order surpassed the English control on both models in this pilot."
+    },
+    {
+      "id": "S15",
+      "path": "README.md",
+      "title": "Bundled LAST queries preserved answers and reduced input tokens.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "On 12 reserved histories, the bundled instruction preserved both answers on both tested models. Grouping the operations reduced mean input from 109.83 to 66.50 tokens per job."
     },
     {
       "id": "S20",
-      "path": "results/complexity-series.pl.md",
-      "title": "Syntax rendering improved portfolio accuracy at higher token cost",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "In S20 the syntax rendering answered 10/10 on both GPT-6 and GPT-5.6, versus 8/10 and 9/10 for the English paragraph. The gain concerned selection and tie-breaking, and the full syntax metaprompt with its legend cost more: 315.50 versus 355.50 tokens per job."
-    },
-    {
-      "id": "R3",
-      "path": "results/dual-read-retention.pl.md",
-      "title": "Keeping two rows sufficed for both answers in all 341 histories",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Retaining the last row and the last row with status OK - in source order, once if they are the same row, and [] for an empty history - sufficed in 341/341 histories of length zero to four events. Sending only the last value gave both answers in 1/341, the last full row in 171/341, and the full history in 341/341."
-    },
-    {
-      "id": "M0",
-      "path": "results/m0.md",
-      "title": "The first MCL candidate would be smaller than concise English",
-      "type": "summary",
-      "status": "refuted",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "It was not: measured with tiktoken 0.12.0 and o200k_base, concise English had 67 L0 tokens, the English-plus-evidence version 97, and the MCL candidate with legend 98, so the candidate used 46.3% more and failed the size gate. M0 measured instruction text only, with no participant model calls, user data, transport, output or cache behavior."
-    },
-    {
-      "id": "M1s",
-      "path": "results/m1s.md",
-      "title": "A 35-token compact inventory instruction matched the 67-token control",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The compact program and terse English both passed all eight first attempts on GPT-6 Luna xhigh, as did the original 67-token English control (8/8 each). The compact L0 was 35 tokens versus 67, 47.8% shorter, and L0 plus L1 across eight cases was 1,230 versus 1,486 tokens."
-    },
-    {
-      "id": "G1",
       "path": "README.md",
-      "title": "Named operators followed a source switch that the ASCII spelling missed",
+      "title": "SUBSETS/BEST syntax improved portfolio accuracy at higher token cost.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "With the two records fixed, both English and named-operator L0 produced the expected contradicted answer for Table A, and replacing the authorized source with Table B should make the answer supported. The named operators followed that change in the original comparison, but the ASCII spelling continued to use Table A, so a single Table A example would not reveal the source-selection error."
+      "statement": "For portfolio selection, the English paragraph passed 8/10 on GPT-6 and 9/10 on GPT-5.6, while the SUBSETS/BEST syntax passed 10/10 on both. The full syntax metaprompt cost more: 355.50 versus 315.50 tokens per job."
+    },
+    {
+      "id": "S27",
+      "path": "README.md",
+      "title": "Compact gate-tree syntax lost accuracy on the tested graph task.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "English passed 6/6 and compact [gate tree] 3/6 on both models, at 251.50 versus 175.50 tokens per job. On transfer graphs, compact [gate tree] produced the exact patch list on 6/6 for GPT-6 Luna and 5/6 for GPT-5.6 Luna, while the exact stop code scored 3/6 and 3/6."
+    },
+    {
+      "id": "H1b/H1c",
+      "path": "results/h1-vocabulary.md",
+      "title": "Where the field vocabulary was taught changed which handoffs decoded.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "With the receiver taught the IDs, the full shift log and English summary each passed 4/4 while JSON and MCL T|D passed 0/4; teaching both sender and receiver raised JSON and MCL T|D to 4/4. Across the 16 pairs, eight changed from wrong to right, eight failed both exact keys, and none changed from right to wrong."
     },
     {
       "id": "H2c/H2d",
       "path": "results/h2.md",
-      "title": "Structured encodings lost a proposal that was not in their contract",
+      "title": "Structured encodings collapsed two histories that differed only by proposal.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Two K17 logs shared confirmed time 13:20 and open carrier booking but proposed 14:45 versus 15:10; full history and English summaries recovered both (2/2), while JSON and MCL produced identical bytes across the twins and recovered 0/2. The JSON receivers substituted 13:20 and the MCL receivers returned UNKNOWN, so a deterministic decoder could not distinguish the twins from that packet."
+      "statement": "Two K17 logs shared the same confirmed time of 13:20 and open carrier booking but proposed 14:45 versus 15:10. Full history and English summaries recovered 2/2, while JSON and MCL recovered 0/2; both structured encodings produced exactly the same bytes for the twins."
+    },
+    {
+      "id": "H7",
+      "path": "results/h7.md",
+      "title": "The learned state layout transferred to theater and print logs.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Four new theater and print logs were extracted and rendered as compact JSON and the H4 learned layout. All four source extractions matched their keys and all 16 receiver answers matched. Across eight reads per format, complete messages took 328 tokens in JSON and 290 with learned labels, a 38-token (11.6%) saving under o200k_base."
+    },
+    {
+      "id": "M0",
+      "path": "results/m0.md",
+      "title": "The first MCL candidate used more L0 tokens than concise English.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Concise English measured 67 L0 tokens, English with evidence operators and legend 97, and the MCL candidate with legend 98, so the MCL candidate used 46.3% more L0 tokens than English. The repository decided to retain concise English as the size baseline; behavioral quality, cost per usable answer and cross-family transfer were left unmeasured."
+    },
+    {
+      "id": "M1s",
+      "path": "results/m1s.md",
+      "title": "A 35-token compact instruction passed all eight first attempts.",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The compact 35-token L0 and terse 40-42-token English both passed all eight first attempts on GPT-6 Luna xhigh, as did the 67-token English control. The compact candidate's L0 was 47.8% shorter than the original and 12.5% shorter than terse English under o200k_base."
     }
   ],
-  "overturned": [
-    "M0"
-  ],
+  "overturned": [],
   "last_iteration": null,
   "open_questions": [
     {
       "id": "",
-      "title": "Does MCL transfer to a second model family? H10 produced zero task answers after transport failures, so no second-family accuracy estimate exists.",
+      "title": "M1 behavioral quality, cost per usable answer and cross-family transfer remain unmeasured.",
       "needs": []
     },
     {
       "id": "",
-      "title": "Do the S45 record-ID gains generalize beyond the local synthetic pilot with one checkpoint per model?",
+      "title": "Whether a shared header justifies another live run, as H8 poses, is not settled by the offline screen.",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can a model reliably choose the correct row in a row-reference codec, given that S44 numeric indices were unreliable?",
+      "title": "No second-family accuracy estimate exists after H10's single failed transport attempt.",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can the S29 dependent-action comparison run, since the repository says it still needs an audited continuation transport?",
+      "title": "The proposed S29 inspection sequence still needs an audited continuation transport before a model comparison.",
       "needs": []
     },
     {
       "id": "",
-      "title": "Does one shared legend pay for itself across multiple instructions, as the M0 report proposes to test?",
+      "title": "The repository states that S45's observed rates do not establish expected performance on unseen or real tasks.",
       "needs": []
     }
   ],

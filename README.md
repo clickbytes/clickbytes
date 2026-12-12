@@ -179,7 +179,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [DFID — Deep Field Interpolation Device](https://github.com/clickbytes/DFID) | – | 12 | 0 | 2026-12-12 | summary |
 | [FEVER](https://github.com/clickbytes/FEVER) | – | 0 | 0 | 2026-12-11 | plain |
 | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | 0.13.0 | 31 | 6 | 2026-12-09 | project |
-| [FRACTALS — Fractal Physics Engine](https://github.com/clickbytes/FRACTALS) | – | 11 | 0 | 2026-12-11 | summary |
+| [FRACTALS — Fractal Physics Engine](https://github.com/clickbytes/FRACTALS) | – | 8 | 0 | 2026-12-11 | summary |
 | [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | 0.30.0 | 78 | 0 | 2026-12-09 | project |
 | [LAMB](https://github.com/clickbytes/LAMB) | 0.1.0 (in progress) | 0 | 0 | 2026-12-11 | project |
 | [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ) | – | 12 | 0 | 2026-12-09 | summary |
@@ -203,12 +203,12 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | – | 12 | 0 | 2026-12-09 | summary |
 | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-09 | project |
 | [Mass Confusion](https://github.com/clickbytes/mass-confusion) | 0.1.0 (in progress) | 12 | 0 | 2026-12-09 | project |
-| [Model Context Language](https://github.com/clickbytes/model-context-language) | – | 11 | 1 | 2026-12-11 | summary |
-| [OmniThreads](https://github.com/clickbytes/omnithreads) | – | 0 | 0 | 2026-11-30 | summary |
+| [Model Context Language](https://github.com/clickbytes/model-context-language) | – | 12 | 0 | 2026-12-11 | summary |
+| [OmniThreads](https://github.com/clickbytes/omnithreads) | – | 9 | 0 | 2026-11-30 | summary |
 | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.8.0 | 16 | 0 | 2026-12-09 | project |
 | [powershellx](https://github.com/clickbytes/powershellx) | – | 6 | 0 | 2026-12-09 | summary |
 | [Prompt Syntax Operators](https://github.com/clickbytes/prompt-syntax-operators) | – | 11 | 0 | 2026-12-10 | summary |
-| [From singularity to silence: are quasars the final stage of a black hole's life?](https://github.com/clickbytes/quasars) | – | 9 | 2 | 2026-12-11 | summary |
+| [From singularity to silence: are quasars the final stage of a black hole's life?](https://github.com/clickbytes/quasars) | – | 9 | 3 | 2026-12-11 | summary |
 | [Reasoning Trail](https://github.com/clickbytes/reasoning-trail) | – | 10 | 0 | 2026-12-09 | summary |
 | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.208 | 106 | 0 | 2026-12-09 | project |
 | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | v0.2 | 3 | 0 | 2026-12-09 | project |
@@ -254,13 +254,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [DFID — Deep Field Interpolation Device](https://github.com/clickbytes/DFID)
 
-> DFID proposes a conceptual computational observatory that combines calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. A reference-epoch reconstruction of distant matter is treated as a model-conditioned forecast, not an observation of the distant present. The repository states that no observatory has been built and no validated remote-present prediction system or new physical law is asserted.
+> DFID proposes a conceptual computational observatory that combines calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. It aims to reconstruct matter at available emission epochs, estimate a state on a declared common time slice, and select the next observation that most improves a scientific question. A reference-epoch reconstruction of distant matter is a model-conditioned forecast, not an observation of the distant present.
 
-- [v0.2](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · No DFID observatory has been built and no validated remote-present prediction system or new physical law is asserted.
-- [F-02](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · A reference-epoch reconstruction of distant matter is a model-conditioned forecast, not an observation of the distant present.
-- [F-03](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · In the static flat example, a one-light-year cube at 1,000 light-years spans one year of emission epoch and about 3.44 arcminutes.
-- [F-04](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · ASAP and TRUTH records do not directly measure MSTD or validate a millennial forecast.
-- [MSTD](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · Matter-state temporal distortion (MSTD) is a proposed engineering label, not a new force or universal aging law.
+- [F-01](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · No DFID observatory, validated remote-present prediction system or new physical law is asserted
+- [F-02](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · A one-light-year cube at 1,000 light-years spans one year of emission epochs
+- [F-03](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · The proposed 8D+F voxel has eight information domains, not eight spacetime dimensions
+- [F-04](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · Matter-state temporal distortion is a proposed engineering label, not a new force
+- [F-05](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · Distortion is divided into acquisition, propagation, inference and evolution/reference-epoch families
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [FEVER](https://github.com/clickbytes/FEVER)
@@ -281,13 +281,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [FRACTALS — Fractal Physics Engine](https://github.com/clickbytes/FRACTALS)
 
-> FRACTALS proposes a conservation-aware hierarchy of local effective descriptions for multiscale simulation of matter and geometry from molecules to galaxies, using fractal/hierarchical organisation to allocate detail without assuming reality is fractal. It separately proposes E1 and H1–H4: lower-cost matched-error effective modelling, transferable cross-scale scaling relations, a shared causal cone and clock response, a common relational structure behind Relativity and Objectivity, and a possible common mechanism with SEED/FOUNDATION. It states that hypotheses are open, null results are valid, and no solver, performance result, new law or observational discovery is claimed.
+> FRACTALS proposes a common, conservation-aware hierarchy of effective descriptions to simulate matter from molecules to galaxies, and asks whether measured cross-scale relations expose a deeper structure shared by matter and geometry. It separates an engineering proposition (E1) about conservative local effective models from scientific propositions H1–H4 on transferable scaling, shared causal cones and clock response, an effective Relativity/Objectivity overlap, and a possible common mechanism for flavour hierarchy and scalar criticality. The repository states that these propositions are proposed and open, with no new empirical evidence.
 
-- [E1](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · A conservative local effective-model hierarchy should match reference observables at lower full cost than uniform refinement
-- [H1](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Transferable cross-scale scaling relations may exist between specified matter domains
-- [H2](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · A reduced multi-sector description may exhibit a shared causal cone and shared clock response to motion
-- [H3](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · A common relational structure may admit both geometric and matter/clock descriptions
-- [H4](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · A common mechanism might constrain both flavour hierarchy and scalar criticality
+- [F-01](https://github.com/clickbytes/FRACTALS/blob/HEAD/STATUS.md) · reported · No engine, physical simulation, GPU result, UI, or new physical result exists yet.
+- [E1](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Conservative local effective models are proposed to match reference observables at lower cost than uniform refinement.
+- [H1](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Transferable scaling relations between matter domains are proposed beyond matched controls.
+- [H2](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Several sectors are conjectured to share a causal cone and clock response to motion.
+- [H3](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · A common relational structure may admit both geometric and matter/clock descriptions.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG)
@@ -383,13 +383,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM)
 
-> PRISM tests whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline (H1), and whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2). These are set against the null that apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), and against the possibility that no stable reduction exists within the tested class (H3).
+> PRISM proposes to test H0, that apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance, against H1, that a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline. It also considers H2, that scale-dependent identifiability reveals useful blind directions without new fundamental physics, and H3, that no stable reduction exists within the tested class. It describes eight BABE domains as descriptors and FRACTALS scale flow as not physical time, with no preferred number of parameters imposed.
 
-- [R01](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · Synthetic R01 pilot accepted with kaon row raising rank from four to five
-- [R01 (2)](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · Independent R01 verification reproduced numerical deposits byte for byte and passed stated residuals
-- [R00](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · Record-to-report workflow accepted after clean-checkout and rejection checks
-- [R00 (2)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/dependency-audit.md) · supported · All 14 direct dependency pins matched their locked commits and URLs
-- [R00 (4)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/fixture-preflight/RESULT.md) · supported · Synthetic fixture preflight passed all frozen local numerical checks
+- [I-0002](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · Kaon row raises the synthetic QCD model rank from four to five.
+- [R01](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · Independent R01 numerical checks reproduce the deposits within stated tolerances.
+- [I-0001](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · R00 accepted a scoped record-to-report workflow after clean-checkout replay.
+- [R00 (2)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/dependency-audit.md) · supported · All 14 direct dependency pins matched their locked commits.
+- [R00 (3)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/fixture-preflight/RESULT.md) · supported · Synthetic fixture preflight passed its frozen numerical gates.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [RELIVE](https://github.com/clickbytes/RELIVE)
@@ -405,14 +405,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [SEED and FOUNDATION](https://github.com/clickbytes/SEED)
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED (28, or 33 with the cosmological ones). Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION (λ_H = β_λ = 0), which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes its predictions down before they are tested.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes predictions down before they are tested.
 
-- [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) · refuted · Units do not fix most physics laws (withdrawn)
-- [iteration 104](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · The three gauge couplings do not meet in the Standard Model alone (77σ)
-- [F003](https://github.com/clickbytes/SEED/blob/HEAD/findings/F003-no-short-formula-for-codata-ratios.md) · supported · No short formula reproduces the precise CODATA mass ratios
-- [F005](https://github.com/clickbytes/SEED/blob/HEAD/findings/F005-laws-are-compressible-by-shared-pieces.md) · supported · Laws are compressible by shared pieces within one source only
-- [F006](https://github.com/clickbytes/SEED/blob/HEAD/findings/F006-limit-relations-between-laws.md) · supported · Exact limit relations exist sparsely in one corpus and did not replicate on QUDT
-- **Overturned:** [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) Units do not fix most physics laws (withdrawn)
+- [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) · refuted · Units do not fix most physics laws
+- [E5](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · Asymptotic-safety Higgs-mass prediction came true at 0.59σ
+- [F005](https://github.com/clickbytes/SEED/blob/HEAD/findings/F005-laws-are-compressible-by-shared-pieces.md) · supported · Feynman formulas compress by a small dictionary of shared pieces within the source
+- [F008](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · Most π nodes in formulas are explained by sphere, cycle or Gaussian rules
+- [F007](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · Formulas show simple exchange symmetry, weakly
+- **Overturned:** [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) Units do not fix most physics laws
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [SEED-G](https://github.com/clickbytes/SEED-G)
@@ -446,13 +446,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH)
 
-> TRUTH proposes two primary development tracks—calibrated existing hardware and computational discovery of matter—with a gated frontier subtrack on causal limits. It aims to identify what information must be recovered, design instruments or materials to preserve it, and test results against known truth, strong baselines and independent calibration. Its long-range aspiration is a material that detects genuinely new information before a vacuum light signal arrives; the repository states no known element, isotope, molecule, entanglement protocol or fast-light medium is known to do this, and that failure of this branch is a valid result.
+> TRUTH proposes to identify what information about matter must be recovered, design an instrument or material to preserve it, and test the result against known truth, strong baselines and independent calibration. It pursues two primary development tracks—existing hardware and computational discovery of matter—with a gated frontier subtrack on field-sensitive matter, causality and signal speed. The owner's long-range aspiration is a material that detects genuinely new information before a vacuum light signal arrives; the repository states this is not possible under standard relativistic local quantum field theory and that no known system is known to do it.
 
-- [TRUTH-001](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · Two PHANGS-MUSE/CADC downloads reproduced an identical NGC 628 cutout and spectrum
-- [TRUTH-003](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · Receiver threshold correction reduced early alarms in simulation
-- [TRUTH-005](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · 100-world catalogue and TRAPPIST-1 e spectra were verified
-- [TRUTH-007](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · H I sightline audit found no endpoints within 1 or 4 light-years of the Sun
-- [TRUTH-008](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · Synthetic controls showed projection and transport degeneracies
+- [TRUTH-001](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · Two archival downloads reproduced the same NGC 628 cutout and spectrum, and no aperture pixel fell in a catalogued nebula.
+- [TRUTH-002](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · CO rotator model deviation changed from +27.06 to −109.01 ppm when mass convention changed.
+- [TRUTH-003](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · Receiver threshold correction cut early false alarms from 6,341 to 82 in 8,192 noise histories.
+- [TRUTH-004](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · A 12-thread limit met the 3% threshold for a 10,240-trial load; 16 threads were slightly faster.
+- [TRUTH-005](https://github.com/clickbytes/TRUTH/blob/HEAD/FINDING.MD) · supported · The 100-world catalogue spans 49 host groups; 5 of 94 exoplanets had exact NASA name matches, and TRAPPIST-1 e has four 67-channel spectra.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io)
@@ -531,20 +531,24 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [Model Context Language](https://github.com/clickbytes/model-context-language)
 
-> MCL proposes representing an instruction, its task data and the requested answer in compact notation - English, locally defined operators, small metaprompt programs, structured task data or compact record references - so a model completes the intended task at lower total cost, counting full input, all output and failed attempts. It holds that shorter notation only helps when it preserves the decision. Comparisons use known answers, paired cases and counterfactuals.
+> MCL proposes that how an instruction, its data and the requested answer are represented can let a language model complete the intended task at a lower total cost, counting the full input, every generated output and failed attempts. It compares English, locally defined operators, small metaprompt programs, structured task data and compact record references using known answers and paired counterfactual cases. Shorter notation only helps when it preserves the decision.
 
-- [M0](https://github.com/clickbytes/model-context-language/blob/HEAD/results/m0.md) · refuted · The first MCL candidate would be smaller than concise English
-- [S45](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Record-ID replies improved Gemma's exact answers and cut tokens, but not Qwen's
-- [S46](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Full definitions changed individual task outcomes by rendering and model
-- [S15](https://github.com/clickbytes/model-context-language/blob/HEAD/results/dual-read-continuation.pl.md) · supported · Bundling two reads of one history preserved answers at lower input cost
-- [S43](https://github.com/clickbytes/model-context-language/blob/HEAD/results/known-answer.pl.md) · supported · No MCL clause order beat the English control on both models
-- **Overturned:** [M0](https://github.com/clickbytes/model-context-language/blob/HEAD/results/m0.md) The first MCL candidate would be smaller than concise English
+- [S46](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Four renderings differed on paired tasks and transfer payloads.
+- [S45](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Record-ID replies helped Gemma but not Qwen across five record types.
+- [S44](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · A numeric row index was unreliable as a compact reply.
+- [S43](https://github.com/clickbytes/model-context-language/blob/HEAD/results/known-answer.pl.md) · supported · No MCL clause order beat the English control on both models in the pilot.
+- [S15](https://github.com/clickbytes/model-context-language/blob/HEAD/README.md) · supported · Bundled LAST queries preserved answers and reduced input tokens.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [OmniThreads](https://github.com/clickbytes/omnithreads)
 
-> OmniThreads proposes a software development environment that combines Knowledge, Code, and Work through versioned references.
+> OmniThreads proposes a software development environment that combines Knowledge, Code and Work through versioned references. The repository documents this at version 0.3.0.
 
+- [F-01](https://github.com/clickbytes/omnithreads/blob/HEAD/README.md) · reported · P1 demonstrator exercises task execution, evidence, independent review and change acceptance
+- [F-02](https://github.com/clickbytes/omnithreads/blob/HEAD/README.md) · reported · Upgrade drill compares a historical ContextBundle after migration
+- [F-03](https://github.com/clickbytes/omnithreads/blob/HEAD/README.md) · reported · Foundation drill performs backup and first restoration attempt in disposable Compose projects
+- [F-04](https://github.com/clickbytes/omnithreads/blob/HEAD/README.md) · reported · GitHub drill tests indexing against a real repository and access revocation
+- [F-05](https://github.com/clickbytes/omnithreads/blob/HEAD/README.md) · reported · TS/TSX indexing is configured through a parser profile, repository registration and a read-copy grant
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Origins of Organization](https://github.com/clickbytes/origins-of-organization)
@@ -582,14 +586,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [From singularity to silence: are quasars the final stage of a black hole's life?](https://github.com/clickbytes/quasars)
 
-> The project asks whether a quasar is the final stage of a black hole's life and separates three readings of 'final': end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing. The README's conditional discussion excludes the strong 'final stage' claim at abstract level and favours 'a phase set by fuel'.
+> The project proposes to test whether the quasar is the final stage of a black hole's life, separating 'final' into end of existence, last luminous stage, and end of the growth phase. It registers R1, H_A/R2, H_B/R3, H_C (C1 and C2), H_D and H0, with predictions and kill conditions written before the tests. It treats the alternatives as a fuel-set phase that may relight versus a strong final stage.
 
-- [R1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · R1 is excluded: the quasar phase is about 1e-87 of the Hawking lifetime of a 1e9 solar-mass hole.
-- [H_A/R2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · The strong 'last luminous stage' claim is excluded as stated because dormant holes relight.
-- [F-02](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · Catalogue v0.1 combines 977 objects with published masses and 748,718 SDSS quasars with an Eddington floor.
-- [F-03](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · The largest Eddington floor in DR16Q is 7.2e10 Msun, but it does not test the mass cutoff.
-- [F-04](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · SDSS-RM reverberation quasars sit at a median log(L/L_Edd) of -1.05.
-- **Overturned:** [R1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) R1 is excluded: the quasar phase is about 1e-87 of the Hawking lifetime of a 1e9 solar-mass hole.; [H_A/R2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) The strong 'last luminous stage' claim is excluded as stated because dormant holes relight.
+- [R1 / 3.1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · The quasar phase is not the end of a black hole's existence
+- [H_A / R2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · The last luminous stage, after which the hole stays dark for ever, is excluded as stated
+- [H_C2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · Return from inside the horizon is excluded as quasar fuel in the Planck-star version
+- [H_B / R3](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · A fuel-set phase that can relight is supported at abstract level
+- [H_C1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · A star torn apart outside the horizon can relight a dormant hole
+- **Overturned:** [R1 / 3.1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) The quasar phase is not the end of a black hole's existence; [H_A / R2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) The last luminous stage, after which the hole stays dark for ever, is excluded as stated; [H_C2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) Return from inside the horizon is excluded as quasar fuel in the Planck-star version
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Reasoning Trail](https://github.com/clickbytes/reasoning-trail)

@@ -11,7 +11,7 @@ Back to [all domains](../STATUS.md).
 | [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-09 |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
 | [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.33.0 | 84 | 2 | 0 | 17 | 2026-12-09 |
-| [FRACTALS](https://github.com/clickbytes/FRACTALS) | `computation/FRACTALS` | – | 11 | 0 | 0 | 0 | 2026-12-11 |
+| [FRACTALS](https://github.com/clickbytes/FRACTALS) | `computation/FRACTALS` | – | 8 | 0 | 0 | 0 | 2026-12-11 |
 | [LAMB](https://github.com/clickbytes/LAMB) | `computation/LAMB` | 0.1.0 (in progress) | 0 | 0 | 0 | 0 | 2026-12-11 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)
@@ -48,9 +48,9 @@ Back to [all domains](../STATUS.md).
 
 *multiscale CPU/CUDA simulation engine.*
 
-> FRACTALS proposes a conservation-aware hierarchy of local effective descriptions for multiscale simulation of matter and geometry from molecules to galaxies, using fractal/hierarchical organisation to allocate detail without assuming reality is fractal. It separately proposes E1 and H1–H4: lower-cost matched-error effective modelling, transferable cross-scale scaling relations, a shared causal cone and clock response, a common relational structure behind Relativity and Objectivity, and a possib…
+> FRACTALS proposes a common, conservation-aware hierarchy of effective descriptions to simulate matter from molecules to galaxies, and asks whether measured cross-scale relations expose a deeper structure shared by matter and geometry. It separates an engineering proposition (E1) about conservative local effective models from scientific propositions H1–H4 on transferable scaling, shared causal cones and clock response, an effective Relativity/Objectivity overlap, and a possible common mechanism…
 
-- **Open questions (5):** Can the E1 hierarchy reproduce independent reference observables within preregistered errors at lower full resource cost than uniform refin…; Are H1 scaling relations transferable beyond density-matched, nonfractal and established effective-law controls, and robust to matched null…; Can H2's shared causal cone and clock response be derived from independently stated microscopic dynamics rather than inserted Lorentz invar…; …
+- **Open questions (5):** Can a conservative multiscale hierarchy reproduce reference observables within preregistered errors at lower full resource cost than unifor…; Are there transferable scaling relations between matter domains beyond density-matched, nonfractal and established effective-law controls?; Can several sectors share a causal cone and clock response derived from independently stated microscopic dynamics?; …
 - **Git submodules:** BABE, MATTER, NICEIL, TRUTH, SEED, SEED-G, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, AVED, dessert, ASAP, mass-confusion
 
 ## [LAMB](https://github.com/clickbytes/LAMB)
