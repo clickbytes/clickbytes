@@ -80,3 +80,9 @@ archive hashes and regenerate both implementations in a temporary directory.
 The portable test uses PRISM's comparison on the fresh outputs and checks ranks
 and derivative tolerances against the archives. Windows retains the additional
 byte-for-byte gate. Numerical agreement does not imply identical files.
+
+The reference Windows machine selects the Haswell OpenBLAS kernel. Running
+the same strict replay with OPENBLAS_CORETYPE=Haswell reproduced the hashes,
+while forcing SkylakeX did not. Hosted Windows CPUs vary. The strict step
+therefore requests the reference kernel explicitly. The preceding portable
+comparison still runs with the default kernel on both operating systems.

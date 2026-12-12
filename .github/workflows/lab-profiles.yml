@@ -58,6 +58,9 @@ jobs:
           python -m pytest -q physics/AVED/tests/test_fastrun.py
       - name: Strict replay on the archive platform
         if: runner.os == 'Windows'
+        env:
+          OPENBLAS_CORETYPE: Haswell
+          OPENBLAS_VERBOSE: 2
         run: python physics/PRISM/research/R01-qcd/replay.py
   full:
     if: github.event_name == 'workflow_dispatch'
