@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "as_of": "2026-12-12",
+  "experiments": {
+    "X01": {"state":"preflight","next":"SEED, dessert, AVED and PRISM must freeze held-out observations, parameter-count convention and acceptable prediction loss. CPU kernel agreement alone does not test model reduction.","evidence":"physics/pilots/solver/README.md"},
+    "X02": {"state":"planned","next":"time-matters and Objectivity must name a shared observable, an independent derivation and a deliberately invalid transformation."},
+    "X03": {"state":"planned","next":"NICEIL and BABE must select a reference isotope transition and define conservation tolerances for a working FRACTALS adapter."},
+    "X04": {"state":"planned","next":"GERG and ASAP must freeze a blinded split and independent simulator, including noise and instrument calibration from TRUTH."},
+    "X05": {"state":"planned","next":"Origin projects must specify the property to preserve, its time window and a decay baseline independent of carbon age."},
+    "X06": {"state":"planned","next":"NOVA and MOSAIC must define the same computation and accuracy gate for both architectures before timing."},
+    "X07": {"state":"planned","next":"TRUTH must supply a frozen spectral benchmark and maximum acceptable reconstruction loss before comparing pipelines."},
+    "X08": {"state":"planned","next":"LAMB and tooling owners must fix the model, task sample, retry budget and correctness rule."},
+    "X09": {"state":"pilot","next":"Test additional records, independent receiving implementations and a native transport before claiming general interoperability.","evidence":"physics/pilots/x09/result.json"},
+    "X10": {"state":"planned","next":"LINKZ must prepare comparable task groups, designate deliberate replications and freeze the coordination cost metric."},
+    "X11": {"state":"planned","next":"Systems owners must provide a shared synthetic inventory and expected outputs with missing fields."},
+    "X12": {"state":"planned","next":"POSTPAPER and md-squared must agree on round-trip fixtures and criteria for acceptable metadata loss."}
+  }
+}

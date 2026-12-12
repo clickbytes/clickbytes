@@ -36,3 +36,4 @@
 !/tooling/
 !/lab/
 __pycache__/
+!/lab.cmd

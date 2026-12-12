@@ -1,0 +1,54 @@
+{
+  "system": "Linux",
+  "python": "3.12.3",
+  "pandoc_on_path": true,
+  "wrapper_sha256": "ff16478a608b346fa5e72d33f83e6fb4f1bd1d2fe8ebc2ef1d5b8e68b0337a93",
+  "passed": [
+    {
+      "consumer": "mass-confusion",
+      "revision": "9cdc54145b6ad0dd11b09acd8c9b7e990b848f1f",
+      "provider": "46b32b1e66b7038e2e21b73ff17499fa5d5053d6",
+      "html_sha256": "21ad7609c894426effdc665177c7a0edbc5bb57c7fd5c0896d9bc485ede55b5e",
+      "pages": 7,
+      "text_sha256": "10ccd77ad736ccad6df0a6d2d3e9f6cff085986322a858a7d0d524fdf4197e06",
+      "page_sha256": [
+        "f528b61b3f0bca7fec1a3b98334aae207afca11fc943074ef49a0148ed8ae19c",
+        "a99bfa5440d2583ae8bd5fe5bb1bdbf9e6201dcc88211fcba106264dcc68d9b2",
+        "fff5d7b27ef467352f1e18c44a4bb07f2274639e6b1e5d08a5f3109e5e892705",
+        "0808f0f0142f2b5d01e31489ae2ed4ba6251ed0c16039e9e6e0312e6aa4ed5ec",
+        "e4d448d6da7c27c699df35fb85779b9d86a25e955119117548a350e72e1a8307",
+        "0a1b8fe996aeb2104b87546eddfb1cfc7160615a71ec6afa9066e2d104e486a8",
+        "5e1596b81c0aefb199b7181e8acc914d39fd1c5ee51698a116f59e3b6ab27d66"
+      ]
+    },
+    {
+      "consumer": "mass-confusion",
+      "revision": "59bc84de35a9c646997f0bd9f4d3a5ad689e907a",
+      "provider": "46b32b1e66b7038e2e21b73ff17499fa5d5053d6",
+      "html_sha256": "fbededfdb483a8e27ff4915f4231df2efb7015e456d45b041edaf2260406c880",
+      "pages": 7,
+      "text_sha256": "a88be344a0d88c5828bfdd8451a2ba2d7783b529827673f6d4ef9274c60cd5a3",
+      "page_sha256": [
+        "6ba304c5c9798584295d4a7a0682216a243c700902839b7cc8e1b68271e15eb0",
+        "a99bfa5440d2583ae8bd5fe5bb1bdbf9e6201dcc88211fcba106264dcc68d9b2",
+        "fff5d7b27ef467352f1e18c44a4bb07f2274639e6b1e5d08a5f3109e5e892705",
+        "0808f0f0142f2b5d01e31489ae2ed4ba6251ed0c16039e9e6e0312e6aa4ed5ec",
+        "e4d448d6da7c27c699df35fb85779b9d86a25e955119117548a350e72e1a8307",
+        "0a1b8fe996aeb2104b87546eddfb1cfc7160615a71ec6afa9066e2d104e486a8",
+        "5e1596b81c0aefb199b7181e8acc914d39fd1c5ee51698a116f59e3b6ab27d66"
+      ]
+    },
+    {
+      "consumer": "time-will-tell",
+      "revision": "20898983deef264bc65042683a1efd1ddfb96b86",
+      "provider": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+      "html_sha256": "9c8878e6492418a9498a59839945f4092ff6e9b0d0a7f03a67b6d61a72984436",
+      "pages": 2,
+      "text_sha256": "53260916f643765d38cc8dd20cd5bcd526c486162a5fdc57910f49b7e756fdec",
+      "page_sha256": [
+        "31d9b961d44634fc11a9ec1ee3f5588bff764dc6c8e7106dae1a6b34bd4a1439",
+        "bc5f8d8e2ce2e6b6d490a490c90b4d32af678d41a4abc9cff6e53370bef62bb7"
+      ]
+    }
+  ]
+}

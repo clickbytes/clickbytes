@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "project": "PRISM",
+      "name": "graph",
+      "revision": "0e1f9429df6359a77e59238c7598cd3512f067af",
+      "evidence": "graphs/check_lab_plan.py",
+      "check": "python graphs/check_lab_plan.py",
+      "modules": []
+    },
+    {
+      "project": "PRISM",
+      "name": "records",
+      "revision": "0e1f9429df6359a77e59238c7598cd3512f067af",
+      "evidence": "workflow/run.py",
+      "check": "python workflow/run.py check",
+      "modules": [
+        {
+          "path": "submodules/research-boilerplate",
+          "provider": "research-boilerplate",
+          "revision": "6a4b5c47813bae2562486289996d2f348b4a77fe"
+        }
+      ]
+    },
+    {
+      "project": "PRISM",
+      "name": "r01",
+      "revision": "0e1f9429df6359a77e59238c7598cd3512f067af",
+      "history": [
+        "b67fd796bff9ef79ff2a0f4957aab5cc5b77e4b0"
+      ],
+      "evidence": "research/R01-qcd/replay.py",
+      "check": "CPython 3.14.7 + NumPy 2.5.4 | python research/R01-qcd/replay.py && python research/R01-qcd/compare.py",
+      "modules": []
+    },
+    {
+      "project": "MATTER",
+      "name": "q0002",
+      "revision": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "evidence": "analysis/q0002/run.py",
+      "check": "Linux x86-64 + gcc | python3 analysis/q0002/run.py",
+      "modules": [
+        {
+          "path": "vendor/NOVA",
+          "provider": "NOVA",
+          "revision": "5e6eeb9bd3b2f26028be299f1eb59fb1355a8975"
+        }
+      ]
+    },
+    {
+      "project": "AVED",
+      "name": "engine",
+      "revision": "d17643a4955079bcaeb43b0497193840912726e8",
+      "evidence": ".github/workflows/ci.yml",
+      "check": "AVED_REQUIRE_ANALYSES=1 | python build.py --test",
+      "modules": [
+        {
+          "path": "related/dessert",
+          "provider": "dessert",
+          "revision": "4e3de7d7e1b0ae34121e2cc9ee18f341d4452ee8"
+        }
+      ]
+    },
+    {
+      "project": "dessert",
+      "name": "validation",
+      "revision": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+      "evidence": "tools/dessert.py",
+      "check": "python tools/dessert.py check",
+      "modules": [
+        {
+          "path": "upstream/seed",
+          "provider": "SEED",
+          "revision": "b99c7def539b2debf4b8f06317c2ac0a571b9d4a"
+        }
+      ]
+    },
+    {
+      "project": "model-context-language",
+      "name": "examples",
+      "revision": "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
+      "evidence": "experiments/build_archived_examples.py",
+      "check": "python experiments/build_archived_examples.py --check",
+      "modules": [
+        {
+          "path": "vendor/prompt-syntax-operators",
+          "provider": "prompt-syntax-operators",
+          "revision": "5650eac9a91238d19a41cea1d60b94092dec51c7"
+        }
+      ]
+    }
+  ]
+}

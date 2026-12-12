@@ -1,0 +1,260 @@
+{
+  "ASAP": {
+    "pin": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+    "links": [
+      "BABE",
+      "FORMULA-OF-LIFE",
+      "GERG",
+      "MATTER",
+      "NICEIL",
+      "NOVA",
+      "SEED",
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dessert",
+      "fate-of-carbon",
+      "half-life-3",
+      "mass-confusion",
+      "quasars",
+      "time-matters",
+      "time-matters-paradox-studies",
+      "time-will-tell"
+    ]
+  },
+  "AVED": {
+    "pin": "d17643a4955079bcaeb43b0497193840912726e8",
+    "links": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dessert"
+    ]
+  },
+  "BABE": {
+    "pin": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+    "links": []
+  },
+  "FORMULA-OF-LIFE": {
+    "pin": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
+    "links": []
+  },
+  "FRACTALS": {
+    "pin": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+    "links": [
+      "ASAP",
+      "AVED",
+      "BABE",
+      "MATTER",
+      "NICEIL",
+      "SEED",
+      "SEED-G",
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "TRUTH",
+      "dessert",
+      "mass-confusion",
+      "time-matters"
+    ]
+  },
+  "GERG": {
+    "pin": "fb958865da5adeff6cd497fa44f8e31014bd3939",
+    "links": []
+  },
+  "LAMB": {
+    "pin": "a7215a81d4ee4fee7157271aa063ae729ce6606b",
+    "links": []
+  },
+  "LINKZ": {
+    "pin": "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+    "links": [
+      "LAMB",
+      "MATTER",
+      "omnithreads"
+    ]
+  },
+  "MATTER": {
+    "pin": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+    "links": [
+      "NOVA"
+    ]
+  },
+  "MOSAIC": {
+    "pin": "f60a9ca472b1fc8933517e81327eaaad5b92ad79",
+    "links": []
+  },
+  "NICEIL": {
+    "pin": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+    "links": []
+  },
+  "NOVA": {
+    "pin": "bbbd836535425d0eae35e9b9288137d500b7ef91",
+    "links": []
+  },
+  "NOVA-X": {
+    "pin": "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac",
+    "links": []
+  },
+  "POSTPAPER": {
+    "pin": "e76375630c4515b3feea2026bf7e5c8fb20e348a",
+    "links": []
+  },
+  "PRISM": {
+    "pin": "0e1f9429df6359a77e59238c7598cd3512f067af",
+    "links": [
+      "ASAP",
+      "AVED",
+      "BABE",
+      "FRACTALS",
+      "MATTER",
+      "NICEIL",
+      "SEED",
+      "SEED-G",
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "TRUTH",
+      "dessert",
+      "mass-confusion",
+      "research-boilerplate",
+      "time-matters"
+    ]
+  },
+  "RELIVE": {
+    "pin": "7e87dc6c23cd08654e363a2ece202f935cfdff03",
+    "links": []
+  },
+  "SEED": {
+    "pin": "d52415943c928275dd2272ad2275470bfbcd32da",
+    "links": []
+  },
+  "SEED-G": {
+    "pin": "9abe0a040759998020603ea1e21ef4f871fb4132",
+    "links": [
+      "AVED",
+      "SEED"
+    ]
+  },
+  "SENSILICA": {
+    "pin": "d18de46ca23df6b5f97f47e65cc36a4e580f3ede",
+    "links": []
+  },
+  "SPECIAL-THEORY-OF-OBJECTIVITY": {
+    "pin": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+    "links": [
+      "dessert",
+      "mass-confusion",
+      "quasars",
+      "seed",
+      "time-matters"
+    ]
+  },
+  "TRUTH": {
+    "pin": "50643db7d8650d2089e5938e7fe93232dffb29ef",
+    "links": []
+  },
+  "UUL": {
+    "pin": "8332586d8eab664e60289144a8ec1fe22afe3488",
+    "links": []
+  },
+  "clickbytes.github.io": {
+    "pin": "5c3bbf6e294bbb59554253e9df318b919eed8aaf",
+    "links": []
+  },
+  "dessert": {
+    "pin": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+    "links": [
+      "SEED"
+    ]
+  },
+  "fate-of-carbon": {
+    "pin": "112cec555a2523753485e613dda26c601eee5651",
+    "links": []
+  },
+  "half-life-3": {
+    "pin": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
+    "links": []
+  },
+  "half-life-3-demo": {
+    "pin": "a1233e4ffbfcebc3c3e8551c81e50b0c34d5917d",
+    "links": []
+  },
+  "lifeform-wannabies": {
+    "pin": "2f436f2a38fcc695bba410653a48744425a57473",
+    "links": []
+  },
+  "mass-confusion": {
+    "pin": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+    "links": []
+  },
+  "md-squared": {
+    "pin": "57c1d3e52260a4ea702e3f2dce9f1da4d902e13f",
+    "links": []
+  },
+  "md2-commonmark-spec": {
+    "pin": "8a5f7646e9f67c3004f023d262b3e6b596afc2ed",
+    "links": []
+  },
+  "md2-llms-txt": {
+    "pin": "005066e8407ace48dc533f188e85133ae4623242",
+    "links": []
+  },
+  "md2-markdown-rs": {
+    "pin": "1506572f9b406431402928f3a8b3df0b4ae2d8f5",
+    "links": []
+  },
+  "md2-repomix": {
+    "pin": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+    "links": []
+  },
+  "model-context-language": {
+    "pin": "ae08369681fa5c73a3a38e933371fa1dd8eba28e",
+    "links": [
+      "prompt-syntax-operators"
+    ]
+  },
+  "origins-of-organization": {
+    "pin": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+    "links": []
+  },
+  "powershellx": {
+    "pin": "e95c4ec0812d2182de29de6ea61a4a34fe6afad7",
+    "links": []
+  },
+  "prompt-syntax-operators": {
+    "pin": "a4f0e3195452689faf69ee22f029cf0d0566fcb9",
+    "links": []
+  },
+  "quasars": {
+    "pin": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+    "links": []
+  },
+  "reasoning-trail": {
+    "pin": "e0613ab2c57e59143d9c1d988b708fefcaaaba7f",
+    "links": []
+  },
+  "recurrent-abiogenesis": {
+    "pin": "4d637283051de654c8c49683b509cd9db6d7e199",
+    "links": []
+  },
+  "recurrent-abiogenesis-supplement": {
+    "pin": "53d6c6b6d9b0011d456dcea05cc93923dbc8b74a",
+    "links": []
+  },
+  "research-boilerplate": {
+    "pin": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+    "links": []
+  },
+  "time-matters": {
+    "pin": "d5a13735bbb0a6959e480645c4eba931214e0908",
+    "links": [
+      "SEED",
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dessert",
+      "mass-confusion",
+      "quasars",
+      "time-matters-paradox-studies"
+    ]
+  },
+  "time-matters-paradox-studies": {
+    "pin": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
+    "links": []
+  },
+  "time-will-tell": {
+    "pin": "20898983deef264bc65042683a1efd1ddfb96b86",
+    "links": []
+  }
+}
