@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "lab_revision": "7b1367837417c72f2f0bf7ba5237a08f900b2d27",
+  "reviews": {
+    "OBSERVABILITY": {
+      "decision": "compare",
+      "owner": "GERG",
+      "experiment": "X04",
+      "question": "Czy po uwzględnieniu odpowiedzi instrumentu można rozróżnić dwa znane stany, które bez szumu dają różne obserwacje?",
+      "rationale": "GERG bada rekonstrukcję galaktyk. PRISM opisuje identyfikowalność. X04 może sprawdzić, czy ten sam test rozróżnialności działa dla więcej niż jednego instrumentu. PRISM dostarcza kontekstu, poza listą wykonawców X04.",
+      "test": "Porównać dwie klasy stanów z niezależnego symulatora. Ukryć etykiety przed rekonstruktorem. Dla każdej kalibracji zapisać trafność zrównoważoną i przedział niepewności. Uwzględnić kontrolę bez szumu i kontrolę z przemieszanymi etykietami.",
+      "baseline": "Ten sam zbiór i podział dla prostego klasyfikatora najbliższego wzorca. Kalibracja i etykiety testowe poza zbiorem uczącym.",
+      "reject": "Odrzucić deklarowaną przewagę, jeśli górna granica przedziału poprawy jest poniżej minimalnej korzyści ustalonej przed pomiarem. Przeciek etykiet unieważnia próbę.",
+      "reopen": "Rozważyć wydzielenie, gdy GERG i drugi odbiorca powtórzą jeden test na różnych instrumentach i wskażą wspólny artefakt, którego nie utrzymuje PRISM ani GERG.",
+      "sources": {
+        "GERG": "HYPOTHESIS.md",
+        "TRUTH": "HYPOTHESIS.md",
+        "ASAP": "HYPOTHESIS.md",
+        "FRACTALS": "HYPOTHESIS.md",
+        "PRISM": "HYPOTHESIS.md",
+        "clickbytes": "registry/integrations.json"
+      }
+    },
+    "FOUNDATION": {
+      "decision": "retain",
+      "owner": "SEED",
+      "experiment": null,
+      "question": "Które przewidywania warunku FOUNDATION przetrwają zmianę umownej skali końcowej przy tych samych wejściach fizycznych?",
+      "rationale": "SEED już utrzymuje definicję. SPECIAL-THEORY-OF-OBJECTIVITY ma propozycję styczności, a dessert i AVED badają konkretne modele. X01 dotyczy redukcji parametrów i nie rozstrzyga tej kwestii.",
+      "test": "Wybrać jedno przewidywanie, tę samą konwencję jednostek, zestaw wejściowy i dwie z góry wskazane skale. Porównać rozrzut dla warunku końcowego i styczności. Osobno oszacować błąd numeryczny.",
+      "baseline": "Odtworzyć przypadek odniesienia SEED i policzyć go niezależnie drugą metodą. Dwa wywołania tego samego silnika nie stanowią niezależnego potwierdzenia.",
+      "reject": "Po zaliczeniu kontroli numerycznej wystarczy jedna dopuszczona zmiana skali przesuwająca przewidywanie poza zamrożoną tolerancję, aby odrzucić jego niezmienniczość w tym zakresie.",
+      "reopen": "Wrócić do decyzji, jeżeli porównanie wymaga własnego protokołu dla co najmniej dwóch rodzin modeli i pozostaje pytanie wykraczające poza definicję SEED i ocenę O4.",
+      "sources": {
+        "SEED": "docs/foundation.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY": "docs/proposal-tangency.md",
+        "dessert": "CHARTER.md",
+        "AVED": "HYPOTHESIS.md",
+        "clickbytes": "physics/JUNCTION.md"
+      }
+    },
+    "PERSISTENCE": {
+      "decision": "compare",
+      "owner": "FORMULA-OF-LIFE",
+      "experiment": "X05",
+      "question": "Czy stan organizacji pozwala przewidzieć utrzymanie wybranej własności lepiej niż sam upływ czasu przy wymianie materiału?",
+      "rationale": "FORMULA-OF-LIFE opisuje bilans i podtrzymanie organizacji. X05 powinien najpierw sprawdzić wspólną miarę na odłożonych szeregach. Powielony plik danych ma jedno źródło.",
+      "test": "Wybrać mierzalną właściwość, horyzont i binarną definicję jej zachowania. Na istniejących danych lub symulacji odłożyć całe serie według pochodzenia i porównać wynik Briera dla prognozy utrzymania właściwości.",
+      "baseline": "Model zaniku zależny wyłącznie od czasu, dopasowany na tych samych seriach treningowych. Wiek materiału analizować osobno.",
+      "reject": "Odrzucić zakładaną poprawę, jeśli górna granica przedziału dla spadku błędu nie sięga ustalonego minimum. Wspólne źródło w treningu i teście wymaga nowego podziału.",
+      "reopen": "Rozważyć osobne repo, gdy tę samą definicję trwałości i test można zastosować w drugim niezależnym zbiorze poza modelem bilansowym FORMULA-OF-LIFE.",
+      "sources": {
+        "FORMULA-OF-LIFE": "HYPOTHESIS.md",
+        "origins-of-organization": "HYPOTHESIS.md",
+        "half-life-3": "README.md",
+        "fate-of-carbon": "HYPOTHESIS.md",
+        "clickbytes": "registry/experiment-readiness.json"
+      }
+    },
+    "PROVENANCE": {
+      "decision": "compare",
+      "owner": "LINKZ",
+      "experiment": "X09",
+      "question": "Czy różne odbiorniki potrafią odtworzyć znaczenie rekordu, jego założenia i źródła po przesłaniu go między narzędziami?",
+      "rationale": "Pilotaż potwierdza lokalny odczyt jednego rekordu MATTER. LINKZ utrzymuje wymianę, a research-boilerplate format. Test zgodności wielu odbiorników pozostaje otwarty.",
+      "test": "Zamrozić listę różnych rekordów i pól. Przesłać je przez docelowy mechanizm wymiany do dwóch niezależnych czytników. Powtórzyć cztery kontrole X09, w tym wykrywanie wspólnego źródła.",
+      "baseline": "Bezpośredni odczyt z przypiętych obiektów Git przez osobny czytnik bez badanego adaptera.",
+      "reject": "Jedna zmiana wymaganego pola, utrata wiązania lub niewykryta uszkodzona próbka obala pełną zgodność dla badanego zestawu. Brak transportu blokuje test.",
+      "reopen": "Rozważyć wydzielenie zestawu testów zgodności, gdy dwa niezależnie rozwijane odbiorniki potrzebują go poza cyklem wydań LINKZ.",
+      "sources": {
+        "MATTER": "claims/C-0003.md",
+        "LINKZ": "HYPOTHESIS.md",
+        "research-boilerplate": "tools/records.py",
+        "clickbytes": "physics/pilots/x09/result.json"
+      }
+    },
+    "INVARIANTS": {
+      "decision": "retain",
+      "owner": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "experiment": "X02",
+      "question": "Czy dwa niezależne opisy tej samej obserwowalnej wielkości dają wynik zgodny po dopuszczonej transformacji?",
+      "rationale": "Badanie niezmienników jest już zadaniem SPECIAL-THEORY-OF-OBJECTIVITY. time-matters dostarcza przypadku fizycznego, MATTER zapisuje kontekst. Tożsamość algebraiczna nie rozstrzyga trafności fizycznej.",
+      "test": "Wybrać jedną obserwowalną wielkość, transformację i dziedzinę. Porównać dwa wyprowadzenia oraz kontrolę z celowo błędną transformacją. Zapisać największe odchylenie.",
+      "baseline": "Niezależne wyprowadzenie w ustalonym układzie odniesienia bez użycia testowanej funkcji transformacji.",
+      "reject": "Przekroczenie wcześniej ustalonej tolerancji w dopuszczonym przypadku obala zgodność. Niewykryty błąd kontrolny unieważnia test.",
+      "reopen": "Wrócić do podziału, jeśli test obsłuży niezależne klasy transformacji spoza zakresu obecnej teorii i dwa projekty będą utrzymywać konkurencyjne wersje testu.",
+      "sources": {
+        "SPECIAL-THEORY-OF-OBJECTIVITY": "docs/theory.md",
+        "time-matters": "HYPOTHESIS.md",
+        "MATTER": "HYPOTHESIS.md",
+        "mass-confusion": "HYPOTHESIS.md",
+        "clickbytes": "registry/responsibilities.json"
+      }
+    },
+    "RESEARCH-COORDINATION": {
+      "decision": "retain",
+      "owner": "LINKZ",
+      "experiment": "X10",
+      "question": "Czy koordynacja obniża całkowity koszt uzyskania niezależnie zweryfikowanego wyniku bez pogorszenia jakości?",
+      "rationale": "H1 w LINKZ obejmuje już to porównanie. clickbytes może dostarczyć zadania i niezależną ocenę. Identyczność plików nie mierzy czasu zmarnowanego na powtórzenia.",
+      "test": "Rozlosować porównywalne zadania między pracę niezależną i koordynowaną przy tym samym budżecie. Przed startem oznaczyć celowe replikacje. Oceniający bez wiedzy o wariancie liczy poprawne wyniki i koszt wraz z koordynacją.",
+      "baseline": "Agenci bez koordynatora z takim samym modelem, dostępem do źródeł i budżetem. Osobno raportować próby bez poprawnego wyniku.",
+      "reject": "Odrzucić korzyść przy niedopuszczalnym spadku jakości lub gdy nawet górna granica oszczędności jest mniejsza od ustalonego minimum. Brak porównywalnych zadań blokuje wniosek.",
+      "reopen": "Wrócić do podziału, jeśli niezależna grupa porówna LINKZ z drugim koordynatorem i potrzebuje neutralnego zestawu zadań.",
+      "sources": {
+        "LINKZ": "HYPOTHESIS.md",
+        "clickbytes": "registry/integrations.json"
+      }
+    }
+  }
+}
