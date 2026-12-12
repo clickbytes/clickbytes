@@ -308,19 +308,23 @@ def opencode(prompt, models, accept, timeout=300):
     if not exe:
         raise RuntimeError("opencode is not on PATH")
     errors = []
+    env = clean_env()
+    if "OPENCODE_API_KEY" in os.environ:
+        env["OPENCODE_API_KEY"] = os.environ["OPENCODE_API_KEY"]
     empty = tempfile.mkdtemp(prefix="index-llm-")
     try:
         for model in ([models] if isinstance(models, str) else models):
             try:
-                r = run([exe, "run", "-m", model, prompt], cwd=empty, timeout=timeout)
+                r = run([exe, "run", "-m", model, prompt], cwd=empty, timeout=timeout, env=env)
             except subprocess.TimeoutExpired:
                 errors.append("%s: timed out" % model)
                 continue
             out = ANSI.sub("", text(r.stdout))
             try:
                 return accept(out)
-            except Exception as e:
-                errors.append("%s: %s" % (model, (ANSI.sub("", text(r.stderr)) or out).strip()[-160:] or e))
+            except Exception:
+                # The model's diagnostics and invalid responses may echo input or credentials.
+                errors.append("%s: invalid response (exit %d)" % (model, r.returncode))
     finally:
         shutil.rmtree(empty, ignore_errors=True)
     raise RuntimeError("no model answered; " + " | ".join(errors))

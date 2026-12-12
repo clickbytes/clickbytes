@@ -8,6 +8,7 @@ import os
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import compile as C  # noqa: E402
@@ -45,6 +46,39 @@ BROKEN = {
     "pipes, brackets and newlines": {"title": "a | b", "hypothesis": "x\n\n| y |",
                                      "claims": [{"id": "C|1", "title": "t | u\n] v", "status": "computed"}]},
 }
+
+
+class ModelEnvironment(unittest.TestCase):
+    def test_summary_and_highlights_filter_credentials_and_rejected_output(self):
+        fixture = {"PATH": "fixture-path", "GH_TOKEN": "fixture-gh", "PUSH_TOKEN": "fixture-push",
+                   "GITHUB_TOKEN": "fixture-github", "OTHER_API_KEY": "fixture-other",
+                   "OPENCODE_API_KEY": "fixture-model"}
+        p = project({"title": "Project", "claims": [{"id": "A", "title": "Claim"}]})
+        with (tempfile.TemporaryDirectory() as work,
+              patch.dict(os.environ, fixture, clear=True),
+              patch.object(C.shutil, "which", return_value="opencode"),
+              patch.object(C, "HIGHLIGHTS", os.path.join(work, "cache.json")),
+              patch.object(C, "log") as log, patch.object(C, "run") as run):
+            run.side_effect = [
+                C.subprocess.CompletedProcess([], 1, b"fixture-output", b"fixture-stderr"),
+                C.subprocess.CompletedProcess([], 0, b"fixture-output", b""),
+            ]
+            self.assertEqual(C.from_summary(work, {"name": "p", "url": URL}, CFG, True)["source"], "plain")
+            self.assertEqual(C.narrative([(1, p, p["claims"][0])], CFG, True), "")
+            self.assertEqual(run.call_count, 2)
+            for call in run.call_args_list:
+                self.assertEqual(call.kwargs["env"], {"PATH": "fixture-path", "OPENCODE_API_KEY": "fixture-model"})
+            self.assertEqual(log.call_count, 2)
+            self.assertNotIn("fixture-", str(log.call_args_list))
+
+    def test_optional_key_absent_and_model_fallback(self):
+        with (patch.dict(os.environ, {"PATH": "fixture-path", "GH_TOKEN": "fixture-gh"}, clear=True),
+              patch.object(C.shutil, "which", return_value="opencode"), patch.object(C, "run") as run):
+            run.side_effect = [C.subprocess.CompletedProcess([], 0, b"invalid", b""),
+                               C.subprocess.CompletedProcess([], 0, b"42", b"")]
+            self.assertEqual(C.opencode("prompt", ["first", "second"], json.loads), 42)
+            for call in run.call_args_list:
+                self.assertEqual(call.kwargs["env"], {"PATH": "fixture-path"})
 
 
 class Normalise(unittest.TestCase):
