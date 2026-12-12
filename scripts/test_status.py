@@ -19,6 +19,10 @@ import compile as C  # noqa: E402
 
 
 class StatusTest(unittest.TestCase):
+    def setUp(self):
+        # Formatting tests need only the catalog, never real findings.
+        self.enterContext(patch.object(S, "finding", return_value=None))
+
     def test_every_repository_in_one_domain(self):
         names = [r["name"] for d in S.load_domains() for r in d["repos"]]
         self.assertEqual(len(names), len(set(names)))
@@ -176,6 +180,44 @@ class PartialStatusTest(unittest.TestCase):
             reports = S.read(readme) + S.read(page) + stdout.getvalue() + stderr.getvalue()
             for secret in ("hidden-body", "fixture-only", "secret-text"):
                 self.assertNotIn(secret, reports)
+
+
+class ReportPrivacyTest(unittest.TestCase):
+    def test_public_report_uses_only_permitted_cache(self):
+        names = ["Public", "UUL", "ASAP-SPACE-FINGERPRINTS"]
+        domain = {"id": "test", "title": "Test", "scope": "test", "repos": [
+            {"name": name, "path": "test/" + name, "role": "fixture"} for name in names]}
+        records = {n: {"hypothesis": f"hypothesis-{i}", "_index": {"pushed": f"209{i}-02-01"},
+                       "claims": [{}] * (170 + i), "open_questions": [{"title": f"question-{i}"}]}
+                   for i, n in enumerate(names)}
+        for offline in (False, True):
+            with self.subTest(offline=offline), contextlib.ExitStack() as stack:
+                outputs = {}
+                captured = io.StringIO()
+                stack.enter_context(contextlib.redirect_stdout(captured))
+                stack.enter_context(contextlib.redirect_stderr(captured))
+                stack.enter_context(patch.object(S, "load_domains", return_value=[domain]))
+                stack.enter_context(patch.object(S, "write", side_effect=outputs.__setitem__))
+                stack.enter_context(patch.object(S, "notes_of", return_value="keep-this-note"))
+                stack.enter_context(patch.object(S, "historical", return_value={"historical": True}))
+                stack.enter_context(patch.object(S.subprocess, "run", side_effect=AssertionError))
+                listing = stack.enter_context(patch.object(S, "public_repos", return_value=names[:1]))
+                live = stack.enter_context(patch.object(S, "live", return_value={"Public": {}}))
+                splice = stack.enter_context(patch.object(S, "splice_index"))
+                cache = stack.enter_context(patch.object(S, "finding", side_effect=records.get))
+                self.assertEqual(S.main(["--offline"] if offline else []), 0)
+                rendered = captured.getvalue() + "".join(outputs.values())
+                self.assertIn("keep-this-note", rendered)
+                if offline:
+                    listing.assert_not_called()
+                    live.assert_not_called()
+                    splice.assert_not_called()
+                for i, name in enumerate(names):
+                    markers = (f"hypothesis-{i}", f"209{i}-02-01", f"| {170+i} |", f"question-{i}")
+                    self.assertEqual([m in rendered for m in markers], [i == 0] * 4)
+                self.assertEqual({call.args[0] for call in cache.call_args_list}, {"Public"})
+                self.assertIn("| 170 | 0 |", outputs[S.OVERVIEW])
+                self.assertIn("2090-02-01", outputs[S.OVERVIEW])
 
 
 if __name__ == "__main__":

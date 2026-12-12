@@ -11,6 +11,7 @@ After changing pins, run refresh in a populated checkout and track the JSON.
 """
 import argparse
 import json
+import os
 import subprocess
 import tomllib
 from pathlib import Path
@@ -20,7 +21,8 @@ SNAPSHOT = ROOT / "registry" / "lab-links.json"
 
 
 def git(*args, cwd=ROOT):
-    return subprocess.check_output(["git", *args], cwd=cwd, text=True).strip()
+    env = dict(os.environ, GIT_OPTIONAL_LOCKS="0", GIT_NO_LAZY_FETCH="1", GIT_ALLOW_PROTOCOL="")
+    return subprocess.check_output(["git", *args], cwd=cwd, text=True, env=env).strip()
 
 
 def catalog():
@@ -57,13 +59,15 @@ def refresh(projects):
     SNAPSHOT.write_text(json.dumps(links, indent=2) + "\n", encoding="utf-8")
 
 
-def resolve(projects, links, edges, mode, target):
+def resolve(projects, links, edges, mode, target, allowed=None):
     names = {name.lower(): name for name in projects}
     selected = {name: mode for name, (domain, path, _) in projects.items()
                 if mode == "all" or (mode == "domain" and domain == target)
                 or (mode == "project" and target in (name.lower(), Path(path).name.lower()))}
     if not selected:
         raise ValueError(f"Unknown core {mode} '{target}'")
+    if allowed is not None:
+        selected = {name: why for name, why in selected.items() if name in allowed}
     pending = list(selected)
     outside = set()
     while pending:
@@ -79,7 +83,7 @@ def resolve(projects, links, edges, mode, target):
             canonical = names.get(dep.lower())
             if not canonical:
                 outside.add((name, dep))
-            elif canonical not in selected:
+            elif canonical not in selected and (allowed is None or canonical in allowed):
                 selected[canonical] = name
                 pending.append(canonical)
     return selected, sorted(outside)

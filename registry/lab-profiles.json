@@ -2,6 +2,38 @@
   "version": 1,
   "profiles": [
     {
+      "project": "ASAP",
+      "name": "manifest",
+      "revision": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+      "evidence": "tools/check-submodules.mjs",
+      "check": "node tools/check-submodules.mjs",
+      "modules": []
+    },
+    {
+      "project": "FRACTALS",
+      "name": "schedule",
+      "revision": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+      "evidence": "graph_task.py",
+      "check": "python graph_task.py --list-ready",
+      "modules": []
+    },
+    {
+      "project": "LINKZ",
+      "name": "docs",
+      "revision": "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+      "evidence": "tools/check_docs.py",
+      "check": "python tools/check_plan.py && python tools/check_docs.py",
+      "modules": []
+    },
+    {
+      "project": "SEED-G",
+      "name": "integrations",
+      "revision": "9abe0a040759998020603ea1e21ef4f871fb4132",
+      "evidence": "tools/check_integrations.py",
+      "check": "python tools/check_integrations.py",
+      "modules": []
+    },
+    {
       "project": "PRISM",
       "name": "graph",
       "revision": "0e1f9429df6359a77e59238c7598cd3512f067af",

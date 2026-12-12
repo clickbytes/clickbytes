@@ -23,6 +23,9 @@ import subprocess
 import sys
 import tomllib
 
+from lab_findings import compare_revision
+from lab_scope import allowed
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAINS = os.path.join(ROOT, "domains.json")
 CACHE = os.path.join(ROOT, "findings")
@@ -239,7 +242,20 @@ def dash(v):
     return "–" if v in (None, "") else str(v)
 
 
-def domain_page(dom, lv, rels=None):
+def revision_notice(f, pin):
+    state, observed, expected = compare_revision(f.get("_index"), pin)
+    if state == "mismatch":
+        return f"- **Revision mismatch.** Findings read at `{observed}`. Catalog pin `{expected}`."
+    if state == "legacy":
+        return "- *Legacy findings lack a recorded read revision.*"
+    if state == "unread":
+        return "- *No verified read revision.*"
+    if state == "unpinned":
+        return f"- Findings read at `{observed}`. No catalog pin available."
+    return ""
+
+
+def domain_page(dom, lv, rels=None, pins=None):
     url = "https://github.com/%s/" % OWNER
     out = ["# %s: status" % dom["title"], "", GENERATED, "", dom["scope"], "",
            "Back to [all domains](../STATUS.md).", "",
@@ -263,6 +279,9 @@ def domain_page(dom, lv, rels=None):
             out += ["- *Historical status only. Live data unavailable.*", ""]
             continue
         f = finding(r["name"]) or {}
+        notice = revision_notice(f, (pins or {}).get(r["name"]))
+        if notice:
+            out += [notice, ""]
         if f.get("hypothesis"):
             out += ["> " + cell(f["hypothesis"], 500).replace("\\|", "|"), ""]
         it = f.get("last_iteration")
@@ -299,8 +318,13 @@ def overview(domains, lv, unassigned):
         down = sum(pair[1] for pair in counts)
         prs = sum(lv[n]["prs"] for n in names) if all("prs" in lv.get(n, {}) for n in names) else None
         iss = sum(lv[n]["issues"] for n in names) if all("issues" in lv.get(n, {}) for n in names) else None
-        last = max([lv.get(n, {}).get("pushed") or ((finding(n) or {}).get("_index") or {}).get("pushed") or ""
-                    for n in names] or [""])
+        def pushed(name):
+            entry = lv.get(name, {})
+            if entry.get("historical") or entry.get("pushed"):
+                return entry.get("pushed") or ""
+            return ((finding(name) or {}).get("_index") or {}).get("pushed") or ""
+
+        last = max(map(pushed, names), default="")
         out.append("| [%s](%s/STATUS.md) | %d | %d | %d | %s | %s | %s |" % (
             dom["title"], dom["id"], len(names), up, down, dash(prs), dash(iss), dash(last)))
     out.append("")
@@ -378,24 +402,24 @@ def main(argv):
     if not offline and not pub:
         raise SystemExit("Cannot list public repositories: check gh credentials and connectivity")
     registry = os.path.join(ROOT, "registry", "public-scope.json")
-    scope = json.loads(read(registry)) if os.path.exists(registry) else {}
-    optional = set(scope.get("historical_when_unlisted", [])) - set(pub or [])
-    lv = {} if offline else live([n for n in names if n not in optional])
-    if not offline:
-        for dom in domains:
-            for repo in dom["repos"]:
-                name = repo["name"]
-                if name not in lv:
-                    sys.stderr.write("unlisted: retaining historical status and pin for %s\n" % name)
-                    lv[name] = historical(dom, name)
+    visible = allowed(names, json.loads(read(registry)), public_only=True)
+    links = os.path.join(ROOT, "registry", "lab-links.json")
+    pins = {k: v.get("pin") for k, v in json.loads(read(links)).items()} if os.path.exists(links) else {}
+    lv = {} if offline else live([n for n in names if n in visible])
+    for dom in domains:
+        for repo in dom["repos"]:
+            name = repo["name"]
+            if name not in visible or (not offline and name not in lv):
+                sys.stderr.write("unlisted: retaining historical status and pin for %s\n" % name)
+                lv[name] = historical(dom, name)
     unassigned = sorted(set(pub) - set(names) - {"clickbytes"}) if pub else []
     rels = relations()
     for dom in domains:
         path = os.path.join(ROOT, dom["id"], "STATUS.md")
         notes = notes_of(path, "*No notes yet.*")
-        write(path, domain_page(dom, lv, rels) + "\n## Notes\n\n" + NOTES_START + "\n" + notes + "\n" + NOTES_END + "\n")
+        write(path, domain_page(dom, lv, rels, pins) + "\n## Notes\n\n" + NOTES_START + "\n" + notes + "\n" + NOTES_END + "\n")
     write(OVERVIEW, overview(domains, lv, unassigned))
-    if lv:
+    if not offline:
         splice_index(index(domains, lv, rels))
     if "--gitmodules" in argv:
         gitmodules(domains)

@@ -28,6 +28,13 @@ jobs:
         run: python scripts/lab_cli.py audit
       - name: Initialize recovery fixture
         run: python scripts/lab_cli.py get SEED
+      - name: Replay child-free profiles
+        run: |
+          python scripts/lab_cli.py get ASAP --profile manifest
+          python scripts/lab_cli.py get FRACTALS --profile schedule
+          python scripts/lab_cli.py get LINKZ --profile docs
+          python scripts/lab_cli.py get SEED-G --profile integrations
+          python physics/dependencies/replay.py
       - name: Unit and recovery tests
         run: python -B -m unittest discover -s scripts -p "test_lab*.py"
       - name: Check minimal PRISM profiles and repeatability

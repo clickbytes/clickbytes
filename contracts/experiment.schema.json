@@ -19,5 +19,5 @@
     "source": {"$ref": "#/$defs/source"}
   },
   "additionalProperties": false,
-  "$defs": {"source": {"type": "object", "required": ["repository", "revision"], "properties": {"repository": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+$"}, "revision": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"}, "path": {"type": "string"}}, "additionalProperties": false}}
+  "$defs": {"source": {"type": "object", "required": ["repository", "revision"], "properties": {"repository": {"type": "string", "pattern": "^clickbytes/[A-Za-z0-9._-]+$"}, "revision": {"type": "string", "pattern": "^(?:[0-9a-f]{40}|[0-9a-f]{64})(?![\\s\\S])"}, "path": {"type": "string"}}, "additionalProperties": false}}
 }

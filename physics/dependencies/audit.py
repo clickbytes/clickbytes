@@ -193,9 +193,50 @@ def history():
             "cyclic_edges_by_commit": in_cycles(edges)}
 
 
+def consumer_rows(folder, name, pin, projects, record):
+    """Read one committed tree without relying on its current checkout revision."""
+    rows = []
+    aliases = {n.lower(): n for n in projects}
+    directory = folder.name
+    if not (folder / ".git").exists() or folder.resolve() != folder.absolute():
+        raise ValueError(f"Missing or redirected checkout {directory}")
+    tree = git(folder, "ls-tree", "-r", "-z", pin)
+    nested = links(tree)
+    files = {line.split("\t", 1)[1] for line in tree.split("\0") if line.startswith("100")}
+    def read(path):
+        return git(folder, "show", pin + ":" + path)
+    urls = module_config(read(".gitmodules") if ".gitmodules" in files else "", nested)
+    targets = {provider(url).lower() for url in urls.values()}
+    if record["pin"] != pin or {n.lower() for n in record["links"]} != targets:
+        raise ValueError(f"Refresh lab-links.json for {name}")
+    if not nested:
+        return []
+    reviewed = REVIEWED.get(name) == pin
+    file, declared = manifest(name, read) if reviewed else (None, {})
+    if file and set(declared) != set(nested):
+        raise ValueError(f"Mismatch between {name}/{file} and gitlinks")
+    for path, sha in sorted(nested.items()):
+        url = urls[path]
+        target = aliases.get(provider(url).lower(), provider(url))
+        if file:
+            expected, source = declared[path]
+            if expected != sha or source.removesuffix(".git").lower() != url.removesuffix(".git").lower():
+                raise ValueError(f"Mismatch in {name}/{file} at {path}")
+        parent = projects.get(target, (None, None))[1]
+        rule = RULES.get((name, target), RULES.get(name)) if reviewed else None
+        kind, scenario, src, line = rule or ("unknown", "review new revision", ".gitmodules", 1)
+        if src not in files:
+            raise ValueError(f"Missing evidence {name}/{src}")
+        rows.append(dict(consumer=name, consumer_pin=pin, path=path, provider=target,
+                         url=url, provider_pin=sha, parent_pin=parent,
+                         version="external" if not parent else "same" if parent == sha else "different",
+                         kind=kind, scenario=scenario, manifest=file, source=src, line=line,
+                         wave=next((k for k, members in WAVES.items() if name in members), "?")))
+    return rows
+
+
 def scan(excluded=frozenset()):
     projects = catalog()
-    aliases = {n.lower(): n for n in projects}
     snapshot = json.loads((ROOT / "registry/lab-links.json").read_bytes())
     if set(snapshot) != set(projects):
         raise ValueError("Core differs from lab-links.json")
@@ -205,41 +246,8 @@ def scan(excluded=frozenset()):
             if snapshot[name]["pin"] != pin or snapshot[name]["links"]:
                 raise ValueError(f"Excluded consumer {name} has a stale pin or dependency edges requiring review")
             continue
-        folder = ROOT / directory
-        if not (folder / ".git").exists() or folder.resolve() != (ROOT.resolve() / directory):
-            raise ValueError(f"Missing or redirected checkout {directory}")
-        tree = git(folder, "ls-tree", "-r", "-z", pin)
-        nested = links(tree)
-        files = {line.split("\t", 1)[1] for line in tree.split("\0") if line.startswith("100")}
-        def read(path):
-            return git(folder, "show", pin + ":" + path)
-        urls = module_config(read(".gitmodules") if ".gitmodules" in files else "", nested)
-        targets = {provider(url).lower() for url in urls.values()}
-        if snapshot[name]["pin"] != pin or {n.lower() for n in snapshot[name]["links"]} != targets:
-            raise ValueError(f"Refresh lab-links.json for {name}")
-        if not nested:
-            continue
-        reviewed = REVIEWED.get(name) == pin
-        file, declared = manifest(name, read) if reviewed else (None, {})
-        if file and set(declared) != set(nested):
-            raise ValueError(f"Mismatch between {name}/{file} and gitlinks")
-        for path, sha in sorted(nested.items()):
-            url = urls[path]
-            target = aliases.get(provider(url).lower(), provider(url))
-            if file:
-                expected, source = declared[path]
-                if expected != sha or source.removesuffix(".git").lower() != url.removesuffix(".git").lower():
-                    raise ValueError(f"Mismatch in {name}/{file} at {path}")
-            parent = projects.get(target, (None, None))[1]
-            rule = RULES.get((name, target), RULES.get(name)) if reviewed else None
-            kind, scenario, src, line = rule or ("unknown", "review new revision", ".gitmodules", 1)
-            if src not in files:
-                raise ValueError(f"Missing evidence {name}/{src}")
-            rows.append(dict(consumer=name, consumer_pin=pin, path=path, provider=target,
-                             url=url, provider_pin=sha, parent_pin=parent,
-                             version="external" if not parent else "same" if parent == sha else "different",
-                             kind=kind, scenario=scenario, manifest=file, source=src, line=line,
-                             wave=next((k for k, members in WAVES.items() if name in members), "?")))
+        check_path(directory)
+        rows.extend(consumer_rows(ROOT / directory, name, pin, projects, snapshot[name]))
     edges = [(e["consumer"], e["provider"]) for e in rows]
     return {"schema": 1, "checked_projects": len(set(projects) - excluded), "edges": rows,
             "counts": {key: dict(Counter(e[key] for e in rows)) for key in ("version", "kind", "wave")},

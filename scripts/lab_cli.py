@@ -11,6 +11,10 @@ import detect_overlap
 import lab_fetch as fetch
 import lab_profiles
 import lab_review
+import lab_scope
+from lab_findings import compare_revision
+from lab_snapshot import audit_trees, validate_snapshot
+from lab_update_guard import nested_conflicts
 
 ROOT = fetch.ROOT
 
@@ -32,35 +36,39 @@ def identical_files(chosen):
     print(f"{count} identical file groups across {len(revisions)}/{len(chosen)} available pins.")
 
 
-def public_selection(chosen):
-    """Apply the registry's conservative public checkout policy to core projects only."""
+def public_projects(projects):
     scope = json.loads((ROOT / "registry/public-scope.json").read_bytes())
-    excluded = set(scope["historical_when_unlisted"]).intersection(chosen)
-    if excluded:
-        print("Public checkout excludes core:", ", ".join(sorted(excluded)))
-    selected = {name: why for name, why in chosen.items() if name not in excluded}
-    if not selected:
-        raise ValueError("No matching projects in the public checkout scope")
-    return selected
+    return lab_scope.allowed(projects, scope, public_only=True)
 
 
-def select(projects, target):
+def select(projects, target, public_only=False):
     key = target.lower()
     domains = {d for d, _, _ in projects.values()}
     mode = "all" if key == "all" else "domain" if key in domains else "project"
     links = json.loads(fetch.SNAPSHOT.read_bytes())
     edges = tomllib.loads((ROOT / "relations.toml").read_text(encoding="utf-8"))["edge"]
-    chosen, outside = fetch.resolve(projects, links, edges, mode, key)
+    allowed = public_projects(projects) if public_only else None
+    chosen, outside = fetch.resolve(projects, links, edges, mode, key, allowed=allowed)
+    if not chosen:
+        raise ValueError("No matching projects in the public checkout scope")
+    if public_only and mode == "all" and set(projects) - allowed:
+        print("Public checkout excludes core:", ", ".join(sorted(set(projects) - allowed)))
     for source, dep in outside:
         print(f"Outside core, skipped: {source} -> {dep}", file=sys.stderr)
     return chosen, links, edges
 
 
 def inspect(folder, pin):
+    if (folder.resolve() != folder.absolute() or folder.is_symlink()
+            or (folder / ".git").resolve() != folder.absolute() / ".git"):
+        return "redirected", "-"
+    if folder.exists() and not folder.is_dir():
+        return "occupied", "-"
     if not (folder / ".git").exists():
         return ("occupied" if folder.exists() and any(folder.iterdir()) else "missing"), "-"
     head = fetch.git("rev-parse", "HEAD", cwd=folder)
-    if fetch.git("status", "--porcelain", "--untracked-files=normal", cwd=folder):
+    if fetch.git("-c", "core.fsmonitor=false", "status", "--porcelain",
+                 "--ignore-submodules=none", "--untracked-files=normal", cwd=folder):
         return "dirty", head
     if head == pin:
         return "ready", head
@@ -78,10 +86,18 @@ def sync_one(folder, head, pin):
     if check.returncode == 1:
         return "diverged"
     check.check_returncode()
+    conflicts = nested_conflicts(folder, head, pin, inspect)
+    if conflicts:
+        print("Preserving nested work:", "; ".join(conflicts), file=sys.stderr)
+        return "conflict"
     if inspect(folder, pin) != ("detached", head):
         return "changed"
     run("checkout", "--no-recurse-submodules", "--no-overwrite-ignore",
         "--detach", pin).check_returncode()
+    if (inspect(folder, pin) != ("ready", pin)
+            or fetch.git("rev-parse", "--abbrev-ref", "HEAD", cwd=folder) != "HEAD"):
+        print(f"{folder}: HEAD or worktree changed during update", file=sys.stderr)
+        return "changed"
     return "updated"
 
 
@@ -153,6 +169,8 @@ def research(projects, domain):
     names = {name for name, (d, _, _) in projects.items() if d == domain}
     if not names:
         raise ValueError(f"Unknown domain {domain}")
+    allowed = public_projects(projects)
+    names &= allowed
     print(f"# {domain} | cached findings")
     queue = ROOT / domain / "QUEUE.md"
     if queue.exists():
@@ -160,27 +178,58 @@ def research(projects, domain):
     for name in sorted(names):
         path = ROOT / "findings" / (name + ".json")
         if not path.exists():
-            print(f"{name}: no findings snapshot")
+            print(f"{name}: no findings snapshot | no-data | catalog={projects[name][2] or '-'}")
             continue
         data = json.loads(path.read_bytes())
+        revision = compare_revision(data.get("_index"), projects[name][2])
         questions = data.get("open_questions") or []
         print(f"{name} ({data.get('version') or 'unversioned'}) | {len(questions)} open")
+        print(f"  {revision.state} | observed={revision.observed or '-'} | catalog={revision.expected or '-'}")
         for q in questions:
             print(f"  {q.get('id', '?')} {q.get('title', '')}")
     print("Cross-project experiments:")
     for experiment, state in experiment_rows():
-        if names.intersection(experiment["repositories"]):
+        if names.intersection(experiment["repositories"]) and set(experiment["repositories"]) <= allowed:
             print(experiment["id"], state["state"], ", ".join(experiment["repositories"]), experiment["question"])
             print("  Next:", state["next"])
             if "evidence" in state:
                 print("  Evidence:", state["evidence"])
 
 
-def get_profile(projects, target, scope, dry):
+def profile_spec(projects, target, scope):
     profiles = lab_profiles.load(projects)
     spec = profiles.get((target.lower(), scope))
     if not spec:
         raise ValueError(f"No {scope} profile for {target}. See lab profiles.")
+    return spec
+
+
+def profile_status(projects, spec):
+    folder = ROOT / projects[spec["project"]][1]
+    rows = lab_profiles.inspect_profile(folder, spec, inspect)
+    print(f"{spec['project']} / {spec['name']} | {folder}")
+    for path, pin, state, head in rows:
+        print(f"  {path}: {state} | required={pin} HEAD={head}")
+    ready = all(state == "ready" for _, _, state, _ in rows)
+    print("Git inputs:", "ready" if ready else "not ready")
+    print("Scenario check not run:", spec["check"])
+    return 0 if ready else 2
+
+
+def profile_graph(projects, spec):
+    name = spec["project"]
+    print("flowchart LR")
+    print("  %% Solid edges require Git inputs. Citations and research relations are omitted.")
+    print(f'  p0["{name} · {projects[name][1]} @ {spec["revision"][:12]}"]')
+    for index, dep in enumerate(spec["modules"], 1):
+        print(f'  p{index}["{dep["provider"]} · {dep["path"]} @ {dep["revision"][:12]}"]')
+        print(f'  p0 -->|requires| p{index}')
+    for index, sha in enumerate(spec.get("history", []), 1):
+        print(f'  p0 -->|requires history| h{index}["{name} @ {sha[:12]}"]')
+
+
+def get_profile(projects, target, scope, dry):
+    spec = profile_spec(projects, target, scope)
     name = spec["project"]
     _, path, pin = projects[name]
     project = ROOT / path
@@ -221,14 +270,16 @@ def main(argv=None):
             sub.add_argument("target")
             sub.add_argument("--public-only", action="store_true",
                              help="Exclude core entries marked historical_when_unlisted (context only)")
-            sub.add_argument("--profile", default="context",
-                             help="Full context (default) or scenario from lab profiles")
         else:
             sub.add_argument("target", nargs="?", default="all")
+        if name in {"get", "status", "graph"}:
+            sub.add_argument("--profile", default="context",
+                             help="Full context (default) or scenario from lab profiles")
         if name in {"get", "update"}:
             sub.add_argument("--dry-run", action="store_true")
     commands.add_parser("profiles", help="List declared scenarios and their checks")
-    commands.add_parser("audit", help="Check registry, gitlinks, pins and mandatory cycles")
+    audit = commands.add_parser("audit", help="Check registry, gitlinks, pins and mandatory cycles")
+    audit.add_argument("--public-only", action="store_true", help="Skip restricted checkout trees")
     commands.add_parser("research", help="Show domain questions and experiments").add_argument("domain")
     review = commands.add_parser("review", help="Review shared research proposals and their sources")
     review.add_argument("candidate", nargs="?", help="Show one decision card, e.g. PROVENANCE")
@@ -245,25 +296,34 @@ def main(argv=None):
         if args.public_only:
             parser.error("--public-only requires the context profile")
         return get_profile(projects, args.target, args.profile, args.dry_run)
+    if args.action in {"status", "graph"} and args.profile != "context":
+        spec = profile_spec(projects, args.target, args.profile)
+        if args.action == "status":
+            return profile_status(projects, spec)
+        return profile_graph(projects, spec)
     if args.action == "research":
         return research(projects, args.domain.lower())
+    chosen, links, edges = select(projects, getattr(args, "target", "all"),
+                                  getattr(args, "public_only", False))
     if args.action == "audit":
-        check_dependencies.main()
-        print("Experiments:", dict(Counter(state["state"] for _, state in experiment_rows())))
-    chosen, links, edges = select(projects, getattr(args, "target", "all"))
-    if args.action == "get" and args.public_only:
-        chosen = public_selection(chosen)
-    if args.action == "audit":
-        if set(links) != set(projects):
-            raise ValueError("Unexpected snapshot entries. Refresh lab-links.json.")
-        print(f"Verified {len(chosen)} core pins.")
+        inventory = json.loads((ROOT / "physics/dependencies/inventory.json").read_bytes())
+        grouped = validate_snapshot(projects, links, inventory)
+        counts = audit_trees(ROOT, projects, links, grouped, chosen)
         profiles = lab_profiles.load(projects)
         verified = 0
         for spec in profiles.values():
+            if spec["project"] not in chosen:
+                continue
             project = ROOT / projects[spec["project"]][1]
             if (project / ".git").exists():
                 lab_profiles.verify_tree(project, spec)
                 verified += 1
+        states = Counter(state["state"] for _, state in experiment_rows())
+        check_dependencies.main()
+        print("Experiments:", dict(states))
+        print(f"Verified snapshot metadata: {len(projects)} core pins, {len(inventory['edges'])} gitlinks.")
+        print(f"Git trees: {counts['checked']} checked, {counts['absent']} absent (pending), "
+              f"{counts['excluded']} excluded.")
         print(f"{len(profiles)} profile declarations, {verified} locally verified against Git trees.")
     elif args.action == "graph":
         graph(projects, chosen, links, edges)
