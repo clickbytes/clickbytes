@@ -1,10 +1,21 @@
 """Default tests are offline. Run the separate replay.py for source executions."""
 import unittest
+from unittest.mock import patch
 
 import audit
 
 
 class AuditTests(unittest.TestCase):
+    def test_public_scan_excludes_only_verified_leaf_metadata(self):
+        fixture = {"UUL": ("systems/UUL", "a" * 40)}
+        with patch.object(audit, "catalog", return_value=fixture), patch.object(
+                audit.json, "loads", return_value={"UUL": {"pin": "a" * 40, "links": []}}) as snapshot:
+            self.assertEqual(audit.scan({"UUL"})["checked_projects"], 0)
+            for record in ({"pin": "b" * 40, "links": []}, {"pin": "a" * 40, "links": ["SEED"]}):
+                snapshot.return_value = {"UUL": record}
+                with self.assertRaisesRegex(ValueError, "Excluded consumer"):
+                    audit.scan({"UUL"})
+
     def test_tree_and_index(self):
         sha = "a" * 40
         expected = {"related/a": sha}

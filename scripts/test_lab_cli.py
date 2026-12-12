@@ -47,6 +47,21 @@ class LabCommands(unittest.TestCase):
                     self.assertEqual(cli.workspace(projects, {"A": "all"}, "update", False), 2)
             sync.assert_not_called()
 
+    def test_public_checkout_keeps_local_default_and_separate_extension(self):
+        projects = cli.fetch.catalog()
+        with patch.object(cli, "workspace", return_value=0) as workspace:
+            self.run_lab("get", "all")
+            full = workspace.call_args.args[1]
+            output = self.run_lab("get", "all", "--public-only")
+            public = workspace.call_args.args[1]
+        self.assertIn("Public checkout excludes core: UUL", output)
+        self.assertNotIn("ASAP-SPACE-FINGERPRINTS", full)
+        self.assertIn("UUL", full)
+        self.assertEqual(set(full), set(projects))
+        self.assertEqual(set(public), set(full) - {"UUL"})
+        with self.assertRaisesRegex(ValueError, "No matching projects"):
+            self.run_lab("get", "UUL", "--public-only")
+
     def test_update_rejects_rewind(self):
         with patch.object(cli.subprocess, "run", side_effect=[
                 cli.subprocess.CompletedProcess([], 0), cli.subprocess.CompletedProcess([], 1)

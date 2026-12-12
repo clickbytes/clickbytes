@@ -32,6 +32,18 @@ def identical_files(chosen):
     print(f"{count} identical file groups across {len(revisions)}/{len(chosen)} available pins.")
 
 
+def public_selection(chosen):
+    """Apply the registry's conservative public checkout policy to core projects only."""
+    scope = json.loads((ROOT / "registry/public-scope.json").read_bytes())
+    excluded = set(scope["historical_when_unlisted"]).intersection(chosen)
+    if excluded:
+        print("Public checkout excludes core:", ", ".join(sorted(excluded)))
+    selected = {name: why for name, why in chosen.items() if name not in excluded}
+    if not selected:
+        raise ValueError("No matching projects in the public checkout scope")
+    return selected
+
+
 def select(projects, target):
     key = target.lower()
     domains = {d for d, _, _ in projects.values()}
@@ -207,6 +219,8 @@ def main(argv=None):
         sub = commands.add_parser(name, help=help_text)
         if name == "get":
             sub.add_argument("target")
+            sub.add_argument("--public-only", action="store_true",
+                             help="Exclude core entries marked historical_when_unlisted (context only)")
             sub.add_argument("--profile", default="context",
                              help="Full context (default) or scenario from lab profiles")
         else:
@@ -228,6 +242,8 @@ def main(argv=None):
             print(f"lab get {spec['project']} --profile {spec['name']}  |  {spec['check']}")
         return
     if args.action == "get" and args.profile != "context":
+        if args.public_only:
+            parser.error("--public-only requires the context profile")
         return get_profile(projects, args.target, args.profile, args.dry_run)
     if args.action == "research":
         return research(projects, args.domain.lower())
@@ -235,6 +251,8 @@ def main(argv=None):
         check_dependencies.main()
         print("Experiments:", dict(Counter(state["state"] for _, state in experiment_rows())))
     chosen, links, edges = select(projects, getattr(args, "target", "all"))
+    if args.action == "get" and args.public_only:
+        chosen = public_selection(chosen)
     if args.action == "audit":
         if set(links) != set(projects):
             raise ValueError("Unexpected snapshot entries. Refresh lab-links.json.")

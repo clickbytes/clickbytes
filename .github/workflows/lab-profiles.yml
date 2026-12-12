@@ -75,11 +75,11 @@ jobs:
         with:
           python-version: '3.14'
       - run: |
-          python scripts/lab_cli.py get physics
-          python scripts/lab_cli.py get all
-          python scripts/lab_cli.py get all
+          python scripts/lab_cli.py get physics --public-only
+          python scripts/lab_cli.py get all --public-only
+          python scripts/lab_cli.py get all --public-only
           python scripts/lab_cli.py audit
-          python physics/dependencies/audit.py --check
+          python physics/dependencies/audit.py --check --public-only
           python -m unittest discover -s physics/dependencies
           python physics/dependencies/replay.py
           python -m pip install numpy==2.5.4 jsonschema
