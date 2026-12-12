@@ -1,5 +1,7 @@
 # clickbytes Labs · raport wdrożenia z 12 grudnia 2026
 
+[Current English profile guide](../lab/PROFILE-GUIDE.md)
+
 Stan źródeł rodzica `f102215888f3ec8e2939b34ae440862398f358e3`. CLI,
 deklaracje i wyniki powstały lokalnie. Podczas testów w czystych klonach
 kopiowano lokalną wersję narzędzi do katalogu tymczasowego. Repozytoria

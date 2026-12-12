@@ -28,6 +28,8 @@ import subprocess
 import sys
 import tempfile
 
+from lab_scope import allowed
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "index.json")
 CACHE = os.path.join(ROOT, "findings")
@@ -81,7 +83,7 @@ def write(path, content):
 # --- which projects -------------------------------------------------------------------------------------------
 
 def projects(cfg, only):
-    visibility = [] if cfg.get("include_private", False) else ["--visibility", "public"]
+    visibility = [] if cfg.get("include_private") is True else ["--visibility", "public"]
     r = run(["gh", "repo", "list", cfg["owner"], "--limit", "500", *visibility, "--json",
              "name,description,url,isArchived,isFork,isPrivate,pushedAt,isEmpty"])
     if r.returncode != 0:
@@ -91,7 +93,7 @@ def projects(cfg, only):
     for p in json.loads(text(r.stdout)):
         if p["name"] in skip or p["isArchived"] or p["isFork"]:
             continue
-        if p["isPrivate"] and not cfg.get("include_private", False):
+        if p["isPrivate"] and cfg.get("include_private") is not True:
             continue
         if only and p["name"] not in only:
             continue
@@ -246,6 +248,8 @@ def load_cache(path):
             return None
     except Exception:
         return None
+    if os.path.basename(path).casefold() != (s_(meta["name"]) + ".json").casefold():
+        return None
     out = normalise(d, s_(meta["name"]), s_(meta["url"]))
     out["_index"] = {"sha": s_(meta.get("sha")), "generator": meta.get("generator"), "name": s_(meta["name"]),
                      "url": s_(meta["url"]), "description": s_(meta.get("description")),
@@ -259,6 +263,10 @@ def load_cache(path):
 def from_records(work):
     """Strategies 1 and 2: the project's own findings.py, then the vendored one in a boilerplate-shaped project.
     The code is the project's, so it runs without this job's credentials."""
+    if __package__:
+        from .findings_contract import validate_export
+    else:
+        from findings_contract import validate_export
     tries = []
     own = os.path.join(work, "tools", "findings.py")
     if os.path.isfile(own):
@@ -275,15 +283,12 @@ def from_records(work):
             log("  findings.py (%s) timed out" % source)
             continue
         if r.returncode != 0:
-            log("  findings.py failed (%s): %s" % (source, text(r.stderr).strip()[-400:]))
+            log("  findings.py failed (%s)" % source)
             continue
         try:
-            data = json.loads(text(r.stdout))
-        except ValueError as e:
-            log("  findings.py (%s) printed no JSON: %s" % (source, e))
-            continue
-        if not isinstance(data, dict) or not str(data.get("schema", "")).startswith("clickbytes-findings/"):
-            log("  findings.py (%s) printed another shape" % source)
+            data = validate_export(json.loads(text(r.stdout)))
+        except (ValueError, RecursionError):
+            log("  findings.py (%s) returned an invalid export" % source)
             continue
         data["source"] = source
         return data
@@ -404,7 +409,7 @@ def from_summary(work, p, cfg, use_llm):
             "{{description}}", p.get("description") or "").replace("{{files}}", context(work))
         got = opencode(prompt, cfg["model"], take_summary)
     except Exception as e:  # the index is compiled anyway; the entry says how it was made
-        log("  summary failed: %s" % str(e)[:600])
+        log("  summary failed: %s" % type(e).__name__)
         base["source"] = "plain"
         return base
     base["title"] = got.get("title") or base["title"]
@@ -532,9 +537,10 @@ def narrative(top, cfg, use_llm):
     except Exception:
         pass
     links = {f["link"] for f in facts}
-    # What was written last time and still cites a finding in the table. It stands in when no model may be
-    # called or none answers; the cache keeps its key, so the next run with a model asks again.
-    standing_in = "\n".join(line for line in previous.split("\n") if any(l in line for l in links))
+    # A stale bullet may combine a current citation with an excluded project's summary.
+    standing_in = ""
+    if cfg.get("include_private") is True:
+        standing_in = "\n".join(line for line in previous.split("\n") if any(l in line for l in links))
     if not use_llm:
         return standing_in
     prompt = read(os.path.join(PROMPTS, "highlights.md")).replace("{{facts}}", json.dumps(facts, indent=1,
@@ -553,7 +559,7 @@ def narrative(top, cfg, use_llm):
     try:
         kept = opencode(prompt, cfg["model"], take)
     except Exception as e:
-        log("highlights failed: %s" % str(e)[:600])
+        log("highlights failed: %s" % type(e).__name__)
         return standing_in
     if kept:
         write(HIGHLIGHTS, json.dumps({"key": key, "text": kept}, indent=2, ensure_ascii=False) + "\n")
@@ -661,7 +667,10 @@ def main(argv):
     force, use_llm = "--force" in argv, "--no-llm" not in argv
     only = [argv[i + 1] for i, a in enumerate(argv) if a == "--only" and i + 1 < len(argv)]
     data, failed = [], []
+    scope = json.loads(read(os.path.join(ROOT, "registry", "public-scope.json")))
     listed = projects(cfg, [])
+    visible = allowed([p["name"] for p in listed], scope, public_only=cfg.get("include_private") is not True)
+    listed = [p for p in listed if p["name"] in visible]
     for p in listed:
         cached = load_cache(os.path.join(CACHE, p["name"] + ".json"))
         if only and p["name"] not in only and cached:
@@ -671,7 +680,7 @@ def main(argv):
         try:
             data.append(read_project(p, cfg, force, use_llm))
         except Exception as e:  # one broken project does not stop the index, and does not leave it
-            log("  FAILED: %s" % str(e)[:600])
+            log("  FAILED: %s" % type(e).__name__)
             failed.append(p["name"])
             data.append(cached or unread(p))
     # A cache file of a repository that is gone, archived or excluded is removed: findings/ holds what is shown.
@@ -697,7 +706,7 @@ def main(argv):
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
             f.write("failed=%s\n" % " ".join(failed))
-    return 0
+    return 1 if failed and "--require-complete" in argv else 0
 
 
 if __name__ == "__main__":

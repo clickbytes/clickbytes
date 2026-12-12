@@ -6,7 +6,7 @@
 # What keeps the page right:
 #   - scripts/test_compile.py runs first: a broken compiler writes nothing;
 #   - a project's code runs without this job's credentials, and whatever it prints is normalised;
-#   - a project that cannot be read is shown from its cache, never dropped, and the run ends red after the commit;
+#   - a failed project read stops publication before the generated files are committed;
 #   - the README is verified before it is written (one pair of markers, every project present, whole table rows);
 #   - a push that loses a race is rebuilt on the new main from the cache and pushed again.
 #
@@ -32,7 +32,7 @@ on:
   pull_request:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: compile-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
@@ -52,48 +52,66 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: The compiler's own tests
-        run: python -m unittest scripts/test_compile.py
+      - name: Verify the publication inputs
+        run: |
+          python -m pip install jsonschema==4.25.1
+          python -B -m unittest discover -s scripts -p 'test_compile*.py'
+          python -B -m unittest discover -s scripts -p 'test_status*.py'
+          python -B -m unittest discover -s scripts -p 'test_findings*.py'
+          python -B -m unittest discover -s scripts -p 'test_contract*.py'
+          python -B -m unittest discover -s scripts -p 'test_export_import.py'
+          python -B -m unittest discover -s scripts -p 'test_claim_status.py'
+          python -B -m unittest discover -s scripts -p 'test_source_record.py'
 
-      - name: The status script's own tests
-        run: python -m unittest scripts/test_status.py
+  publish:
+    needs: compile
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies for retry checks
+        run: python -m pip install jsonschema==4.25.1
 
       - uses: actions/setup-node@v4
-        if: github.event_name != 'pull_request'
         with:
           node-version: "22"
 
       # Without opencode the page is still compiled; summaries keep their last version.
       - name: opencode
-        if: github.event_name != 'pull_request'
         continue-on-error: true
         run: npm install -g opencode-ai
 
       - name: Compile
         id: compile
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           FORCE: ${{ inputs.force && '--force' || '' }}
-        run: python scripts/compile.py $FORCE
+        run: python scripts/compile.py --require-complete $FORCE
 
       # The status of every domain, and the submodules pinned at each project's default branch.
       - name: Status of the domains
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
         run: python scripts/status.py --pin
 
       - name: Commit what changed
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
           PUSH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "clickbytes-index"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # Keep PUSH_TOKEN out of Git config. GH_TOKEN may still use the job token.
+          export -n PUSH_TOKEN
           keep="$RUNNER_TEMP/generated"
           for attempt in 1 2 3; do
             git add -A README.md findings
@@ -113,7 +131,7 @@ jobs:
             else
               git commit -m "Compile the findings of the projects"
             fi
-            if git push origin HEAD:main; then
+            if GH_TOKEN="$PUSH_TOKEN" git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main; then
               exit 0
             fi
             # main moved under this run. What was read is kept, and the page is built again on the new main:
@@ -125,15 +143,15 @@ jobs:
             git reset --hard origin/main
             rm -rf findings && cp -r "$keep/findings" findings
             [ -f "$keep/highlights.cache.json" ] && cp "$keep/highlights.cache.json" .
-            python -m unittest scripts/test_compile.py
-            python scripts/compile.py --no-llm
+            python -B -m unittest discover -s scripts -p 'test_compile*.py'
+            python -B -m unittest discover -s scripts -p 'test_status*.py'
+            python -B -m unittest discover -s scripts -p 'test_findings*.py'
+            python -B -m unittest discover -s scripts -p 'test_contract*.py'
+            python -B -m unittest discover -s scripts -p 'test_export_import.py'
+            python -B -m unittest discover -s scripts -p 'test_claim_status.py'
+            python -B -m unittest discover -s scripts -p 'test_source_record.py'
+            python scripts/compile.py --no-llm --require-complete
             python scripts/status.py --pin
           done
           echo "::error::could not push after three attempts"
-          exit 1
-
-      - name: Every project was read
-        if: github.event_name != 'pull_request' && steps.compile.outputs.failed != ''
-        run: |
-          echo "::error::could not be read on this run: ${{ steps.compile.outputs.failed }}. They are shown from the cache."
           exit 1

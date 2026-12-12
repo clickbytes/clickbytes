@@ -16,7 +16,8 @@ class Recovery(unittest.TestCase):
         if not (source / ".git").exists():
             self.skipTest("Initialize SEED for the checkout test")
         with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
+            # Windows runners may expose TEMP through an 8.3 path alias.
+            root = Path(tmp).resolve()
             work = root / path
             work.parent.mkdir()
             subprocess.run(["git", "clone", "-q", "--no-checkout", "--shared",

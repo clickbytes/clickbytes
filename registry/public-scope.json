@@ -4,6 +4,8 @@
   "core_repository_count": 47,
   "registered_repository_count": 48,
   "registered_submodule_count": 47,
+  "all_project_count": 46,
+  "public_all_project_count": 45,
   "core_repositories": [
     "ASAP",
     "AVED",
@@ -57,7 +59,7 @@
     {
       "repository": "ASAP-SPACE-FINGERPRINTS",
       "programme": "P03",
-      "reason": "Existing registered public submodule retained outside the supplied 47-repository core inventory."
+      "reason": "Restricted P03 extension retained outside the 47-repository core inventory. Both all selections exclude this extension."
     }
   ]
 }

@@ -17,7 +17,7 @@ what = "F1 and F2 together fix no mass: true for one resident only"
 owner = "ToO L11; dessert P9, P10"
 value = "two residents (a singlet and one seesaw neutrino) fix y_N, conditional on F2 at an end point"
 status = "current"
-stale = ['F1 and F2 (?:together )?predict no mass(?!.{0,80}one resident)']
+stale = ['(?<!if O4 is restated as tangency, ")F1 and F2 (?:together )?predict no mass(?!.{0,80}one resident)']
 
 [[fact]]
 id = "foundation-forms"

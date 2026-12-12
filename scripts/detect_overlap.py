@@ -9,6 +9,8 @@ from collections import Counter, defaultdict
 from itertools import combinations
 from pathlib import Path
 
+from lab_scope import restricted
+
 ROOT = Path(__file__).resolve().parent.parent
 STOP_WORDS = set("""
 a an and are as at be been being by can could did do does for from had has have how i in into is it its
@@ -25,16 +27,17 @@ def tokenize(text):
 
 
 def load_records(project_filter=None):
+    blocked = restricted(json.loads((ROOT / "registry/public-scope.json").read_bytes()))
     responsibilities = json.loads((ROOT / "registry" / "responsibilities.json").read_text(encoding="utf-8"))["responsibilities"]
     if project_filter is not None:
         responsibilities = [item for item in responsibilities if item["repository"] in project_filter]
     records = []
     coverage = set()
     for path in sorted((ROOT / "findings").glob("*.json")):
-        data = json.loads(path.read_text(encoding="utf-8"))
         repository = path.stem
-        if project_filter is not None and repository not in project_filter:
+        if repository.casefold() in blocked or (project_filter is not None and repository not in project_filter):
             continue
+        data = json.loads(path.read_text(encoding="utf-8"))
         coverage.add(repository)
         for question in data.get("open_questions") or []:
             title = question.get("title", "").strip()

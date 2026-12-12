@@ -14,7 +14,7 @@ def command(*args):
     result = subprocess.run(args, cwd=ROOT, capture_output=True, text=True)
     if result.returncode:
         raise RuntimeError(result.stderr.strip() or "command failed: " + " ".join(args))
-    return result.stdout.strip()
+    return result.stdout.rstrip("\r\n")
 
 
 def main():
@@ -35,11 +35,15 @@ def main():
     status_by_path = {}
     for line in status_text.splitlines():
         match = re.match(r"^([-+ U])([0-9a-f]{40,64})\s+(\S+)", line)
-        if match:
-            status_by_path[match.group(3)] = {"marker": match.group(1).strip() or "matched", "revision": match.group(2)}
+        if not match:
+            raise ValueError(f"Unrecognized submodule status: {line!r}")
+        status_by_path[match.group(3)] = {"marker": match.group(1).strip() or "matched", "revision": match.group(2)}
 
     projects = []
     for path, url in sorted(modules.items()):
+        folder = ROOT / path
+        if not (folder / ".git").exists() or Path(command("git", "-C", path, "rev-parse", "--show-toplevel")).resolve() != folder.resolve():
+            raise ValueError(f"Missing project checkout: {path}")
         head = command("git", "-C", path, "rev-parse", "--verify", "HEAD")
         branch = command("git", "-C", path, "branch", "--show-current")
         pin = pins[path]
@@ -50,7 +54,7 @@ def main():
             "checked_out_revision": head,
             "checked_out_branch": branch or "detached",
             "checkout_state": "matches_parent_pin" if head == pin else "advanced_worktree",
-            "submodule_status": status_by_path.get(path, {}).get("marker", "missing_status"),
+            "submodule_status": status_by_path[path]["marker"],
         })
 
     lock = {

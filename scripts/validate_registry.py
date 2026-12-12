@@ -70,12 +70,15 @@ def main():
     config = configparser.ConfigParser()
     config.read(ROOT / ".gitmodules", encoding="utf-8")
     module_paths = {config[section].get("path") for section in config.sections()}
+    names_by_path = {path: name for name, path in projects.items()}
+    if len(module_paths) != len(config.sections()) or len(names_by_path) != len(projects):
+        raise ValueError("duplicate registered submodule path")
     if module_paths != set(projects.values()):
         raise ValueError("domain paths and .gitmodules paths do not match")
     for section in config.sections():
         path = config[section]["path"]
         url = config[section].get("url", "")
-        if path not in module_paths or not url.startswith("https://github.com/clickbytes/"):
+        if url.removesuffix(".git").casefold() != ("https://github.com/clickbytes/" + names_by_path[path]).casefold():
             raise ValueError(f"unexpected submodule source for {config[section]['path']}")
     index = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--stage"], check=True, capture_output=True, text=True)
     gitlinks = {line.split("\t", 1)[1] for line in index.stdout.splitlines() if line.startswith("160000 ")}
@@ -90,6 +93,10 @@ def main():
     if len(markers) != len(module_paths) or any(marker in {"-", "U"} for marker in markers):
         raise ValueError("a registered submodule is uninitialized or conflicted")
     advanced_checkouts = markers.count("+")
+    if advanced_checkouts:
+        raise ValueError(f"{advanced_checkouts} project revisions differ from the parent pin")
+    if len({item["mechanism"].casefold() for item in ownership}) != len(ownership):
+        raise ValueError("duplicate mechanism assignment")
 
     for mechanism in ownership:
         if mechanism["owner"] not in projects:

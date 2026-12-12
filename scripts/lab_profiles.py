@@ -118,6 +118,44 @@ def verify_tree(folder, spec):
             raise ValueError(f"Lock mismatch for {path}")
 
 
+def inspect_profile(folder, spec, inspect):
+    """Return (input, pin, state, actual) rows. Never run the declared check."""
+    rows = []
+
+    def probe(path, pin, label):
+        if (path.resolve() != path.absolute() or path.is_symlink()
+                or (path / ".git").resolve() != path.absolute() / ".git"):
+            state, head = "redirected", "-"
+        else:
+            state, head = inspect(path, pin)
+        if head != "-" and head != pin:
+            state += " (wrong SHA)"
+        rows.append((label, pin, state, head))
+        return state
+
+    sha = spec["revision"]
+    state = probe(folder, sha, spec["project"])
+    available = state.split()[0] in {"ready", "dirty", "on-branch", "detached"}
+    for history in spec.get("history", []):
+        try:
+            if available:
+                fetch.git("merge-base", "--is-ancestor", history, sha, cwd=folder)
+            rows.append(("history", history, "ready" if available else "unavailable", "-"))
+        except subprocess.CalledProcessError:
+            rows.append(("history", history, "missing or unrelated history", "-"))
+    if available:
+        try:
+            verify_tree(folder, dict(spec, history=[]))
+        except (ValueError, KeyError, configparser.Error, subprocess.CalledProcessError) as error:
+            rows.append(("metadata", sha, f"invalid: {error}", "-"))
+    for dep in spec["modules"]:
+        if available:
+            probe(folder / safe_path(dep["path"]), dep["revision"], dep["path"])
+        else:
+            rows.append((dep["path"], dep["revision"], "unavailable", "-"))
+    return rows
+
+
 def materialize(folder, spec, inspect):
     verify_tree(folder, spec)
     missing = []

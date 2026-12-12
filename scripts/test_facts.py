@@ -20,6 +20,14 @@ class FactsFile(unittest.TestCase):
         ids = [f["id"] for f in self.facts]
         self.assertEqual(len(ids), len(set(ids)))
 
+    def test_scoped_foundation_claims(self):
+        fact = next(f for f in self.facts if f["id"] == "f1-f2-one-resident")
+        stale = re.compile(fact["stale"][0])
+        self.assertRegex("F1 and F2 together predict no mass.", stale)
+        self.assertNotRegex("F1 and F2 together predict no mass for this one resident.", stale)
+        self.assertNotRegex('if O4 is restated as tangency, "F1 and F2 predict no mass" holds for two residents', stale)
+        self.assertRegex("Tangency is under review. F1 and F2 predict no mass.", stale)
+
     def test_patterns_compile_and_match_the_old_value(self):
         by_id = {f["id"]: f for f in self.facts}
         for f in self.facts:
