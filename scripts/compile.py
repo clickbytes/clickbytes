@@ -706,7 +706,7 @@ def main(argv):
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
             f.write("failed=%s\n" % " ".join(failed))
-    return 0
+    return 1 if failed and "--require-complete" in argv else 0
 
 
 if __name__ == "__main__":

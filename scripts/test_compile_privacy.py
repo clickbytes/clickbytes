@@ -41,6 +41,7 @@ class CompilePrivacyTests(unittest.TestCase):
                 self.assertEqual(refresh.call_args.args[0]["name"], "Broken")
                 files = [os.path.basename(call.args[0]) for call in cache.call_args_list]
                 self.assertEqual("uUl.json" in files, private)
+                self.assertEqual(c.main(["--only", "Broken", "--no-llm", "--require-complete"]), 1)
             report = c.read(c.README) + str(logs.call_args_list)
             self.assertEqual("excluded-marker" in report, private)
             self.assertIn("outside-catalog-description", report)

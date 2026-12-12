@@ -6,7 +6,7 @@
 # What keeps the page right:
 #   - scripts/test_compile.py runs first: a broken compiler writes nothing;
 #   - a project's code runs without this job's credentials, and whatever it prints is normalised;
-#   - a project that cannot be read is shown from its cache, never dropped, and the run ends red after the commit;
+#   - a failed project read stops publication before the generated files are committed;
 #   - the README is verified before it is written (one pair of markers, every project present, whole table rows);
 #   - a push that loses a race is rebuilt on the new main from the cache and pushed again.
 #
@@ -81,7 +81,7 @@ jobs:
           GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           FORCE: ${{ inputs.force && '--force' || '' }}
-        run: python scripts/compile.py $FORCE
+        run: python scripts/compile.py --require-complete $FORCE
 
       # The status of every domain, and the submodules pinned at each project's default branch.
       - name: Status of the domains
@@ -137,14 +137,8 @@ jobs:
             python -B -m unittest discover -s scripts -p 'test_export_import.py'
             python -B -m unittest discover -s scripts -p 'test_claim_status.py'
             python -B -m unittest discover -s scripts -p 'test_source_record.py'
-            python scripts/compile.py --no-llm
+            python scripts/compile.py --no-llm --require-complete
             python scripts/status.py --pin
           done
           echo "::error::could not push after three attempts"
-          exit 1
-
-      - name: Every project was read
-        if: github.event_name != 'pull_request' && steps.compile.outputs.failed != ''
-        run: |
-          echo "::error::could not be read on this run: ${{ steps.compile.outputs.failed }}. They are shown from the cache."
           exit 1
