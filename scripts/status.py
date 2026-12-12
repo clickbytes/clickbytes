@@ -5,7 +5,7 @@
     python scripts/status.py               write <domain>/STATUS.md and STATUS.md (live data from gh)
     python scripts/status.py --offline     the same without gh: open PRs and issues are shown as "–"
     python scripts/status.py --gitmodules  also rewrite .gitmodules from domains.json
-    python scripts/status.py --pin         also pin every submodule at the head of its default branch
+    python scripts/status.py --pin         pin verified public heads, preserving profile-managed revisions
 
 What it reads:
 - domains.json: which repository is in which domain, and its folder in the workspace;
@@ -63,8 +63,12 @@ def finding(name):
     return json.loads(read(path)) if os.path.exists(path) else None
 
 
-def live(names):
-    """Open PRs, open issues and the default-branch head of each repository, in one query. {} without gh."""
+def valid_head(value):
+    return isinstance(value, str) and value != "0" * 40 and re.fullmatch(r"[a-f0-9]{40}", value)
+
+
+def live(names, optional=()):
+    """Keep good GraphQL aliases even when gh exits nonzero for an inaccessible extension."""
     parts = []
     for i, n in enumerate(names):
         parts.append('r%d: repository(owner: "%s", name: "%s") { name pushedAt isPrivate '
@@ -75,22 +79,90 @@ def live(names):
     try:
         r = subprocess.run(["gh", "api", "graphql", "-f", "query=" + q], capture_output=True, timeout=120)
     except (OSError, subprocess.TimeoutExpired):
-        return {}
-    if r.returncode != 0:
-        sys.stderr.write("gh api failed: %s\n" % r.stderr.decode("utf-8", "replace")[:300])
-        return {}
-    data = json.loads(r.stdout.decode("utf-8")).get("data") or {}
+        raise SystemExit("GitHub status unavailable: check gh installation and connectivity") from None
+    # Never echo gh diagnostics or GraphQL messages: they can contain credentials.
+    if r.returncode == 4 or b"HTTP 401" in r.stderr or b"GH_TOKEN" in r.stderr:
+        raise SystemExit("GitHub authentication unavailable: check gh credentials")
+    try:
+        response = json.loads(r.stdout)
+    except ValueError:
+        raise SystemExit("GitHub status failed: no usable GraphQL response") from None
+    if not isinstance(response, dict) or not isinstance(response.get("data"), dict):
+        raise SystemExit("GitHub status failed: no repository data")
+    data = response["data"]
+    errors = response.get("errors", [])
+    if not isinstance(errors, list) or (r.returncode and not errors):
+        raise SystemExit("GitHub status failed: unexpected GraphQL failure")
+    aliases = {"r%d" % i: n for i, n in enumerate(names)}
+    skipped = set()
+    for error in errors:
+        path = error.get("path") if isinstance(error, dict) else None
+        if not isinstance(path, list) or not path or not isinstance(path[0], str):
+            raise SystemExit("GitHub status failed: unscoped GraphQL error")
+        name = aliases.get(path[0])
+        if name not in optional or error.get("type") not in ("NOT_FOUND", "FORBIDDEN"):
+            raise SystemExit("GitHub status failed for public or unexpected repository: %s" %
+                             (name or "unknown alias"))
+        skipped.add(name)
     out = {}
-    for v in data.values():
-        if not v:
+    for alias, name in aliases.items():
+        v = data.get(alias)
+        if name in skipped or (name in optional and isinstance(v, dict) and v.get("isPrivate") is True):
             continue
-        ref = v.get("defaultBranchRef") or {}
-        tgt = ref.get("target") or {}
+        if (not isinstance(v, dict) or v.get("name") != name or v.get("isPrivate") is not False
+                or "modules" not in v or "defaultBranchRef" not in v or "pushedAt" not in v
+                or any(not isinstance(v.get(field), dict) or type(v[field].get("totalCount")) is not int
+                       for field in ("pullRequests", "issues"))):
+            raise SystemExit("GitHub status failed: invalid or missing public result for %s" % name)
+        ref = v.get("defaultBranchRef")
+        tgt = ref.get("target") if isinstance(ref, dict) else None
+        if v["defaultBranchRef"] is not None and (
+                not isinstance(tgt, dict) or not ref.get("name") or not valid_head(tgt.get("oid"))
+                or not tgt.get("committedDate")):
+            raise SystemExit("GitHub status failed: invalid default branch for %s" % name)
+        if v["modules"] is not None and (not isinstance(v["modules"], dict)
+                                         or not isinstance(v["modules"].get("text"), str)):
+            raise SystemExit("GitHub status failed: unreadable submodule list for %s" % name)
+        ref, tgt = ref or {}, tgt or {}
         out[v["name"]] = {"prs": v["pullRequests"]["totalCount"], "issues": v["issues"]["totalCount"],
                           "branch": ref.get("name"), "head": tgt.get("oid"),
                           "committed": (tgt.get("committedDate") or "")[:10], "pushed": (v.get("pushedAt") or "")[:10],
                           "submodules": submodules((v.get("modules") or {}).get("text") or "")}
+    if not out:
+        raise SystemExit("GitHub status failed: no verified public repositories")
     return out
+
+
+def historical(dom, name):
+    """Recover display-only values from generated files, never a Git revision."""
+    data = {"historical": True}
+    path = os.path.join(ROOT, dom["id"], "STATUS.md")
+    prefix = "| [%s](https://github.com/%s/%s) | " % (name, OWNER, name)
+    if os.path.exists(path):
+        for line in read(path).split(NOTES_START)[0].splitlines():
+            if line.startswith(prefix):
+                fields = line.removesuffix(" |").split(" | ")
+                if len(fields) != 8:
+                    break
+                version, up, down, prs, issues, pushed = fields[2:]
+                data["version"] = version
+                if up.isdecimal() and down.isdecimal():
+                    data["counts"] = (int(up), int(down))
+                if prs.isdecimal():
+                    data["prs"] = int(prs)
+                if issues.isdecimal():
+                    data["issues"] = int(issues)
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", pushed):
+                    data["pushed"] = pushed
+                break
+    if os.path.exists(README):
+        block = read(README).partition(INDEX_START)[2].partition(INDEX_END)[0]
+        for line in block.splitlines():
+            if line.startswith(prefix):
+                value = line.rsplit(" | ", 1)[-1].removesuffix(" |")
+                data["submodules"] = [] if value in ("–", "&ndash;", "") else value.split(", ")
+                break
+    return data
 
 
 def submodules(gitmodules):
@@ -174,19 +246,23 @@ def domain_page(dom, lv, rels=None):
            "| Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |",
            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for r in dom["repos"]:
-        f, l = finding(r["name"]), lv.get(r["name"], {})
-        up, down = standing(f)
-        ver = (f or {}).get("version")
+        l = lv.get(r["name"], {})
+        f = None if l.get("historical") else finding(r["name"])
+        up, down = l.get("counts", standing(f) if f else ("–", "–"))
+        ver = l.get("version") or (f or {}).get("version")
         if ver and (f or {}).get("state") == "in progress":
             ver += " (in progress)"
         pushed = l.get("pushed") or ((f or {}).get("_index") or {}).get("pushed")
         out.append("| [%s](%s%s) | `%s` | %s | %s | %s | %s | %s | %s |" % (
-            r["name"], url, r["name"], r["path"], dash(ver), up if f else "–", down if f else "–",
+            r["name"], url, r["name"], r["path"], dash(ver), up, down,
             dash(l.get("prs")), dash(l.get("issues")), dash(pushed)))
     out += [""]
     for r in dom["repos"]:
-        f = finding(r["name"]) or {}
         out += ["## [%s](%s%s)" % (r["name"], url, r["name"]), "", "*%s.*" % cell(r["role"]), ""]
+        if lv.get(r["name"], {}).get("historical"):
+            out += ["- *Historical status only. Live data unavailable.*", ""]
+            continue
+        f = finding(r["name"]) or {}
         if f.get("hypothesis"):
             out += ["> " + cell(f["hypothesis"], 500).replace("\\|", "|"), ""]
         it = f.get("last_iteration")
@@ -217,10 +293,12 @@ def overview(domains, lv, unassigned):
            "| --- | --- | --- | --- | --- | --- | --- |"]
     for dom in domains:
         names = [r["name"] for r in dom["repos"]]
-        up = sum(standing(finding(n))[0] for n in names)
-        down = sum(standing(finding(n))[1] for n in names)
-        prs = sum(lv.get(n, {}).get("prs") or 0 for n in names) if lv else None
-        iss = sum(lv.get(n, {}).get("issues") or 0 for n in names) if lv else None
+        counts = [lv[n].get("counts", (0, 0)) if lv.get(n, {}).get("historical")
+                  else standing(finding(n)) for n in names]
+        up = sum(pair[0] for pair in counts)
+        down = sum(pair[1] for pair in counts)
+        prs = sum(lv[n]["prs"] for n in names) if all("prs" in lv.get(n, {}) for n in names) else None
+        iss = sum(lv[n]["issues"] for n in names) if all("issues" in lv.get(n, {}) for n in names) else None
         last = max([lv.get(n, {}).get("pushed") or ((finding(n) or {}).get("_index") or {}).get("pushed") or ""
                     for n in names] or [""])
         out.append("| [%s](%s/STATUS.md) | %d | %d | %d | %s | %s | %s |" % (
@@ -269,24 +347,47 @@ def gitmodules(domains):
 
 def pin(domains, lv):
     missing = []
+    snapshot = os.path.join(ROOT, "registry", "lab-links.json")
+    managed = json.loads(read(snapshot)) if os.path.exists(snapshot) else {}
+    held = []
     for dom in domains:
         for r in dom["repos"]:
             head = lv.get(r["name"], {}).get("head")
-            if not head:
+            if not valid_head(head):
                 missing.append(r["name"])
+                continue
+            if r["name"] in managed:
+                if managed[r["name"]]["pin"] != head:
+                    held.append(r["name"])
                 continue
             subprocess.run(["git", "-C", ROOT, "update-index", "--add", "--cacheinfo",
                             "160000,%s,%s" % (head, r["path"])], check=True)
     if missing:
         sys.stderr.write("not pinned (no head read): %s\n" % ", ".join(missing))
+    if held:
+        sys.stderr.write("managed pins preserved pending snapshot refresh: %s\n" % ", ".join(held))
 
 
 def main(argv):
     domains = load_domains()
     names = [r["name"] for d in domains for r in d["repos"]]
     offline = "--offline" in argv
-    lv = {} if offline else live(names)
+    if offline and "--pin" in argv:
+        raise SystemExit("--pin needs gh")
     pub = None if offline else public_repos()
+    if not offline and not pub:
+        raise SystemExit("Cannot list public repositories: check gh credentials and connectivity")
+    registry = os.path.join(ROOT, "registry", "public-scope.json")
+    scope = json.loads(read(registry)) if os.path.exists(registry) else {}
+    optional = set(scope.get("historical_when_unlisted", [])) - set(pub or [])
+    lv = {} if offline else live([n for n in names if n not in optional])
+    if not offline:
+        for dom in domains:
+            for repo in dom["repos"]:
+                name = repo["name"]
+                if name not in lv:
+                    sys.stderr.write("unlisted: retaining historical status and pin for %s\n" % name)
+                    lv[name] = historical(dom, name)
     unassigned = sorted(set(pub) - set(names) - {"clickbytes"}) if pub else []
     rels = relations()
     for dom in domains:

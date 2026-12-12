@@ -81,10 +81,11 @@ def write(path, content):
 # --- which projects -------------------------------------------------------------------------------------------
 
 def projects(cfg, only):
-    r = run(["gh", "repo", "list", cfg["owner"], "--limit", "500", "--json",
-             "name,description,url,isArchived,isFork,isPrivate,pushedAt"])
+    visibility = [] if cfg.get("include_private", False) else ["--visibility", "public"]
+    r = run(["gh", "repo", "list", cfg["owner"], "--limit", "500", *visibility, "--json",
+             "name,description,url,isArchived,isFork,isPrivate,pushedAt,isEmpty"])
     if r.returncode != 0:
-        sys.exit("gh repo list failed: " + text(r.stderr))
+        sys.exit("gh repo list failed: check credentials and connectivity")
     skip = set(cfg.get("exclude", [])) | {cfg.get("index_repo", "clickbytes")}
     out = []
     for p in json.loads(text(r.stdout)):
@@ -108,7 +109,7 @@ def head(owner, name):
 def clone(owner, name, into):
     r = run(["gh", "repo", "clone", "%s/%s" % (owner, name), into, "--", "--depth", "1", "-q"], timeout=300)
     if r.returncode != 0:
-        raise RuntimeError("clone failed: " + text(r.stderr))
+        raise RuntimeError("clone failed")
 
 
 # --- one shape for everything that reaches the page -----------------------------------------------------------
@@ -421,6 +422,12 @@ def from_summary(work, p, cfg, use_llm):
 def read_project(p, cfg, force, use_llm):
     owner, name = cfg["owner"], p["name"]
     cached_path = os.path.join(CACHE, name + ".json")
+    if p.get("isEmpty") is True:
+        # A newly registered empty repository has no HEAD to clone.
+        data = unread(p)
+        data["source"] = "plain"
+        write(cached_path, json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+        return data
     cached = load_cache(cached_path)
     sha = head(owner, name)
     if not force and cached:
