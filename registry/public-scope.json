@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "historical_when_unlisted": ["UUL", "ASAP-SPACE-FINGERPRINTS"],
   "core_repository_count": 47,
   "registered_repository_count": 48,
   "registered_submodule_count": 47,
