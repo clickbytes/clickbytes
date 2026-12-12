@@ -1,0 +1,25 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "HARMONY",
+  "repository": "https://github.com/clickbytes/HARMONY",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "A Rust simulation research project exploring how model scale, observability and computational cost affect predictions.",
+  "counts": null,
+  "claims": [],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [],
+  "source": "plain",
+  "_index": {
+    "sha": "7b6a947705dc2f9a0fe78cbb92e4fb3b4f7af14f",
+    "generator": 3,
+    "name": "HARMONY",
+    "url": "https://github.com/clickbytes/HARMONY",
+    "description": "A Rust simulation research project exploring how model scale, observability and computational cost affect predictions.",
+    "pushed": "2026-12-12",
+    "stale": false,
+    "read_sha": "7b6a947705dc2f9a0fe78cbb92e4fb3b4f7af14f"
+  }
+}

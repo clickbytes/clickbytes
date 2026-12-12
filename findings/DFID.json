@@ -172,13 +172,13 @@
   ],
   "source": "summary",
   "_index": {
-    "sha": "ecdefe1bbbe455c1805256a17ca040180436f4d5",
+    "sha": "5c6cdb8eae68982785a8ed8f2f96cf93f3f0afa6",
     "generator": 3,
     "name": "DFID",
     "url": "https://github.com/clickbytes/DFID",
     "description": "",
     "pushed": "2026-12-12",
-    "stale": false,
+    "stale": true,
     "read_sha": "ecdefe1bbbe455c1805256a17ca040180436f4d5"
   }
 }

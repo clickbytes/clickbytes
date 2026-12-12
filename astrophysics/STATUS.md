@@ -9,7 +9,7 @@ Back to [all domains](../STATUS.md).
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 3 | 0 | 0 | 2026-12-11 |
-| [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 0 | 0 | 2026-12-09 |
+| [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 0 | 0 | 2026-12-12 |
 | [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-11 |
 
 ## [quasars](https://github.com/clickbytes/quasars)
@@ -26,6 +26,8 @@ Back to [all domains](../STATUS.md).
 ## [GERG](https://github.com/clickbytes/GERG)
 
 *the galactic fingerprint: how much of M31 can be reconstructed from light.*
+
+- **Revision mismatch.** Findings read at `a1ffccdb0d928304a10c1696c8800fb41cbd7fdd`. Catalog pin `fb958865da5adeff6cd497fa44f8e31014bd3939`.
 
 > GERG (Galactic Environment Reconstruction Gauge) asks how much of the spatial, chemical, dynamical and temporal state of matter in another galaxy can be recovered from the light that reaches us, and by which methods. It proposes no answer in advance. The first galaxy is M31; the first yardstick is the neighbourhood of the Sun of radius 500 light-years (SOL-500), with the radius as a parameter. The programme follows five lines of inquiry. Each is a question, not a prediction; each may be taken u…
 

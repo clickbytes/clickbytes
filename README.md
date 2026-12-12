@@ -181,7 +181,8 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [FEVER](https://github.com/clickbytes/FEVER) | – | 0 | 0 | 2026-12-11 | plain |
 | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | 0.13.0 | 31 | 6 | 2026-12-09 | project |
 | [FRACTALS — Fractal Physics Engine](https://github.com/clickbytes/FRACTALS) | – | 8 | 0 | 2026-12-11 | summary |
-| [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | 0.30.0 | 78 | 0 | 2026-12-09 | project |
+| [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | 0.30.0 | 78 | 0 | 2026-12-12 | project |
+| [HARMONY](https://github.com/clickbytes/HARMONY) | – | 0 | 0 | 2026-12-12 | plain |
 | [LAMB](https://github.com/clickbytes/LAMB) | 0.1.0 (in progress) | 0 | 0 | 2026-12-11 | project |
 | [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ) | – | 12 | 0 | 2026-12-09 | summary |
 | [MATTER](https://github.com/clickbytes/MATTER) | 0.33.0 | 84 | 2 | 2026-12-09 | project |
@@ -227,6 +228,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [C-0001](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0001.md) · open · The architecture-neutral inverse-search route remains an open conjecture with unknown novelty
 - [R03](https://github.com/clickbytes/AMPERES/blob/HEAD/STATUS.md) · open · R03 is blocked because no screened candidate supplied an eligible trace
 - *This entry is a machine summary of the repository, not computed from records.*
+- *The summary is of an earlier commit (9471296); the repository has moved since.*
 
 ### [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP)
 
@@ -274,6 +276,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [F-04](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · Distortion is divided into acquisition, propagation, inference and evolution families
 - [F-05](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · The time-indexed voxel has eight information domains, not eight spacetime dimensions
 - *This entry is a machine summary of the repository, not computed from records.*
+- *The summary is of an earlier commit (ecdefe1); the repository has moved since.*
 
 ### [FEVER](https://github.com/clickbytes/FEVER)
 
@@ -312,6 +315,12 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [C-0077](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0077.md) · computed · On a synthetic galaxy of four features with the Sun's place as reference, an observer who knows the inclination keeps the rank correlation of true and observed similarity of regions at 1.000 under in…
 - [C-0005](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0005.md) · computed · In the toy line of sight with no dust, no model reports information on depth: the posterior over the eight depth cells equals the uniform prior in every one of 200 noise realisations
 - [C-0006](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0006.md) · computed · In the toy line of sight with a known dust screen of optical depth 1, the H-alpha line alone does not tell gas in front of the screen from gas behind it, at peak signal to noise 20
+
+### [HARMONY](https://github.com/clickbytes/HARMONY)
+
+> A Rust simulation research project exploring how model scale, observability and computational cost affect predictions.
+
+- *This entry is a plain description of the repository, not computed from records.*
 
 ### [LAMB](https://github.com/clickbytes/LAMB)
 

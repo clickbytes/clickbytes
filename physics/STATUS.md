@@ -17,7 +17,7 @@ Back to [all domains](../STATUS.md).
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-09 |
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 1 | 0 | 2026-12-12 |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-09 |
-| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | 0.1.0 (in progress) | 2 | 0 | 0 | 0 | 2026-12-11 |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | 0.1.0 (in progress) | 2 | 0 | 0 | 0 | 2026-12-12 |
 | [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | 11 | 0 | 0 | 0 | 2026-12-12 |
 | [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | – | 11 | 1 | 0 | 0 | 2026-12-10 |
 | [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | – | 12 | 0 | 0 | 0 | 2026-12-11 |

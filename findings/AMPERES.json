@@ -139,13 +139,13 @@
   ],
   "source": "summary",
   "_index": {
-    "sha": "947129636c1e1d2d0a88d601da5041d2edbf2b40",
+    "sha": "3c70de41f113b75216e6a784890a46d7c20329a7",
     "generator": 3,
     "name": "AMPERES",
     "url": "https://github.com/clickbytes/AMPERES",
     "description": "",
     "pushed": "2026-12-12",
-    "stale": false,
+    "stale": true,
     "read_sha": "947129636c1e1d2d0a88d601da5041d2edbf2b40"
   }
 }
