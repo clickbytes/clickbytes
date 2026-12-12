@@ -1,0 +1,141 @@
+{
+  "frozen": {
+    "fixture.json": "2cda6404a25f8ae232eadeb007218d4858d55b06a866ca10c649fd3a248a6217",
+    "PROTOCOL.md": "74094d5eda4efd54f552160dc8c98c0f476325ebfbcde09a6d2a725ac00606dc"
+  },
+  "records": 3,
+  "arms": {
+    "native": {
+      "receipts": {
+        "C-0003": [
+          "LAMB",
+          "MOSAIC",
+          "NICEIL"
+        ],
+        "C-0004": [
+          "LAMB",
+          "MOSAIC",
+          "NICEIL"
+        ],
+        "C-0005": [
+          "LAMB",
+          "MOSAIC",
+          "NICEIL"
+        ]
+      },
+      "unique_ids": 1,
+      "distinct_roots": 3,
+      "receivers": {
+        "receiver.py": {
+          "mismatch": {
+            "C-0003": [
+              "id",
+              "record",
+              "revision",
+              "assumes",
+              "test",
+              "roots",
+              "evidence"
+            ],
+            "C-0004": [
+              "id",
+              "record",
+              "revision",
+              "assumes",
+              "test",
+              "roots",
+              "evidence"
+            ],
+            "C-0005": [
+              "id",
+              "record",
+              "revision",
+              "assumes",
+              "test",
+              "roots",
+              "evidence"
+            ]
+          },
+          "controls_detected": 0,
+          "controls_total": 0
+        },
+        "receiver.cjs": {
+          "mismatch": {
+            "C-0003": [
+              "id",
+              "record",
+              "revision",
+              "assumes",
+              "test",
+              "roots",
+              "evidence"
+            ],
+            "C-0004": [
+              "id",
+              "record",
+              "revision",
+              "assumes",
+              "test",
+              "roots",
+              "evidence"
+            ],
+            "C-0005": [
+              "id",
+              "record",
+              "revision",
+              "assumes",
+              "test",
+              "roots",
+              "evidence"
+            ]
+          },
+          "controls_detected": 0,
+          "controls_total": 0
+        }
+      },
+      "outcome": "fail"
+    },
+    "mapped": {
+      "receipts": {
+        "C-0003": [
+          "LAMB",
+          "MOSAIC",
+          "NICEIL"
+        ],
+        "C-0004": [
+          "LAMB",
+          "MOSAIC",
+          "NICEIL"
+        ],
+        "C-0005": [
+          "LAMB",
+          "MOSAIC",
+          "NICEIL"
+        ]
+      },
+      "unique_ids": 3,
+      "distinct_roots": 1,
+      "receivers": {
+        "receiver.py": {
+          "mismatch": {
+            "C-0003": [],
+            "C-0004": [],
+            "C-0005": []
+          },
+          "controls_detected": 9,
+          "controls_total": 9
+        },
+        "receiver.cjs": {
+          "mismatch": {
+            "C-0003": [],
+            "C-0004": [],
+            "C-0005": []
+          },
+          "controls_detected": 9,
+          "controls_total": 9
+        }
+      },
+      "outcome": "pass"
+    }
+  }
+}

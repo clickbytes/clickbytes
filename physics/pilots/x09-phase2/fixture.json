@@ -1,0 +1,13 @@
+{
+  "matter": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+  "linkz": "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+  "boilerplate": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+  "assumptions": ["C-0001", "C-0002"],
+  "result": "analysis/results/q0002.json",
+  "sha256": "a674664d853714029142ba14e2c28117dfd868bfa6ac89d002119c70e7b4586b",
+  "records": [
+    ["C-0003", "Each of the 31 ordered tuples of arity 0 to 4 over two identities, written to the pinned core, is read back unchanged and the 31 encodings are distinct", "tests/test_q0002.py::test_every_tuple_round_trips_and_is_distinct"],
+    ["C-0004", "Holding two identities and all 31 tuples in the pinned core at once fails with out-of-memory at the 31st tuple, because 33 entities are needed and the limit is 32", "tests/test_q0002.py::test_holding_every_tuple_at_once_fails_on_the_entity_limit"],
+    ["C-0005", "The pinned core's loader refuses a write to relation label 4, so a tuple of arity 5 cannot be written by the direct encoding", "tests/test_q0002.py::test_arity_five_is_refused_by_the_loader"]
+  ]
+}
