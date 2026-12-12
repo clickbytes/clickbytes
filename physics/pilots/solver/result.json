@@ -1,0 +1,73 @@
+{
+  "pins": {
+    "SEED": "d52415943c928275dd2272ad2275470bfbcd32da",
+    "dessert": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+    "AVED": "d17643a4955079bcaeb43b0497193840912726e8",
+    "AVED_dessert": "4e3de7d7e1b0ae34121e2cc9ee18f341d4452ee8"
+  },
+  "file_sha256": {
+    "rge134.py": "ca8e837cd993bbcc098ba5a36976236bc2a99bff3e08309463a1d1cf5f8c633b",
+    "analysis/fastrun.py": "ea073c4619bc8b45e309723b7e8f677a97138530e8a9ea7a707aee04c8e309b8",
+    "parent_dessert/__init__.py": "70652c07a3c31cb4d362411b7017d5b5ef41d134bf3054a41f372f134d097a82",
+    "related/dessert/src/dessert/__init__.py": "70652c07a3c31cb4d362411b7017d5b5ef41d134bf3054a41f372f134d097a82",
+    "parent_dessert/matching.py": "61ba9d03ec0013e2431fe2cb88604d7ed8535ad0de8cc86e384b95d7d00bb84c",
+    "related/dessert/src/dessert/matching.py": "61ba9d03ec0013e2431fe2cb88604d7ed8535ad0de8cc86e384b95d7d00bb84c",
+    "parent_dessert/sm.py": "5061ef4a7e8c69916fa888c3e58359d5b8719a03bc5fa8d163d701a695600377",
+    "related/dessert/src/dessert/sm.py": "5061ef4a7e8c69916fa888c3e58359d5b8719a03bc5fa8d163d701a695600377",
+    "parent_dessert/engine.py": "7e2ad1086f653f99c1790f702976fed576fdd8b150674669e9f498d266239f33"
+  },
+  "python": "3.14.7",
+  "numpy": "2.5.4",
+  "same_beta": true,
+  "same_K": true,
+  "protocol_sha256": "1dc52785844060e9d1997a4e1cabf80772347a5de2220a4ee4af08394889d6ec",
+  "matching_error": 0.0,
+  "runs": [
+    {
+      "endpoint_GeV": 10000.0,
+      "steps": 128,
+      "max_error": 0.0,
+      "step_drift": null,
+      "reference_lambda": [
+        0.07243783928402785,
+        0.06923166602051646,
+        0.06632721706195471
+      ]
+    },
+    {
+      "endpoint_GeV": 10000.0,
+      "steps": 256,
+      "max_error": 0.0,
+      "step_drift": 1.3058443215641091e-12,
+      "reference_lambda": [
+        0.07243783928359836,
+        0.06923166602005179,
+        0.06632721706145822
+      ]
+    },
+    {
+      "endpoint_GeV": 1000000000000.0,
+      "steps": 128,
+      "max_error": 0.0,
+      "step_drift": null,
+      "reference_lambda": [
+        0.0052115198639232614,
+        -0.004581894743317222,
+        -0.013462370706345712
+      ]
+    },
+    {
+      "endpoint_GeV": 1000000000000.0,
+      "steps": 256,
+      "max_error": 0.0,
+      "step_drift": 5.523054531081373e-10,
+      "reference_lambda": [
+        0.005211519383548581,
+        -0.004581895262269225,
+        -0.013462371258651165
+      ]
+    }
+  ],
+  "wrong_interval_error": 0.208292703874082,
+  "passed": true
+}

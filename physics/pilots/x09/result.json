@@ -1,0 +1,22 @@
+{
+  "experiment": "X09",
+  "scope": "local-adapter",
+  "protocol_sha256": "55d821713c6ce243c827f3dad5e42ca62adea65fa63087be3863531e1863660a",
+  "revisions": {
+    "clickbytes": "f102215888f3ec8e2939b34ae440862398f358e3",
+    "computation/MATTER": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+    "lab/LINKZ": "6bb4ebf0248f96c51084122420a3de337b0a9f01",
+    "lab/research-boilerplate": "6a4b5c47813bae2562486289996d2f348b4a77fe"
+  },
+  "readout_fields": 10,
+  "result_sha256": "a674664d853714029142ba14e2c28117dfd868bfa6ac89d002119c70e7b4586b",
+  "checks": {
+    "readout": true,
+    "trace": true,
+    "missing_assumption_detected": true,
+    "changed_revision_detected": true,
+    "dangling_root_detected": true,
+    "shared_root_detected": true
+  },
+  "outcome": "pass"
+}

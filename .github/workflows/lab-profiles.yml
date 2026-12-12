@@ -1,0 +1,87 @@
+name: Lab profiles
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profiles:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          submodules: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.7'
+      - name: Validate registry before fetching
+        run: python scripts/lab_cli.py audit
+      - name: Initialize recovery fixture
+        run: python scripts/lab_cli.py get SEED
+      - name: Unit and recovery tests
+        run: python -B -m unittest discover -s scripts -p "test_lab*.py"
+      - name: Check minimal PRISM profiles and repeatability
+        run: |
+          python scripts/lab_cli.py get PRISM --profile graph
+          python physics/PRISM/graphs/check_lab_plan.py
+          python scripts/lab_cli.py get PRISM --profile records
+          python scripts/lab_cli.py get PRISM --profile records
+          python physics/PRISM/workflow/run.py check
+          python scripts/lab_cli.py get PRISM --profile r01
+      - name: Check pinned data and scientific inputs
+        run: |
+          python scripts/lab_cli.py get dessert --profile validation
+          python physics/dessert/tools/dessert.py check
+          python scripts/lab_cli.py get model-context-language --profile examples
+          python tooling/model-context-language/experiments/build_archived_examples.py --check
+          python scripts/lab_cli.py get MATTER --profile q0002
+          python scripts/lab_cli.py get AVED --profile engine
+          python scripts/lab_cli.py audit
+      - name: Linux NOVA control
+        if: runner.os == 'Linux'
+        run: python computation/MATTER/analysis/q0002/run.py
+      - name: Numerical controls
+        run: |
+          python -m pip install numpy==2.5.4 scipy pytest numba
+          python physics/pilots/r01/portable.py
+          python physics/PRISM/research/R01-qcd/compare.py
+          python -m pytest -q physics/AVED/tests/test_fastrun.py
+      - name: Strict replay on the archive platform
+        if: runner.os == 'Windows'
+        env:
+          OPENBLAS_CORETYPE: Haswell
+          OPENBLAS_VERBOSE: 2
+        run: python physics/PRISM/research/R01-qcd/replay.py
+  full:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: |
+          python scripts/lab_cli.py get physics
+          python scripts/lab_cli.py get all
+          python scripts/lab_cli.py get all
+          python scripts/lab_cli.py audit
+          python physics/dependencies/audit.py --check
+          python -m unittest discover -s physics/dependencies
+          python physics/dependencies/replay.py
+          python -m pip install numpy==2.5.4 jsonschema
+          python physics/pilots/x09/verify.py
+          python physics/pilots/solver/compare.py

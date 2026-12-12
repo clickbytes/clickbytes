@@ -1,0 +1,119 @@
+<div id="labflow">
+<style>
+#labflow{display:grid;gap:var(--font-size-base);overflow-wrap:anywhere;container-type:inline-size}
+#labflow .lfmain{display:grid;grid-template-columns: minmax(0,1.65fr) minmax(0,1fr);gap:calc(1.3 * var(--font-size-base));align-items:start}
+#labflow .lftree{position:relative;display:grid;gap:calc(1.6 * var(--font-size-base))}
+#labflow .lftier{position:relative;display:grid;gap:calc(.45 * var(--font-size-base));grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#labflow .lfdetail{display:grid;gap:calc(.7 * var(--font-size-base))}
+#labflow .lfwires{position:absolute;inset:0;pointer-events:none;width:100%;height:100%}
+#labflow .lfhead{display:grid;gap:calc(.35 * var(--font-size-base))}
+@container(max-width:680px){#labflow .lfmain{grid-template-columns:1fr}#labflow .lfdetail{grid-row:1}}
+</style>
+<div class="lfhead"><h2>clickbytes Labs · plan realizacji</h2>
+<div class="text-small text-muted">12.12.2026 · 46 projektów · 63 odwołania submodułów</div></div>
+<div class="viz-row" role="group" aria-label="Zakres planu">
+<button class="btn" data-mode="3">6 iteracji</button>
+<button class="btn" data-mode="0">Etapy U00–U11</button>
+<button class="btn" data-mode="1">14 zadań</button>
+<button class="btn" data-mode="2">12 eksperymentów</button>
+</div>
+<div class="lfmain">
+<div class="lftree"><svg class="lfwires" role="img" aria-label="Strzałki prowadzą od wymagań do kolejnych prac"></svg></div>
+<div class="lfdetail" aria-live="polite"></div>
+</div>
+<div class="text-muted text-small" id="lflegend"></div>
+<script type="application/json" id="lfdata">[["U00","clickbytes","Porównać GitHub, domeny, ścieżki, indeks i wersje robocze. Zapisać wyjątki oraz brakujące repozytoria. Rozdzielić 47 wpisów submodułów od 46 projektów głównego zakresu."],["U01","clickbytes","Przypisać każdy mechanizm do dostawcy. Dla każdej kopii ustalić, czy to implementacja, archiwum, test kontrolny czy szablon. Potwierdzić decyzję u konsumentów."],["U02","research-boilerplate","Dla każdego z pięciu schematów w [contracts](../contracts) przygotować przykład poprawny i błędny. Zweryfikować eksport u dostawcy i import u konsumenta. Wersjonować niezgodne zmiany."],["U03","MATTER, SEED-G","Ujednolicić identyfikatory pojęć, jednostki i warunki stosowalności. Wyeksportować relacje dla przykładu z SEED. Odtworzyć drogę od założenia do obliczonej wielkości."],["U04","LINKZ","Dla dwóch wyników wskazać pierwotne dane, kod, kalibrację i wersje. Test kontrolny ma rozpoznać dwa raporty pochodzące z jednego pomiaru."],["U05","SEED, PRISM, SPECIAL-THEORY-OF-OBJECTIVITY","Zestawić definicje, skalę, parametry i hipotezy. Dla każdego sporu zapisać przypadek rozstrzygający albo uzasadnić brak rozróżnialności."],["U06","BABE, FRACTALS, NICEIL","Zdefiniować minimalny model, jednostki i bilans zachowania. Uruchomić prosty przypadek odniesienia oraz test zbieżności przy zmianie kroku."],["U07","ASAP, GERG, TRUTH","Opisać obiekt, pomiar, błędy, selekcję próby i rekonstrukcję. Oddzielić kalibrację od danych ocenianych. Zachować identyfikatory próbek."],["U08","LINKZ","Przekazać zadanie wraz z ograniczeniami i wersjami. Sprawdzić, czy odbiorca odnajduje wynik i rozpoznaje pracę już wykonaną."],["U09","model-context-language, LAMB, md-squared, NOVA","Ustalić te same wejścia, sprzęt i kryterium poprawności. Porównać czas, pamięć i koszt obsługi w wariantach z adapterem i bez niego."],["U10","Każdy program uczestniczący w danym X","Zatwierdzić protokół przed pomiarem. Zapisać wynik, odstępstwa, niepewność i koszt. Nierozstrzygnięte próby także pozostają w rejestrze."],["U11","clickbytes","Inny wykonawca odtwarza wynik w nowym środowisku z opublikowanego zestawu wersji. Osobno ocenia zgodność obliczeń i niezależność materiału dowodowego."],["X01 · SEED, dessert, AVED, PRISM","Porównać wspólny model parametrów z niezależnym dopasowaniem przy identycznych obserwacjach.","Liczba niezależnych parametrów, jakość przewidywań na odłożonych danych i wrażliwość na założenia. Wskazać, przy jakiej utracie jakości uproszczenie odpada."],["X02 · time-matters, SPECIAL-THEORY-OF-OBJECTIVITY, MATTER","Obliczyć te same obserwowalne wielkości w dwóch opisach. Przygotować niezależne wyprowadzenie i celowo błędną transformację kontrolną.","Wielkość odchylenia, dziedzina obowiązywania i zdolność wykrycia błędnej transformacji. Rozróżnić tożsamość algebraiczną od przewidywania fizycznego."],["X03 · NICEIL, BABE, FRACTALS","Ustalić jeden przypadek przemiany izotopowej z rozwiązaniem odniesienia i określonym bilansem. Powtórzyć przy mniejszym kroku.","Reszty bilansów, błąd względem odniesienia i zbieżność. Jeśli brak działającego solvera, zakończyć etap na specyfikacji testu."],["X04 · FRACTALS, GERG, ASAP, TRUTH","Wytworzyć obserwacje ze znanego stanu, dodać kontrolowane zniekształcenia, ukryć stan przed rekonstruktorem. Porównać z prostą rekonstrukcją.","Błąd odzyskania stanu, pokrycie przedziałów i utrata informacji wraz z szumem. Sprawdzić inne źródło symulacji niż model użyty do odwrócenia."],["X05 · fate-of-carbon, half-life-3, origins-of-organization, FORMULA-OF-LIFE","Porównać prognozę utrzymania wskazanej własności z prostym modelem zaniku. Oddzielić wiek materiału od trwałości struktury.","Błąd prognozy w czasie, czułość na zmianę definicji własności i przypadki nierozstrzygalne."],["X06 · NOVA, NOVA-X, MOSAIC, FRACTALS","Wykonać ten sam przypadek symulacji w klasycznej i eksperymentalnej architekturze. Kontrolować dokładność, sprzęt i rozgrzewkę.","Czas, pamięć, koszt przygotowania i błąd wyniku. Porównywać wydajność dopiero po zaliczeniu kontroli poprawności."],["X07 · SENSILICA, TRUTH, MOSAIC","Porównać przetwarzanie zapisanych danych widmowych z referencyjnym potokiem na tym samym zbiorze.","Błąd rekonstrukcji, utrata słabych cech widma, opóźnienie i koszt. Zapisać kompromis pomiędzy jakością a wydajnością."],["X08 · LAMB, model-context-language, prompt-syntax-operators, md-squared","Przetworzyć identyczne zadania różnymi sposobami zapisu. Utrzymać stały model i kryterium odpowiedzi.","Łączny koszt poprawnego rozwiązania z ponowieniami, czas i odsetek poprawnych odpowiedzi."],["X09 · MATTER, LINKZ, research-boilerplate","Przekazać rekord zawierający założenia, zakres i źródło między narzędziami, następnie odtworzyć go u nadawcy. Porównać z bezpośrednim odczytem.","Utracone pola, zerwane referencje i zmiany znaczenia. Kontrola musi wykryć celowo usunięte założenie."],["X10 · LINKZ, clickbytes","Porównać pracę z koordynacją i bez niej przy równoważnych zadaniach i budżecie. Oznaczyć zaplanowane replikacje przed startem.","Powtórzone godziny pracy, koszt koordynacji i liczba zweryfikowanych wyników. Replikacje liczyć osobno."],["X11 · UUL, powershellx, RELIVE","Odtworzyć scenariusz inwentaryzacji na danych testowych i zestawić z oczekiwanym stanem urządzeń.","Zgodność pól, wykrycie braków i powtarzalność. Zakończyć na danych testowych, jeżeli adapter nie obsługuje przypadku."],["X12 · POSTPAPER, md-squared","Przenieść dokument między formatami i z powrotem. Porównać ze źródłem zawierającym tabele, odwołania i metadane.","Kompletność treści, stabilność identyfikatorów i lista elementów bez odpowiednika. Zachować różnice strukturalne."],["01","Zapisać stan odniesienia PRISM i fizyki z czystego klonu GitHub. Odnotować niedostępne commity.","Dostęp do przypiętych źródeł","clickbytes. Lista ścieżek, wersji, kosztu i pominięć."],["02","Wybrać najmniejszy rzeczywiście działający przypadek PRISM albo przygotować sprawdzalny przykład wejścia i wyjścia.","01","PRISM. Polecenie, dane i oczekiwany rezultat."],["03","Sklasyfikować 14 odwołań PRISM według procedury 10.2.","02","PRISM i dostawcy. Karta każdej krawędzi, także nierozstrzygniętej."],["04","Dokończyć pilot mass-confusion na aktualnej gałęzi, uwzględniając pracę lokalną.","01","mass-confusion i research-boilerplate. Porównanie HTML, PDF, znacznika wersji i testy CI."],["05","Uzgodnić format wpisu o zależności wykonawczej. Sprawdzić poprawną i niepoprawną deklarację.","03, 04","clickbytes i research-boilerplate. Schemat z wersją i testami."],["06","Obsłużyć inicjalizację wybranych ścieżek zagnieżdżonych oraz różne wersje dostawcy.","05","clickbytes. Test braku rekurencji bez końca i braku utraty lokalnych zmian."],["07","Ukończyć fale B–E i opisać faktyczne cykle.","05","Właściciele 10 pozostałych repozytoriów. Pokrycie 63 z 63 albo zaktualizowany mianownik dla nowej migawki."],["08","Sprawdzić narzędzia wspólne w drugim projekcie. Oddzielić konfigurację lokalną od współdzielonego kodu.","04, 06","research-boilerplate. Dwa projekty przechodzą te same testy zgodności."],["09","Ocenić wspólny solver i status archiwalnych implementacji.","U02, U03, U05","SEED, dessert i AVED. Decyzja o wykorzystaniu istniejącego właściciela albo osobnym repozytorium z uzasadnieniem."],["10","Sprawdzić przypisanie ASAP, historie BABE i odwołanie LINKZ do omnithreads.","07","clickbytes i właściciele domen. Trzy osobne decyzje z konsekwencjami dla klonowania."],["11","Uruchomić pierwsze gotowe X zgodnie z sekcją 11.","U02, U04, odpowiedni etap U05–U09, 06","Uczestnicy eksperymentu. Wersjonowany protokół, kontrola i wynik."],["12","Powtórzyć migrację i eksperymenty w pozostałych domenach.","07, 08 oraz wynik pilota 11","Właściciele programów. Raport dla każdej domeny i lista nierozstrzygniętych pytań."],["13","Włączyć testy do CI i sprawdzić wycofanie wersji.","06, 08","clickbytes. Raport świeżego klonu, test negatywny i próbne odtworzenie poprzedniego zestawu."],["14","Przeprowadzić niezależny odbiór i uaktualnić statusy.","09, 10, 12, 13","clickbytes. Raport U11 z wynikiem osobno dla każdego X oraz pozostałymi ograniczeniami."]]</script>
+<script>
+(()=>{
+const root=document.getElementById('labflow'), tree=root.querySelector('.lftree'),svg=tree.querySelector('svg'),panel=root.querySelector('.lfdetail'),legend=root.querySelector('#lflegend');
+const records=Object.fromEntries(JSON.parse(root.querySelector('#lfdata').textContent).map(a=>[a[0].split(' ')[0],a]));
+const groups=[
+[['U00'],['U01'],['U02'],['U03','U04','U08','U09'],['U05','U06','U07'],['U10'],['U11']],
+[['01'],['02','04'],['03'],['05'],['06','07','09'],['08','11','10'],['13','12'],['14']],
+[['X01','X02'],['X03','X05','X06'],['X04','X07'],['X09','X10'],['X08','X11','X12']]];
+const names=['Inwentaryzacja','Właściciele','Schematy i walidacja','Pojęcia','Dowody','Fizyka','Symulacje','Pomiary','Zadania','Narzędzia','Eksperymenty','Niezależna weryfikacja',
+'Parametry','Niezmienniczość','Izotopy','Rekonstrukcja','Trwałość','Architektury','Widma','Koszt zadań','Wymiana wiedzy','Koordynacja','Inwentaryzacja urządzeń','Dokumenty',
+'Klon bazowy','Test PRISM','14 odwołań PRISM','Renderer','Schemat zależności','Ścieżki Git','Fale B–E','Drugi konsument','Wspólny solver','Granice domen','Pierwsza próba','Pozostałe domeny','Testy CI','Odbiór U11'];
+const title=Object.fromEntries(Object.values(records).sort((a,b)=>a[0].localeCompare(b[0])).map(a=>{let k=a[0].split(' ')[0];return [k,names[k.startsWith('U')?Number(k.slice(1)):k.startsWith('X')?11+Number(k.slice(1)):23+Number(k)]]}));
+const pre={U00:[],U01:['U00'],U02:['U01'],U03:['U02'],U04:['U02'],U05:['U03'],U06:['U03'],U07:['U03'],U08:['U02'],U09:['U02'],U10:['U04','U05','U06','U07','U08','U09'],U11:['U10']};
+for(const id of groups[1].flat())pre[id]=records[id][2].split(', ').filter(x=>groups[1].flat().includes(x));
+const lanes=['U05','U06','U07','U08','U09'];
+groups[2].forEach((row,i)=>row.forEach(id=>pre[id]=['U02','U04',lanes[i],'06']));
+const iterations=[
+ ['I1','Odtworzenie wyników',[],['01','02','03','04'],'Porównać obliczenia R01, kontrolę grafu i raportu oraz publikację mass-confusion. Sprawdzić świeży klon physics.','Dla każdego scenariusza znamy środowisko, polecenie, wymagane pliki i wynik porównania.'],
+ ['I2','Deklaracje zależności',['I1'],['05'],'Zapisać konsumenta, dostawcę, wersje, ścieżkę i dowód użycia. Zweryfikować aliasy i izolację wersji.','Walidator wykrywa zły commit, nieznany projekt, niebezpieczną ścieżkę, duplikat i cykl wykonawczy.'],
+ ['I3','Profile CLI i CI',['I2'],['06','08','13'],'Uruchomić profile w czystym klonie i przenieść wspólne narzędzia do drugiego konsumenta.','Identyczne wyniki kontrolne, ponowne pobranie bez zmian i udane wycofanie wersji.'],
+ ['I4','Audyt domen',['I2'],['07','10'],'Sprawdzić 49 odwołań poza PRISM. Ustalić przynależność ASAP, historię BABE i rolę omnithreads.','63 odwołania opisane wraz z dowodami lub blokadami. Trzy decyzje o granicach domen.'],
+ ['I5','Wspólny research',['I3','I4'],['09','11'],'Porównać SEED, dessert i AVED. Wybrać pierwszy gotowy eksperyment, preferując X01.','Uzasadniona decyzja o solverze i niezależnie odtworzony wynik jednego eksperymentu.'],
+ ['I6','Wdrożenie i odbiór',['I5'],['12','14'],'Powtórzyć procedurę w siedmiu domenach, rozliczyć X01–X12 i sprawdzić pełny zestaw w czystym klonie.','Raport dla każdej domeny. Zamknięcie U11 po spełnieniu kryteriów niezależnej kontroli.']
+];
+groups.push([['I1'],['I2'],['I3','I4'],['I5'],['I6']]);
+for(const a of iterations){records[a[0]]=a;title[a[0]]=a[1];pre[a[0]]=a[2]}
+const modeOf=id=>groups.findIndex(g=>g.flat().includes(id));
+let mode,active,buttons={};
+function element(parent,tag,cls,txt){let e=document.createElement(tag);e.className=cls;e.textContent=txt;parent.append(e);return e}
+function wires(){
+svg.replaceChildren();
+const base=tree.getBoundingClientRect();
+for(const [id,b] of Object.entries(buttons)){
+ for(const src of pre[id]){
+ if(!buttons[src])continue;
+ const a=buttons[src].getBoundingClientRect(),z=b.getBoundingClientRect();
+ const x=a.left+a.width/2-base.left,y=a.bottom-base.top+1,u=z.left+z.width/2-base.left,v=z.top-base.top-2;
+ const color=active===src||active===id?'var(--viz-series-1)':'var(--border)';
+ const route=(d)=>{const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d',d);path.setAttribute('stroke',color);path.setAttribute('fill','none');path.setAttribute('stroke-width','1.5');svg.append(path)};
+ let d='M'+x+' '+y;
+ if(v-y>48){
+ const side=(src==='04'||src==='U09'||id==='10'||id==='14'&&src==='10')?base.width-2:2;
+ d+=' V'+(y+8)+' H'+side+' V'+(v-9)+' H'+u+' V'+v;
+ }else d+=' C'+x+' '+((y+v)/2)+' '+u+' '+((y+v)/2)+' '+u+' '+v;
+ route(d+' m-3 -5 l3 5 3 -5');
+ }
+}}
+function jump(parent,id){let b=element(parent,'button','btn btn-ghost',id+' · '+title[id]);b.onclick=()=>show(id,true)}
+function show(id,save){
+ if(modeOf(id)<0)id='I1';
+ mode=modeOf(id);active=id;
+ root.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.mode)===mode)));
+ if(!buttons[id]){
+ tree.querySelectorAll('.lftier,.lfgroup').forEach(e=>e.remove());buttons={};
+ groups[mode].forEach((row,i)=>{
+ if(mode===2)element(tree,'div','lfgroup text-small text-muted',lanes[i]+' · '+title[lanes[i]]+' → U10');
+ const t=element(tree,'div','lftier','');t.style.setProperty('--n',row.length);
+ row.forEach(k=>{const b=element(t,'button','btn btn-block','');buttons[k]=b;
+ b.setAttribute('aria-label',k+' '+title[k]);const content=element(b,'span','',k+(k==='U00'||k==='U01'?' ✓':k==='U02'?' ◐':''));
+ element(content,'div','text-small',title[k]);b.onclick=()=>show(k,true)});
+ });
+ }
+ for(const [k,b] of Object.entries(buttons))b.setAttribute('aria-pressed',String(k===id));
+ const a=records[id];panel.replaceChildren();
+ element(panel,'h3','',id+' · '+title[id]);
+ const detail=(label,value)=>{let section=element(panel,'div','lfhead','');element(section,'div','text-muted text-small',label);element(section,'div','',value)};
+ if(mode===3){
+ detail('Stan',({I1:'Odtworzono R01 i raport. PDF zgodny na obu platformach.',I2:'Walidator działa lokalnie dla 7 profili.',I3:'Testy lokalne przeszły. CI na GitHubie czeka na uruchomienie.',I4:'63 ścieżki opisane. 27 różnic wersji i jeden cel zewnętrzny.',I5:'Porównano solver CPU i odtworzono pilot X09 dla jednego rekordu.',I6:'Sprawdzono pobieranie 7 domen. Pełna ocena eksperymentów pozostaje otwarta.'})[id]);
+ detail('Zakres',a[4]);detail('Warunek odbioru',a[5]);
+ }else if(mode===0){
+ detail('Stan rejestru',id<'U02'?'Ukończono':id==='U02'?'W toku':'Zaplanowano');
+ detail('Odpowiedzialność',a[1]);detail('Praca i kryterium odbioru',a[2]);
+ if(id==='U10')detail('Gotowość','Każda próba wymaga tylko właściwej ścieżki badawczej, testu odniesienia i weryfikacji źródeł.');
+ }else if(mode===1){
+ detail('Do wykonania',a[1]);detail('Warunek rozpoczęcia',a[2]);detail('Odpowiedzialność i rezultat',a[3]);
+ }else{
+ detail('Uczestnicy',a[0].split(' · ')[1]);detail('Próba i wariant odniesienia',a[1]);detail('Miara i ocena',a[2]);
+ }
+ const related=(label,list)=>{if(!list.length)return;element(panel,'div','text-small text-muted',label);let r=element(panel,'div','viz-row','');list.forEach(k=>jump(r,k))};
+ if(mode===3)related('Zadania iteracji',a[3]);
+ if(mode===1)related('Iteracja',iterations.filter(i=>i[3].includes(id)).map(i=>i[0]));
+ related(id==='U10'?'Ścieżki wejściowe':'Wymagania',pre[id]);
+ related('Dalsze prace',mode===2?['U10']:Object.keys(pre).filter(k=>pre[k].includes(id)&&(modeOf(k)===mode||lanes.includes(id))));
+ legend.textContent=['✓ Ukończono   ·   ◐ W toku   ·   Pozostałe etapy zaplanowano. Strzałki pokazują warunki rozpoczęcia.','Kolejność zadań technicznych. Dodatkowe wymagania badawcze podano w szczegółach.','Proponowane protokoły. Przed pomiarem trzeba ustalić progi przyjęcia i odrzucenia.','I3 i I4 można prowadzić równolegle. I5 wymaga odbioru obu ścieżek.'][mode];
+ requestAnimationFrame(wires);
+ if(save)window.openai?.setWidgetState?.({modelContent:{stage:id},privateContent:null})?.catch(()=>{});
+}
+root.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>show(['U02','01','X01','I1'][Number(b.dataset.mode)],true));
+show(window.openai?.widgetState?.modelContent?.stage||'I1',false);
+window.addEventListener('openai:set_globals',e=>{const k=e.detail?.globals?.widgetState?.modelContent?.stage;if(k&&k!==active)show(k,false)});
+new ResizeObserver(wires).observe(tree);
+})();
+</script>
+</div>

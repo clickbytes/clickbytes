@@ -1,0 +1,50 @@
+{
+  "prism": "0e1f9429df6359a77e59238c7598cd3512f067af",
+  "python": "3.14.7",
+  "numpy": "2.5.4",
+  "platform": "Windows-10-10.0.19044-SP0",
+  "modules": [
+    {},
+    {
+      "research-boilerplate": "6a4b5c47813bae2562486289996d2f348b4a77fe"
+    }
+  ],
+  "result": {
+    "replay": [
+      "analytic: implementation, archive and replay hashes verified",
+      "nonlinear: implementation, archive and replay hashes verified"
+    ],
+    "hashes": {
+      "analytic.json": "682ba847730ce1a4760f0eb76b2f1c0c003bdcec7e26f22e771a847946daf58c",
+      "analytic-spectra.csv": "6ff47b9ee7e9401383853ab1f2c97118c04db928ff629d56dbb0563016b71bf3",
+      "nonlinear.json": "aa8157f2719041593b8b11bd7f2cb8c859c6c5911672bd68c899fde24dcb2ef2",
+      "nonlinear.csv": "6e5218bde8e2a09683230993f16ba43e9f5cad7b5825ac065c9ac6b72af95646"
+    },
+    "comparison": {
+      "max_derivative_difference": 1.1501247523804103e-10,
+      "null_residuals_against_analytic": [
+        5.757188297433465e-16,
+        1.204755542138847e-10
+      ],
+      "fd_native_null_residual": 3.2136332513405104e-16,
+      "projector_distance": 2.6772690104570204e-10,
+      "max_constrained_residual": 3.3306690738754696e-16,
+      "comparison_passed": true
+    },
+    "ranks": {
+      "base": 4,
+      "kaon": 5,
+      "duplicate": 4,
+      "planted_4": 4,
+      "planted_5": 5,
+      "gaussian": 4,
+      "a_times_0.9": 5,
+      "a_times_1.1": 5,
+      "b_times_0.9": 5,
+      "b_times_1.1": 5,
+      "r_times_0.9": 5,
+      "r_times_1.1": 5
+    },
+    "duplicate_information_error": 2.220446049250313e-16
+  }
+}
