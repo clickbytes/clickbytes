@@ -112,7 +112,15 @@ class Normalise(unittest.TestCase):
                                     {"id": "c", "title": "c", "weight": 1e9}, {"id": "d", "title": "d", "weight": True},
                                     {"id": "e", "title": "e", "weight": float("nan")}]}, "p", "https://x/p")
         self.assertEqual([c.get("weight") for c in d["claims"]], [2, None, 2, None, None])
+        for claim in d["claims"]:
+            claim["status"] = "checked"
         self.assertGreater(C.score(d["claims"][0], d), C.score(d["claims"][1], d))
+
+    def test_preliminary_claims_cannot_rank_even_with_novelty_and_weight(self):
+        for status in ("open", "reported", "assumed", "withdrawn", "", "unknown"):
+            with self.subTest(status=status):
+                self.assertIsNone(C.score({"status": status, "novelty": "new", "weight": 2}, {}))
+        self.assertIsNotNone(C.score({"status": "refuted"}, {}))
 
     def test_the_road_the_clues_and_a_claims_place_and_dois_are_kept_and_nothing_else_is(self):
         raw = {"claims": [{"id": "C-1", "title": "t", "status": "computed", "step": "chains", "shown": "laboratory",
