@@ -50,7 +50,12 @@ class CompilePrivacyTests(unittest.TestCase):
                 self.assertNotIn("stale-marker", report)
 
     def test_malformed_policy_precedes_cache_access(self):
-        with patch.object(compiler, "read", return_value="{}"), \
+        with tempfile.TemporaryDirectory() as root, \
+                patch.multiple(compiler, CACHE=os.path.join(root, "cache"),
+                               README=os.path.join(root, "README.md"),
+                               HIGHLIGHTS=os.path.join(root, "story.json")), \
+                patch.dict(os.environ, {"GITHUB_OUTPUT": ""}), \
+                patch.object(compiler, "read", return_value="{}"), \
                 patch.object(compiler, "projects", return_value=[]), \
                 patch.object(compiler, "load_cache") as cache, self.assertRaises(ValueError):
             compiler.main(["--no-llm"])

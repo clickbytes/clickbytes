@@ -32,7 +32,7 @@ on:
   pull_request:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: compile-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
@@ -63,20 +63,34 @@ jobs:
           python -B -m unittest discover -s scripts -p 'test_claim_status.py'
           python -B -m unittest discover -s scripts -p 'test_source_record.py'
 
+  publish:
+    needs: compile
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies for retry checks
+        run: python -m pip install jsonschema==4.25.1
+
       - uses: actions/setup-node@v4
-        if: github.event_name != 'pull_request'
         with:
           node-version: "22"
 
       # Without opencode the page is still compiled; summaries keep their last version.
       - name: opencode
-        if: github.event_name != 'pull_request'
         continue-on-error: true
         run: npm install -g opencode-ai
 
       - name: Compile
         id: compile
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
@@ -85,20 +99,19 @@ jobs:
 
       # The status of every domain, and the submodules pinned at each project's default branch.
       - name: Status of the domains
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
         run: python scripts/status.py --pin
 
       - name: Commit what changed
-        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.INDEX_READ_TOKEN || github.token }}
           PUSH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "clickbytes-index"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git remote set-url origin "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # Keep PUSH_TOKEN out of Git config. GH_TOKEN may still use the job token.
+          export -n PUSH_TOKEN
           keep="$RUNNER_TEMP/generated"
           for attempt in 1 2 3; do
             git add -A README.md findings
@@ -118,7 +131,7 @@ jobs:
             else
               git commit -m "Compile the findings of the projects"
             fi
-            if git push origin HEAD:main; then
+            if GH_TOKEN="$PUSH_TOKEN" git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main; then
               exit 0
             fi
             # main moved under this run. What was read is kept, and the page is built again on the new main:
