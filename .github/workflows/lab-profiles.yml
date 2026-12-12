@@ -53,9 +53,12 @@ jobs:
       - name: Numerical controls
         run: |
           python -m pip install numpy==2.5.4 scipy pytest numba
-          python physics/PRISM/research/R01-qcd/replay.py
+          python physics/pilots/r01/portable.py
           python physics/PRISM/research/R01-qcd/compare.py
           python -m pytest -q physics/AVED/tests/test_fastrun.py
+      - name: Strict replay on the archive platform
+        if: runner.os == 'Windows'
+        run: python physics/PRISM/research/R01-qcd/replay.py
   full:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest

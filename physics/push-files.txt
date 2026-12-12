@@ -16,6 +16,7 @@ physics/dependencies/replay.py
 physics/dependencies/test_audit.py
 physics/graph-flow-plan.html
 physics/pilots/r01/README.md
+physics/pilots/r01/portable.py
 physics/pilots/r01/result.json
 physics/pilots/r01/verify.py
 physics/pilots/renderer/REPORT.md

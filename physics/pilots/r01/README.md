@@ -68,3 +68,15 @@ script recomputes the rank and correlated duplicate checks. No independent
 physical evidence or new stage acceptance follows. PRISM remains at
 2 of 12 accepted stages. R02 still needs compatible empirical inputs
 and joint covariance, as recorded in [PRISM status](../../PRISM/STATUS.md).
+
+## Platform-specific replay
+
+The archive was produced on Windows. The original strict replay passed on
+Windows and failed on Ubuntu for analytic.json. A local Linux replay had
+different bytes in all four files even after normalizing line endings. Both
+Jacobians matched their respective archives exactly and the frozen comparison
+passed. Run `python -B pilots/r01/portable.py` from physics to verify original
+archive hashes and regenerate both implementations in a temporary directory.
+The portable test uses PRISM's comparison on the fresh outputs and checks ranks
+and derivative tolerances against the archives. Windows retains the additional
+byte-for-byte gate. Numerical agreement does not imply identical files.
