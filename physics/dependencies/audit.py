@@ -193,7 +193,7 @@ def history():
             "cyclic_edges_by_commit": in_cycles(edges)}
 
 
-def scan():
+def scan(excluded=frozenset()):
     projects = catalog()
     aliases = {n.lower(): n for n in projects}
     snapshot = json.loads((ROOT / "registry/lab-links.json").read_bytes())
@@ -201,6 +201,10 @@ def scan():
         raise ValueError("Core differs from lab-links.json")
     rows = []
     for name, (directory, pin) in sorted(projects.items()):
+        if name in excluded:
+            if snapshot[name]["pin"] != pin or snapshot[name]["links"]:
+                raise ValueError(f"Excluded consumer {name} has a stale pin or dependency edges requiring review")
+            continue
         folder = ROOT / directory
         if not (folder / ".git").exists() or folder.resolve() != (ROOT.resolve() / directory):
             raise ValueError(f"Missing or redirected checkout {directory}")
@@ -237,7 +241,7 @@ def scan():
                              kind=kind, scenario=scenario, manifest=file, source=src, line=line,
                              wave=next((k for k, members in WAVES.items() if name in members), "?")))
     edges = [(e["consumer"], e["provider"]) for e in rows]
-    return {"schema": 1, "checked_projects": len(projects), "edges": rows,
+    return {"schema": 1, "checked_projects": len(set(projects) - excluded), "edges": rows,
             "counts": {key: dict(Counter(e[key] for e in rows)) for key in ("version", "kind", "wave")},
             "cyclic_edges_by_name": in_cycles(edges)}
 
@@ -266,15 +270,32 @@ def report(data):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Compare checked-in outputs without writing")
+    parser.add_argument("--public-only", action="store_true", help="Check public trees only, retaining the full report")
     parser.add_argument("--history", action="store_true", help="Inspect reachable commit graph offline")
     args = parser.parse_args()
+    if args.public_only and (not args.check or args.history):
+        parser.error("--public-only requires --check without --history")
     if args.history:
         print(json.dumps(history(), indent=2))
         if not args.check:
             return
-    data = scan()
-    for name, content in [("inventory.json", json.dumps(data, ensure_ascii=False, indent=2) + "\n"),
-                          ("REPORT.md", report(data))]:
+    excluded = set()
+    if args.public_only:
+        scope = json.loads(git(ROOT, "show", ":registry/public-scope.json"))
+        excluded = set(scope["historical_when_unlisted"]).intersection(catalog())
+        print("Public audit excludes core:", ", ".join(sorted(excluded)) or "none")
+    data = scan(excluded)
+    print("Verified checkout trees:", data["checked_projects"])
+    # The committed report covers all core projects. Only leaf projects can be
+    # excluded above, so all recorded edges and their counts must still match.
+    expected = data
+    if excluded:
+        expected = json.loads((HERE / "inventory.json").read_bytes())
+        projected = dict(expected, checked_projects=expected["checked_projects"] - len(excluded))
+        if projected != json.loads(json.dumps(data)):
+            raise SystemExit("Stale public projection of inventory.json")
+    for name, content in [("inventory.json", json.dumps(expected, ensure_ascii=False, indent=2) + "\n"),
+                          ("REPORT.md", report(expected))]:
         path = HERE / name
         if args.check:
             if not path.exists() or path.read_text(encoding="utf-8") != content:
