@@ -10,6 +10,7 @@ import check_dependencies
 import detect_overlap
 import lab_fetch as fetch
 import lab_profiles
+import lab_review
 
 ROOT = fetch.ROOT
 
@@ -215,8 +216,13 @@ def main(argv=None):
     commands.add_parser("profiles", help="List declared scenarios and their checks")
     commands.add_parser("audit", help="Check registry, gitlinks, pins and mandatory cycles")
     commands.add_parser("research", help="Show domain questions and experiments").add_argument("domain")
+    review = commands.add_parser("review", help="Review shared research proposals and their sources")
+    review.add_argument("candidate", nargs="?", help="Show one decision card, e.g. PROVENANCE")
+    review.add_argument("--verify-sources", action="store_true", help="Check all sources at the recorded Git revisions")
     args = parser.parse_args(argv)
     projects = fetch.catalog()
+    if args.action == "review":
+        return lab_review.report(projects, experiment_rows(), args.candidate, args.verify_sources)
     if args.action == "profiles":
         for spec in lab_profiles.load(projects).values():
             print(f"lab get {spec['project']} --profile {spec['name']}  |  {spec['check']}")
