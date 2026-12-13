@@ -2,6 +2,11 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-13: agent instructions for RTK and CodeGraph
+
+- `AGENTS.md` (read by Codex and other agents) and `CLAUDE.md` (which includes it) at the workspace root tell agents to run shell commands through RTK and to ask CodeGraph before searching text; `.gitignore` lets both files in.
+- CodeGraph 1.6.7 is installed on the coordinator's machine, wired as an MCP server for Claude Code and Codex, telemetry off. The workspace index (11,578 files) lives in `.codegraph/`, local to the machine and kept out of git.
+
 ## 2026-12-11: campaign 003 — characteristic rigidity and criticality audit
 
 - [T03 pencil candidate](physics/campaign-2026-12-11/T03-PENCIL-RESULT.md): replace radial analyticity by scaled derivative limits, use finite Hermitian pencil reference and analytic increment obstruction; explicit escape controls. Conditional link to classical property L; no general D1-077 closure.
