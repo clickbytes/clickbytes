@@ -12,6 +12,6 @@ One file per domain, in the domain's folder. The workspace is this repository wi
 | [Computation and relational formalisms](computation/STATUS.md) | 5 | 116 | 3 | 0 | 17 | 2026-12-11 |
 | [Hardware and systems](systems/STATUS.md) | 6 | 101 | 5 | 0 | 0 | 2026-12-10 |
 | [Documents and AI tooling](tooling/STATUS.md) | 8 | 27 | 0 | 0 | 0 | 2026-12-11 |
-| [Lab infrastructure](lab/STATUS.md) | 2 | 12 | 0 | 1 | 0 | 2026-12-12 |
+| [Lab infrastructure](lab/STATUS.md) | 2 | 12 | 0 | 0 | 0 | 2026-12-13 |
 
 **Public repositories in no domain** (add them to domains.json): AMPERES, DFID, FEVER, HARMONY, omnithreads

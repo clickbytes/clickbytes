@@ -5,140 +5,140 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "DFID is a conceptual computational observatory combining calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. A reference-epoch reconstruction of distant matter is proposed as a model-conditioned forecast, not an observation of the distant present. The repository states that no DFID observatory has been built and no validated remote-present prediction system or new physical law is asserted.",
+  "hypothesis": "DFID proposes a conceptual computational observatory that combines calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference. Its primary mission is to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. A reference-epoch reconstruction of distant matter is a model-conditioned forecast, not an observation of the distant present.",
   "counts": null,
   "claims": [
     {
-      "id": "F-01",
-      "path": "README.md",
-      "title": "No DFID observatory or validated remote-present prediction system exists",
+      "id": "F072",
+      "path": "FINDINGS.md",
+      "title": "A background measurement helped more than updating the final exposure",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "At unequal source fractions of 75% and 25%, replacing one 624-second science exposure with a background-only blank improved the lower of the two success rates by 11.56–12.04 percentage points. Updating the last choice after seeing earlier data gained about 0.3 points against a different control."
+    },
+    {
+      "id": "F078",
+      "path": "FINDINGS.md",
+      "title": "The 105-minute repeat passed shifts through ±0.01 but missed at ±0.02",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The 105-minute comparison passed the tested shifts through ±0.01 of a source line's standard deviation but missed at ±0.02."
+    },
+    {
+      "id": "F054",
+      "path": "FINDINGS.md",
+      "title": "More photons can leave a source change unknowable",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the two-channel example, independent shifts can reproduce both count distributions of a genuinely different pair, so more photons can leave a source change unknowable."
+    },
+    {
+      "id": "F053",
+      "path": "FINDINGS.md",
+      "title": "A sampler can pass its checks while the measurement misses its target",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "All four development cells matched predictions while detection power and drift tolerance fell short."
+    },
+    {
+      "id": "F010",
+      "path": "FINDINGS.md",
+      "title": "Calibration can dominate photon count",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "At D = 2 and a target-only shift of +0.1 line SD, false alarms rose from 4.65% to 15.98% at 1600 detections per aperture and reached 38.82% at 6400. Shared shifts largely cancelled under the matched null."
+    },
+    {
+      "id": "F013",
+      "path": "FINDINGS.md",
+      "title": "The preferred physical readout changes with flux",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "At D = 2 and independent 3 e⁻ RMS reads, four physical channels retained 74% versus 61% for 32 channels at 400 expected electrons. At 6400 the Gaussian approximation gave 80% versus 94%."
+    },
+    {
+      "id": "F016",
+      "path": "FINDINGS.md",
+      "title": "A balanced control can miss a background error",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A balanced control can miss a background error; the repository recommends including a pair with equal nonzero source contrast and unequal backgrounds."
+    },
+    {
+      "id": "F009",
+      "path": "FINDINGS.md",
+      "title": "Distance needs independent evidence",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Two different emitter orders can produce identical spectra. Swapping optically thin emitters at fixed apparent fluxes and line profiles preserves the spectrum, and full mixing in the ideal four-layer model also removes all three depth contrasts."
+    },
+    {
+      "id": "F001",
+      "path": "FINDINGS.md",
+      "title": "Equalizing total precision reversed the gain from four depth averages",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Four ideal depth averages improved reconstruction at equal noise per reading, but equalizing total precision reversed the improvement."
+    },
+    {
+      "id": "F002",
+      "path": "FINDINGS.md",
+      "title": "A sparse prior often reduced voxel error but gave unreliable uncertainty estimates",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A sparse prior often reduced voxel error while giving unreliable uncertainty estimates; the uniform baseline should be kept for comparison."
+    },
+    {
+      "id": "F003",
+      "path": "FINDINGS.md",
+      "title": "Finer output grids preserved error at fixed data",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Finer output grids preserved error at fixed data. Four depth means still admitted about 2.74 × 10¹⁶ binary profiles per ray at 64 cells and half occupancy."
+    },
+    {
+      "id": "F008",
+      "path": "FINDINGS.md",
+      "title": "The M31 candidate failed eligibility review",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Concept v0.2 states that no DFID observatory has been built and that no validated remote-present prediction system or new physical law is asserted. A reference-epoch reconstruction is described as a model-conditioned forecast, not an observation of the distant present."
-    },
-    {
-      "id": "F-02",
-      "path": "README.md",
-      "title": "A one-light-year cube at 1,000 light-years spans one year of emission epochs",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "For a fictional cube with a one-light-year side centred 1,000 light-years away, the near and far face centres emitted their light at about −999.5 and −1000.5 years, so their emission epochs differ by one year. The centre is seen about a millennium in the past, and the transverse angular width is approximately 1/1000 radian, or 3.44 arcminutes; the text calls this illustrative geometry, not evidence that the depth was measured."
-    },
-    {
-      "id": "MSTD",
-      "path": "README.md",
-      "title": "MSTD is a proposed label for a reference-epoch mismatch from physical evolution",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Matter-state temporal distortion (MSTD) is proposed as an engineering label for a reference-epoch mismatch caused by actual physical evolution, explicitly not a new physical force, a universal aging law or an instrumental error. The epoch difference is defined as Δq_evol = q(s_ref) − q(s_em) and is distinguished from measurement error against an independent reference."
-    },
-    {
-      "id": "F-04",
-      "path": "README.md",
-      "title": "Distortion is divided into acquisition, propagation, inference and evolution families",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "DFID treats distortion as a reference-dependent family covering acquisition effects (aberration, PSF/LSF, gain, pointing, integration, noise), propagation effects (absorption, scattering, lensing, redshift, light travel), inference effects (selection, censoring, projection, mixing, model bias, degeneracy) and evolution/reference-epoch changes. The text responds with independent calibration, physical transport models, alternative models and model state transitions with uncertainty."
-    },
-    {
-      "id": "F-05",
-      "path": "README.md",
-      "title": "The time-indexed voxel has eight information domains, not eight spacetime dimensions",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The proposed voxel contract is V(r,t) = {G, C, Q, P, M, I, T, K; F}, where the eight domains are Geometry, Causality, Quantum, Energy/momentum, Composition, Interactions, Thermodynamics and Kinetics/history, plus F for hierarchy. These are described as eight information domains, not eight spacetime dimensions, and field status is one of KNOWN, ESTIMATED, UNKNOWN, NOT_APPLICABLE or CONTRADICTORY."
-    },
-    {
-      "id": "F-06",
-      "path": "README.md",
-      "title": "Seven data products separate recorded, calibrated, inferred, modelled and derived states",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The products are RAW (recorded detector data), OBS (calibrated), LC (inferred latent state at retarded emission times), REF (model-evolved to a reference slice), HIST (retrodicted earlier states), FORE (forecast later states) and FP (derived features, coverage and uncertainty). The raw record is stated to be immutable, and a reconstruction must not silently become a direct measurement."
-    },
-    {
-      "id": "E01–E08",
-      "path": "README.md",
-      "title": "DFID adds an E01–E08 epoch-mismatch crosswalk to TRUTH's D01–D14 register",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The crosswalk runs E01 nuclear/decay, E02 chemical, E03 thermal/phase, E04 ionization/EM, E05 motion/transport, E06 stellar/population, E07 atmospheric/geophysical and E08 environmental forcing. The text notes that mechanisms can be coupled and the categories are not statistically independent."
-    },
-    {
-      "id": "F-08",
-      "path": "README.md",
-      "title": "Existing distortion records do not measure MSTD or validate a millennial forecast",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "ASAP is said to report specific pipeline and sample-selection differences, and TRUTH to report archival and synthetic controls. The repository states that these records do not directly measure MSTD or validate a millennial forecast."
-    },
-    {
-      "id": "F-09",
-      "path": "README.md",
-      "title": "The console simulator runs synthetic experiments up to 256³",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The console simulator is stated to run synthetic experiments up to 256³, and the 0.3.0 research report covers observation costs, calibration, spatial uncertainty and measured CPU memory use. The original feasibility report and depth study are said to remain available."
-    },
-    {
-      "id": "F-10",
-      "path": "README.md",
-      "title": "No hardware ranking or astronomical transfer is established",
-      "type": "summary",
-      "status": "open",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The README states that no hardware ranking or astronomical transfer is established. It also says better hardware may improve angular or spectral resolution without resolving every depth ambiguity."
-    },
-    {
-      "id": "F-11",
-      "path": "README.md",
-      "title": "Redshift is not a unique geometric distance and Doppler data do not identify distance in general",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository states that redshift is not a unique geometric distance and that even precise Doppler measurements do not identify distance in general. Correlated observations are said not to count as independent tracers."
-    },
-    {
-      "id": "F-12",
-      "path": "README.md",
-      "title": "The proposed architecture has five cooperating layers",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The layers are observation (TRUTH, ASAP, SENSILICA); reconstruction (GERG, MATTER, PRISM); temporal evolution (FRACTALS, BABE, NICEIL); fingerprint mapping (GERG, ASAP, PRISM); and computational fabric (NOVA-X, MOSAIC and optional quantum experiments). The first four are said to define the science and the fifth to provide resources; faster-than-light sensing is stated not to be a DFID objective."
+      "statement": "The M31 candidate failed eligibility review. Permission, calibration and tracer lineage remain unresolved, and real-data transfer remains open."
     }
   ],
   "overturned": [],
@@ -146,27 +146,27 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Can a reference-epoch reconstruction ever be validated as a remote-present prediction rather than a model-conditioned forecast?",
+      "title": "Can the main simulator reproduce the eight development streams and 40,000 paired decisions, including the false alarms?",
       "needs": []
     },
     {
       "id": "",
-      "title": "How much depth ambiguity can improved angular or spectral resolution actually resolve?",
+      "title": "Does the background-measurement advantage transfer when both candidate orders and a true tie are tested?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Which properties remain unknown or unconstrained even with powerful computation?",
+      "title": "Would a learned scheduler choice reveal something useful beyond early commitment and a one-step planner?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can MSTD be measured directly, and can a millennial forecast be validated?",
+      "title": "Can real astronomical data transfer be established given the failed M31 eligibility review and unresolved permission, calibration and tracer lineage?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Is the proposed combination of methods unprecedented, or already covered by existing astronomy?",
+      "title": "Do the pending held-out bench measurements confirm the spectral instrument forecasts?",
       "needs": []
     }
   ],
@@ -178,7 +178,7 @@
     "url": "https://github.com/clickbytes/DFID",
     "description": "",
     "pushed": "2026-12-12",
-    "stale": true,
-    "read_sha": "ecdefe1bbbe455c1805256a17ca040180436f4d5"
+    "stale": false,
+    "read_sha": "5c6cdb8eae68982785a8ed8f2f96cf93f3f0afa6"
   }
 }

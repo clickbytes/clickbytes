@@ -173,7 +173,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
-| [AMPERES](https://github.com/clickbytes/AMPERES) | – | 9 | 0 | 2026-12-12 | summary |
+| [AMPERES](https://github.com/clickbytes/AMPERES) | – | 12 | 0 | 2026-12-12 | summary |
 | [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | – | 11 | 1 | 2026-12-10 | summary |
 | [AVED](https://github.com/clickbytes/AVED) | 0.14.0 | 54 | 5 | 2026-12-09 | project |
 | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-09 | project |
@@ -182,7 +182,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | 0.13.0 | 31 | 6 | 2026-12-09 | project |
 | [FRACTALS — Fractal Physics Engine](https://github.com/clickbytes/FRACTALS) | – | 8 | 0 | 2026-12-11 | summary |
 | [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | 0.30.0 | 78 | 0 | 2026-12-12 | project |
-| [HARMONY](https://github.com/clickbytes/HARMONY) | – | 0 | 0 | 2026-12-12 | plain |
+| [HARMONY](https://github.com/clickbytes/HARMONY) | – | 12 | 0 | 2026-12-13 | summary |
 | [LAMB](https://github.com/clickbytes/LAMB) | 0.1.0 (in progress) | 0 | 0 | 2026-12-11 | project |
 | [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ) | – | 12 | 0 | 2026-12-09 | summary |
 | [MATTER](https://github.com/clickbytes/MATTER) | 0.33.0 | 84 | 2 | 2026-12-09 | project |
@@ -220,15 +220,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [AMPERES](https://github.com/clickbytes/AMPERES)
 
-> AMPERES asks whether closed, rechargeable cycles of material states, not restricted to conventional electrode/electrolyte architecture, can outperform matched reference devices in useful electrical output per external volume at fixed geometry and identical electrical service, with defensible cost, supply, manufacturability, lifetime and safety. It proposes a constraint-aware inverse search for the minimum jointly realizable property changes needed to cross a threshold, or a bounded no-go for a specified model class. Conventional lithium-ion is a control and an eligible winner, and no branch has been validated.
+> Within a fixed external device geometry and an identical electrical service contract, the project asks whether closed cycles of material-state transitions that do not presuppose conventional battery architecture can yield a credible Pareto improvement over the best matched conventional controls. It also proposes a constraint-aware cycle search and counterfactual property solver to identify the minimum jointly realizable physical property changes needed to cross a specified threshold, or to establish that a bounded class cannot cross it. Competing hypotheses H0–H6 range from conventional storage explaining the best frontier to specific redox, intermediate-state, mechanochemical, kinetic-path…
 
-- [C-0003](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0003.md) · supported · Net delivery is bounded at one quarter of initial reversible work in the tied first-order class
-- [C-0002](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0002.md) · supported · Equal observations can arise from different immediate terminal suppliers under the selected projection
-- [Q-0001](https://github.com/clickbytes/AMPERES/blob/HEAD/questions/Q-0001.md) · supported · The R00 prior-art audit narrowed the question without a priority determination
-- [C-0001](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0001.md) · open · The architecture-neutral inverse-search route remains an open conjecture with unknown novelty
-- [R03](https://github.com/clickbytes/AMPERES/blob/HEAD/STATUS.md) · open · R03 is blocked because no screened candidate supplied an eligible trace
+- [C-0003](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0003.md) · supported · Tied first-order rates bound net delivery at one quarter of initial reversible work
+- [C-0002](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0002.md) · supported · The selected projection loses the immediate source
+- [C-0004](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0004.md) · supported · A single current trace leaves constant-power work undetermined
+- [C-0006](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0006.md) · supported · Endpoint power excludes the extended synthetic module library at h/d = 1/2
+- [C-0005](https://github.com/clickbytes/AMPERES/blob/HEAD/claims/C-0005.md) · supported · Conditional dominance of the relaxed passive ceiling
 - *This entry is a machine summary of the repository, not computed from records.*
-- *The summary is of an earlier commit (9471296); the repository has moved since.*
 
 ### [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP)
 
@@ -268,15 +267,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [DFID — Deep Field Interpolation Device](https://github.com/clickbytes/DFID)
 
-> DFID is a conceptual computational observatory combining calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. A reference-epoch reconstruction of distant matter is proposed as a model-conditioned forecast, not an observation of the distant present. The repository states that no DFID observatory has been built and no validated remote-present prediction system or new physical law is asserted.
+> DFID proposes a conceptual computational observatory that combines calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference. Its primary mission is to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. A reference-epoch reconstruction of distant matter is a model-conditioned forecast, not an observation of the distant present.
 
-- [F-01](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · open · No DFID observatory or validated remote-present prediction system exists
-- [F-02](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · A one-light-year cube at 1,000 light-years spans one year of emission epochs
-- [MSTD](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · MSTD is a proposed label for a reference-epoch mismatch from physical evolution
-- [F-04](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · Distortion is divided into acquisition, propagation, inference and evolution families
-- [F-05](https://github.com/clickbytes/DFID/blob/HEAD/README.md) · reported · The time-indexed voxel has eight information domains, not eight spacetime dimensions
+- [F072](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · A background measurement helped more than updating the final exposure
+- [F078](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · The 105-minute repeat passed shifts through ±0.01 but missed at ±0.02
+- [F054](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · More photons can leave a source change unknowable
+- [F053](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · A sampler can pass its checks while the measurement misses its target
+- [F010](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · Calibration can dominate photon count
 - *This entry is a machine summary of the repository, not computed from records.*
-- *The summary is of an earlier commit (ecdefe1); the repository has moved since.*
 
 ### [FEVER](https://github.com/clickbytes/FEVER)
 
@@ -318,9 +316,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [HARMONY](https://github.com/clickbytes/HARMONY)
 
-> A Rust simulation research project exploring how model scale, observability and computational cost affect predictions.
+> HARMONY proposes that a shared representation of interactions can support useful predictions at different scales and help researchers determine which missing information would improve those predictions. It frames four open hypotheses—representation, scale, computational complexity and research feedback—as study designs, with no frozen evaluation set or reported result.
 
-- *This entry is a plain description of the repository, not computed from records.*
+- [G10.03](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · A hydrogen input route passes all 65 energy tests but only 33 joint energy-and-radius tests
+- [F-02](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · A wrong electron mass can leave four hydrogen energies correct
+- [G02.06](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · Diffusion decoder gives 2 ms for 2 micrometres at 1000 micrometres squared per second
+- [G06.04](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · Diffusion approximation stays below 0.04 error at 2 nm but exceeds 0.10 in a 0.5 nm counterexample
+- [G04.03](https://github.com/clickbytes/HARMONY/blob/HEAD/research/uncertainty.md) · supported · A conserved total cannot distinguish three preparations
+- *This entry is a machine summary of the repository, not computed from records.*
 
 ### [LAMB](https://github.com/clickbytes/LAMB)
 

@@ -5,21 +5,180 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "A Rust simulation research project exploring how model scale, observability and computational cost affect predictions.",
+  "hypothesis": "HARMONY proposes that a shared representation of interactions can support useful predictions at different scales and help researchers determine which missing information would improve those predictions. It frames four open hypotheses—representation, scale, computational complexity and research feedback—as study designs, with no frozen evaluation set or reported result.",
   "counts": null,
-  "claims": [],
+  "claims": [
+    {
+      "id": "G10.03",
+      "path": "README.md",
+      "title": "A hydrogen input route passes all 65 energy tests but only 33 joint energy-and-radius tests",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In six synthetic routes for supplying inputs, the compensated route received the energy scale through the Rydberg constant and adjusted mass to offset an error in alpha; it matched all four energies in 65 of 65 evaluations but only 33 of 65 also matched the Bohr radius. Each predicted quantity had to fall within a relative error of 10^-8, the 65 evaluations include one repeated input combination, and the experiment makes no claim of independently discovering a constant."
+    },
+    {
+      "id": "F-02",
+      "path": "README.md",
+      "title": "A wrong electron mass can leave four hydrogen energies correct",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the simplified hydrogen model, all four levels depend on the same combination of electron mass m and fine-structure constant alpha, so doubling alpha while reducing m to one quarter leaves every energy unchanged while the Bohr radius doubles. The example holds other constants fixed and assumes a nonrelativistic model with an infinitely heavy nucleus."
+    },
+    {
+      "id": "G02.06",
+      "path": "README.md",
+      "title": "Diffusion decoder gives 2 ms for 2 micrometres at 1000 micrometres squared per second",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For an unbounded line with no drift, the relation L^2 = 2Dt gives a time of 2 ms for L = 2 micrometres and D = 1,000 micrometres squared per second. Doubling the target spread to 4 micrometres raises the time to 8 ms, while doubling only the diffusivity lowers it to 1 ms."
+    },
+    {
+      "id": "G06.04",
+      "path": "README.md",
+      "title": "Diffusion approximation stays below 0.04 error at 2 nm but exceeds 0.10 in a 0.5 nm counterexample",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In the molecular comparison, the absolute error in predicted wave attenuation stayed below 0.04 at all three tested times for a 2 nm wavelength. At the protocol's 0.5 nm and 0.2 ps counterexample, the predicted discrepancy was greater than 0.10 and the simulation gave 0.190."
+    },
+    {
+      "id": "G04.03",
+      "path": "research/uncertainty.md",
+      "title": "A conserved total cannot distinguish three preparations",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "With 1 mol shared by A and B, C empty and isolated, forward and reverse rates of 0.15 and 0.05 per second, no inflow, and T = A + B constant, all three starting amounts in A of 1, 0.5 and 0 mol give a total of 1.000000 mol at 2 s. A sampled at 5 s and available at 7 s is 0.525910, 0.341970 and 0.158030 mol respectively, so the total alone cannot distinguish the preparations even at the last deadline."
+    },
+    {
+      "id": "GAP-0004",
+      "path": "STATUS.md",
+      "title": "Battery validation remains unresolved despite six uniform-particle cases",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Discharge at fixed current or power reproduces six uniform-particle cases, but resolving diffusion changes sampled voltage by more than 10 mV in every loaded comparison. Three M50 cells supply constant-current observations, the separate 9 W thermal decision remains unverified, and matched independent measurements are missing."
+    },
+    {
+      "id": "G15.05",
+      "path": "README.md",
+      "title": "A balanced simulation can still exceed the stock error limit",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In diagnostic case G15.05, the total balances but the error in compartment B at one second exceeds the stock limit by a factor of about 39 when compared with a reference."
+    },
+    {
+      "id": "G10.01",
+      "path": "STATUS.md",
+      "title": "Finest time step passes all 35 phase cases; coarser steps miss phase in 21 cases per resolution",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Comparing two spin preparations across three measurement axes, the finest time step passed all 35 cases, while coarser steps conserved probability yet missed the phase in 21 cases per resolution."
+    },
+    {
+      "id": "G10.05",
+      "path": "README.md",
+      "title": "Consistent relabelling preserves tested clock readings, but a coupling change is only partly detectable",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In a simulated clock experiment, changing all state labels consistently preserved every tested reading. Changing one coupling produced a difference that only some combinations of probes could detect, and increasing the allowed error hid even those differences."
+    },
+    {
+      "id": "G15.01",
+      "path": "ROADMAP.md",
+      "title": "Network fixtures match the dedicated solver across six resolutions",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Both network fixtures matched the dedicated solver across six resolutions, and at 32 steps per second the worst stock or transfer difference was about 1 x 10^-11 mol. The higher-rate control still exceeds the limit."
+    },
+    {
+      "id": "G08.01",
+      "path": "ROADMAP.md",
+      "title": "Passive transport controls retain different amounts and depend on history",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The passive transport and history study passed technical review, and its mixed and spatial controls retain different amounts. The original limits must be checked before reuse."
+    },
+    {
+      "id": "G00.01",
+      "path": "research/baseline.md",
+      "title": "Arbitrary scenario input remains blocked pending a supported numerical domain",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The baseline record reports that the fixed Rust example reproduces the closed-pair solution at all 31 sample times, while four finite inputs outside the example scale return incorrect results. It keeps arbitrary scenario input blocked until G01.01 establishes a supported numerical domain and says independent review is pending."
+    }
+  ],
   "overturned": [],
   "last_iteration": null,
-  "open_questions": [],
-  "source": "plain",
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Whether any of H1-H4 can be supported, since none has a frozen evaluation set or a reported result.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Where the diffusion approximation breaks down, since only three times at 2 nm and one 0.5 nm and 0.2 ps counterexample were tested.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Whether numerical transfer of the pooled predictor can be resolved; the predictor failed analytically and numerical transfer remains inconclusive.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Whether matched independent measurements can validate the battery model and whether the separate 9 W thermal decision can be verified.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Whether a universal generator exists; the repository says that search remains open.",
+      "needs": []
+    }
+  ],
+  "source": "summary",
   "_index": {
-    "sha": "7b6a947705dc2f9a0fe78cbb92e4fb3b4f7af14f",
+    "sha": "f8001ab22825465b3d32d75b39a76b29abc3048d",
     "generator": 3,
     "name": "HARMONY",
     "url": "https://github.com/clickbytes/HARMONY",
     "description": "A Rust simulation research project exploring how model scale, observability and computational cost affect predictions.",
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-13",
     "stale": false,
-    "read_sha": "7b6a947705dc2f9a0fe78cbb92e4fb3b4f7af14f"
+    "read_sha": "f8001ab22825465b3d32d75b39a76b29abc3048d"
   }
 }
