@@ -43,8 +43,7 @@ START, END = "<!-- findings:start -->", "<!-- findings:end -->"
 # Bump when the way a project is read changes, so that the cache is read again.
 GENERATOR = 3
 
-STATUS_WEIGHT = {"derived": 5, "reproduced": 4, "refuted": 4, "computed": 3, "checked": 3, "supported": 3,
-                 "reported": 1, "open": 1, "assumed": 0, "withdrawn": 0}
+STATUS_WEIGHT = {"derived": 5, "reproduced": 4, "refuted": 4, "computed": 3, "checked": 3, "supported": 3}
 NOVELTY_WEIGHT = {"new": 3, "reformulation": 1, "unknown": 0, "known": -1}
 STANDING_OUT = ("refuted", "withdrawn")
 
@@ -481,9 +480,10 @@ def unread(p):
 # --- ranking and the page -------------------------------------------------------------------------------------
 
 def score(claim, project):
-    if claim.get("type") == "assumption" or claim.get("status") == "withdrawn":
+    status = claim.get("status")
+    if claim.get("type") == "assumption" or status not in STATUS_WEIGHT:
         return None
-    s = STATUS_WEIGHT.get(claim.get("status"), 0) + NOVELTY_WEIGHT.get(claim.get("novelty"), 0)
+    s = STATUS_WEIGHT[status] + NOVELTY_WEIGHT.get(claim.get("novelty"), 0)
     if claim.get("statement_check") in ("found", "found in part"):
         s += 0.5
     s += claim.get("weight", 0)
