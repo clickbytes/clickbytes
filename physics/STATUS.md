@@ -8,16 +8,16 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-11 |
-| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-12 |
-| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.14.0 | 54 | 5 | 0 | 2 | 2026-12-09 |
-| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 1 | 0 | 2026-12-09 |
+| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-14 |
+| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 11 | 1 | 0 | 1 | 2026-12-14 |
+| [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.14.0 | 54 | 5 | 0 | 2 | 2026-12-14 |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 1 | 0 | 2026-12-14 |
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 27 | 2026-12-09 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-09 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-09 |
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 1 | 0 | 2026-12-12 |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-09 |
-| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | 0.1.0 (in progress) | 2 | 0 | 0 | 0 | 2026-12-12 |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | 0.1.0 (in progress) | 2 | 0 | 0 | 0 | 2026-12-14 |
 | [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | 11 | 0 | 0 | 0 | 2026-12-12 |
 | [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | – | 11 | 1 | 0 | 0 | 2026-12-10 |
 | [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
@@ -27,26 +27,30 @@ Back to [all domains](../STATUS.md).
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes predictions down before they are tested.
+- **Revision mismatch.** Findings read at `8bc0befd4c154d0a95ac3eb1b4a6698c704d779c`. Catalog pin `d52415943c928275dd2272ad2275470bfbcd32da`.
 
-- **Open questions (5):** Whether any seed candidate meets the three conditions: net gain above 10 bits, a sealed prediction that came true, and robustness.; Whether the desert between the top quark and M_Pl is empty, and which filler, if any, is right.; What fixes the hierarchy v/M_Pl and the cosmological term.; …
+> Behind the measured constants of physics there may be a short list of inputs, the SEED, and below it one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes predictions down before they are tested. The 2026-12-14 programme update says SEED now investigates minimal generative structures for laws, parameters and admissible histor…
+
+- **Open questions (5):** Does any seed candidate meet the three conditions of net gain above 10 bits, a sealed prediction that came true, and robustness against ran…; Is the desert below the Planck scale empty, and which candidate, if any, supplies the positive transfer of about +0.010 in λ_H?; What fixes the hierarchy v/M_Pl and the cosmological term?; …
 - **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
 
 *is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter.*
 
-- **Revision mismatch.** Findings read at `9f2a832b389cfe9fda0745d3052cb4eccacff1e4`. Catalog pin `531ad8e064572b3763bff2b9efa262b9f31e762a`.
+- **Revision mismatch.** Findings read at `86e9875364b0bbd2cfa6f6d2ee35daa9ea0890a5`. Catalog pin `531ad8e064572b3763bff2b9efa262b9f31e762a`.
 
-> The project takes the hidden assumption that the desert between the top quark and the Planck scale is empty and writes it as λ(M_Pl) = λ_SM(M_Pl) + D, with 'empty' meaning |D| < B = 0.0019. It proposes that if the FOUNDATION condition λ(M_Pl) = 0 (F1) holds, the top-quark mass becomes a meter for D, and it asks which residents can supply the required transfer and what can and cannot be tested. FOUNDATION is presented as a working hypothesis of 7 December 2026, not established physics.
+> DESSERT proposes that 'the desert is empty' can be written as one number, |D| < B with B = 0.0019, in λ(M_Pl) = λ_SM(M_Pl) + D. If the FOUNDATION condition λ(M_Pl) = 0 holds, the top-quark mass becomes a meter for D, and the project asks whether the desert is empty and whether that can be tested. It is a working hypothesis, not established physics.
 
-- **Open questions (5):** Whether F2 should be demanded at all, since it adds nothing once F1 is met.; The sign of the Higgs-inflation jump (1412.3811 eq. 15) and the scalaron coupling.; Whether the axion is indicated, since it is admissible but the data do not choose among fillers.; …
+- **Open questions (5):** Whether the second FOUNDATION condition F2 (β_λ(M_Pl) = 0) should be demanded at all.; The sign of the Higgs-inflation jump (1412.3811 eq. 15) and the scalaron coupling.; Which admissible filler, if any, the data indicate among the singlet, SMASH and scalaron; the data do not choose between them.; …
 - **Relations:** imported by mass-confusion; continues SEED; imported by SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED
 
 ## [AVED](https://github.com/clickbytes/AVED)
 
 *axion, vacuum, early universe: three meters for one scalar in the desert.*
+
+- **Revision mismatch.** Findings read at `95e7b489acb1d316c2f0af1693b319c6a51f9f0a`. Catalog pin `d17643a4955079bcaeb43b0497193840912726e8`.
 
 > **H-001 v1, "One tangency point"** (the author, 2026-12-09, D-0010). **Thesis.** If the scalar potential of the desert satisfies FOUNDATION, its quartic form becomes degenerate (touches zero) at exactly one scale mu*. Then the inflationary observables depend on the desert only through mu* and the slope constant c0: near mu* the valley quartic has a double zero, giving the tilt d ln f/dL = 2/L - c0 with L = ln(mu/mu*). The axion scale, the portal, the singlet symmetry and the KSVZ quark reach n_…
 
@@ -59,9 +63,11 @@ Back to [all domains](../STATUS.md).
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The proposal is that five changes belong together—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—so that an objective theory contains no absolute structure except the causal class, with general relativity as the sector where changes 2 to 5 are frozen and one departure in a composition-dependent drift of v/Λ_QCD (O6). Th…
+- **Revision mismatch.** Findings read at `27d73157a410762053d5f508db46db68b1a4d410`. Catalog pin `c9946cb371c8ea8a7d79e251bcbbe72737149b00`.
 
-- **Open questions (5):** Which form of the Λ closure is chosen, the local or the global form (O5)?; Does ⟨T⟩ count ticks for quantum fields in a general state, and can frame equivalence (E2) fail quantum mechanically?; Can the microscopic origin of black-hole entropy be derived, since the entropy is imported?; …
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. Five changes belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale; an objective theory contains no absolute structure except the causal class. General relativity is the sector where changes 2 to 5 are frozen, the theory departs from it in one observable (O6, a composition-dependent drift of v/Λ_QCD), and it h…
+
+- **Open questions (5):** Which form of the Λ closure is correct, global (ΔΛ = 0) or local: O5, the author's decision?; Whether ⟨T⟩ counts ticks for quantum fields in a general state, and whether frame equivalence (E2) survives quantum mechanically.; Whether F2 (β_λ(M_Pl)=0) can be met by any desert content and at which end scale; the SMASH window up to 4·10¹⁰ GeV is pending the instabil…; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 
@@ -112,7 +118,7 @@ Back to [all domains](../STATUS.md).
 
 *genealogy of formulas, constants and dependencies.*
 
-- **Revision mismatch.** Findings read at `c0584e7f0e127f667127c2bdbb1712d8582d86e6`. Catalog pin `9abe0a040759998020603ea1e21ef4f871fb4132`.
+- **Revision mismatch.** Findings read at `839d5200989f63ff12a2543880feef971fdf0a01`. Catalog pin `9abe0a040759998020603ea1e21ef4f871fb4132`.
 
 > SEED-G investigates whether a context-aware map of physical equations, quantities, constants and observations can expose valid derivations, distinguish them from misleading similarities, and make the independent information required by each prediction explicit. Its first operational conjecture is C-0002, tested on a bounded corpus under the protocol in `experiments/R01/PLAN.md` after that protocol is frozen. If the instrument works, the programme asks whether shared rules reduce total descripti…
 

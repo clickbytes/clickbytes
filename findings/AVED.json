@@ -759,13 +759,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "d17643a4955079bcaeb43b0497193840912726e8",
+    "sha": "95e7b489acb1d316c2f0af1693b319c6a51f9f0a",
     "generator": 3,
     "name": "AVED",
     "url": "https://github.com/clickbytes/AVED",
     "description": "AVED — Axion, Vacuum, Early universe, Desert: three meters (top mass, axion mass, CMB) for one scalar resident of the desert",
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-14",
     "stale": false,
-    "read_sha": "d17643a4955079bcaeb43b0497193840912726e8"
+    "read_sha": "95e7b489acb1d316c2f0af1693b319c6a51f9f0a"
   }
 }

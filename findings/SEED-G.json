@@ -87,13 +87,13 @@
   ],
   "source": "project",
   "_index": {
-    "sha": "c0584e7f0e127f667127c2bdbb1712d8582d86e6",
+    "sha": "839d5200989f63ff12a2543880feef971fdf0a01",
     "generator": 3,
     "name": "SEED-G",
     "url": "https://github.com/clickbytes/SEED-G",
     "description": "",
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-14",
     "stale": false,
-    "read_sha": "c0584e7f0e127f667127c2bdbb1712d8582d86e6"
+    "read_sha": "839d5200989f63ff12a2543880feef971fdf0a01"
   }
 }

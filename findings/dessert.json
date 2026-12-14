@@ -5,151 +5,150 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The project takes the hidden assumption that the desert between the top quark and the Planck scale is empty and writes it as λ(M_Pl) = λ_SM(M_Pl) + D, with 'empty' meaning |D| < B = 0.0019. It proposes that if the FOUNDATION condition λ(M_Pl) = 0 (F1) holds, the top-quark mass becomes a meter for D, and it asks which residents can supply the required transfer and what can and cannot be tested. FOUNDATION is presented as a working hypothesis of 7 December 2026, not established physics.",
+  "hypothesis": "DESSERT proposes that 'the desert is empty' can be written as one number, |D| < B with B = 0.0019, in λ(M_Pl) = λ_SM(M_Pl) + D. If the FOUNDATION condition λ(M_Pl) = 0 holds, the top-quark mass becomes a meter for D, and the project asks whether the desert is empty and whether that can be tested. It is a working hypothesis, not established physics.",
   "counts": null,
   "claims": [
     {
       "id": "P7",
       "path": "README.md",
-      "title": "With the 2026 PDG top mass the meter reads about +0.010.",
+      "title": "The top mass makes the desert meter read positive",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "If λ vanishes at the Planck scale, study P7 reads D = about +0.010 with the 2026 PDG average top mass, five budgets and 3.5 standard errors from zero (2.4 with an extra half-GeV of doubt on the top-mass definition). The reading rests entirely on how the top mass is defined."
+      "statement": "Using the 2026 PDG top-mass average, study P7 reads D about +0.010, five budgets and 3.5 standard errors from zero (2.4 with an extra half GeV of top-mass definition doubt); the charter's first estimate is D = +0.009 ± 0.005 (4.7 ± 2.5 budgets). The reading rests entirely on how the top mass is defined, and a cleaner but less precise top mass gives the same central value but cannot decide. P7 passed 4 of 4 gates, but its PDG 2026 note is still only partially read."
     },
     {
-      "id": "P2",
+      "id": "P4",
       "path": "README.md",
-      "title": "The instrument reproduces six of six printed transfers.",
+      "title": "The simplest Higgs-tied dark-matter filler is ruled out",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Study P2 passed six of six gates, covering values for an extra scalar particle, the Standard Model alone, and heavy neutrinos; the Standard Model gate passed only after the tolerance was widened. P2 remains the validation of the engine."
+      "statement": "A dark-matter particle tied to the Higgs that could supply the positive meter reading at 702 GeV would have been seen by detectors by a factor of about 21, or there would be more dark matter than observed above about 700 GeV. P4 closed negative with 2 of 2 gates passed, so the filler is something else."
     },
     {
-      "id": "P4, P9",
+      "id": "P3",
       "path": "README.md",
-      "title": "A Higgs-tied dark-matter particle at 702 GeV is ruled out.",
-      "type": "summary",
-      "status": "refuted",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The simplest filler, a dark-matter particle tied to the Higgs at 702 GeV, would have been seen by detectors by a factor of about 21. If it is heavier than about 700 GeV there would be more dark matter than there is, so it is ruled out."
-    },
-    {
-      "id": "P3, P9",
-      "path": "README.md",
-      "title": "Bosons can fill the budget; heavy neutrinos cannot.",
+      "title": "Bosons can fill the budget and fermions cannot",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Bosons can supply the required positive transfer, while heavy right-handed neutrinos move the meter the wrong way. A singlet with a vacuum value fills it at a portal coupling of about 0.06 at any mass from 1 TeV to the Planck scale."
+      "statement": "The map of residents finds that extra bosons push λ(M_Pl) up and can fill the gap, while heavy right-handed neutrinos push it down and make the gap worse. A scalar singlet with a vacuum value fills the meter at a portal coupling of about 0.06 at any mass from 1 TeV to the Planck scale; P3 passed 3 of 3 gates."
     },
     {
       "id": "P10",
       "path": "README.md",
-      "title": "SMASH fills the budget with a jump of 0.0112 to 0.0116.",
+      "title": "SMASH is an admissible filler, not an indicated one",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "SMASH, with a Peccei-Quinn field, heavy neutrinos and the axion, fills it with a jump of 0.0112 to 0.0116 at any m_ρ from 10^8 GeV up to the Standard Model instability scale, 4.0 × 10^10 GeV. The axion is therefore an admissible filler, not an indicated one: the data do not choose between these."
-    },
-    {
-      "id": "P9, P10",
-      "path": "README.md",
-      "title": "The second condition adds nothing once F1 is met.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Once F1 is met by a resident, β_λ(M_Pl) is +7.0 × 10^-5 at every mass of the resident, seven standard errors above zero, against +16.7 × 10^-5 in the Standard Model alone. The shift comes from λ going to zero, not from where the resident sits, so F2 does not fix the resident's parameters and the Peccei-Quinn scale and axion mass stay free."
-    },
-    {
-      "id": "E15",
-      "path": "README.md",
-      "title": "An empty desert requires Σm = 0.059 eV (normal) or 0.100 eV (inverted).",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "An empty desert needs a nearly massless lightest neutrino, giving Σm = 0.059 eV for normal ordering or 0.100 eV for inverted ordering. The result was sealed as E15."
-    },
-    {
-      "id": "P6",
-      "path": "README.md",
-      "title": "If the Higgs drives inflation, the step in λ is four to fifteen times the whole budget.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Study P6 reports that if the Higgs drives inflation, the step in λ is four to fifteen times the whole budget. The top-mass test is therefore clean only if such a step is small, which nobody has shown."
+      "statement": "SMASH (a Peccei-Quinn field, heavy neutrinos and the axion) fills the meter with a jump of 0.0112 to 0.0116 for any m_ρ from 10^8 GeV up to the Standard Model instability scale, 4.0 × 10^10 GeV. P10 passed 2 of 2 gates, but the data do not choose between the admissible fillers."
     },
     {
       "id": "P11",
       "path": "README.md",
-      "title": "The scalaron of R² inflation gives a gradual push above about 3 × 10^13 GeV.",
+      "title": "The R² scalaron gives a gradual push of unfixed size",
       "type": "summary",
-      "status": "reported",
+      "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The scalaron of R² inflation gives a gradual push above about 3 × 10^13 GeV of a size nobody fixes."
+      "statement": "The scalaron of R² inflation gives a gradual push above about 3 × 10^13 GeV of a size nobody fixes; P11 closed with no gates. The sign of the Higgs-inflation jump and the scalaron coupling remain open."
+    },
+    {
+      "id": "P9",
+      "path": "README.md",
+      "title": "The second FOUNDATION condition adds nothing",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Once F1 is met by a resident, β_λ(M_Pl) is +7.0 × 10^-5 at every resident mass, seven standard errors above zero, against +16.7 × 10^-5 in the Standard Model alone; the shift comes from λ going to zero, not from where the resident sits. So F2 does not fix the Peccei-Quinn scale or axion mass, and F1 plus F2 predict no mass for this resident with F2 at the Planck endpoint. P9 and P10 each passed 2 of 2 gates."
+    },
+    {
+      "id": "P2",
+      "path": "STATUS.md",
+      "title": "The instrument reproduces the printed transfers",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The engine reproduces the printed scalar and seesaw transfers, passing 6 of 6 gates: four scalar checks against 1407.6015 and one seesaw lifetime bound against 1112.3022, with the Standard Model-lambda gate only after its tolerance was widened. P2 is the validation on which later studies rest."
     },
     {
       "id": "P12",
       "path": "README.md",
-      "title": "The GAMBIT comparison agrees in size but fails the minimum-scale gate.",
+      "title": "The GAMBIT singlet comparison fails its scale gate",
       "type": "summary",
       "status": "refuted",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "P12 agrees with GAMBIT's singlet on the size of the effect to 1.5%, but the scale of the minimum is a factor 2.6 off against an allowed factor of 2. It closed with that gate failed by decision 0013 and validates nothing, so P2 remains the validation."
+      "statement": "The GAMBIT singlet comparison agrees on the size of the effect to 1.5%, but the scale of the minimum is a factor 2.6 off against an allowed 2. P12 passed 2 of 3 gates, closed with that gate failed by decision 0013, and validates nothing."
     },
     {
-      "id": "F-11",
-      "path": "CHARTER.md",
-      "title": "The charter's first estimate reads D = +0.009 ± 0.005.",
+      "id": "E15",
+      "path": "README.md",
+      "title": "An empty desert fixes the neutrino mass sum",
       "type": "summary",
-      "status": "reported",
+      "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The charter's first estimate gives D_obs = +0.009 ± 0.005 (4.7 ± 2.5 budgets) for the Monte Carlo mass 172.57 GeV and +0.008 ± 0.005 (4.2 ± 2.8 budgets) for the pole mass 172.4 ± 0.7 GeV. These restate the known 2σ tension."
+      "statement": "If the desert is empty in the way one published model needs, the lightest neutrino is nearly massless and the measured mass differences give Σm = 0.059 eV for normal ordering or 0.100 eV for inverted ordering, sealed as E15. The inverted value is already above what galaxy surveys allow and the normal value just below; P5 passed 2 of 2 gates."
+    },
+    {
+      "id": "P6",
+      "path": "README.md",
+      "title": "A Higgs-inflation step is four to fifteen times the whole budget",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "If the Higgs field drove inflation, the theory brings a sudden step in the self-interaction whose every printed size is four to fifteen times the whole budget, so the top-mass test is clean only if that step is small, which nobody has shown. Moving the energy at which the condition is imposed by a factor of five shifts the predicted top mass by only 0.03 GeV; P6 passed 2 of 2 gates."
+    },
+    {
+      "id": "P8",
+      "path": "README.md",
+      "title": "The sealed rows split into empty-desert and populated camps",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The sealed predictions fall into two camps by what they need of the desert, and the scoring rule was fixed before any measurement arrives. Today the populated camp is far behind, mostly because its neutrino CP-phase prediction misses the measured value; if future measurements land where the empty-desert camp says, it could earn about 7 to 12 bits, enough to pass only together with Higgs inflation, while its top-mass prediction sits in tension with today's top mass. P8 passed 2 of 2 gates."
     },
     {
       "id": "E14",
-      "path": "RULES.md",
-      "title": "The budget for an empty desert is B = 0.0019.",
+      "path": "README.md",
+      "title": "The budget is the width of SEED's sealed E14",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The rules set B = 0.0019, the width of prediction E14 expressed in λ; the charter notes this is 1.5% of λ(M_t) and would be 0.0008 with α_s known to ±0.0001."
+      "statement": "SEED's sealed prediction E14 gives m_t(m_t) = 161.44 ± 0.29 GeV; expressed in λ its width is the budget B = 0.0019, which is 1.5% of λ(M_t). 'The desert is empty' is defined as |D| < B, so the number is taken from SEED rather than checked here."
     }
   ],
   "overturned": [
-    "P4, P9",
     "P12"
   ],
   "last_iteration": null,
   "open_questions": [
     {
       "id": "",
-      "title": "Whether F2 should be demanded at all, since it adds nothing once F1 is met.",
+      "title": "Whether the second FOUNDATION condition F2 (β_λ(M_Pl) = 0) should be demanded at all.",
       "needs": []
     },
     {
@@ -159,29 +158,29 @@
     },
     {
       "id": "",
-      "title": "Whether the axion is indicated, since it is admissible but the data do not choose among fillers.",
+      "title": "Which admissible filler, if any, the data indicate among the singlet, SMASH and scalaron; the data do not choose between them.",
       "needs": []
     },
     {
       "id": "",
-      "title": "How much of the meter's positive reading comes from the definition of the top mass, pending a threshold scan.",
+      "title": "Whether a future threshold scan confirms or misses E14, and what the size and sign of a miss would say about the desert.",
       "needs": []
     },
     {
       "id": "",
-      "title": "Is the running of the gauge couplings a second meter of the desert? (P13, idea)",
+      "title": "Whether the running of the gauge couplings is a second meter of the desert (P13, an idea).",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "9f2a832b389cfe9fda0745d3052cb4eccacff1e4",
+    "sha": "86e9875364b0bbd2cfa6f6d2ee35daa9ea0890a5",
     "generator": 3,
     "name": "dessert",
     "url": "https://github.com/clickbytes/dessert",
     "description": "Is the gap between the top quark and the Planck scale (the desert) empty, and can that be tested? Continues SEED; SEED is a submodule.",
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-14",
     "stale": false,
-    "read_sha": "9f2a832b389cfe9fda0745d3052cb4eccacff1e4"
+    "read_sha": "86e9875364b0bbd2cfa6f6d2ee35daa9ea0890a5"
   }
 }

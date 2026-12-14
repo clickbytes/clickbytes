@@ -1,0 +1,162 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "golingua",
+  "repository": "https://github.com/clickbytes/golingua",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "golingua proposes a small, literal, CPU-only language engine that reads Polish and English texts, gathers facts, reasons over them and writes documents in its own words without neural networks. It is developed through four serial epics: E1 open morphology, E2 text reading and fact extraction, E3 knowledge base and reasoning, and E4 document writing. The existing PL↔EN translation code is described as the starting point, not the goal.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "F-01",
+      "path": "README.md",
+      "title": "v0 CLI translation is limited to specified routes and persons",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that the CLI translates limited PL↔EN sentences for the approved routes seeing, hearing and looking in present third-person singular and plural, and receiving in past third-person singular and plural, when an active snapshot is indicated. No count of covered sentences or denominator is given."
+    },
+    {
+      "id": "F-02",
+      "path": "README.md",
+      "title": "CORE is stated to contain 1000 concepts",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that CORE has 1000 concepts, but gives no denominator or breakdown. It directs readers to docs/data/catalog-status.md for current counters and binding statuses, which is not included in the supplied text."
+    },
+    {
+      "id": "F-03",
+      "path": "README.md",
+      "title": "v0 negation is limited to three routes and specified persons",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that seeing, hearing and looking have limited negation in third-person singular and plural: English does/do not and Polish nie with the explicit forms widzi/widzą, słyszy/słyszą and patrzy/patrzą."
+    },
+    {
+      "id": "F-04",
+      "path": "README.md",
+      "title": "look at and patrzeć na have separate valency frames",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that look at and patrzeć na keep separate valency frames, and that Polish na combines here with the accusative."
+    },
+    {
+      "id": "F-05",
+      "path": "README.md",
+      "title": "Ambiguous readings remain visible",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that ambiguous readings remain visible in the v0 preview."
+    },
+    {
+      "id": "F-06",
+      "path": "README.md",
+      "title": "CLI does not handle arbitrary sentences",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that the CLI does not realize arbitrary sentences and that it translates only limited, exactly licensed paths."
+    },
+    {
+      "id": "F-07",
+      "path": "README.md",
+      "title": "forms, catalog and question have restricted scope",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that forms handles explicitly declared classes and exceptions, catalog reports the state of Go data, and question performs typed queries on MeaningGraph and on facts explicitly supplied in JSON."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "translate requires an active runtime configuration",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that translate without --runtime-config returns unsupported, and that with an active snapshot it works only for limited, exactly licensed paths. It also states that capabilities --json reports ready: false when the process does not select a runtime."
+    },
+    {
+      "id": "F-09",
+      "path": "README.md",
+      "title": "v0 has no memory or learning",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that v0 has no memory and no learning."
+    },
+    {
+      "id": "F-10",
+      "path": "README.md",
+      "title": "Green CI does not establish translation correctness",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that CI checks gofmt, go vet, build, CLI start with --help/--version, and catalog compilation and smoke checks with --summary/--details --json. It explicitly states that green CI does not mean translation works correctly, and that the tests/ language matrix is a separate, non-blocking report."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Whether the limited v0 translation routes produce correct translations is not established; the README says green CI does not mean translation works correctly.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "E1 open morphology for Polish and English (issue 486) is listed as planned work, not reported complete.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "E2 robust text reading and fact extraction (issue 487) is listed as planned work, not reported complete.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "E3 knowledge base and reasoning (issue 488) is listed as planned work, not reported complete.",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "E4 writing a document in its own words (issue 489) is listed as planned work, not reported complete.",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "e0d636fb19aa7cf14eb222f024dc819734e4f3cb",
+    "generator": 3,
+    "name": "golingua",
+    "url": "https://github.com/clickbytes/golingua",
+    "description": "",
+    "pushed": "2026-12-02",
+    "stale": false,
+    "read_sha": "e0d636fb19aa7cf14eb222f024dc819734e4f3cb"
+  }
+}

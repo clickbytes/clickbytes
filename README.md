@@ -175,7 +175,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | --- | --- | --- | --- | --- | --- |
 | [AMPERES](https://github.com/clickbytes/AMPERES) | – | 12 | 0 | 2026-12-12 | summary |
 | [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | – | 11 | 1 | 2026-12-10 | summary |
-| [AVED](https://github.com/clickbytes/AVED) | 0.14.0 | 54 | 5 | 2026-12-09 | project |
+| [AVED](https://github.com/clickbytes/AVED) | 0.14.0 | 54 | 5 | 2026-12-14 | project |
 | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-09 | project |
 | [DFID — Deep Field Interpolation Device](https://github.com/clickbytes/DFID) | – | 12 | 0 | 2026-12-12 | summary |
 | [FEVER](https://github.com/clickbytes/FEVER) | – | 0 | 0 | 2026-12-11 | plain |
@@ -193,14 +193,16 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [POSTPAPER](https://github.com/clickbytes/POSTPAPER) | – | 8 | 4 | 2026-12-09 | summary |
 | [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM) | – | 11 | 0 | 2026-12-12 | summary |
 | [RELIVE](https://github.com/clickbytes/RELIVE) | – | 12 | 0 | 2026-12-09 | summary |
-| [SEED and FOUNDATION](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-11 | summary |
-| [SEED-G](https://github.com/clickbytes/SEED-G) | 0.1.0 (in progress) | 2 | 0 | 2026-12-11 | project |
+| [SEED](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-14 | summary |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | 0.1.0 (in progress) | 2 | 0 | 2026-12-14 | project |
 | [SENSILICA](https://github.com/clickbytes/SENSILICA) | 0.32.0 | 55 | 1 | 2026-12-09 | project |
-| [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 12 | 0 | 2026-12-09 | summary |
+| [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 12 | 0 | 2026-12-14 | summary |
+| [Research Boilerplate](https://github.com/clickbytes/SYNAPSE) | 0.1.0 | 2 | 0 | 2026-12-14 | project |
 | [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH) | – | 12 | 0 | 2026-12-11 | summary |
 | [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | – | 4 | 0 | 2026-12-09 | summary |
-| [DESSERT](https://github.com/clickbytes/dessert) | – | 10 | 2 | 2026-12-12 | summary |
+| [DESSERT](https://github.com/clickbytes/dessert) | – | 11 | 1 | 2026-12-14 | summary |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.2.0 | 76 | 3 | 2026-12-09 | project |
+| [golingua](https://github.com/clickbytes/golingua) | – | 10 | 0 | 2026-12-02 | summary |
 | [Half-Life 3](https://github.com/clickbytes/half-life-3) | 0.7.0 | 32 | 1 | 2026-12-09 | project |
 | [half-life-3-demo](https://github.com/clickbytes/half-life-3-demo) | – | 12 | 0 | 2026-12-09 | summary |
 | [Project LIFE](https://github.com/clickbytes/lifeform-wannabies) | 0.6.10 | 6 | 0 | 2026-12-09 | project |
@@ -427,16 +429,16 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [H-R1, A-74](https://github.com/clickbytes/RELIVE/blob/HEAD/README.md) · supported · A QEMU/WHPX defect leaves the second vCPU running at a warm reset
 - *This entry is a machine summary of the repository, not computed from records.*
 
-### [SEED and FOUNDATION](https://github.com/clickbytes/SEED)
+### [SEED](https://github.com/clickbytes/SEED)
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes predictions down before they are tested.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED, and below it one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes predictions down before they are tested. The 2026-12-14 programme update says SEED now investigates minimal generative structures for laws, parameters and admissible histories, with the original numerical inverse problem remaining SEED-I and FOUNDATION optional rather than a universal premise.
 
-- [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) · refuted · Units do not fix most physics laws
-- [E5](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · Asymptotic-safety Higgs-mass prediction came true at 0.59σ
-- [F005](https://github.com/clickbytes/SEED/blob/HEAD/findings/F005-laws-are-compressible-by-shared-pieces.md) · supported · Feynman formulas compress by a small dictionary of shared pieces within the source
-- [F008](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · Most π nodes in formulas are explained by sphere, cycle or Gaussian rules
-- [F007](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · Formulas show simple exchange symmetry, weakly
-- **Overturned:** [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) Units do not fix most physics laws
+- [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) · refuted · Units fix most physics laws is withdrawn
+- [F-01](https://github.com/clickbytes/SEED/blob/HEAD/handoff.md) · supported · No seed candidate meets the project's three conditions
+- [F-06](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · The three gauge couplings miss a common point by 77σ in the Standard Model alone
+- [F005](https://github.com/clickbytes/SEED/blob/HEAD/findings/F005-laws-are-compressible-by-shared-pieces.md) · supported · Laws are compressible by shared pieces within the Feynman-Lectures set only
+- [F008](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · π in a formula is mostly explained as a sphere, a cycle or a Gaussian
+- **Overturned:** [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) Units fix most physics laws is withdrawn
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [SEED-G](https://github.com/clickbytes/SEED-G)
@@ -459,14 +461,19 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)
 
-> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The proposal is that five changes belong together—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—so that an objective theory contains no absolute structure except the causal class, with general relativity as the sector where changes 2 to 5 are frozen and one departure in a composition-dependent drift of v/Λ_QCD (O6). The repository presents this as a proposal, not a confirmed theory, unpublished and not peer reviewed, with the closure for Λ (O5) an open choice.
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. Five changes belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale; an objective theory contains no absolute structure except the causal class. General relativity is the sector where changes 2 to 5 are frozen, the theory departs from it in one observable (O6, a composition-dependent drift of v/Λ_QCD), and it has one open choice, the form of the closure for Λ (O5).
 
-- [E7, F3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · General relativity is the frozen sector of objectivity
-- [E1, E1b, E1c](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective, and a common change of units maps solutions to solutions
-- [F1, F2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · The metric reduces to a causal class plus one scale with no local content
-- [S3, E2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Free fall follows a = −c²∇ln m, and a universal m(x) is a change of metric
-- [P1, P2, E3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking with ∫(−T)d⁴x = Σmτ = ħΦ
+- [E1, E1b, E1c](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective under a common change of units.
+- [F1, F2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · The metric reduces to its causal class plus one scale with no local content.
+- [S3, E2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Free fall is a = −c²∇ln m, and a universal m(x) is a change of metric.
+- [P1, P2, E3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking, ∫(−T)d⁴x = Σmτ = ħΦ.
+- [E6, E6b, E6c, E6d](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · A bound clock reads its whole mass, binding included.
 - *This entry is a machine summary of the repository, not computed from records.*
+
+### [Research Boilerplate](https://github.com/clickbytes/SYNAPSE)
+
+- **Last decision** (I-0001, 2026-12-03 · cut neutral): C-0001 is recorded as `computed` and Q-0002 as `answered`.
+- [C-0001](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0001.md) · computed · Example: the Monte Carlo estimator returns 3.14700 for pi at 100,000 draws with the fixed seed
 
 ### [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH)
 
@@ -491,14 +498,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [DESSERT](https://github.com/clickbytes/dessert)
 
-> The project takes the hidden assumption that the desert between the top quark and the Planck scale is empty and writes it as λ(M_Pl) = λ_SM(M_Pl) + D, with 'empty' meaning |D| < B = 0.0019. It proposes that if the FOUNDATION condition λ(M_Pl) = 0 (F1) holds, the top-quark mass becomes a meter for D, and it asks which residents can supply the required transfer and what can and cannot be tested. FOUNDATION is presented as a working hypothesis of 7 December 2026, not established physics.
+> DESSERT proposes that 'the desert is empty' can be written as one number, |D| < B with B = 0.0019, in λ(M_Pl) = λ_SM(M_Pl) + D. If the FOUNDATION condition λ(M_Pl) = 0 holds, the top-quark mass becomes a meter for D, and the project asks whether the desert is empty and whether that can be tested. It is a working hypothesis, not established physics.
 
-- [P4, P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · A Higgs-tied dark-matter particle at 702 GeV is ruled out.
-- [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · The GAMBIT comparison agrees in size but fails the minimum-scale gate.
-- [P7](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · With the 2026 PDG top mass the meter reads about +0.010.
-- [P2](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The instrument reproduces six of six printed transfers.
-- [P3, P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · Bosons can fill the budget; heavy neutrinos cannot.
-- **Overturned:** [P4, P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) A Higgs-tied dark-matter particle at 702 GeV is ruled out.; [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) The GAMBIT comparison agrees in size but fails the minimum-scale gate.
+- [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · The GAMBIT singlet comparison fails its scale gate
+- [P7](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The top mass makes the desert meter read positive
+- [P4](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The simplest Higgs-tied dark-matter filler is ruled out
+- [P3](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · Bosons can fill the budget and fermions cannot
+- [P10](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · SMASH is an admissible filler, not an indicated one
+- **Overturned:** [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) The GAMBIT singlet comparison fails its scale gate
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon)
@@ -512,6 +519,17 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [C-0021](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0021.md) · refuted · The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a prediction of the first iteration)
 - [C-0022](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0022.md) · refuted · In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon per iron it is at least half of what it is at the lowest (a prediction of the fi…
 - **Overturned:** [C-0021](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0021.md) The size of the lake particles after a binder of calcium and iron does not depend on the binder's concentration (a pred…; [C-0022](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0022.md) In iron solids with organic matter the exchange of iron does not fall in step with what is kept: at the highest carbon…; [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md) No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second itera…
+
+### [golingua](https://github.com/clickbytes/golingua)
+
+> golingua proposes a small, literal, CPU-only language engine that reads Polish and English texts, gathers facts, reasons over them and writes documents in its own words without neural networks. It is developed through four serial epics: E1 open morphology, E2 text reading and fact extraction, E3 knowledge base and reasoning, and E4 document writing. The existing PL↔EN translation code is described as the starting point, not the goal.
+
+- [F-01](https://github.com/clickbytes/golingua/blob/HEAD/README.md) · reported · v0 CLI translation is limited to specified routes and persons
+- [F-02](https://github.com/clickbytes/golingua/blob/HEAD/README.md) · reported · CORE is stated to contain 1000 concepts
+- [F-03](https://github.com/clickbytes/golingua/blob/HEAD/README.md) · reported · v0 negation is limited to three routes and specified persons
+- [F-04](https://github.com/clickbytes/golingua/blob/HEAD/README.md) · reported · look at and patrzeć na have separate valency frames
+- [F-05](https://github.com/clickbytes/golingua/blob/HEAD/README.md) · reported · Ambiguous readings remain visible
+- *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Half-Life 3](https://github.com/clickbytes/half-life-3)
 
