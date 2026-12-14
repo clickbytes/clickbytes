@@ -30,7 +30,12 @@ sibling-of = "sibling of"
 
 [project.SEED]
 title = "SEED"
-line = "What the constants and formulas of physics have in common, measured against chance; the FOUNDATION as the one candidate relation, with sealed predictions."
+line = "Searches for minimal generative structures of physical parameters, laws and admissible histories; FOUNDATION is an optional candidate."
+field = "Fundamental physics"
+
+[project.SEED-G]
+title = "SEED-G"
+line = "Typed genealogy of physical laws, provenance and independent-input accounting; compares candidate generators."
 field = "Fundamental physics"
 
 [project.dessert]
