@@ -227,3 +227,5 @@ Frozen baseline: **53 planned tasks**, **91 dependency edges**, seven planning w
 ## 2026-12-15: Middle Ground / Pressure research intake
 
 [Cross-repository handoff and revision index](MIDDLE_GROUND_HANDOFF.md) records synthetic results, counterexamples, artifact hashes, owners, pending integration and next tests. It does not update generated findings or activate new graph gates.
+
+[Physical property inheritance and emergence](PROPERTY_INHERITANCE.md) adds the relativistic, radio and finite-state controls, with commit-pinned evidence and per-repository integration status. Scientific acceptance remains a separate decision.
