@@ -2,6 +2,11 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-15: PULSE handoff published as its own repository
+
+- The PULSE research studio handoff (product specification, HTML references, synthetic SEED and SYNAPSE fixtures, archived experiments, M0–M1 brief) was imported as [clickbytes/PULSE](https://github.com/clickbytes/PULSE), public, one commit on `main`. `tools/verify.py` passes on the tree.
+- The local checkout `PULSE/` stays outside the workspace index (covered by the root `.gitignore`); it is not a submodule yet. The handoff carries no license; that decision (D09) is still open.
+
 ## 2026-12-15: corrections to the SEED import (second review; pull requests merged the same day)
 
 - Two review passes of the import (the run's own coordinator and an independent reader) found that it misread FOUNDATION and promoted results early. Corrected in SEED and dessert: the Higgs-criticality tests are FOUNDATION forms (F1-end, F1+F2-end, tangency) with sourced inputs; they agree with SEED's E1 (170.973 against 170.97 GeV), lambda-verdict (M_h 132.03 against 131.97) and the tangency scale 4.8 × 10¹⁷ GeV; tangency's tension depends on how the top mass is read (chi2 3.5 to 30.6, 1 dof). FOUNDATION stays an open path. The '29 sigma' and 'falsified' of the entry below are withdrawn.
