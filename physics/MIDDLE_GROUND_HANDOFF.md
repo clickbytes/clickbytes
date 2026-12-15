@@ -54,7 +54,9 @@ For metric signature (-,+,+,+), T=-ε+3P is the Lorentz scalar trace if P is obs
 
 Priorities (not confidence or novelty): minimal information 10; static hierarchy 10; adaptive multiscale representation 10; scoped objectivity 9.5; inheritance/loss 9.5; static response/stability 9; conditional geometry/gravity inversion 9; P as working state coordinate 9; emergence of time 7; autonomous physical Ψ 5; P as fundamental spacetime dimension 4; P alone as universal gravitational or matter-creation source 1 (counterexamples). Preserve all nulls and original protocols. No hindsight preregistration. The earlier series were replayed locally in unpacked archives; native repo validators, independent replication, empirical checks and prior-art review remain pending. The archive scripts and their original-language reports contain full equations, input seeds, raw data, source citations, all trial-level outcomes and limitations.
 
-## Repository ownership and immutable revision index
+## Original repository ownership and immutable revision index
+
+The table below is the historical intake snapshot. For the later pull requests, actual integration branches and new evidence see [Physical property inheritance and emergence](PROPERTY_INHERITANCE.md).
 
 Scope authorized by maintainer on 2026-12-15. All listed documents read back via connector from remote branch; native build checks and validation remain pending. No new release, native claims, graph promotion or submodule pin updates. GERG unchanged and excluded. No new MIDDLE-GROUND repo. Do not copy data packages into each consumer.
 
