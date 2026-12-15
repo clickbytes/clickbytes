@@ -223,3 +223,7 @@ The first candidate for independent review remains the analytic no-go extension.
 ## Graph inventory
 
 Frozen baseline: **53 planned tasks**, **91 dependency edges**, seven planning waves (W0–W6), 10 lanes. Graph checks performed at creation: unique identifiers, existing parents, strictly increasing wave on every dependency, no directed cycles by construction. These are structural checks only; scientific acceptance gates have not been run.
+
+## 2026-12-15: Middle Ground / Pressure research intake
+
+[Cross-repository handoff and revision index](MIDDLE_GROUND_HANDOFF.md) records synthetic results, counterexamples, artifact hashes, owners, pending integration and next tests. It does not update generated findings or activate new graph gates.
