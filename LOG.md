@@ -2,6 +2,12 @@
 
 What was done to the lab as a whole, newest first. The work inside a project is recorded in that project; this log keeps what spans projects: the workspace, cleanups, moves, coordination, pull requests and issues opened across repositories. Private repositories are not named here.
 
+## 2026-12-15: SEED modular-flavour phase 3 imported (pull requests open, nothing merged)
+
+- [SEED PR 199](https://github.com/clickbytes/SEED/pull/199): an external autonomous run (three hours, own history) is imported as `research/modular-flavour/` with a write-up ([docs/modular-flavour-phase3.md](https://github.com/clickbytes/SEED/blob/9c0fdac/docs/modular-flavour-phase3.md)), findings F009 and F010 (both marked imported, not reproduced), negatives, handoff, methodology rules 17 to 19. Result: negative with controls. Minimal A4/S4 modular lepton grammars fail with the modulus alone (chi2 274) and with P = 3 or 4 fit NuFIT and also fit 7 of 10 and 10 of 10 random targets; one modulus shared by the quark rows fails (0 of 599, chi2 5224); asymptotic-safety Higgs criticality is 29 sigma at M_Pl and not excluded for a free scale (chi2 3.4 to 8.8, depends on the top-mass input). Classification unchanged: no seed candidate. Sealed rows untouched.
+- [dessert PR 7](https://github.com/clickbytes/dessert/pull/7): docs-only cross-reference of the asymptotic-safety scan in `docs/seed-uv-integration.md`; the `upstream/seed` submodule pointer is not moved until the SEED PR is merged.
+- Open decisions for the owner: the branch-ranking bandit in the imported engine rewards recently falsified branches; next informative runs are A5 and held-out measurements. No other repository was changed (SEED-G was not touched: purpose unknown). README and caches are generated and were not edited.
+
 ## 2026-12-14: universal SEED scope alignment
 
 - [Cross-repository scope and exact revisions](physics/SEED-SCOPE-2026-12-14.md). SEED broadens its goal; SEED-G defines a proposed candidate interchange; OBJECTIVITY, DESSERT and AVED preserve their scoped assumptions and receive proposed controls. UV session results await archive recovery and repository reproduction. Existing sealed rows and pins remain unchanged.
