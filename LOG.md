@@ -5,7 +5,9 @@ What was done to the lab as a whole, newest first. The work inside a project is 
 ## 2026-12-15: PULSE handoff published as its own repository
 
 - The PULSE research studio handoff (product specification, HTML references, synthetic SEED and SYNAPSE fixtures, archived experiments, M0–M1 brief) was imported as [clickbytes/PULSE](https://github.com/clickbytes/PULSE), public, one commit on `main`. `tools/verify.py` passes on the tree.
-- The local checkout `PULSE/` stays outside the workspace index (covered by the root `.gitignore`); it is not a submodule yet. The handoff carries no license; that decision (D09) is still open.
+- The local checkout `PULSE/` stays outside the workspace index (covered by the root `.gitignore`); it is not a submodule of this workspace. The handoff carries no license; that decision (D09) is still open.
+- Plan and first implementation (PRs #1 to #3 in clickbytes/PULSE): M0–M1 core in Rust, tested against three public repositories at pinned commits (time-matters-paradox-studies, half-life-3, half-life-3-demo) with answers from an independent Python oracle. Findings: 12 draft statement edits and none after release in half-life-3, and C-0001 and C-0002 there are reused identifiers.
+- LAMB is an optional submodule of PULSE (`related/LAMB`, `update = none`). LAMB and LINKZ were inspected and not changed: both are clean, in sync and free of PULSE-dependent assumptions.
 
 ## 2026-12-15: corrections to the SEED import (second review; pull requests merged the same day)
 
