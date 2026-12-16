@@ -359,3 +359,4 @@ At the owner's request, [`physics/MODELS-ABC.md`](physics/MODELS-ABC.md) with [`
 ## 2026-12-09: plan of a referee's audit of the physics programme
 
 - `lab/AUDIT-PLAN-2026-12-09.md`: a tree of 47 agent tasks (19 Haiku, 28 Sonnet) in nine branches: independence of evidence, novelty and prior work, the frame question, sealing and the choice of data, the registers of claims, provenance of inputs, licences, structure, and SPECIAL-THEORY-OF-OBJECTIVITY; then the coordinator's synthesis. The audit only reads; repairs are planned after it. Not yet run.
+- 2026-12-16 21:55 PULSE: depth pass from THEME-COMPARE.md (lead plus three Sonnet workers): Explorer bands and icon rows, Inspector card with direct relations, timeline card, centred filter, status bar, queue bands, side tree clamped to 200-320 px; pushed bfed08a to PR #6 (iter/it3-closing).
