@@ -5,143 +5,146 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "The project proposes to find, given a static description and one quantity to recover, a tested representation that meets an error limit within the available budget, starting with pressure P where applicable and using Ψ as a placeholder for whichever observables prove useful. It asks which static scalar between pressure P and density ρ, or which minimal set Ψ, recovers a named quantity with a certified bound at the least information, the fewest added laws and the best ability to test its own assumptions.",
+  "hypothesis": "Given a static description and one quantity to recover, SIRA proposes to find a tested representation that meets an error limit within the available budget. It starts with pressure P when applicable and uses Ψ as a placeholder for whichever observables prove useful, with time stamps absent from physical inputs.",
   "counts": null,
   "claims": [
     {
-      "id": "N13",
-      "path": "research/notes/N13-no-scalar.md",
-      "title": "No scalar readout can recover the absorbing-sheet force sign.",
+      "id": "V51; R52",
+      "path": "research/notes/A70-analysis.md",
+      "title": "Pressure-route and density-route bounds are correct as coded",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "For a mirror-symmetric class of incident distributions, any readout invariant under the mirror map cannot determine h = E[μ|μ|]; the minimax certified absolute error over the class is exactly sup|h|, attained by the zero estimator. The repository states the theorem is proved and the numerics in research/n13_check.py all pass."
+      "statement": "A70 records high confidence in both bounds after exact rational recomputation agreeing to 1e-15 (V51) over 600 random bodies and outward rounding (R52)."
     },
     {
-      "id": "N12",
-      "path": "research/notes/N12-alpha.md",
-      "title": "α = |W|R/(GM²) is at least 3/5 when the mean density does not rise outward.",
+      "id": "F-02",
+      "path": "README.md",
+      "title": "Supplied profile enclosure brackets the exact mass in three known test cases",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "If m(r)/r³ is non-increasing on (0,R], then α ≥ 3/5, with equality iff m(r) = M r³/R³, i.e. density is a.e. constant; non-increasing density is sufficient but not necessary. The repository marks the result as proved, with numeric evidence in research/n12_check.py."
+      "statement": "The pressure-route bound, m(R)² = (8π/G) ∫₀ᴿ r⁴ (−dP), is tested on a uniform sphere, an n = 1 polytrope and a numerically integrated n = 3 polytrope. The repository states they bracket the exact mass at the surface and, for the third, at interior radii, and that the check is of width because the true mass is unknown."
     },
     {
       "id": "N10",
       "path": "README.md",
-      "title": "Density-route intervals are 1.3–1.5 times wider than pressure-route intervals for polytropes, contrary to the registered expectation.",
+      "title": "Registered expectation that the density route would be half as wide as the pressure route was refuted",
       "type": "summary",
-      "status": "supported",
+      "status": "refuted",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "On the fixture bank with 0.2% intervals and equal readouts, the registered expectation of half the width did not hold: for the n = 1, 1.5 and 3 polytropes the density interval is about 1.3 to 1.5 times as wide as the pressure interval, while for the uniform body it is much narrower; both widths fall as 1/N."
-    },
-    {
-      "id": "N21",
-      "path": "research/notes/N21-compare.md",
-      "title": "At 129 readings the density route is narrower for a uniform body but wider for the n = 1 polytrope.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "At 129 readings each, the uniform body gives a pressure width of 2.11% versus a density width of 0.40%, while the n = 1 polytrope gives 2.59% versus 3.59%; both intervals contain M. The comparison reports width, laws and rejection ability per route without summing them into one score."
-    },
-    {
-      "id": "N11",
-      "path": "research/notes/N11-virial.md",
-      "title": "The virial route bounds M from ⟨P/ρ⟩_m and R, or from ∫P dV and R.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "For static, isotropic, Newtonian equilibrium with zero surface pressure, s = ⟨P/ρ⟩_m and I = ∫P dV give M ≤ 5Rs/G and M ≤ sqrt(5RI/G), with lower bounds using α_max; the s-form needs a mass-weighted P/ρ mean while the I-form needs only a volume integral of P. The repository states the prediction is confirmed."
-    },
-    {
-      "id": "N32",
-      "path": "research/notes/N32-regime.md",
-      "title": "The w = P/(ρc²) regime flag predicts when the Newtonian interval excludes the TOV mass.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The registered hypothesis that the certified interval excludes M_TOV iff k w_c exceeds about half its relative width was confirmed over Gamma {5/3, 2, 3} × intervals {64, 128, 256, 512} × relative uncertainty {0, 0.2%, 1%} (36 cases), with measured/predicted between 1.003 and 1.032."
-    },
-    {
-      "id": "C54",
-      "path": "research/notes/C54-sensitivity.md",
-      "title": "Calibrated pair check detects uniform pressure deficits down to 5.2% at 128 intervals and 1.8% at 512.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "For the pair check at csv/1 with b = 0, the smallest detected uniform pressure deficit is f_min = 0.0517 at N = 128 and 0.0184 at N = 512; the closed form (1 − f_min) = (1 − f0)(1 − bD)²/(1 + bP) matches within 0.005. The test also checks monotonicity in bD and bP."
-    },
-    {
-      "id": "E55",
-      "path": "research/notes/E55-noise.md",
-      "title": "The pair check produced no false alarms in 12,000 noisy and step-body runs but missed small uniform support.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "In 12,000 noisy and step-body runs (15 bodies, 200 seeds per cell, several noise settings), 3-sigma noise gave 0 alarms and 0 containment failures; weak uniform support at 1–5% was undetected. The step bodies use exact closed-form pressure for piecewise-uniform density, checked to satisfy dP/dr = −Gmρ/r² to 0.2%."
-    },
-    {
-      "id": "V51",
-      "path": "research/notes/D60-decision.md",
-      "title": "Exact-arithmetic review found float and rational bounds agree to 1e-15.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A blind exact-arithmetic review found float and rational bounds agree to 1e-15 with 0 violations in 600 random bodies; one cancellation finding does not reproduce as printed."
-    },
-    {
-      "id": "L50",
-      "path": "research/notes/L50-literature.md",
-      "title": "Literature check finds the GR pressure bound is not new and does not find the interval pair check.",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A shallow literature check (6 WebSearch queries, no pages opened) concluded that the GR upper bound from the pressure integral is a short corollary of published ingredients (Martin & Visser eq. 11), not new, and that the virial inequality, α = 3/(5−n) and the scaling are textbook; the interval pair check and the 1PN coefficient k were not found. The search was thin, so 'not found' means not found in that shallow pass."
+      "statement": "On the fixture bank (0.2% intervals, equal readouts), the density interval is about 1.3 to 1.5 times as wide as the pressure interval for the n = 1, 1.5 and 3 polytropes, though much narrower for the uniform body; both widths fall as 1/N. The registered expectation was half the width and did not hold."
     },
     {
       "id": "A71",
       "path": "research/notes/A71-between.md",
-      "title": "The scalar between pressure and density is the gravitational potential.",
+      "title": "The evidence supports the gravitational potential as the scalar between pressure and density",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "In a static fluid dP = −ρ dΦ, so ρ = −dP/dΦ; P/ρ has the units of a potential, and for a polytrope Φ(R) − Φ(r) = (n+1)P/ρ exactly. The note also argues that pressure is the isotropic part of a tensor and that the object is the stress."
+      "statement": "A71 answers the author's question in two steps: in a static fluid dP = −ρ dΦ, so the ratio P/ρ has units of potential and for a polytrope Φ(R) − Φ(r) = (n+1)P/ρ; and pressure is the isotropic part of the stress tensor, with density the time component of the same four-dimensional object. It states the evidence supports this and adds three small checks."
     },
     {
-      "id": "C53",
-      "path": "README.md",
-      "title": "Declared calibration can make the pair consistent while certifying a scaled mass, not M.",
+      "id": "A102",
+      "path": "research/notes/A102-gate.md",
+      "title": "Helioseismic structure inversion is already hydrostatic, making its use as an independent equilibrium test circular",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "With declared scale uncertainties the pair check is consistent if some scales s_P and s_rho make the two enclosed-mass intervals overlap at every kept radius, and the certified interval is the hull over all consistent scale pairs; results are exact, checked against a grid scan. For the support10 fixture with b_rho = 0.06 the pair passes but the interval holds sqrt(0.9) M, not M, while a free P scale (b_P = 0.15, b_rho = 0) gives exactly the density interval."
+      "statement": "Own reading of Basu et al. 2009 found the paper calls its inversions 'hydrostatic structure inversions' and imposes a fixed-mass constraint; the repository's verdict is closed negative, as predicted."
+    },
+    {
+      "id": "C54",
+      "path": "research/notes/C54-sensitivity.md",
+      "title": "Calibrated pair check has a closed-form minimum detectable uniform pressure deficit",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For a uniform pressure deficit, (1 − f_min) = (1 − f0)(1 − bD)²/(1 + bP), with f0 = 0.0517 at N = 128 and 0.0184 at N = 512. The test checks the boundary at N = 128 in 0.04–0.06, monotonicity in bD and bP, and the closed form within 0.005."
+    },
+    {
+      "id": "E55",
+      "path": "research/notes/D60-decision.md",
+      "title": "Pair check produced zero false alarms in 12,000 noisy and step-body runs",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "D60 records E55 as 12,000 noisy and step-body runs with 0 false alarms, while detection of small uniform support was weak and undetected at 1–5%."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "Pair check detects uniform pressure loss above about 5.1% at 128, 1.9% at 512 and 0.9% at 2048 intervals",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For a uniform loss of pressure by a fraction f on an n = 1 polytrope, the pair check detects from about f = 0.051 at 128 intervals, 0.019 at 512 and 0.009 at 2048, and misses below; the limit falls with finer tables but not as fast as 1/N because the intervals set a floor. A sparse subset has a higher limit."
+    },
+    {
+      "id": "F-09",
+      "path": "README.md",
+      "title": "Calibration can make a pair pass while the certified interval holds sqrt(0.9) M rather than M",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "For the support10 fixture with b_rho = 0.06 the pair passes but the interval holds sqrt(0.9) M, not M; a free P scale (b_P = 0.15, b_rho = 0) gives exactly the density interval. Without calibration keys the check assumes both scales exact, and with an unknown scale it cannot fix M because rho → l rho, P → l² P, m → l m is an exact symmetry."
+    },
+    {
+      "id": "B109",
+      "path": "research/notes/B109-fit.md",
+      "title": "Trend fit to Ooi et al. Figure 4a gives a 2σ bound 3.9 times weaker than N5",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Extraction of the eight 195 K points of panel a gave a weighted mean of +0.15 ± 0.38 kHz (the paper's standard error is 0.28 kHz) and a trend of −1.5 ± 4.0 kHz per year (reduced χ² 0.38). The derived 2σ bound on ln(v/Λ_QCD) is 3.3 × 10⁻¹⁶ per year, 3.9 times weaker than N5."
+    },
+    {
+      "id": "A150",
+      "path": "research/notes/A149-virial.md",
+      "title": "Prediction that all four L-1 quasars have virial masses was refuted",
+      "type": "summary",
+      "status": "refuted",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A150 records the prediction refuted: only 2 of 4 L-1 quasars have a virial mass, both C IV. The repository says the 'masses below the Eddington floor' wording was sloppy because a floor is a lower bound, so masses above it are expected."
+    },
+    {
+      "id": "A170",
+      "path": "research/notes/A170-lines.md",
+      "title": "Nine of 18 measurable 'massive hole' candidates lack a measurable broad line",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A170 found 9 of 18 measurable candidates below 10 A rest equivalent width against 0 of 24 controls, leaving seven candidates with a normal line (spin 0.03 to 0.60 in the catalogue's masses). The threshold was set after seeing candidate numbers and before control numbers."
     }
   ],
-  "overturned": [],
+  "overturned": [
+    "N10",
+    "A150"
+  ],
   "last_iteration": null,
   "open_questions": [
     {
@@ -151,34 +154,34 @@
     },
     {
       "id": "",
-      "title": "Can a first passing candidate be shown globally optimal rather than only tested on the stated family?",
+      "title": "Does DESI DR2 BAO combined with CMB and supernovae require the dark-energy equation of state w(z) to cross −1, or is the crossing an artefact of the CPL parametrisation?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can the density route's within-cell monotonicity assumption be checked rather than assumed?",
+      "title": "Are the 20 high-mass quasar objects real, given that A168's Gaussian model was rejected and it remains inconclusive, and do the seven survivors have independent masses?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can the profile width extrapolation width ≈ A/N + B be made a guarantee rather than a first-order guide?",
+      "title": "Does the theory derive a size or floor for ln(v/Λ_QCD), and can N4's coupling be compared with L8's d before the conditional lead counts?",
       "needs": []
     },
     {
       "id": "",
-      "title": "What violations leave both enclosed masses unchanged, such as a pressure error that integrates to zero against r^4, and how can they be caught?",
+      "title": "Will a 229Th trend measurement with a span of at least two years reach or beat N5's 8.4 × 10⁻¹⁷ per year bound?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "e60b0aac62327ac63fb6456dbaf1b8d06a5b6718",
+    "sha": "44ca007c439662e224656425f69a06e5e7593ed9",
     "generator": 3,
     "name": "SIRA",
     "url": "https://github.com/clickbytes/SIRA",
     "description": "",
     "pushed": "2026-12-16",
     "stale": false,
-    "read_sha": "e60b0aac62327ac63fb6456dbaf1b8d06a5b6718"
+    "read_sha": "44ca007c439662e224656425f69a06e5e7593ed9"
   }
 }

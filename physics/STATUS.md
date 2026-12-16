@@ -11,7 +11,7 @@ Back to [all domains](../STATUS.md).
 | [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-16 |
 | [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-15 |
 | [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.14.0 | 54 | 5 | 0 | 2 | 2026-12-14 |
-| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 11 | 1 | 1 | 0 | 2026-12-16 |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 1 | 0 | 2026-12-16 |
 | [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 29 | 2026-12-15 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-09 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-09 |
@@ -63,11 +63,11 @@ Back to [all domains](../STATUS.md).
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-- **Revision mismatch.** Findings read at `e3705950517f636034f0f8f7d7304aebc6ad47dc`. Catalog pin `c9946cb371c8ea8a7d79e251bcbbe72737149b00`.
+- **Revision mismatch.** Findings read at `06062059aab8214d4fbd7c289babc7e433f9e110`. Catalog pin `c9946cb371c8ea8a7d79e251bcbbe72737149b00`.
 
-> The repository presents a proposal, not a confirmed theory: a statement about the world is objective exactly when it stays the same under every admissible change of description at once. It proposes that five changes belong together—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—so that an objective theory contains no absolute structure except the causal class. General relativity is proposed as the sector where changes 2 to 5 are frozen, with O…
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The proposal groups five changes of description—coordinates, units, reference clock, labelling of a history, and renormalisation scale—and says that an objective theory contains no absolute structure except the causal class. General relativity is proposed as the sector where changes 2 to 5 are frozen, while outside it the theory may differ by a composition-dependent drif…
 
-- **Open questions (5):** Which form of the Λ closure should be chosen: the local form or the global form with ΔΛ = 0? (O5); Do quantum fields in a general state count ticks, and does frame equivalence (E2) survive quantum mechanically?; Do E6's clock results extend beyond Dirac–Coulomb bound states and to non-stationary systems?; …
+- **Open questions (5):** Which form of Λ is chosen: the local form Λ = κ⟨T⟩/4 + ΔΛ, or the global form with ΔΛ = 0 (O5)?; For quantum fields in a general state, whether ⟨T⟩ counts ticks is not shown, and frame equivalence (E2) may fail quantum mechanically.; The hierarchy v/M_Pl is open.; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 

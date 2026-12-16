@@ -176,7 +176,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [AMPERES](https://github.com/clickbytes/AMPERES) | – | 12 | 0 | 2026-12-12 | summary |
 | [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | – | 9 | 1 | 2026-12-15 | summary |
 | [AVED](https://github.com/clickbytes/AVED) | 0.14.0 | 54 | 5 | 2026-12-14 | project |
-| [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-09 | project |
+| [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-16 | project |
 | [DFID — Deep Field Interpolation Device](https://github.com/clickbytes/DFID) | – | 12 | 0 | 2026-12-15 | summary |
 | [FEVER](https://github.com/clickbytes/FEVER) | – | 0 | 0 | 2026-12-11 | plain |
 | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | 0.13.0 | 31 | 6 | 2026-12-09 | project |
@@ -187,7 +187,6 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ) | – | 12 | 0 | 2026-12-15 | summary |
 | [MATTER](https://github.com/clickbytes/MATTER) | 0.33.0 | 84 | 2 | 2026-12-16 | project |
 | [MOSAIC](https://github.com/clickbytes/MOSAIC) | – | 8 | 0 | 2026-12-09 | summary |
-| [NERVE Bridge](https://github.com/clickbytes/NERVE) | – | 10 | 2 | 2026-12-15 | summary |
 | [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL) | 0.3.0 | 3 | 0 | 2026-12-09 | project |
 | [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | 0.2.0 | 13 | 0 | 2026-12-09 | project |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | – | 11 | 1 | 2026-12-09 | summary |
@@ -199,8 +198,8 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [SEED](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-16 | summary |
 | [SEED-G](https://github.com/clickbytes/SEED-G) | 0.1.0 (in progress) | 2 | 0 | 2026-12-14 | project |
 | [SENSILICA](https://github.com/clickbytes/SENSILICA) | 0.32.0 | 55 | 1 | 2026-12-09 | project |
-| [SIRA · Static Information Recovery and Analysis](https://github.com/clickbytes/SIRA) | – | 12 | 0 | 2026-12-16 | summary |
-| [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 11 | 1 | 2026-12-16 | summary |
+| [SIRA · Static Information Recovery and Analysis](https://github.com/clickbytes/SIRA) | – | 10 | 2 | 2026-12-16 | summary |
+| [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 12 | 0 | 2026-12-16 | summary |
 | [SYNAPSE](https://github.com/clickbytes/SYNAPSE) | 0.7.0 | 153 | 0 | 2026-12-15 | project |
 | [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH) | – | 12 | 0 | 2026-12-11 | summary |
 | [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | – | 4 | 0 | 2026-12-09 | summary |
@@ -216,7 +215,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | 0.8.0 | 16 | 0 | 2026-12-09 | project |
 | [powershellx](https://github.com/clickbytes/powershellx) | – | 6 | 0 | 2026-12-09 | summary |
 | [Prompt Syntax Operators](https://github.com/clickbytes/prompt-syntax-operators) | – | 11 | 0 | 2026-12-10 | summary |
-| [From singularity to silence: are quasars the final stage of a black hole's life?](https://github.com/clickbytes/quasars) | – | 9 | 3 | 2026-12-11 | summary |
+| [From singularity to silence: are quasars the final stage of a black hole's life?](https://github.com/clickbytes/quasars) | – | 9 | 3 | 2026-12-16 | summary |
 | [Reasoning Trail](https://github.com/clickbytes/reasoning-trail) | – | 10 | 0 | 2026-12-09 | summary |
 | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.208 | 106 | 0 | 2026-12-09 | project |
 | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | v0.2 | 3 | 0 | 2026-12-09 | project |
@@ -371,18 +370,6 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [H-0003](https://github.com/clickbytes/MOSAIC/blob/HEAD/CHARTER.md) · open · Joint placement and representation selection may outperform independent choices
 - *This entry is a machine summary of the repository, not computed from records.*
 
-### [NERVE Bridge](https://github.com/clickbytes/NERVE)
-
-> The repository states that its hypothesis is not yet written and that Q-0001 asks for a formulation an observation could refute. It frames the owner’s question as whether a small local specialist for one programming language and its ecosystem can reduce the cost of making a correct software change, with C# first.
-
-- [N02](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/07_GENERALIZATION.md) · refuted · Matching lengths and isolated skill success did not suffice for combined tasks
-- [N12 (2)](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/07_GENERALIZATION.md) · refuted · The proposed variable-comparison penalty was contradicted
-- [F-01](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/01_EXECUTIVE_SUMMARY.md) · supported · Selecting from eight guesses improved correct programs on 60 difficult tasks
-- [F-02](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/01_EXECUTIVE_SUMMARY.md) · supported · Split method solved 42 of 60 difficult tasks in both runs
-- [N04](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/04_NEURAL_FINDINGS.md) · supported · N04 produced 478 executable classes from 480 attempts but solved zero of 40 composed cases
-- **Overturned:** [N02](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/07_GENERALIZATION.md) Matching lengths and isolated skill success did not suffice for combined tasks; [N12 (2)](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/07_GENERALIZATION.md) The proposed variable-comparison penalty was contradicted
-- *This entry is a machine summary of the repository, not computed from records.*
-
 ### [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL)
 
 - **Last decision** (I-0003, 2026-12-06 · cut neutral): Close Q-0006 as answered for the currently archived FRDM2012/HFB-24 source set: extensive descriptive coverage exists, but an independent predictive test is not established without auditable exact fit membership.
@@ -500,25 +487,25 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [SIRA · Static Information Recovery and Analysis](https://github.com/clickbytes/SIRA)
 
-> The project proposes to find, given a static description and one quantity to recover, a tested representation that meets an error limit within the available budget, starting with pressure P where applicable and using Ψ as a placeholder for whichever observables prove useful. It asks which static scalar between pressure P and density ρ, or which minimal set Ψ, recovers a named quantity with a certified bound at the least information, the fewest added laws and the best ability to test its own assumptions.
+> Given a static description and one quantity to recover, SIRA proposes to find a tested representation that meets an error limit within the available budget. It starts with pressure P when applicable and uses Ψ as a placeholder for whichever observables prove useful, with time stamps absent from physical inputs.
 
-- [N13](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/N13-no-scalar.md) · supported · No scalar readout can recover the absorbing-sheet force sign.
-- [N12](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/N12-alpha.md) · supported · α = \|W\|R/(GM²) is at least 3/5 when the mean density does not rise outward.
-- [N10](https://github.com/clickbytes/SIRA/blob/HEAD/README.md) · supported · Density-route intervals are 1.3–1.5 times wider than pressure-route intervals for polytropes, contrary to the registered expectation.
-- [N21](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/N21-compare.md) · supported · At 129 readings the density route is narrower for a uniform body but wider for the n = 1 polytrope.
-- [N11](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/N11-virial.md) · supported · The virial route bounds M from ⟨P/ρ⟩_m and R, or from ∫P dV and R.
+- [N10](https://github.com/clickbytes/SIRA/blob/HEAD/README.md) · refuted · Registered expectation that the density route would be half as wide as the pressure route was refuted
+- [A150](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/A149-virial.md) · refuted · Prediction that all four L-1 quasars have virial masses was refuted
+- [V51; R52](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/A70-analysis.md) · supported · Pressure-route and density-route bounds are correct as coded
+- [F-02](https://github.com/clickbytes/SIRA/blob/HEAD/README.md) · supported · Supplied profile enclosure brackets the exact mass in three known test cases
+- [A71](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/A71-between.md) · supported · The evidence supports the gravitational potential as the scalar between pressure and density
+- **Overturned:** [N10](https://github.com/clickbytes/SIRA/blob/HEAD/README.md) Registered expectation that the density route would be half as wide as the pressure route was refuted; [A150](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/A149-virial.md) Prediction that all four L-1 quasars have virial masses was refuted
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)
 
-> The repository presents a proposal, not a confirmed theory: a statement about the world is objective exactly when it stays the same under every admissible change of description at once. It proposes that five changes belong together—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—so that an objective theory contains no absolute structure except the causal class. General relativity is proposed as the sector where changes 2 to 5 are frozen, with O6 as the departure and O5 as the one open choice.
+> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. The proposal groups five changes of description—coordinates, units, reference clock, labelling of a history, and renormalisation scale—and says that an objective theory contains no absolute structure except the causal class. General relativity is proposed as the sector where changes 2 to 5 are frozen, while outside it the theory may differ by a composition-dependent drift of v/Λ_QCD (O6) and leaves the form of Λ as an open choice (O5).
 
-- [L3, L4](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · refuted · The per-unit-length variation model is inconsistent
-- [E7, F3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · General relativity is the sector of objectivity with changes 2 to 5 frozen
-- [E1, E1b, E1c](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective under a common change of units
-- [F1, F2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · The metric corresponds to its causal class plus one scale with no local content
+- [E7, F3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · General relativity is the frozen sector of objectivity
+- [E1, E1b, E1c](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective under a change of units
+- [S3, E2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Free fall is a = −c²∇ln m, and a universal m(x) is a change of metric
 - [P1, P2, E3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking
-- **Overturned:** [L3, L4](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) The per-unit-length variation model is inconsistent
+- [E8, E8b](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Light bending and Shapiro delay give γ = 1 − 2f, bounded by Cassini
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [SYNAPSE](https://github.com/clickbytes/SYNAPSE)
@@ -685,14 +672,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [From singularity to silence: are quasars the final stage of a black hole's life?](https://github.com/clickbytes/quasars)
 
-> The project proposes to test whether the quasar is the final stage of a black hole's life, separating 'final' into end of existence, last luminous stage, and end of the growth phase. It registers R1, H_A/R2, H_B/R3, H_C (C1 and C2), H_D and H0, with predictions and kill conditions written before the tests. It treats the alternatives as a fuel-set phase that may relight versus a strong final stage.
+> The repository, an early non-peer-reviewed project with one data iteration and a registered hypothesis, asks whether the quasar is the final stage of a black hole's life and separates three readings of 'final': end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing and assembles a catalogue of black holes and quasars with provenance for every mass. It also registers owner hypotheses on tidal relighting, matter returning from inside the horizon, a white-hole/bounce direction, and a King-mass cutoff where pressure fails and no luminous disc forms.
 
-- [R1 / 3.1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · The quasar phase is not the end of a black hole's existence
-- [H_A / R2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · The last luminous stage, after which the hole stays dark for ever, is excluded as stated
-- [H_C2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · Return from inside the horizon is excluded as quasar fuel in the Planck-star version
-- [H_B / R3](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · A fuel-set phase that can relight is supported at abstract level
-- [H_C1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · A star torn apart outside the horizon can relight a dormant hole
-- **Overturned:** [R1 / 3.1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) The quasar phase is not the end of a black hole's existence; [H_A / R2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) The last luminous stage, after which the hole stays dark for ever, is excluded as stated; [H_C2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) Return from inside the horizon is excluded as quasar fuel in the Planck-star version
+- [R1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · R1 end of existence is excluded by the lifetime ratio
+- [H_A, R2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · H_A/R2 last luminous stage is excluded as stated
+- [E5](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · refuted · The old L-1 prograde-spin requirement is refuted by the corrected Eddington floors
+- [H_B, R3](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · H_B/R3 phase set by fuel is supported at abstract level
+- [3.2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) · supported · The largest Eddington floor is 2.4e10 Msun and no floor exceeds the King limits
+- **Overturned:** [R1](https://github.com/clickbytes/quasars/blob/HEAD/README.md) R1 end of existence is excluded by the lifetime ratio; [H_A, R2](https://github.com/clickbytes/quasars/blob/HEAD/README.md) H_A/R2 last luminous stage is excluded as stated; [E5](https://github.com/clickbytes/quasars/blob/HEAD/README.md) The old L-1 prograde-spin requirement is refuted by the corrected Eddington floors
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Reasoning Trail](https://github.com/clickbytes/reasoning-trail)

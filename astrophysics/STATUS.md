@@ -8,19 +8,19 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 3 | 0 | 0 | 2026-12-11 |
+| [quasars](https://github.com/clickbytes/quasars) | `astrophysics/quasars` | – | 9 | 3 | 0 | 0 | 2026-12-16 |
 | [GERG](https://github.com/clickbytes/GERG) | `astrophysics/GERG` | 0.30.0 | 78 | 0 | 0 | 0 | 2026-12-12 |
-| [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-15 |
+| [BABE](https://github.com/clickbytes/BABE) | `astrophysics/BABE` | 0.14.0 | 28 | 3 | 0 | 0 | 2026-12-16 |
 
 ## [quasars](https://github.com/clickbytes/quasars)
 
 *is the quasar the last stage of a black hole's life.*
 
-- **Revision mismatch.** Findings read at `18f9eb418e67d0e824d6f4829ea042e7e0402467`. Catalog pin `85e8605fa86dcecd07a6855603e6f53f1fa83f8e`.
+- **Revision mismatch.** Findings read at `c972c96bbd559d05d394ccfe75a9ad359dbc1404`. Catalog pin `85e8605fa86dcecd07a6855603e6f53f1fa83f8e`.
 
-> The project proposes to test whether the quasar is the final stage of a black hole's life, separating 'final' into end of existence, last luminous stage, and end of the growth phase. It registers R1, H_A/R2, H_B/R3, H_C (C1 and C2), H_D and H0, with predictions and kill conditions written before the tests. It treats the alternatives as a fuel-set phase that may relight versus a strong final stage.
+> The repository, an early non-peer-reviewed project with one data iteration and a registered hypothesis, asks whether the quasar is the final stage of a black hole's life and separates three readings of 'final': end of existence, last luminous stage, and end of the growth phase. It registers predictions and kill conditions before testing and assembles a catalogue of black holes and quasars with provenance for every mass. It also registers owner hypotheses on tidal relighting, matter returning fr…
 
-- **Open questions (5):** Does the Soltan link (P2) hold once iteration 3 checks the literature with DOIs?; Does the mass cutoff (T1) hold when a virial-mass catalogue is reachable?; Do the reactivation cases (tidal disruptions, changing-look nuclei) survive full citation?; …
+- **Open questions (5):** Does the iteration 3 literature check for P1 and P2 with DOIs confirm the reactivation cases and the Soltan link?; Can the Wu and Shen 2022 virial-mass catalogue be obtained to test the mass cutoff (N2)?; What settles lead L-2 after King's spin normalisation does not follow from the cited relations?; …
 - **Relations:** spin-off of SEED; sibling of SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; sibling of BABE (proposed); sibling of mass-confusion (proposed); imported by time-will-tell (proposed)
 
 ## [GERG](https://github.com/clickbytes/GERG)
@@ -38,6 +38,8 @@ Back to [all domains](../STATUS.md).
 ## [BABE](https://github.com/clickbytes/BABE)
 
 *a primordial field of subatomic matter and the seeding of galaxies.*
+
+- **Revision mismatch.** Findings read at `81076d2764b0ba54c4a1129cff5d22842e191ecb`. Catalog pin `c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a`.
 
 > BABE has two parts, both adopted by D-0006. **The instrument.** BABE investigates whether local, conservation-constrained transformations of weighted matter populations can describe the evolution of matter across elementary, nuclear, atomic, chemical, thermodynamic, stellar and gravitational regimes, with observables that converge under numerical refinement. **The idea it is built to test.** The author proposes a primordial field holding only subatomic matter, with no atoms, out of which matter…
 
