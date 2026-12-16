@@ -6,12 +6,12 @@ One file per domain, in the domain's folder. The workspace is this repository wi
 
 | Domain | Projects | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Fundamental physics](physics/STATUS.md) | 14 | 391 | 10 | 3 | 49 | 2026-12-14 |
-| [Astrophysics and cosmic structure](astrophysics/STATUS.md) | 3 | 115 | 6 | 0 | 0 | 2026-12-12 |
+| [Fundamental physics](physics/STATUS.md) | 14 | 388 | 12 | 3 | 52 | 2026-12-16 |
+| [Astrophysics and cosmic structure](astrophysics/STATUS.md) | 3 | 115 | 6 | 0 | 0 | 2026-12-15 |
 | [Origins of life and organised matter](origins/STATUS.md) | 9 | 292 | 10 | 6 | 43 | 2026-12-09 |
-| [Computation and relational formalisms](computation/STATUS.md) | 5 | 116 | 3 | 0 | 17 | 2026-12-11 |
+| [Computation and relational formalisms](computation/STATUS.md) | 5 | 120 | 3 | 0 | 18 | 2026-12-16 |
 | [Hardware and systems](systems/STATUS.md) | 6 | 101 | 5 | 0 | 0 | 2026-12-10 |
 | [Documents and AI tooling](tooling/STATUS.md) | 8 | 27 | 0 | 0 | 0 | 2026-12-11 |
-| [Lab infrastructure](lab/STATUS.md) | 2 | 12 | 0 | 0 | 0 | 2026-12-13 |
+| [Lab infrastructure](lab/STATUS.md) | 2 | 12 | 0 | 0 | 0 | 2026-12-15 |
 
-**Public repositories in no domain** (add them to domains.json): AMPERES, DFID, FEVER, HARMONY, SYNAPSE, golingua, omnithreads
+**Public repositories in no domain** (add them to domains.json): AMPERES, DFID, FEVER, HARMONY, NERVE, PULSE, QUANTUM-LEAP-2030, SIRA, SYNAPSE, golingua, omnithreads

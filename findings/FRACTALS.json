@@ -5,96 +5,140 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "FRACTALS proposes a common, conservation-aware hierarchy of effective descriptions to simulate matter from molecules to galaxies, and asks whether measured cross-scale relations expose a deeper structure shared by matter and geometry. It separates an engineering proposition (E1) about conservative local effective models from scientific propositions H1–H4 on transferable scaling, shared causal cones and clock response, an effective Relativity/Objectivity overlap, and a possible common mechanism for flavour hierarchy and scalar criticality. The repository states that these propositions are proposed and open, with no new empirical evidence.",
+  "hypothesis": "FRACTALS proposes a conservation-aware hierarchy of local effective descriptions to simulate matter and geometry across scales, with measured cross-scale relations tested for a deeper shared structure. Its engineering proposition E1 is that such a hierarchy can reproduce independent reference observables within preregistered errors at lower full resource cost than uniform refinement. Its scientific propositions H1–H4 concern transferable scaling relations, shared causal cones and clock response, an effective Relativity/Objectivity common structure, and an optional SEED/FOUNDATION mechanism; all are proposed and open.",
   "counts": null,
   "claims": [
     {
-      "id": "F-01",
-      "path": "STATUS.md",
-      "title": "No engine, physical simulation, GPU result, UI, or new physical result exists yet.",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "STATUS.md records the CPU/CUDA engine as not implemented, physical simulation as not implemented, GPU performance as not measured, and the UI as design only. The engineering roadmap P00–P12 is planned with 0/13 implemented/validated, and new physical results are listed as none."
-    },
-    {
       "id": "E1",
       "path": "HYPOTHESIS.md",
-      "title": "Conservative local effective models are proposed to match reference observables at lower cost than uniform refinement.",
+      "title": "Engineering proposition E1: a conservative local-model hierarchy should reproduce reference observables at lower full resource cost than uniform refinement.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "E1 is posed as an engineering proposition: for specified quantities of interest, a hierarchy of conservative local effective models can reproduce independent reference observables within preregistered errors at lower full resource cost than uniform refinement of the same physical problem. The repository reports no test, resource measurement, or denominator for it."
+      "statement": "H-001 v0 states E1 for specified quantities of interest; it fails if matched-error resource savings vanish, cross-boundary balances fail, or error is not controlled under refinement. It is not a claim that arbitrary models can be coupled or that all scales are affordable."
     },
     {
       "id": "H1",
       "path": "HYPOTHESIS.md",
-      "title": "Transferable scaling relations between matter domains are proposed beyond matched controls.",
+      "title": "Transferable scaling relations may exist between matter domains beyond density-matched, nonfractal and established effective-law controls.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H1 proposes transferable scaling relations between specified matter domains beyond density-matched, nonfractal and established effective-law controls, with similar morphology treated as insufficient. It fails for the tested family if held-out scaling is indistinguishable from matched nulls or varies with resolution or selection; no such test is reported."
+      "statement": "H1 says similar morphology is insufficient; it fails for the tested family if held-out scaling is indistinguishable from matched nulls or varies with resolution or selection. It is proposed and open."
     },
     {
       "id": "H2",
       "path": "HYPOTHESIS.md",
-      "title": "Several sectors are conjectured to share a causal cone and clock response to motion.",
+      "title": "Several sectors may share a causal cone and a clock response to motion.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H2 proposes that a reduced description of several sectors can exhibit a shared causal cone and shared response of physical clocks to motion, derived from independently stated microscopic dynamics rather than by inserting Lorentz invariance into the solver. It fails for a proposed mechanism if species retain inequivalent cones or internal clocks violate bounds; simple potential coupling is stated not to generically equalize principal symbols."
+      "statement": "H2 conjectures this from independently stated microscopic dynamics rather than inserting Lorentz invariance into the solver. It fails if species retain inequivalent cones or internal clocks violate bounds, and simple potential coupling does not generically equalize principal symbols."
     },
     {
       "id": "H3",
       "path": "HYPOTHESIS.md",
-      "title": "A common relational structure may admit both geometric and matter/clock descriptions.",
+      "title": "Relativity and Objectivity may share a common relational structure as effective descriptions.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H3 proposes that a common relational structure may admit both an effective geometric description (Relativity) and a matter/clock description (Objectivity), while stating that overlap of predictions is not evidence that either is ontologically fundamental. The repository says H3 is merely a reparameterization if all predictions are identical, and that a new theory needs an invariant discriminator."
+      "statement": "H3 says overlap of predictions is not evidence that either is ontologically fundamental, Weyl changes do not remove causal curvature, and bound systems must include binding and field energy. It is merely a reparameterization if all predictions are identical; a new theory needs an invariant discriminator."
     },
     {
       "id": "H4",
       "path": "HYPOTHESIS.md",
-      "title": "A common mechanism might constrain flavour hierarchy and scalar criticality.",
+      "title": "A common mechanism might constrain flavour hierarchy and scalar criticality, optionally with SEED/FOUNDATION.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "H4 proposes that a common mechanism might constrain both flavour hierarchy and scalar criticality (SEED/FOUNDATION). It is described as optional and cannot be inferred merely from use of the same scalar or fixed-point language; it fails for a family if parameter accounting, flavour data or criticality constraints defeat it, not if an unrelated parameter is retuned."
+      "statement": "H4 is optional and cannot be inferred merely from use of the same scalar or fixed-point language. It fails for a family if parameter accounting, flavour data or criticality constraints defeat it, not if an unrelated parameter is retuned."
+    },
+    {
+      "id": "F-06",
+      "path": "README.md",
+      "title": "The project is a bootstrap research specification, not a released engine or confirmed physical theory.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "README states that no solver, performance result, new law or observational discovery is claimed; the initial hypothesis graph is a plan and the main branch is an initial documentation snapshot."
     },
     {
       "id": "F-07",
       "path": "STATUS.md",
-      "title": "The D6 research graph is planned with 57 nodes and 65 edges.",
+      "title": "CPU/CUDA engine, physical simulation, GPU performance and new physical results are absent.",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "STATUS.md records the D6 graph as planned with 57 nodes and 65 edges, with structural invariants checked in construction. The Python validator is supplied, but its execution was not yet reported."
+      "statement": "STATUS.md lists the CPU/CUDA engine and physical simulation as not implemented, GPU performance as not measured, UI as design only with an earlier separate prototype not imported, and new physical results as none."
     },
     {
-      "id": "F-08",
-      "path": "README.md",
-      "title": "The repository is a bootstrap research specification, not a released engine or confirmed theory.",
+      "id": "P00–P12",
+      "path": "STATUS.md",
+      "title": "Engineering roadmap P00–P12 is planned at 0/13 implemented or validated.",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "README.md states that the repository is a bootstrap research specification, not a released engine and not a confirmed physical theory. It claims no solver, performance result, new law, or observational discovery, and describes the initial hypothesis graph as a plan and the main branch as an initial documentation snapshot."
+      "statement": "STATUS.md records the P00–P12 roadmap as planned and 0/13 implemented/validated; it says engineering completion must not be incremented on documentation alone."
+    },
+    {
+      "id": "D6",
+      "path": "STATUS.md",
+      "title": "D6 graph is planned with 57 nodes and 65 edges; structural invariants were checked in construction.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "STATUS.md gives 57 nodes and 65 edges and says structural invariants were checked in construction, while the supplied Python validator's execution has not been reported."
+    },
+    {
+      "id": "F-10",
+      "path": "HYPOTHESIS.md",
+      "title": "Eight domains are a data contract, not evidence for eight spatial dimensions.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "HYPOTHESIS.md states this, assumes no infinite scale invariance, and notes the engine cannot test physics absent from its action."
+    },
+    {
+      "id": "F-11",
+      "path": "README.md",
+      "title": "A galaxy is not resolved molecule by molecule; refinement reconstructs conditional ensembles, not the lost exact microscopic history.",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "README states that the target is one selected molecular cloud and a representative local molecular sample embedded in a galactic context, and that refinement does not recover the lost exact microscopic history."
+    },
+    {
+      "id": "R00",
+      "path": "README.md",
+      "title": "The first executable work package R00 is a draft still to be frozen.",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "README lists experiments/R00/PLAN.md as the first executable work package, marked draft and to freeze."
     }
   ],
   "overturned": [],
@@ -102,7 +146,12 @@
   "open_questions": [
     {
       "id": "",
-      "title": "Can a conservative multiscale hierarchy reproduce reference observables within preregistered errors at lower full resource cost than uniform refinement?",
+      "title": "Can a conservation-aware hierarchy of effective descriptions simulate matter from molecules to galaxies within preregistered errors?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Can measured cross-scale relations expose a deeper structure shared by matter and geometry?",
       "needs": []
     },
     {
@@ -112,29 +161,24 @@
     },
     {
       "id": "",
-      "title": "Can several sectors share a causal cone and clock response derived from independently stated microscopic dynamics?",
+      "title": "Can several sectors share a causal cone and a clock response to motion derived from independently stated microscopic dynamics?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can one relational structure support both effective geometry and matter/clock descriptions with an invariant discriminator?",
-      "needs": []
-    },
-    {
-      "id": "",
-      "title": "Can a common mechanism constrain both flavour hierarchy and scalar criticality without defeating parameter accounting?",
+      "title": "Can Relativity and Objectivity share an effective relational structure with an invariant discriminator, and can a SEED/FOUNDATION mechanism constrain flavour hierarchy and scalar criticality?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293",
+    "sha": "ba7e2d02540a8a0272475317a6c0507be6fbf94a",
     "generator": 3,
     "name": "FRACTALS",
     "url": "https://github.com/clickbytes/FRACTALS",
     "description": "Interactive multiscale relational universe explorer",
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-15",
     "stale": false,
-    "read_sha": "f59bb59a7b71c535f92929d85f6b4ef9fb8d7293"
+    "read_sha": "ba7e2d02540a8a0272475317a6c0507be6fbf94a"
   }
 }

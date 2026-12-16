@@ -10,8 +10,8 @@ Back to [all domains](../STATUS.md).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-09 |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
-| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.33.0 | 84 | 2 | 0 | 17 | 2026-12-09 |
-| [FRACTALS](https://github.com/clickbytes/FRACTALS) | `computation/FRACTALS` | – | 8 | 0 | 0 | 0 | 2026-12-11 |
+| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.33.0 | 84 | 2 | 0 | 18 | 2026-12-16 |
+| [FRACTALS](https://github.com/clickbytes/FRACTALS) | `computation/FRACTALS` | – | 12 | 0 | 0 | 0 | 2026-12-15 |
 | [LAMB](https://github.com/clickbytes/LAMB) | `computation/LAMB` | 0.1.0 (in progress) | 0 | 0 | 0 | 0 | 2026-12-11 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)
@@ -37,6 +37,8 @@ Back to [all domains](../STATUS.md).
 
 *one small relational core for knowledge in context (not physics, despite the name).*
 
+- **Revision mismatch.** Findings read at `469a3bf74b46294c8470195277d578ef86310d8d`. Catalog pin `4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7`.
+
 > The formulation is loose on purpose (D-0002). It gives the programme a direction, and the iterations are meant to narrow it; it is not yet a prediction with a threshold. 1. **Relations in context.** What is known about a system can be written as relations between things together with their context: the conditions under which each relation holds, its units and frame, how it is known and from where, and whether a value is unknown, absent, inapplicable or contradictory. 2. **One small core, used a…
 
 - **Last decision** (I-0033, 2026-12-09): **A seventh tie, on the first case taken from another project of the lab.** No change of the formulation.
@@ -48,9 +50,11 @@ Back to [all domains](../STATUS.md).
 
 *multiscale CPU/CUDA simulation engine.*
 
-> FRACTALS proposes a common, conservation-aware hierarchy of effective descriptions to simulate matter from molecules to galaxies, and asks whether measured cross-scale relations expose a deeper structure shared by matter and geometry. It separates an engineering proposition (E1) about conservative local effective models from scientific propositions H1–H4 on transferable scaling, shared causal cones and clock response, an effective Relativity/Objectivity overlap, and a possible common mechanism…
+- **Revision mismatch.** Findings read at `ba7e2d02540a8a0272475317a6c0507be6fbf94a`. Catalog pin `f59bb59a7b71c535f92929d85f6b4ef9fb8d7293`.
 
-- **Open questions (5):** Can a conservative multiscale hierarchy reproduce reference observables within preregistered errors at lower full resource cost than unifor…; Are there transferable scaling relations between matter domains beyond density-matched, nonfractal and established effective-law controls?; Can several sectors share a causal cone and clock response derived from independently stated microscopic dynamics?; …
+> FRACTALS proposes a conservation-aware hierarchy of local effective descriptions to simulate matter and geometry across scales, with measured cross-scale relations tested for a deeper shared structure. Its engineering proposition E1 is that such a hierarchy can reproduce independent reference observables within preregistered errors at lower full resource cost than uniform refinement. Its scientific propositions H1–H4 concern transferable scaling relations, shared causal cones and clock response…
+
+- **Open questions (5):** Can a conservation-aware hierarchy of effective descriptions simulate matter from molecules to galaxies within preregistered errors?; Can measured cross-scale relations expose a deeper structure shared by matter and geometry?; Are there transferable scaling relations between matter domains beyond density-matched, nonfractal and established effective-law controls?; …
 - **Git submodules:** BABE, MATTER, NICEIL, TRUTH, SEED, SEED-G, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, AVED, dessert, ASAP, mass-confusion
 
 ## [LAMB](https://github.com/clickbytes/LAMB)

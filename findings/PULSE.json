@@ -1,0 +1,140 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "PULSE · Research Studio",
+  "repository": "https://github.com/clickbytes/PULSE",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "PULSE is a local workspace for coordinating research across projects and AI agents, letting a researcher inspect why a claim changed, follow evidence to a specific sample, request a check and see what happened to that request in another project. It is described as a local research cockpit for Windows and Linux, with the terminal and code editor as supporting tools. The native application has not been built; the repository is a product handoff containing a specification, design references, synthetic acceptance data, experiments and a first implementation brief.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "F-01",
+      "path": "README.md",
+      "title": "A nine-sample finding and a counterexample to a broader claim can both be valid",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README walkthrough says that, after selecting C-017 and inspecting F-042 and F-057, a finding about nine samples and a counterexample to a broader claim can both be valid."
+    },
+    {
+      "id": "F-02",
+      "path": "START_PL.md",
+      "title": "Nine correct points do not confirm a claim about the whole interval",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "START_PL directs the reader to C-017, F-057 and sample S013, and also to F-042, and states that nine correct points are not enough to confirm a claim about the whole interval."
+    },
+    {
+      "id": "F-03",
+      "path": "START_PL.md",
+      "title": "SEED and SYNAPSE data are synthetic product checks",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "START_PL states that the SEED and SYNAPSE data are artificial and serve as product test cases."
+    },
+    {
+      "id": "F-04",
+      "path": "README.md",
+      "title": "The native application is not built and the prototype agent and clock are simulated",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that the native application has yet to be built and that the agent and clock in the SEED prototype are simulated."
+    },
+    {
+      "id": "F-05",
+      "path": "START_PL.md",
+      "title": "Native performance, real-agent collaboration and Windows behavior remain unconfirmed",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "START_PL states that native application performance, full collaboration with real agents and behavior under Windows have not been confirmed."
+    },
+    {
+      "id": "F-06",
+      "path": "ROADMAP.md",
+      "title": "Open research backlog R06–R13 remains proposed",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "ROADMAP lists eight open research items, R06–R13, as proposed investigations rather than prerequisites to writing the first local importer; it says milestones have no dates or implied completed work."
+    },
+    {
+      "id": "F-07",
+      "path": "README.md",
+      "title": "The handoff contains no license grant or release declaration",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that there is no license grant or release declaration in this handoff."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "The archive is historical evidence and current product documents take priority",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The README states that the archive is historical evidence, that current product documents take priority over old reviews and interactive shortcuts, and that technical recommendations are revisable."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Will native application performance, full collaboration with real agents and Windows behavior be confirmed?",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "How should historical knowledge, retrospective corrections, late evidence, withdrawal and changed assumptions be handled? (R06)",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "How do real adapter state, retry, lost acknowledgment, simultaneous clients and PTY behavior work? (R08)",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "What are LINKZ precision, missed matches, review costs, scope boundaries and cycles? (R10)",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Is Rust rendering feasible, including terminal reuse, Windows/Linux distribution, dependencies, memory and energy? (R11)",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "5f2ad17069c9549b419f16b52c9037d0c460c2e5",
+    "generator": 3,
+    "name": "PULSE",
+    "url": "https://github.com/clickbytes/PULSE",
+    "description": "PULSE · Research Studio: local workspace for tracing research claims to evidence across projects and agents (handoff, pre-implementation)",
+    "pushed": "2026-12-15",
+    "stale": false,
+    "read_sha": "5f2ad17069c9549b419f16b52c9037d0c460c2e5"
+  }
+}

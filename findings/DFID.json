@@ -11,51 +11,51 @@
     {
       "id": "F072",
       "path": "FINDINGS.md",
-      "title": "A background measurement helped more than updating the final exposure",
+      "title": "A background measurement helped more than changing the final exposure in the one-hour synthetic study.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "At unequal source fractions of 75% and 25%, replacing one 624-second science exposure with a background-only blank improved the lower of the two success rates by 11.56–12.04 percentage points. Updating the last choice after seeing earlier data gained about 0.3 points against a different control."
+      "statement": "At unequal source fractions of 75% and 25%, replacing one science exposure with a background measurement gained about 12 percentage points (11.56–12.04) in the lower of the two success rates. Updating the last choice after seeing the previous exposure gained about 0.3 points against a different control."
     },
     {
       "id": "F078",
       "path": "FINDINGS.md",
-      "title": "The 105-minute repeat passed shifts through ±0.01 but missed at ±0.02",
+      "title": "Exposure time bought limited protection against drift.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The 105-minute comparison passed the tested shifts through ±0.01 of a source line's standard deviation but missed at ±0.02."
+      "statement": "In a 105-minute comparison, the tested shifts passed through ±0.01 line standard deviation but failed at ±0.02. At 90 minutes the result passed once and was inconclusive on repeat even with stable background."
     },
     {
       "id": "F054",
       "path": "FINDINGS.md",
-      "title": "More photons can leave a source change unknowable",
+      "title": "More photons can leave a source change unknowable.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "In the two-channel example, independent shifts can reproduce both count distributions of a genuinely different pair, so more photons can leave a source change unknowable."
+      "statement": "In a two-channel example, independent shifts can reproduce both count distributions of a genuinely different pair."
     },
     {
       "id": "F053",
       "path": "FINDINGS.md",
-      "title": "A sampler can pass its checks while the measurement misses its target",
+      "title": "A sampler can pass its checks while the measurement misses its target.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "All four development cells matched predictions while detection power and drift tolerance fell short."
+      "statement": "All four development cells matched predictions while power and drift tolerance fell short."
     },
     {
       "id": "F010",
       "path": "FINDINGS.md",
-      "title": "Calibration can dominate photon count",
+      "title": "Calibration can dominate photon count.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
@@ -66,62 +66,62 @@
     {
       "id": "F013",
       "path": "FINDINGS.md",
-      "title": "The preferred physical readout changes with flux",
+      "title": "The preferred physical readout changes with flux.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "At D = 2 and independent 3 e⁻ RMS reads, four physical channels retained 74% versus 61% for 32 channels at 400 expected electrons. At 6400 the Gaussian approximation gave 80% versus 94%."
+      "statement": "At D = 2 and independent 3 e⁻ RMS reads, four physical channels retained 74% versus 61% for 32 channels at 400 expected electrons; at 6400 the Gaussian approximation gave 80% versus 94%. Digital grouping retains the original read noise."
     },
     {
       "id": "F016",
       "path": "FINDINGS.md",
-      "title": "A balanced control can miss a background error",
+      "title": "A balanced control can miss a background error.",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "A balanced control can miss a background error; the repository recommends including a pair with equal nonzero source contrast and unequal backgrounds."
+      "statement": "A balanced control can miss a background error; include a pair with equal nonzero source contrast and unequal backgrounds."
     },
     {
       "id": "F009",
       "path": "FINDINGS.md",
-      "title": "Distance needs independent evidence",
+      "title": "Distance needs independent evidence.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Two different emitter orders can produce identical spectra. Swapping optically thin emitters at fixed apparent fluxes and line profiles preserves the spectrum, and full mixing in the ideal four-layer model also removes all three depth contrasts."
+      "statement": "Swapping optically thin emitters at fixed apparent fluxes and line profiles preserves the spectrum. In the ideal four-layer model, full mixing also removes all three depth contrasts."
     },
     {
-      "id": "F001",
+      "id": "F006",
       "path": "FINDINGS.md",
-      "title": "Equalizing total precision reversed the gain from four depth averages",
+      "title": "Omitting evolution variance reduced synthetic tracer coverage.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Four ideal depth averages improved reconstruction at equal noise per reading, but equalizing total precision reversed the improvement."
+      "statement": "Omitting evolution variance reduced synthetic tracer coverage to 17.04% at the 1000-year horizon."
     },
     {
-      "id": "F002",
+      "id": "F005",
       "path": "FINDINGS.md",
-      "title": "A sparse prior often reduced voxel error but gave unreliable uncertainty estimates",
+      "title": "Shared calibration narrowed a difference interval.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "A sparse prior often reduced voxel error while giving unreliable uncertainty estimates; the uniform baseline should be kept for comparison."
+      "statement": "Under known independent Gaussian noise, measurement sets passed all 30 supported cells while both posterior methods undercovered near zero."
     },
     {
       "id": "F003",
       "path": "FINDINGS.md",
-      "title": "Finer output grids preserved error at fixed data",
+      "title": "Finer output grids preserved error at fixed data, but depth remained highly degenerate.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
@@ -132,13 +132,13 @@
     {
       "id": "F008",
       "path": "FINDINGS.md",
-      "title": "The M31 candidate failed eligibility review",
+      "title": "The M31 candidate failed eligibility review.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The M31 candidate failed eligibility review. Permission, calibration and tracer lineage remain unresolved, and real-data transfer remains open."
+      "statement": "The M31 candidate failed eligibility review, leaving permission, calibration and tracer lineage unresolved. Real-data transfer remains open."
     }
   ],
   "overturned": [],
@@ -151,34 +151,34 @@
     },
     {
       "id": "",
-      "title": "Does the background-measurement advantage transfer when both candidate orders and a true tie are tested?",
+      "title": "How well does a background measurement transfer when charged for its time and noise, with both candidate orders and a true tie?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Would a learned scheduler choice reveal something useful beyond early commitment and a one-step planner?",
+      "title": "Can we choose the closer region, and can we tell when the data leave us guessing?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can real astronomical data transfer be established given the failed M31 eligibility review and unresolved permission, calibration and tracer lineage?",
+      "title": "Does the model predict a new measurement after the equipment is set up again?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Do the pending held-out bench measurements confirm the spectral instrument forecasts?",
+      "title": "Can real-data transfer be established given the unresolved M31 permission, calibration and tracer lineage?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "5c6cdb8eae68982785a8ed8f2f96cf93f3f0afa6",
+    "sha": "08653b6c3b11de26f72bd9adc3e90c50dd55f27b",
     "generator": 3,
     "name": "DFID",
     "url": "https://github.com/clickbytes/DFID",
     "description": "",
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-15",
     "stale": false,
-    "read_sha": "5c6cdb8eae68982785a8ed8f2f96cf93f3f0afa6"
+    "read_sha": "08653b6c3b11de26f72bd9adc3e90c50dd55f27b"
   }
 }

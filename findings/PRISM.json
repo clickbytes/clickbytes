@@ -5,129 +5,140 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "PRISM tests whether apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), or whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than a matched baseline (H1). It also asks whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2), and allows that no stable reduction exists within the tested class (H3).",
+  "hypothesis": "PRISM proposes to determine which physical parameter combinations are independently measurable across scales, which are exactly equivalent descriptions, and which remain hidden by limited experiments. Its hypotheses are H0 (apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance), H1 (a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline), H2 (scale-dependent identifiability reveals useful blind directions without new fundamental physics), and H3 (no stable reduction exists within the tested class). It states that the eight BABE domains are descriptors, not eight spacetime dimensions or eight independent scalar variables, and that FRACTALS scale flow is not physical time.",
   "counts": null,
   "claims": [
     {
       "id": "R01",
       "path": "STATUS.md",
-      "title": "The R01 synthetic pilot was accepted: the kaon row raised rank from four to five.",
+      "title": "Synthetic R01 pilot: kaon row raised rank four to five and independent numerical checks passed",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The kaon row raised rank from four to five in the baseline and all six stress scenarios, while a duplicate row preserved rank four. Shared covariance preserved the information matrix within 2.23e-16."
+      "statement": "R01 was accepted after the synthetic pilot: the kaon row raised rank from four to five in the baseline and all six stress scenarios, a duplicate preserved rank four, and shared covariance preserved the information matrix within 2.23e-16. The independent reviewer reproduced both numerical deposits byte for byte, found finite-difference versus analytic Jacobians differing by at most 1.16e-10, null residuals passing 1e-10, a direction check of 1.205e-10, and a largest constrained nonlinear residual of 3.34e-16."
     },
     {
       "id": "R00",
       "path": "STATUS.md",
-      "title": "The R00 record-to-report workflow was accepted after clean-checkout replay and validation checks.",
+      "title": "R00 record-to-report workflow accepted with all 14 direct dependency pins matched",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "R00 was accepted after clean-checkout replay, stale-report detection and malformed-record rejection. All 14 direct dependency pins matched, but the FRACTALS pin did not substantiate the QCD-001/002 attribution."
+      "statement": "R00 was accepted after clean-checkout replay, stale-report detection and malformed-record rejection, and all 14 direct dependency pins matched."
     },
     {
       "id": "F-03",
-      "path": "STATUS.md",
-      "title": "The independent reviewer reproduced both numerical deposits and checked the Jacobians and null directions.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The independent reviewer reproduced both numerical deposits byte for byte and verified the nonlinear solutions by eliminating the constraints. The finite-difference and analytic Jacobians differed by at most 1.16e-10, each native null residual passed 1e-10, the analytic matrix applied to the independently estimated direction gave 1.205e-10, and the largest constrained nonlinear residual was 3.34e-16."
-    },
-    {
-      "id": "R00 (2)",
-      "path": "research/R00/fixture-preflight/RESULT.md",
-      "title": "The R00 synthetic fixture preflight passed its frozen numerical gates.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The fixture preflight was a PASS for the synthetic fixture only: J4 rank was 4, J5 rank after the kaon row was 5, the duplicate-row negative control stayed at rank 4, the null residual infinity norm was 5.23e-16, and the maximum derivative absolute error over the step sweep was 8.61e-7. The coefficients were the original synthetic fixture, not measured QCD inputs, and the result did not close R00 or R01."
-    },
-    {
-      "id": "R00 (3)",
-      "path": "research/R00/sigma-envelope/RESULT.md",
-      "title": "The R00 source-anchored sigma-term sensitivity envelope passed for the declared surrogate and scenario box.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "A 194481-point scenario and exact determinant passed for the declared leading-order surrogate and scenario box, not for empirical identifiability. The values sigma_piN = 43.7 ± 3.6 MeV and sigma_s = 28.6 ± 9.3 MeV were verified in the Agadjanov abstract, while r = 27.33 and k = 0.93299 remained fixture values; no empirical covariance or higher-order response validation was obtained."
-    },
-    {
-      "id": "R00 (4)",
-      "path": "research/R00/dependency-audit.md",
-      "title": "All 14 direct dependency checkouts matched the lock, parent gitlinks and gitmodules URLs.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "All 14 direct paths in the lock were present as mode 160000 in the parent tree. For each row the locked SHA, parent gitlink and initialized checkout HEAD agreed, and every lock URL matched the corresponding URL in .gitmodules."
-    },
-    {
-      "id": "R00 (5)",
       "path": "research/R00/physics-audit.md",
-      "title": "The QCD-001/002 attribution to FRACTALS remains unresolved.",
+      "title": "QCD-001/002 attribution remains unresolved after a no-match search of the FRACTALS pin",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The pinned FRACTALS tree contained no match for the pilot labels or its distinctive constants, including 0.04654, 0.93299, 27.33 and kaon. The repository states that QCD-001/002 ancestry remains unresolved, and that the original conversation, a source covariance matrix and an independent physical benchmark have unknown identifiers."
+      "statement": "The pinned FRACTALS tree contained no match for the QCD-001/002 labels or their distinctive constants, so the repository records QCD-001/002 ancestry as unresolved."
     },
     {
-      "id": "R02",
+      "id": "F-04",
+      "path": "research/R00/review.md",
+      "title": "Independent R00 review cleared both source audits while physical covariance remained outstanding",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The independent reviewer verified the protocol Git blob, independently searched the FRACTALS pin, cross-checked the Agadjanov sigma-term abstract and the PDG mass-ratio interval, and cleared both R00 source audits; the review states that physical covariance is outstanding."
+    },
+    {
+      "id": "F-05",
+      "path": "research/R00/fixture-preflight/RESULT.md",
+      "title": "Synthetic fixture preflight passed rank, null and derivative gates",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The synthetic fixture preflight passed all frozen local checks: J4 rank 4, kaon-added J5 rank 5, duplicate-row rank 4, null residual 5.23e-16, and maximum derivative absolute error 8.61e-7; the result is explicitly a tooling preflight, not closure of R00 or R01."
+    },
+    {
+      "id": "F-06",
+      "path": "research/R00/sigma-envelope/RESULT.md",
+      "title": "Sigma-term sensitivity envelope passed only for the declared surrogate and scenario box",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The source-anchored sigma-term envelope passed for the declared leading-order surrogate and scenario box; the abstract values 43.7 ± 3.6 MeV and 28.6 ± 9.3 MeV were verified, but no joint sigma covariance or empirical identifiability was obtained."
+    },
+    {
+      "id": "F-07",
       "path": "research/R02/data-availability-audit.md",
-      "title": "The expanded public-source audit did not locate a public, aligned data package for the needed inputs.",
+      "title": "Public-source audit found no aligned joint data package for the needed physical inputs",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The audit did not locate a public, aligned data package spanning the sigma terms, quark-mass ratio, neutron-proton QCD/QED split and shared calibration inputs. The repository states this is a finding about the inspected material, not proof that no custodian could provide the data on request."
+      "statement": "The expanded public-source audit did not locate a public, aligned data package spanning the sigma terms, quark-mass ratio, neutron-proton QCD/QED split and shared calibration inputs; the repository limits this to the inspected material and does not show that no custodian could provide the data."
     },
     {
-      "id": "R02 (2)",
-      "path": "research/R02/source-scout.md",
-      "title": "Two primary calculations supply marginal observables but not the complete public joint physical covariance.",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "Agadjanov et al. 2023 reports simultaneous fits that account for sigma-term and lattice-spacing correlations, but no published covariance matrix or paired bootstrap draws were found in the inspected paper. Borsanyi et al. 2015 reports total, QCD and QED neutron-proton splitting with bootstrap statistical errors and AIC histogram systematics, with the split convention-defined at linear order, but neither source supplies the complete public joint physical covariance needed for R01 normalization and combination."
-    },
-    {
-      "id": "F-10",
+      "id": "F-08",
       "path": "research/R02/split-covariance-result.md",
-      "title": "The rounded QCD/QED split errors give only a conditional covariance diagnostic.",
+      "title": "QCD/QED split covariance result is a conditional diagnostic, not an empirical covariance",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Assuming the total and its two components refer to the same paired distribution and obey T = Q + E, the calculation uses Cov(Q,E) = (s_T^2 - s_Q^2 - s_E^2)/2 and rho_QE = Cov(Q,E)/(s_Q s_E). The corrected interval analysis was independently reviewed and accepted only as a conditional diagnostic, not as an empirical covariance or a PRISM physical result."
+      "statement": "A conditional interval analysis of the published rounded QCD/QED split errors was accepted as a diagnostic using Cov(Q,E) = (s_T^2 - s_Q^2 - s_E^2)/2 under T=Q+E; it is not an empirical covariance or a PRISM physical result, and the decomposition is first order with O(αδm) ambiguity."
+    },
+    {
+      "id": "P-08–P-12",
+      "path": "research/pressure-identifiability/README.md",
+      "title": "External pressure-identifiability intake reports centre-recovery and plane-separation results",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "In external exploratory intake P-08–P-12, noiseless rank was 7/8 for one plane and 8/8 for two planes; at 30° tilt median centre error was 62.556% R with assumed vertical versus 0.634% R for full fit and 0.895% R for random orientation, under synthetic ±0.01% readout noise and 200 positions per plane. P-12 separation results were 77/100 at 1.5R, 100/100 at 1.75R, and 0/100 at R. The intake states that non-rejection is not uniqueness and rejection is not source count, and no native claim ID, release, preregistration or accepted solver is asserted."
     },
     {
       "id": "Q-0001",
       "path": "questions/Q-0001.md",
-      "title": "Q-0001's synthetic rank and nonlinear checks are closed, while physical covariance remains unresolved.",
+      "title": "Q-0001 synthetic checks are closed, but physical covariance remains unresolved",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Q-0001 is marked answered: I-0002 closes the synthetic rank and nonlinear checks, while T-0001 carries the unresolved physical covariance."
+    },
+    {
+      "id": "Q-0004",
+      "path": "questions/Q-0004.md",
+      "title": "Q-0004 record-workflow question answered by the accepted scoped workflow",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "I-0002 closes the synthetic rank and nonlinear checks for Q-0001, with C-0001 also recorded as answering it. T-0001 carries the unresolved physical covariance, so the repository distinguishes the toy local rank result from physical identifiability."
+      "statement": "Q-0004 is marked answered by I-0001, which accepted the scoped record workflow and recorded the unresolved upstream attribution and covariance."
+    },
+    {
+      "id": "F-12",
+      "path": "STATUS.md",
+      "title": "Open-draft 0.2 release self-test initially failed on a hardcoded 0.1 iteration, then passed against closed 0.2",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The release self-test on open draft 0.2 initially failed because its synthetic closed iteration is hardcoded to 0.1; the failure was retained, the test passed against the closed 0.2 iteration, and no release was made."
     }
   ],
   "overturned": [],
@@ -140,34 +151,34 @@
     },
     {
       "id": "",
-      "title": "What immutable source path, revision and distinct mapping establish QCD-001/002 ancestry?",
+      "title": "Can a kaon observable lift the QCD local blind direction physically, beyond the synthetic pilot?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0002: which exact representation equivalences survive scale flow?",
+      "title": "Which exact representation equivalences survive scale flow?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Q-0003: does any reduced physical mechanism beat existing baselines on independent data?",
+      "title": "Does any reduced physical mechanism beat existing baselines on independent data?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can a kaon observable lift the QCD local blind direction in a physical, not only synthetic, setting?",
+      "title": "Which physical flavour and nuclear adapters can be obtained to replace the missing inputs?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "7370d2c0afe66c3bbf1dcd7be0ac9c8a0feb8ef2",
+    "sha": "257972424508adbb3e0ac6b549763bafd5315083",
     "generator": 3,
     "name": "PRISM",
     "url": "https://github.com/clickbytes/PRISM",
     "description": "",
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-15",
     "stale": false,
-    "read_sha": "7370d2c0afe66c3bbf1dcd7be0ac9c8a0feb8ef2"
+    "read_sha": "257972424508adbb3e0ac6b549763bafd5315083"
   }
 }

@@ -8,18 +8,18 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-14 |
-| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 11 | 1 | 0 | 1 | 2026-12-14 |
+| [SEED](https://github.com/clickbytes/SEED) | `physics/SEED` | – | 11 | 1 | 0 | 0 | 2026-12-16 |
+| [dessert](https://github.com/clickbytes/dessert) | `physics/dessert` | – | 10 | 2 | 0 | 1 | 2026-12-15 |
 | [AVED](https://github.com/clickbytes/AVED) | `physics/AVED` | 0.14.0 | 54 | 5 | 0 | 2 | 2026-12-14 |
-| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 12 | 0 | 1 | 0 | 2026-12-14 |
-| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 27 | 2026-12-09 |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | `physics/THEORY-OF-OBJECTIVITY` | – | 11 | 1 | 1 | 0 | 2026-12-16 |
+| [time-matters](https://github.com/clickbytes/time-matters) | `physics/time-matters` | 0.10.66 | 246 | 2 | 1 | 29 | 2026-12-15 |
 | [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies) | `physics/time-matters-paradox-studies` | 0.3.0 | 6 | 0 | 0 | 18 | 2026-12-09 |
 | [time-will-tell](https://github.com/clickbytes/time-will-tell) | `physics/time-will-tell` | 0.1.0 (in progress) | 0 | 0 | 0 | 1 | 2026-12-09 |
 | [mass-confusion](https://github.com/clickbytes/mass-confusion) | `physics/mass-confusion` | 0.1.0 (in progress) | 12 | 0 | 1 | 0 | 2026-12-12 |
 | [NICEIL](https://github.com/clickbytes/NICEIL) | `physics/NICEIL` | 0.3.0 | 3 | 0 | 0 | 0 | 2026-12-09 |
-| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | 0.1.0 (in progress) | 2 | 0 | 0 | 0 | 2026-12-14 |
-| [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | 11 | 0 | 0 | 0 | 2026-12-12 |
-| [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | – | 11 | 1 | 0 | 0 | 2026-12-10 |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | `physics/SEED-G` | 0.1.0 (in progress) | 2 | 0 | 0 | 1 | 2026-12-16 |
+| [PRISM](https://github.com/clickbytes/PRISM) | `physics/PRISM` | – | 12 | 0 | 0 | 0 | 2026-12-15 |
+| [ASAP](https://github.com/clickbytes/ASAP) | `physics/ASAP` | – | 9 | 1 | 0 | 0 | 2026-12-15 |
 | [TRUTH](https://github.com/clickbytes/TRUTH) | `physics/TRUTH` | – | 12 | 0 | 0 | 0 | 2026-12-11 |
 | [ASAP-SPACE-FINGERPRINTS](https://github.com/clickbytes/ASAP-SPACE-FINGERPRINTS) | `physics/ASAP-FINGERPRINT` | – | – | – | 0 | 0 | 2026-12-11 |
 
@@ -27,22 +27,22 @@ Back to [all domains](../STATUS.md).
 
 *the inputs of physics as an inverse problem; parent of dessert and quasars.*
 
-- **Revision mismatch.** Findings read at `8bc0befd4c154d0a95ac3eb1b4a6698c704d779c`. Catalog pin `d52415943c928275dd2272ad2275470bfbcd32da`.
+- **Revision mismatch.** Findings read at `584eb65d58ae9f0dbf8e9650b8624d48fdd8be66`. Catalog pin `d52415943c928275dd2272ad2275470bfbcd32da`.
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED, and below it one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes predictions down before they are tested. The 2026-12-14 programme update says SEED now investigates minimal generative structures for laws, parameters and admissible histor…
+> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass.
 
-- **Open questions (5):** Does any seed candidate meet the three conditions of net gain above 10 bits, a sealed prediction that came true, and robustness against ran…; Is the desert below the Planck scale empty, and which candidate, if any, supplies the positive transfer of about +0.010 in λ_H?; What fixes the hierarchy v/M_Pl and the cosmological term?; …
+- **Open questions (5):** Which seed candidate, if any, can pass the repository's three conditions of net gain above 10 bits, a fulfilled sealed prediction and robus…; Is the desert below the Planck scale empty, since E1, E2, E5, E13 and E14 assume it?; Which neutrino ordering, sum of masses and CP phase is correct, since E6 predicts inverted ordering while E7 and E8 predict normal ordering…; …
 - **Relations:** continued by dessert; imported by mass-confusion; spun off as quasars; imported by SPECIAL-THEORY-OF-OBJECTIVITY; imported by time-matters
 
 ## [dessert](https://github.com/clickbytes/dessert)
 
 *is the desert between the top quark and the Planck scale empty; the Higgs quartic as a meter.*
 
-- **Revision mismatch.** Findings read at `86e9875364b0bbd2cfa6f6d2ee35daa9ea0890a5`. Catalog pin `531ad8e064572b3763bff2b9efa262b9f31e762a`.
+- **Revision mismatch.** Findings read at `af15312f385a6948b7299318098491e763cb346a`. Catalog pin `531ad8e064572b3763bff2b9efa262b9f31e762a`.
 
-> DESSERT proposes that 'the desert is empty' can be written as one number, |D| < B with B = 0.0019, in λ(M_Pl) = λ_SM(M_Pl) + D. If the FOUNDATION condition λ(M_Pl) = 0 holds, the top-quark mass becomes a meter for D, and the project asks whether the desert is empty and whether that can be tested. It is a working hypothesis, not established physics.
+> The project proposes to write 'the desert is empty' as |D| < B in λ(M_Pl) = λ_SM(M_Pl) + D, with B = 0.0019, and to use the top-quark mass as a meter of D if FOUNDATION holds (λ(M_Pl) = 0 and βλ(M_Pl) = 0). It contrasts this with an 'oasis' in which the Standard Model ends at an intermediate scale, most naturally near 10^10 to 10^11 GeV. The repository states that nothing here is a discovery and that it cannot prove the desert empty, only falsify candidates and turn a miss into a measurement.
 
-- **Open questions (5):** Whether the second FOUNDATION condition F2 (β_λ(M_Pl) = 0) should be demanded at all.; The sign of the Higgs-inflation jump (1412.3811 eq. 15) and the scalaron coupling.; Which admissible filler, if any, the data indicate among the singlet, SMASH and scalaron; the data do not choose between them.; …
+- **Open questions (5):** Whether F2, βλ(M_Pl) = 0, should be demanded at all.; The sign of the Higgs-inflation jump (1412.3811 eq. 15) and the scalaron coupling.; Which admissible filler, if any, is indicated; the repository says the axion is admissible but not indicated.; …
 - **Relations:** imported by mass-confusion; continues SEED; imported by SPECIAL-THEORY-OF-OBJECTIVITY; sibling of time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED
 
@@ -63,17 +63,19 @@ Back to [all domains](../STATUS.md).
 
 *objectivity as invariance under five changes of description; umbrella of the physics programmes.*
 
-- **Revision mismatch.** Findings read at `27d73157a410762053d5f508db46db68b1a4d410`. Catalog pin `c9946cb371c8ea8a7d79e251bcbbe72737149b00`.
+- **Revision mismatch.** Findings read at `e3705950517f636034f0f8f7d7304aebc6ad47dc`. Catalog pin `c9946cb371c8ea8a7d79e251bcbbe72737149b00`.
 
-> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. Five changes belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale; an objective theory contains no absolute structure except the causal class. General relativity is the sector where changes 2 to 5 are frozen, the theory departs from it in one observable (O6, a composition-dependent drift of v/Λ_QCD), and it h…
+> The repository presents a proposal, not a confirmed theory: a statement about the world is objective exactly when it stays the same under every admissible change of description at once. It proposes that five changes belong together—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—so that an objective theory contains no absolute structure except the causal class. General relativity is proposed as the sector where changes 2 to 5 are frozen, with O…
 
-- **Open questions (5):** Which form of the Λ closure is correct, global (ΔΛ = 0) or local: O5, the author's decision?; Whether ⟨T⟩ counts ticks for quantum fields in a general state, and whether frame equivalence (E2) survives quantum mechanically.; Whether F2 (β_λ(M_Pl)=0) can be met by any desert content and at which end scale; the SMASH window up to 4·10¹⁰ GeV is pending the instabil…; …
+- **Open questions (5):** Which form of the Λ closure should be chosen: the local form or the global form with ΔΛ = 0? (O5); Do quantum fields in a general state count ticks, and does frame equivalence (E2) survive quantum mechanically?; Do E6's clock results extend beyond Dirac–Coulomb bound states and to non-stationary systems?; …
 - **Relations:** imports dessert; sibling of mass-confusion; sibling of quasars; imports SEED; has part time-matters; imported by AVED (proposed); imported by time-will-tell (proposed)
 - **Git submodules:** SEED, dessert, time-matters, mass-confusion, quasars
 
 ## [time-matters](https://github.com/clickbytes/time-matters)
 
 *HRCM, the relational time of matter: registry, proofs, quantum walk.*
+
+- **Revision mismatch.** Findings read at `f2915ce57bb4bb2a7c83593c16c13a29a4451948`. Catalog pin `d5a13735bbb0a6959e480645c4eba931214e0908`.
 
 > There may exist a more fundamental structure, independent of any distinguished observer, provisionally called binding. We do not prejudge its nature, nor do we regard time, space, matter, the wave function, the division into systems or even dynamics as fundamental in advance. We investigate whether their known properties can be recovered from consistent rules of admissible states, processes or histories. The aim is not only to reproduce the laws of physics, but also to explain where the possibi…
 
@@ -129,20 +131,22 @@ Back to [all domains](../STATUS.md).
 
 *parameter identifiability and experiment design.*
 
-- **Revision mismatch.** Findings read at `7370d2c0afe66c3bbf1dcd7be0ac9c8a0feb8ef2`. Catalog pin `0e1f9429df6359a77e59238c7598cd3512f067af`.
+- **Revision mismatch.** Findings read at `257972424508adbb3e0ac6b549763bafd5315083`. Catalog pin `0e1f9429df6359a77e59238c7598cd3512f067af`.
 
-> PRISM tests whether apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), or whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than a matched baseline (H1). It also asks whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2), and allows that no stable reduction exists within the…
+> PRISM proposes to determine which physical parameter combinations are independently measurable across scales, which are exactly equivalent descriptions, and which remain hidden by limited experiments. Its hypotheses are H0 (apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance), H1 (a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its match…
 
-- **Open questions (5):** Can a documented physical-point dataset supply compatible joint QCD response and calibration covariance?; What immutable source path, revision and distinct mapping establish QCD-001/002 ancestry?; Q-0002: which exact representation equivalences survive scale flow?; …
+- **Open questions (5):** Can a documented physical-point dataset supply compatible joint QCD response and calibration covariance?; Can a kaon observable lift the QCD local blind direction physically, beyond the synthetic pilot?; Which exact representation equivalences survive scale flow?; …
 - **Git submodules:** FRACTALS, SEED, SEED-G, MATTER, BABE, NICEIL, TRUTH, SPECIAL-THEORY-OF-OBJECTIVITY, time-matters, mass-confusion, dessert, AVED, ASAP, research-boilerplate
 
 ## [ASAP](https://github.com/clickbytes/ASAP)
 
 *measurement distortion and information recovery.*
 
-> ASAP proposes that, given the cosmological redshift of an observed region, one can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations. It tests this against a null of fixed dimensionless nuclear observables at matched state and environment, with cosmic-epoch depe…
+- **Revision mismatch.** Findings read at `364ceb1acc4d508cb0f7f2d996fa4c3d23e143d5`. Catalog pin `6d6c13436f10b9c886d2e9b2012d045adb5c9be1`.
 
-- **Open questions (5):** Can the unified redshift-conditioned predictive reconstruction (P0) be validated with calibrated predictive distributions and held-out spec…; Can a sky direction or fingerprint be resolved with a specified directional statistic, injected known signals and independent sky regions o…; Do H2 or H3 hold under matched-state measurements with controlled charge, temperature, transport and production?; …
+> ASAP proposes the primary postulate P0: given the cosmological redshift of an observed region, constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations. The repository separates this from the null H0 of fixed dimensionless nuclear observables and from candidate H2 cosm…
+
+- **Open questions (5):** Can the frozen image-guided rule reduce error or elapsed time on an independent spectroscopic survey using real pointings?; Do the SDSS population contrasts replicate on independent spectra, and do group and isolated galaxies differ at matched mass and D4000?; Can the sky direction be resolved and the spectral-line spacing signal survive independent wavelength calibration and injection into the ac…; …
 - **Git submodules:** NICEIL, BABE, SEED, SPECIAL-THEORY-OF-OBJECTIVITY, MATTER, time-matters, mass-confusion, GERG, half-life-3, fate-of-carbon, FORMULA-OF-LIFE, dessert, time-will-tell, NOVA, quasars, time-matters-paradox-studies
 
 ## [TRUTH](https://github.com/clickbytes/TRUTH)

@@ -147,14 +147,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ## Most interesting findings
 
-- For eps >= 0, a harmonic oscillator that reads its own Jacobi time with a nominal energy (1 + eps) times its true energy undercounts each period by (2/pi) arctan(sqrt(eps)), which is (2/pi) sqrt(eps) to leading order, while a body in free motion undercounts by eps/2 to leading order [D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
-- Across the 121 points of the seal's wedge, the running of the spectral index is -0.00064 to -0.00037, and the Jordan and Einstein readings differ by at most 0.00024 at the same xi, so the running tests the whole chain and does not decide between them [C-0059](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0059.md)
-- Across six lab projects, 504 parameters map onto the balance equation, with 48 measured and 347 assumed; 46 concern production by existing material (β), of which 6 are measured [C-0004](https://github.com/clickbytes/FORMULA-OF-LIFE/blob/HEAD/claims/C-0004.md)
-- Correcting one calibration point changed the polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md)
-- For emitters with fixed sky positions, velocities and amplitudes, observed without attenuation and with a state that does not change with the time of emission, the position-position-velocity image does not depend on the coordinates of the emitters along the line of sight [C-0024](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0024.md)
-- The prediction R2 that no chain and no body is marked as found on the Earth or beyond it was refuted, with the stated failure condition being an abstract reporting a chain or a body formed in nature with no living thing making it [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md)
-- Matter in a Hubble volume has ticked 1.08e121 times since the Big Bang, with dark matter carrying 0.843 of those ticks, against a de Sitter entropy of 3.31e122 [C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md)
-- The universal claim that cosmic age equals mean matter age, or is uniquely recoverable from tracer ages alone, is refuted by I-0003 counterexamples [F-10](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md)
+- HRCM derives that a harmonic oscillator reading its own Jacobi time with a nominal energy (1 + eps) times its true energy undercounts each period by (2/pi) arctan(sqrt(eps)), while a body in free motion undercounts by 1 - (1 + eps)^(-1/2). [HRCM D1-002](https://github.com/clickbytes/time-matters/blob/HEAD/claims/README.md#d1-002)
+- AVED computes the running of the spectral index at the pivot as -0.00064 to -0.00037 across the seal's wedge, with Jordan and Einstein readings differing by at most 0.00024 at the same xi. The running is therefore said to test the whole chain and not decide between them. [AVED C-0059](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0059.md)
+- FORMULA-OF-LIFE's inventory maps 504 parameters onto the balance equation, of which 48 are measured and 347 assumed. [FORMULA-OF-LIFE C-0004](https://github.com/clickbytes/FORMULA-OF-LIFE/blob/HEAD/claims/C-0004.md)
+- SYNAPSE derives that under the linear service model, static separation cannot advance completion relative to shared whole-request FIFO for every finite arrival trace satisfying C-0001 and C-0002. [SYNAPSE C-0004](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0004.md)
+- Origins of Organization computed that correcting one calibration point changed the polymer exchange forecast error from 0.3657 to 0.3625 log units, while the physical comparison remained unresolved. [Origins of Organization C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md)
+- GERG derives that without attenuation and for a static state, the position-position-velocity image does not depend on emitter depth along the line of sight after convolution with point and line spread functions. [GERG C-0024](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0024.md)
+- In Fate of Carbon, the second half of prediction R2 of the second iteration, that no chain and no body is marked as found on Earth or beyond it, was refuted. [Fate of Carbon C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md)
+- Mass Confusion computes that matter in the Hubble volume has ticked about 1.1e121 times since the Big Bang, 84 percent of it dark, against a de Sitter count of 3.31e122. [Mass Confusion C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md)
 
 | Finding | Project | Status | Novelty |
 | --- | --- | --- | --- |
@@ -162,45 +162,49 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [C-0059](https://github.com/clickbytes/AVED/blob/HEAD/claims/C-0059.md) Across the wedge of the seal the running of the spectral index is -0.00064 to -0.00037; the Jordan and Einstein readings differ by at most 0.00024 at the same… | [AVED](https://github.com/clickbytes/AVED) | computed | new |
 | [C-0002](https://github.com/clickbytes/NOVA/blob/HEAD/claims/C-0002.md) Every Dudenhefner CM2 machine has an effective step-preserving translation into the REL counter source format | [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | derived | reformulation |
 | [C-0004](https://github.com/clickbytes/FORMULA-OF-LIFE/blob/HEAD/claims/C-0004.md) Six lab projects define 504 parameters of the balance equation, of which 48 are measured and 347 assumed | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | computed | new |
+| [C-0004](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0004.md) Static separation cannot advance completion relative to shared whole-request FIFO under the linear service model | [SYNAPSE](https://github.com/clickbytes/SYNAPSE) | derived | reformulation |
 | [C-0005](https://github.com/clickbytes/origins-of-organization/blob/HEAD/claims/C-0005.md) Correcting one calibration point changed polymer exchange forecast error from 0.3657 to 0.3625 log units while the physical comparison remained unresolved | [Origins of Organization](https://github.com/clickbytes/origins-of-organization) | computed | new |
 | [C-0024](https://github.com/clickbytes/GERG/blob/HEAD/claims/C-0024.md) Without attenuation and for a static state, the position-position-velocity image is the same for every depth of the emitters along the line of sight | [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | derived | – |
 | [C-0078](https://github.com/clickbytes/fate-of-carbon/blob/HEAD/claims/C-0078.md) No chain and no body is marked as found on the Earth or beyond it (the second half of prediction R2 of the second iteration) | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | refuted | – |
 | [C-0002](https://github.com/clickbytes/mass-confusion/blob/HEAD/claims/C-0002.md) Matter in the Hubble volume has ticked about 1.1e121 times since the Big Bang, 84 percent of it dark, against a de Sitter count of 3.3e122 | [Mass Confusion](https://github.com/clickbytes/mass-confusion) | computed | reformulation |
 | [C-0033](https://github.com/clickbytes/MATTER/blob/HEAD/claims/C-0033.md) For H = J sigma1.sigma2 / 4 the singlet and the m=0 triplet have energies -3J/4 and J/4 and the same one-spin state I/2, and any single value is at least J/2 f… | [MATTER](https://github.com/clickbytes/MATTER) | derived | known |
-| [F-10](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md) Universal recoverability of cosmic age from tracer ages is refuted | [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | refuted | – |
 
 ## Projects
 
 | Project | Version | Claims standing | Overturned | Last push | Read from |
 | --- | --- | --- | --- | --- | --- |
 | [AMPERES](https://github.com/clickbytes/AMPERES) | – | 12 | 0 | 2026-12-12 | summary |
-| [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | – | 11 | 1 | 2026-12-10 | summary |
+| [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP) | – | 9 | 1 | 2026-12-15 | summary |
 | [AVED](https://github.com/clickbytes/AVED) | 0.14.0 | 54 | 5 | 2026-12-14 | project |
 | [BABE — Beyond Atoms, Before Everything](https://github.com/clickbytes/BABE) | 0.14.0 | 28 | 3 | 2026-12-09 | project |
-| [DFID — Deep Field Interpolation Device](https://github.com/clickbytes/DFID) | – | 12 | 0 | 2026-12-12 | summary |
+| [DFID — Deep Field Interpolation Device](https://github.com/clickbytes/DFID) | – | 12 | 0 | 2026-12-15 | summary |
 | [FEVER](https://github.com/clickbytes/FEVER) | – | 0 | 0 | 2026-12-11 | plain |
 | [FORMULA-OF-LIFE](https://github.com/clickbytes/FORMULA-OF-LIFE) | 0.13.0 | 31 | 6 | 2026-12-09 | project |
-| [FRACTALS — Fractal Physics Engine](https://github.com/clickbytes/FRACTALS) | – | 8 | 0 | 2026-12-11 | summary |
+| [FRACTALS — Fractal Physics Engine](https://github.com/clickbytes/FRACTALS) | – | 12 | 0 | 2026-12-15 | summary |
 | [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG) | 0.30.0 | 78 | 0 | 2026-12-12 | project |
-| [HARMONY](https://github.com/clickbytes/HARMONY) | – | 12 | 0 | 2026-12-13 | summary |
+| [HARMONY](https://github.com/clickbytes/HARMONY) | – | 11 | 1 | 2026-12-15 | summary |
 | [LAMB](https://github.com/clickbytes/LAMB) | 0.1.0 (in progress) | 0 | 0 | 2026-12-11 | project |
-| [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ) | – | 12 | 0 | 2026-12-09 | summary |
-| [MATTER](https://github.com/clickbytes/MATTER) | 0.33.0 | 84 | 2 | 2026-12-09 | project |
+| [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ) | – | 12 | 0 | 2026-12-15 | summary |
+| [MATTER](https://github.com/clickbytes/MATTER) | 0.33.0 | 84 | 2 | 2026-12-16 | project |
 | [MOSAIC](https://github.com/clickbytes/MOSAIC) | – | 8 | 0 | 2026-12-09 | summary |
+| [NERVE Bridge](https://github.com/clickbytes/NERVE) | – | 10 | 2 | 2026-12-15 | summary |
 | [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL) | 0.3.0 | 3 | 0 | 2026-12-09 | project |
 | [REL (Relational Emergence Language)](https://github.com/clickbytes/NOVA) | 0.2.0 | 13 | 0 | 2026-12-09 | project |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | – | 11 | 1 | 2026-12-09 | summary |
 | [POSTPAPER](https://github.com/clickbytes/POSTPAPER) | – | 8 | 4 | 2026-12-09 | summary |
-| [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM) | – | 11 | 0 | 2026-12-12 | summary |
+| [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM) | – | 12 | 0 | 2026-12-15 | summary |
+| [PULSE · Research Studio](https://github.com/clickbytes/PULSE) | – | 8 | 0 | 2026-12-15 | summary |
+| [QUANTUM-LEAP 2030](https://github.com/clickbytes/QUANTUM-LEAP-2030) | – | 10 | 0 | 2026-12-15 | summary |
 | [RELIVE](https://github.com/clickbytes/RELIVE) | – | 12 | 0 | 2026-12-09 | summary |
-| [SEED](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-14 | summary |
+| [SEED](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-16 | summary |
 | [SEED-G](https://github.com/clickbytes/SEED-G) | 0.1.0 (in progress) | 2 | 0 | 2026-12-14 | project |
 | [SENSILICA](https://github.com/clickbytes/SENSILICA) | 0.32.0 | 55 | 1 | 2026-12-09 | project |
-| [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 12 | 0 | 2026-12-14 | summary |
-| [Research Boilerplate](https://github.com/clickbytes/SYNAPSE) | 0.1.0 | 2 | 0 | 2026-12-14 | project |
+| [SIRA · Static Information Recovery and Analysis](https://github.com/clickbytes/SIRA) | – | 12 | 0 | 2026-12-16 | summary |
+| [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 11 | 1 | 2026-12-16 | summary |
+| [SYNAPSE](https://github.com/clickbytes/SYNAPSE) | 0.7.0 | 153 | 0 | 2026-12-15 | project |
 | [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH) | – | 12 | 0 | 2026-12-11 | summary |
 | [clickbytes.github.io](https://github.com/clickbytes/clickbytes.github.io) | – | 4 | 0 | 2026-12-09 | summary |
-| [DESSERT](https://github.com/clickbytes/dessert) | – | 11 | 1 | 2026-12-14 | summary |
+| [DESSERT](https://github.com/clickbytes/dessert) | – | 10 | 2 | 2026-12-15 | summary |
 | [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon) | 0.2.0 | 76 | 3 | 2026-12-09 | project |
 | [golingua](https://github.com/clickbytes/golingua) | – | 10 | 0 | 2026-12-02 | summary |
 | [Half-Life 3](https://github.com/clickbytes/half-life-3) | 0.7.0 | 32 | 1 | 2026-12-09 | project |
@@ -216,7 +220,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [Reasoning Trail](https://github.com/clickbytes/reasoning-trail) | – | 10 | 0 | 2026-12-09 | summary |
 | [Recurrent Abiogenesis on Earth](https://github.com/clickbytes/recurrent-abiogenesis) | 5.208 | 106 | 0 | 2026-12-09 | project |
 | [LIFE · What persists when a photogranule breaks?](https://github.com/clickbytes/recurrent-abiogenesis-supplement) | v0.2 | 3 | 0 | 2026-12-09 | project |
-| [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.66 | 246 | 2 | 2026-12-09 | project |
+| [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.66 | 246 | 2 | 2026-12-15 | project |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | 0.3.0 | 6 | 0 | 2026-12-09 | project |
 | [Time Will Tell](https://github.com/clickbytes/time-will-tell) | 0.1.0 (in progress) | 0 | 0 | 2026-12-09 | project |
 
@@ -233,14 +237,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [ASAP — Age-dependent Stability of Atomic Populations](https://github.com/clickbytes/ASAP)
 
-> ASAP proposes that, given the cosmological redshift of an observed region, one can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations. It tests this against a null of fixed dimensionless nuclear observables at matched state and environment, with cosmic-epoch dependence (H2) and preparation-age dependence (H3) as separate candidates. The repository states that the statistical redshift–enrichment–stellar-population relation is established prior art and that the…
+> ASAP proposes the primary postulate P0: given the cosmological redshift of an observed region, constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations. The repository separates this from the null H0 of fixed dimensionless nuclear observables and from candidate H2 cosmic-epoch dependence and H3 preparation-age dependence. It states that P0 is proposed, not adopted as a law, with no empirical detection, and that no current evidence warrants claiming H2 or H3.
 
-- [F-10](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md) · refuted · Universal recoverability of cosmic age from tracer ages is refuted
-- [F-01](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · Image-guided field selection reduced fresh-sample gas-mixing error by 45.1%
-- [F-02](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · SDSS far-minus-near oxygen contrast changes sign after class standardization
-- [F-03](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · Held-out spectral-reduction disagreement fell from 0.03129 to 0.01256 dex
-- [F-04](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · Summed-flux oxygen estimates are lower than Hα-weighted regional means
-- **Overturned:** [F-10](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md) Universal recoverability of cosmic age from tracer ages is refuted
+- [H4a](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md) · refuted · The universal claim that cosmic age equals mean matter age or is uniquely recoverable from tracer ages alone is refuted.
+- [F-01](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · An image-guided observing rule reduced whole-galaxy gas-mixing error by 45.1% on fresh MaNGA galaxies at 50% coverage.
+- [F-02](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · The SDSS far-minus-near oxygen contrast changes sign after matching galaxy classes and weighting them equally.
+- [F-03](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · Summed-flux and Hα-weighted nebular oxygen estimates differ within hosts.
+- [F-04](https://github.com/clickbytes/ASAP/blob/HEAD/README.md) · supported · A spectral-reduction correction reduced held-out RMS disagreement in SDSS.
+- **Overturned:** [H4a](https://github.com/clickbytes/ASAP/blob/HEAD/HYPOTHESIS.md) The universal claim that cosmic age equals mean matter age or is uniquely recoverable from tracer ages alone is refuted.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [AVED](https://github.com/clickbytes/AVED)
@@ -271,11 +275,11 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 > DFID proposes a conceptual computational observatory that combines calibrated astronomical measurements, time-indexed volumetric representations, physical evolution models and probabilistic inference. Its primary mission is to identify galactic environments with comparable structural, chemical, dynamical and evolutionary fingerprints, especially analogues of the Solar neighbourhood. A reference-epoch reconstruction of distant matter is a model-conditioned forecast, not an observation of the distant present.
 
-- [F072](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · A background measurement helped more than updating the final exposure
-- [F078](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · The 105-minute repeat passed shifts through ±0.01 but missed at ±0.02
-- [F054](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · More photons can leave a source change unknowable
-- [F053](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · A sampler can pass its checks while the measurement misses its target
-- [F010](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · Calibration can dominate photon count
+- [F072](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · A background measurement helped more than changing the final exposure in the one-hour synthetic study.
+- [F078](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · Exposure time bought limited protection against drift.
+- [F054](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · More photons can leave a source change unknowable.
+- [F053](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · A sampler can pass its checks while the measurement misses its target.
+- [F010](https://github.com/clickbytes/DFID/blob/HEAD/FINDINGS.md) · supported · Calibration can dominate photon count.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [FEVER](https://github.com/clickbytes/FEVER)
@@ -296,13 +300,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [FRACTALS — Fractal Physics Engine](https://github.com/clickbytes/FRACTALS)
 
-> FRACTALS proposes a common, conservation-aware hierarchy of effective descriptions to simulate matter from molecules to galaxies, and asks whether measured cross-scale relations expose a deeper structure shared by matter and geometry. It separates an engineering proposition (E1) about conservative local effective models from scientific propositions H1–H4 on transferable scaling, shared causal cones and clock response, an effective Relativity/Objectivity overlap, and a possible common mechanism for flavour hierarchy and scalar criticality. The repository states that these propositions are proposed and open, with no new empirical evidence.
+> FRACTALS proposes a conservation-aware hierarchy of local effective descriptions to simulate matter and geometry across scales, with measured cross-scale relations tested for a deeper shared structure. Its engineering proposition E1 is that such a hierarchy can reproduce independent reference observables within preregistered errors at lower full resource cost than uniform refinement. Its scientific propositions H1–H4 concern transferable scaling relations, shared causal cones and clock response, an effective Relativity/Objectivity common structure, and an optional SEED/FOUNDATION mechanism; all are proposed and open.
 
-- [F-01](https://github.com/clickbytes/FRACTALS/blob/HEAD/STATUS.md) · reported · No engine, physical simulation, GPU result, UI, or new physical result exists yet.
-- [E1](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Conservative local effective models are proposed to match reference observables at lower cost than uniform refinement.
-- [H1](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Transferable scaling relations between matter domains are proposed beyond matched controls.
-- [H2](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Several sectors are conjectured to share a causal cone and clock response to motion.
-- [H3](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · A common relational structure may admit both geometric and matter/clock descriptions.
+- [E1](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Engineering proposition E1: a conservative local-model hierarchy should reproduce reference observables at lower full resource cost than uniform refinement.
+- [H1](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Transferable scaling relations may exist between matter domains beyond density-matched, nonfractal and established effective-law controls.
+- [H2](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Several sectors may share a causal cone and a clock response to motion.
+- [H3](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · Relativity and Objectivity may share a common relational structure as effective descriptions.
+- [H4](https://github.com/clickbytes/FRACTALS/blob/HEAD/HYPOTHESIS.md) · open · A common mechanism might constrain flavour hierarchy and scalar criticality, optionally with SEED/FOUNDATION.
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [GERG: the Galactic Fingerprint](https://github.com/clickbytes/GERG)
@@ -318,13 +322,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [HARMONY](https://github.com/clickbytes/HARMONY)
 
-> HARMONY proposes that a shared representation of interactions can support useful predictions at different scales and help researchers determine which missing information would improve those predictions. It frames four open hypotheses—representation, scale, computational complexity and research feedback—as study designs, with no frozen evaluation set or reported result.
+> HARMONY proposes that a shared representation of interactions can support useful predictions at different scales and help researchers determine which missing information would improve those predictions. It outlines four open study designs: a common description across model families, reduced representations within tolerance, adaptive representation selection that reduces total cost, and targeted gap reports that improve research decisions.
 
-- [G10.03](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · A hydrogen input route passes all 65 energy tests but only 33 joint energy-and-radius tests
-- [F-02](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · A wrong electron mass can leave four hydrogen energies correct
-- [G02.06](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · Diffusion decoder gives 2 ms for 2 micrometres at 1000 micrometres squared per second
-- [G06.04](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · Diffusion approximation stays below 0.04 error at 2 nm but exceeds 0.10 in a 0.5 nm counterexample
-- [G04.03](https://github.com/clickbytes/HARMONY/blob/HEAD/research/uncertainty.md) · supported · A conserved total cannot distinguish three preparations
+- [G15.07](https://github.com/clickbytes/HARMONY/blob/HEAD/STATUS.md) · refuted · The pooled predictor failed analytically
+- [G10.03](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · A second observable exposes a compensating electron-mass error in hydrogen
+- [G06.04](https://github.com/clickbytes/HARMONY/blob/HEAD/README.md) · supported · Diffusion error stays below 0.04 for a 2 nm wavelength but reaches 0.190 at 0.5 nm
+- [G15.01](https://github.com/clickbytes/HARMONY/blob/HEAD/ROADMAP.md) · supported · Network fixtures match the dedicated solver at six resolutions
+- [G10.01](https://github.com/clickbytes/HARMONY/blob/HEAD/STATUS.md) · supported · Coarse time steps conserve probability but miss spin phase
+- **Overturned:** [G15.07](https://github.com/clickbytes/HARMONY/blob/HEAD/STATUS.md) The pooled predictor failed analytically
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [LAMB](https://github.com/clickbytes/LAMB)
@@ -334,13 +339,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [LINKZ — Linked Intelligence & Knowledge Zones](https://github.com/clickbytes/LINKZ)
 
-> LINKZ — Linked Intelligence & Knowledge Zones proposes to study whether a laboratory can coordinate the evolution of its projects through scoped, typed, evidence-linked knowledge exchange rather than isolated agents or shared text alone. It proposes Research Cells, typed Ports, versioned Links, immutable Tubes and policy-enforcing Valves, with a Governor proposing cross-project actions and an Arbiter and owners enforcing permissions. HYPOTHESIS.md lists H1–H7 covering portfolio benefit, LAMB representation, revision, granularity, adaptive policy, selective connectivity and local autonomy; the repository states no outcome is recorded and the workbench is a communication instrument, not evide…
+> LINKZ proposes typed, scoped, evidence-linked knowledge exchange among independent Research Cells, with constrained governance, versioned lineage and selective connectivity. It proposes that this may improve independently verified useful research outcomes and related representation, revision, granularity, adaptive-policy, connectivity and local-autonomy properties. The repository records no outcome and states that the hypotheses are proposed, not accepted.
 
-- [H1](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H1 proposes a portfolio benefit from typed cross-project knowledge exchange under constrained governance.
-- [H2](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H2 proposes that a LAMB-oriented typed representation may reduce tokens and repair effort.
-- [H3](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H3 proposes that versioned evidence lineage and dependency-aware revision may reduce stale downstream conclusions.
-- [H4](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H4 proposes that optimal Tube payload may depend on semantic complexity, evidence completeness and target context.
-- [H5](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H5 proposes that a policy learned from independently assessed outcomes may improve future decisions.
+- [H1](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H1 proposes a portfolio benefit from typed cross-project exchange plus constrained governance
+- [H2](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H2 proposes token and repair savings from a LAMB-oriented typed representation
+- [H3](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H3 proposes dependency-aware revision reduces stale conclusions without wrong retractions
+- [H4](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H4 proposes optimal Tube payload is context-dependent rather than minimum bytes
+- [H5](https://github.com/clickbytes/LINKZ/blob/HEAD/HYPOTHESIS.md) · open · H5 proposes a learned policy improves future decisions over deterministic scheduling
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [MATTER](https://github.com/clickbytes/MATTER)
@@ -364,6 +369,18 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [H-0001](https://github.com/clickbytes/MOSAIC/blob/HEAD/CHARTER.md) · open · Boundary economics is hypothesized to depend on workload and technology
 - [H-0002](https://github.com/clickbytes/MOSAIC/blob/HEAD/CHARTER.md) · open · Separating logical from physical granularity may improve feasible frontiers
 - [H-0003](https://github.com/clickbytes/MOSAIC/blob/HEAD/CHARTER.md) · open · Joint placement and representation selection may outperform independent choices
+- *This entry is a machine summary of the repository, not computed from records.*
+
+### [NERVE Bridge](https://github.com/clickbytes/NERVE)
+
+> The repository states that its hypothesis is not yet written and that Q-0001 asks for a formulation an observation could refute. It frames the owner’s question as whether a small local specialist for one programming language and its ecosystem can reduce the cost of making a correct software change, with C# first.
+
+- [N02](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/07_GENERALIZATION.md) · refuted · Matching lengths and isolated skill success did not suffice for combined tasks
+- [N12 (2)](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/07_GENERALIZATION.md) · refuted · The proposed variable-comparison penalty was contradicted
+- [F-01](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/01_EXECUTIVE_SUMMARY.md) · supported · Selecting from eight guesses improved correct programs on 60 difficult tasks
+- [F-02](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/01_EXECUTIVE_SUMMARY.md) · supported · Split method solved 42 of 60 difficult tasks in both runs
+- [N04](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/04_NEURAL_FINDINGS.md) · supported · N04 produced 478 executable classes from 480 attempts but solved zero of 40 composed cases
+- **Overturned:** [N02](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/07_GENERALIZATION.md) Matching lengths and isolated skill success did not suffice for combined tasks; [N12 (2)](https://github.com/clickbytes/NERVE/blob/HEAD/research/closure/07_GENERALIZATION.md) The proposed variable-comparison penalty was contradicted
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [NICEIL — Nuclear Interactions, Configurations, Emergence & Invariance Landscape](https://github.com/clickbytes/NICEIL)
@@ -409,13 +426,35 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM)
 
-> PRISM tests whether apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance (H0), or whether a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than a matched baseline (H1). It also asks whether scale-dependent identifiability reveals useful blind directions without new fundamental physics (H2), and allows that no stable reduction exists within the tested class (H3).
+> PRISM proposes to determine which physical parameter combinations are independently measurable across scales, which are exactly equivalent descriptions, and which remain hidden by limited experiments. Its hypotheses are H0 (apparent cross-domain correlations are explained by existing SM/GR/EFT, shared inputs, coordinate choices, selection or measurement covariance), H1 (a specified reduced physical model predicts independent cross-domain observables with fewer physical parameters than its matched baseline), H2 (scale-dependent identifiability reveals useful blind directions without new fundamental physics), and H3 (no stable reduction exists within the tested class). It states that the eigh…
 
-- [R01](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · The R01 synthetic pilot was accepted: the kaon row raised rank from four to five.
-- [R00](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · The R00 record-to-report workflow was accepted after clean-checkout replay and validation checks.
-- [F-03](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · The independent reviewer reproduced both numerical deposits and checked the Jacobians and null directions.
-- [R00 (2)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/fixture-preflight/RESULT.md) · supported · The R00 synthetic fixture preflight passed its frozen numerical gates.
-- [R00 (3)](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/sigma-envelope/RESULT.md) · supported · The R00 source-anchored sigma-term sensitivity envelope passed for the declared surrogate and scenario box.
+- [R01](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · Synthetic R01 pilot: kaon row raised rank four to five and independent numerical checks passed
+- [R00](https://github.com/clickbytes/PRISM/blob/HEAD/STATUS.md) · supported · R00 record-to-report workflow accepted with all 14 direct dependency pins matched
+- [F-04](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/review.md) · supported · Independent R00 review cleared both source audits while physical covariance remained outstanding
+- [F-05](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/fixture-preflight/RESULT.md) · supported · Synthetic fixture preflight passed rank, null and derivative gates
+- [F-06](https://github.com/clickbytes/PRISM/blob/HEAD/research/R00/sigma-envelope/RESULT.md) · supported · Sigma-term sensitivity envelope passed only for the declared surrogate and scenario box
+- *This entry is a machine summary of the repository, not computed from records.*
+
+### [PULSE · Research Studio](https://github.com/clickbytes/PULSE)
+
+> PULSE is a local workspace for coordinating research across projects and AI agents, letting a researcher inspect why a claim changed, follow evidence to a specific sample, request a check and see what happened to that request in another project. It is described as a local research cockpit for Windows and Linux, with the terminal and code editor as supporting tools. The native application has not been built; the repository is a product handoff containing a specification, design references, synthetic acceptance data, experiments and a first implementation brief.
+
+- [F-01](https://github.com/clickbytes/PULSE/blob/HEAD/README.md) · reported · A nine-sample finding and a counterexample to a broader claim can both be valid
+- [F-02](https://github.com/clickbytes/PULSE/blob/HEAD/START_PL.md) · reported · Nine correct points do not confirm a claim about the whole interval
+- [F-03](https://github.com/clickbytes/PULSE/blob/HEAD/START_PL.md) · reported · SEED and SYNAPSE data are synthetic product checks
+- [F-04](https://github.com/clickbytes/PULSE/blob/HEAD/README.md) · reported · The native application is not built and the prototype agent and clock are simulated
+- [F-05](https://github.com/clickbytes/PULSE/blob/HEAD/START_PL.md) · open · Native performance, real-agent collaboration and Windows behavior remain unconfirmed
+- *This entry is a machine summary of the repository, not computed from records.*
+
+### [QUANTUM-LEAP 2030](https://github.com/clickbytes/QUANTUM-LEAP-2030)
+
+> QUANTUM-LEAP 2030 proposes pooling the knowledge, time and computing power spread across millions of people to bring more hard problems within reach. It envisions a network of independent labs and individuals that request or lend spare computing power, with browser participation and a shared exchange matching jobs to opted-in resources. The repository calls the concept highly speculative and says similar projects already exist, including BOINC and Science United.
+
+- [F-01](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Repository presents no empirical result: the walkthrough is fictional and its numbers are examples
+- [AE-042](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · open · Fictional batch AE-042 records a three-day dimming pattern whose cause is unresolved
+- [F-03](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Fictional one-hour session returns 12 batches, with 10 of 12 verified and 10 credits earned
+- [F-04](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Partner lab's 28 of 28 batches passed; 38 credits paid, 2 reserved, 10 uncommitted
+- [F-05](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Example order divides 100 batches of 100 stars between local and network work
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [RELIVE](https://github.com/clickbytes/RELIVE)
@@ -431,14 +470,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [SEED](https://github.com/clickbytes/SEED)
 
-> Behind the measured constants of physics there may be a short list of inputs, the SEED, and below it one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass. The repository measures what can be measured about both against random controls and writes predictions down before they are tested. The 2026-12-14 programme update says SEED now investigates minimal generative structures for laws, parameters and admissible histories, with the original numerical inverse problem remaining SEED-I and FOUNDATION optional rather than a universal premise.
+> Behind the measured constants of physics there may be a short list of inputs, the SEED. Below it there may be one condition on the Higgs field at the Planck scale, the FOUNDATION, which removes one input and ties the Higgs mass to the top mass.
 
-- [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) · refuted · Units fix most physics laws is withdrawn
-- [F-01](https://github.com/clickbytes/SEED/blob/HEAD/handoff.md) · supported · No seed candidate meets the project's three conditions
-- [F-06](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · The three gauge couplings miss a common point by 77σ in the Standard Model alone
-- [F005](https://github.com/clickbytes/SEED/blob/HEAD/findings/F005-laws-are-compressible-by-shared-pieces.md) · supported · Laws are compressible by shared pieces within the Feynman-Lectures set only
-- [F008](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · π in a formula is mostly explained as a sphere, a cycle or a Gaussian
-- **Overturned:** [F001](https://github.com/clickbytes/SEED/blob/HEAD/findings/F001-units-fix-most-physics-laws.md) Units fix most physics laws is withdrawn
+- [F004](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · refuted · Shared forms are not shown to be domain-specific
+- [F-01](https://github.com/clickbytes/SEED/blob/HEAD/handoff.md) · supported · No SEED candidate has met the three conditions
+- [iteration 104](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · The three gauge couplings miss a common point by 77σ in the Standard Model alone
+- [F005](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · Laws are built from shared pieces
+- [F008](https://github.com/clickbytes/SEED/blob/HEAD/README.md) · supported · π nodes in formulas are explained as a sphere, a cycle or a Gaussian
+- **Overturned:** [F004](https://github.com/clickbytes/SEED/blob/HEAD/README.md) Shared forms are not shown to be domain-specific
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [SEED-G](https://github.com/clickbytes/SEED-G)
@@ -459,21 +498,39 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [C-0012](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0012.md) · computed · Dense with int4 weights moves as few bytes as exact delta on synthetic audio and touch streams
 - **Overturned:** [C-0010](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0010.md) On three synthetic streams no delta operator lowers the worst-case step below the dense one
 
-### [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)
+### [SIRA · Static Information Recovery and Analysis](https://github.com/clickbytes/SIRA)
 
-> A statement about the world is objective exactly when it stays the same under every admissible change of description at once. Five changes belong together: coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale; an objective theory contains no absolute structure except the causal class. General relativity is the sector where changes 2 to 5 are frozen, the theory departs from it in one observable (O6, a composition-dependent drift of v/Λ_QCD), and it has one open choice, the form of the closure for Λ (O5).
+> The project proposes to find, given a static description and one quantity to recover, a tested representation that meets an error limit within the available budget, starting with pressure P where applicable and using Ψ as a placeholder for whichever observables prove useful. It asks which static scalar between pressure P and density ρ, or which minimal set Ψ, recovers a named quantity with a certified bound at the least information, the fewest added laws and the best ability to test its own assumptions.
 
-- [E1, E1b, E1c](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective under a common change of units.
-- [F1, F2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · The metric reduces to its causal class plus one scale with no local content.
-- [S3, E2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Free fall is a = −c²∇ln m, and a universal m(x) is a change of metric.
-- [P1, P2, E3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking, ∫(−T)d⁴x = Σmτ = ħΦ.
-- [E6, E6b, E6c, E6d](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · A bound clock reads its whole mass, binding included.
+- [N13](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/N13-no-scalar.md) · supported · No scalar readout can recover the absorbing-sheet force sign.
+- [N12](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/N12-alpha.md) · supported · α = \|W\|R/(GM²) is at least 3/5 when the mean density does not rise outward.
+- [N10](https://github.com/clickbytes/SIRA/blob/HEAD/README.md) · supported · Density-route intervals are 1.3–1.5 times wider than pressure-route intervals for polytropes, contrary to the registered expectation.
+- [N21](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/N21-compare.md) · supported · At 129 readings the density route is narrower for a uniform body but wider for the n = 1 polytrope.
+- [N11](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/N11-virial.md) · supported · The virial route bounds M from ⟨P/ρ⟩_m and R, or from ∫P dV and R.
 - *This entry is a machine summary of the repository, not computed from records.*
 
-### [Research Boilerplate](https://github.com/clickbytes/SYNAPSE)
+### [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)
 
-- **Last decision** (I-0001, 2026-12-03 · cut neutral): C-0001 is recorded as `computed` and Q-0002 as `answered`.
-- [C-0001](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0001.md) · computed · Example: the Monte Carlo estimator returns 3.14700 for pi at 100,000 draws with the fixed seed
+> The repository presents a proposal, not a confirmed theory: a statement about the world is objective exactly when it stays the same under every admissible change of description at once. It proposes that five changes belong together—coordinates, units, the reference clock, the labelling of a history, and the renormalisation scale—so that an objective theory contains no absolute structure except the causal class. General relativity is proposed as the sector where changes 2 to 5 are frozen, with O6 as the departure and O5 as the one open choice.
+
+- [L3, L4](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · refuted · The per-unit-length variation model is inconsistent
+- [E7, F3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · General relativity is the sector of objectivity with changes 2 to 5 frozen
+- [E1, E1b, E1c](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Only dimensionless ratios are objective under a common change of units
+- [F1, F2](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · The metric corresponds to its causal class plus one scale with no local content
+- [P1, P2, E3](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) · supported · Proper time is accumulated scale breaking
+- **Overturned:** [L3, L4](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/HEAD/README.md) The per-unit-length variation model is inconsistent
+- *This entry is a machine summary of the repository, not computed from records.*
+
+### [SYNAPSE](https://github.com/clickbytes/SYNAPSE)
+
+> H-SYNAPSE-001 (D-0002, 2026-12-15). Under a shared resource envelope, a transformer specialist may improve latency, throughput or energy efficiency through locality, less movement, specialized execution and scheduling.
+
+- **Last decision** (I-0008, 2026-12-15 · cut neutral): Keep full suspension for the strongest final fixed-script qualification count and shared suffixes as a traffic option.
+- [C-0004](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0004.md) · derived · Static separation cannot advance completion relative to shared whole-request FIFO under the linear service model
+- [C-0007](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0007.md) · derived · One decode quantum bounds shared prefill delay and gives a sufficient condition for matching static-split first-token times
+- [C-0010](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0010.md) · derived · The decode quantum plus its overhead bounds shared prefill delay
+- [C-0012](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0012.md) · derived · Shared makespan for a simultaneous burst includes the cost of every decode fragment
+- [C-0014](https://github.com/clickbytes/SYNAPSE/blob/HEAD/claims/C-0014.md) · derived · Exact throughput bound for complementary phase demands
 
 ### [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH)
 
@@ -498,14 +555,14 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [DESSERT](https://github.com/clickbytes/dessert)
 
-> DESSERT proposes that 'the desert is empty' can be written as one number, |D| < B with B = 0.0019, in λ(M_Pl) = λ_SM(M_Pl) + D. If the FOUNDATION condition λ(M_Pl) = 0 holds, the top-quark mass becomes a meter for D, and the project asks whether the desert is empty and whether that can be tested. It is a working hypothesis, not established physics.
+> The project proposes to write 'the desert is empty' as |D| < B in λ(M_Pl) = λ_SM(M_Pl) + D, with B = 0.0019, and to use the top-quark mass as a meter of D if FOUNDATION holds (λ(M_Pl) = 0 and βλ(M_Pl) = 0). It contrasts this with an 'oasis' in which the Standard Model ends at an intermediate scale, most naturally near 10^10 to 10^11 GeV. The repository states that nothing here is a discovery and that it cannot prove the desert empty, only falsify candidates and turn a miss into a measurement.
 
-- [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · The GAMBIT singlet comparison fails its scale gate
-- [P7](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The top mass makes the desert meter read positive
-- [P4](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The simplest Higgs-tied dark-matter filler is ruled out
-- [P3](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · Bosons can fill the budget and fermions cannot
-- [P10](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · SMASH is an admissible filler, not an indicated one
-- **Overturned:** [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) The GAMBIT singlet comparison fails its scale gate
+- [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · The GAMBIT comparison fails its scale gate and validates nothing
+- [P4/P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · refuted · The simplest Higgs-tied dark-matter filler is ruled out
+- [P7](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · The top mass reads the desert as positive
+- [P2](https://github.com/clickbytes/dessert/blob/HEAD/STATUS.md) · supported · The engine passed all six validation gates
+- [P3/P9/P10](https://github.com/clickbytes/dessert/blob/HEAD/README.md) · supported · Bosons can fill the meter; fermions move it the wrong way
+- **Overturned:** [P12](https://github.com/clickbytes/dessert/blob/HEAD/README.md) The GAMBIT comparison fails its scale gate and validates nothing; [P4/P9](https://github.com/clickbytes/dessert/blob/HEAD/README.md) The simplest Higgs-tied dark-matter filler is ruled out
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Fate of Carbon](https://github.com/clickbytes/fate-of-carbon)

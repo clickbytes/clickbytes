@@ -8,8 +8,8 @@ Back to [all domains](../STATUS.md).
 
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | – | – | – | 0 | 0 | 2026-12-13 |
-| [LINKZ](https://github.com/clickbytes/LINKZ) | `lab/LINKZ` | – | 12 | 0 | 0 | 0 | 2026-12-09 |
+| [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | – | – | – | 0 | 0 | 2026-12-15 |
+| [LINKZ](https://github.com/clickbytes/LINKZ) | `lab/LINKZ` | – | 12 | 0 | 0 | 0 | 2026-12-15 |
 
 ## [research-boilerplate](https://github.com/clickbytes/research-boilerplate)
 
@@ -21,9 +21,11 @@ Back to [all domains](../STATUS.md).
 
 *knowledge exchange and project coordination.*
 
-> LINKZ — Linked Intelligence & Knowledge Zones proposes to study whether a laboratory can coordinate the evolution of its projects through scoped, typed, evidence-linked knowledge exchange rather than isolated agents or shared text alone. It proposes Research Cells, typed Ports, versioned Links, immutable Tubes and policy-enforcing Valves, with a Governor proposing cross-project actions and an Arbiter and owners enforcing permissions. HYPOTHESIS.md lists H1–H7 covering portfolio benefit, LAMB re…
+- **Revision mismatch.** Findings read at `f4e0c06f0f1b76431f0a2f2abf2273451b701169`. Catalog pin `6bb4ebf0248f96c51084122420a3de337b0a9f01`.
 
-- **Open questions (5):** Q-0001: Does a deterministic reference engine correctly route and revise scoped research events?; Q-0002: What is the smallest sufficient Tube?; Q-0003: Does LAMB improve expressiveness or cost?; …
+> LINKZ proposes typed, scoped, evidence-linked knowledge exchange among independent Research Cells, with constrained governance, versioned lineage and selective connectivity. It proposes that this may improve independently verified useful research outcomes and related representation, revision, granularity, adaptive-policy, connectivity and local-autonomy properties. The repository records no outcome and states that the hypotheses are proposed, not accepted.
+
+- **Open questions (5):** Q-0001: Does bounded propagation and retraction match frozen truth graphs?; Q-0002: What is the smallest sufficient Tube?; Q-0003: Does LAMB improve expressiveness or cost?; …
 - **Git submodules:** LAMB, omnithreads, MATTER
 
 ## Notes

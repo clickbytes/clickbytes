@@ -5,79 +5,68 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "ASAP proposes that, given the cosmological redshift of an observed region, one can constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations. It tests this against a null of fixed dimensionless nuclear observables at matched state and environment, with cosmic-epoch dependence (H2) and preparation-age dependence (H3) as separate candidates. The repository states that the statistical redshift–enrichment–stellar-population relation is established prior art and that the unified state-resolved reconstruction is unvalidated.",
+  "hypothesis": "ASAP proposes the primary postulate P0: given the cosmological redshift of an observed region, constrain the epoch at which its radiation was emitted and probabilistically reconstruct the evolutionary state and plausible formation histories of its nuclear, atomic and chemical populations, conditional on cosmology, local environment, stellar evolution and independent observations. The repository separates this from the null H0 of fixed dimensionless nuclear observables and from candidate H2 cosmic-epoch dependence and H3 preparation-age dependence. It states that P0 is proposed, not adopted as a law, with no empirical detection, and that no current evidence warrants claiming H2 or H3.",
   "counts": null,
   "claims": [
     {
       "id": "F-01",
       "path": "README.md",
-      "title": "Image-guided field selection reduced fresh-sample gas-mixing error by 45.1%",
+      "title": "An image-guided observing rule reduced whole-galaxy gas-mixing error by 45.1% on fresh MaNGA galaxies at 50% coverage.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "On 49 previously unseen MaNGA galaxies, a pre-existing Legacy Surveys r-band image rule reduced the mean absolute error in the whole-galaxy gas-mixing estimate by 45.1% at the 50% observing budget relative to allocation by field area. The fresh-sample error fell from 0.001230 to 0.000675 dex; the paired gain was +0.000554 dex (95% interval +0.000278 to +0.000835), with improvement in 44 of 49 galaxies."
+      "statement": "At the prespecified 50% budget, the fresh-sample mean absolute error for the whole-galaxy mixing estimate fell from 0.001230 dex under field-area allocation to 0.000675 dex under the image-guided rule on 49 previously unseen MaNGA galaxies. The paired gain was +0.000554 dex (95% interval +0.000278 to +0.000835), with improvement in 44 of 49 galaxies."
     },
     {
       "id": "F-02",
       "path": "README.md",
-      "title": "SDSS far-minus-near oxygen contrast changes sign after class standardization",
+      "title": "The SDSS far-minus-near oxygen contrast changes sign after matching galaxy classes and weighting them equally.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Across a four-shell sample of 143,414 SDSS galaxies, the far-minus-near oxygen contrast was +0.08709 dex in the catalogue, −0.02644 dex in the 13 shared mass-D4000 classes, and −0.04896 dex after giving each class the same weight in both shells."
+      "statement": "Across a four-shell sample of 143,414 SDSS galaxies, the far-minus-near oxygen contrast was +0.08709 dex in the catalogue, −0.02644 dex in the 13 shared mass/D4000 classes, and −0.04896 dex after giving each class the same weight in both shells."
     },
     {
       "id": "F-03",
       "path": "README.md",
-      "title": "Held-out spectral-reduction disagreement fell from 0.03129 to 0.01256 dex",
+      "title": "Summed-flux and Hα-weighted nebular oxygen estimates differ within hosts.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "A correction learned on 358 SDSS exposures reduced the root-mean-square disagreement on 1,590 held-out exposures from 0.03129 to 0.01256 dex. The repository describes this as a measure of agreement between reductions."
+      "statement": "In 23,665 PHANGS regions the median galaxy difference between the summed-flux estimate and the Hα-weighted average of individual estimates was −0.01598 dex (95% interval −0.01873 to −0.01223). All 19 hosts gave a negative value, and the median was also negative for 42 MaNGA galaxies and 256 eCALIFA galaxies."
     },
     {
       "id": "F-04",
       "path": "README.md",
-      "title": "Summed-flux oxygen estimates are lower than Hα-weighted regional means",
+      "title": "A spectral-reduction correction reduced held-out RMS disagreement in SDSS.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "In 23,665 PHANGS regions the median galaxy difference between the summed-flux oxygen estimate and the Hα-weighted mean of individual estimates was −0.01598 dex (95% interval −0.01873 to −0.01223), and all 19 hosts gave a negative value. The median was also negative for 42 MaNGA galaxies and 256 eCALIFA galaxies, whose pixels and regional measurements sample different physical scales."
+      "statement": "A correction learned on 358 SDSS exposures reduced the root-mean-square disagreement from 0.03129 to 0.01256 dex on 1,590 held-out exposures with the sky and galaxy held fixed. The repository describes this as a measure of agreement between reductions, not accuracy."
     },
     {
       "id": "F-05",
       "path": "README.md",
-      "title": "Zero-weight feedback won on development galaxies and was frozen before the fresh sample",
-      "type": "summary",
-      "status": "supported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "On 144 development galaxies, the lowest error among four candidate feedback strategies came from assigning a newly revealed spectrum zero weight. That decision was frozen before the fresh sample was opened, so the selected strategy and the image-only rule made identical choices there; an earlier adaptive strategy had 27.0% higher error than a simple Hα-based rule at half coverage."
-    },
-    {
-      "id": "F-06",
-      "path": "README.md",
-      "title": "Fitted SDSS sky direction remained unresolved",
+      "title": "The SDSS sky-fingerprint direction remains unresolved.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "In SDSS, a direction fitted to nearby galaxies and tested on more distant galaxies from disjoint plates gave a signed amplitude of +0.00122 dex (95% interval −0.00159 to +0.00402), leaving the direction unresolved. A separate measurement of the relative spacing of two oxygen lines in 141 spectra still needs independent wavelength calibration."
+      "statement": "The signed amplitude was +0.00122 dex (95% interval −0.00159 to +0.00402), leaving the fitted direction unresolved. A separate measurement of the relative spacing of two oxygen lines in 141 spectra still needs independent wavelength calibration."
     },
     {
-      "id": "F-07",
+      "id": "F-06",
       "path": "README.md",
-      "title": "Pooled detection recovered all synthetic signals but also all controls",
+      "title": "A synthetic benchmark exposes a specificity failure of the pooled profile method.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
@@ -86,101 +75,90 @@
       "statement": "A local method recovered 76 of 400 strong synthetic signals. A pooled method recovered 400 of 400, but also accepted 400 of 400 controls with an indistinguishable formation history."
     },
     {
-      "id": "F-08",
+      "id": "F-07",
       "path": "README.md",
-      "title": "No selected nuclear energy threshold crossed under the frozen linear-drift model",
+      "title": "No selected nuclear energy threshold crossed in the frozen linear-drift screen.",
       "type": "summary",
       "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Under the frozen linear-drift model, zero of three selected energy thresholds crossed."
+      "statement": "The repository reports that under the frozen linear-drift model, zero of three selected energy thresholds crossed. The calculation tests model-bound screening and is not a claim of real nuclear-response accuracy."
     },
     {
-      "id": "F-09",
-      "path": "HYPOTHESIS.md",
-      "title": "No current evidence warrants claiming H2 or H3",
+      "id": "F-08",
+      "path": "README.md",
+      "title": "The reinforcement-feedback experiment selected zero feedback weight.",
       "type": "summary",
-      "status": "open",
+      "status": "supported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that no current evidence in the project warrants claiming H2 (cosmic-epoch dependence) or H3 (preparation-age dependence)."
+      "statement": "On 144 development galaxies the lowest error came from assigning a newly revealed spectrum zero weight for the next choice. That decision was frozen before the fresh sample was opened, so the selected strategy and the image-only rule made identical choices there; an earlier adaptive strategy had 27.0% higher error than a simple Hα-based rule at half coverage."
     },
     {
-      "id": "F-10",
+      "id": "H4a",
       "path": "HYPOTHESIS.md",
-      "title": "Universal recoverability of cosmic age from tracer ages is refuted",
+      "title": "The universal claim that cosmic age equals mean matter age or is uniquely recoverable from tracer ages alone is refuted.",
       "type": "summary",
       "status": "refuted",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that the universal claim that cosmic age equals mean matter age, or is uniquely recoverable from tracer ages alone, is refuted by I-0003 counterexamples."
+      "statement": "The repository states that this universal claim is refuted by I-0003 counterexamples, while calibrated matter records constrain elapsed time and, with formation and geometry assumptions, cosmic age."
     },
     {
-      "id": "F-11",
+      "id": "H2/H3",
       "path": "HYPOTHESIS.md",
-      "title": "ASAP's unified redshift-conditioned reconstruction is unvalidated",
+      "title": "No current evidence in the project warrants claiming cosmic-epoch or preparation-age dependence.",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository states that the unified, state-resolved predictive reconstruction proposed by ASAP is unvalidated, while the statistical relation between redshift, chemical enrichment and stellar populations is established prior art. It also states that redshift alone is a temporal prior, not a unique identifier of a region's chemical history, preparation age, nuclear stability or present state."
-    },
-    {
-      "id": "F-12",
-      "path": "analysis/README.md",
-      "title": "Screen assertions were not independently executed under Node.js",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "All 28 assertions were executed in the connector's JavaScript runtime on 2026-12-09, and the Node.js invocation is described as a reproducibility command rather than an independently executed run. The tests verify algebra, signs, integration, synthetic inference and model-bound screening, not real nuclear-response accuracy."
+      "statement": "H2 is a candidate for a dynamical field changing a dimensionless coupling, mass ratio, threshold or rate ratio; H3 is a separate candidate for hazard depending on proper time since preparation at fixed conditions. The repository states that no current evidence in the project warrants claiming H2 or H3."
     }
   ],
   "overturned": [
-    "F-10"
+    "H4a"
   ],
   "last_iteration": null,
   "open_questions": [
     {
       "id": "",
-      "title": "Can the unified redshift-conditioned predictive reconstruction (P0) be validated with calibrated predictive distributions and held-out spectroscopic or abundance observations?",
+      "title": "Can the frozen image-guided rule reduce error or elapsed time on an independent spectroscopic survey using real pointings?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can a sky direction or fingerprint be resolved with a specified directional statistic, injected known signals and independent sky regions or redshift shells?",
+      "title": "Do the SDSS population contrasts replicate on independent spectra, and do group and isolated galaxies differ at matched mass and D4000?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Do H2 or H3 hold under matched-state measurements with controlled charge, temperature, transport and production?",
+      "title": "Can the sky direction be resolved and the spectral-line spacing signal survive independent wavelength calibration and injection into the actual survey footprint?",
       "needs": []
     },
     {
       "id": "",
-      "title": "How do the differing physical scales of PHANGS, MaNGA and eCALIFA measurements produce the negative gas-mixing differences?",
+      "title": "Can independent clocks and multiscale tracers distinguish radial geometry from formation history and locate a center and total extent?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Can the image-guided field rule retain its gain with real pointings, exposure times and overheads on an independent spectroscopic survey?",
+      "title": "Does any specified H2 or H3 model show a matched-state effect beyond the null with out-of-sample performance?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+    "sha": "364ceb1acc4d508cb0f7f2d996fa4c3d23e143d5",
     "generator": 3,
     "name": "ASAP",
     "url": "https://github.com/clickbytes/ASAP",
     "description": "",
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-15",
     "stale": false,
-    "read_sha": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1"
+    "read_sha": "364ceb1acc4d508cb0f7f2d996fa4c3d23e143d5"
   }
 }
