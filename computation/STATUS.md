@@ -10,8 +10,8 @@ Back to [all domains](../STATUS.md).
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [NOVA](https://github.com/clickbytes/NOVA) | `computation/NOVA` | 0.2.0 | 13 | 0 | 0 | 0 | 2026-12-09 |
 | [NOVA-X](https://github.com/clickbytes/NOVA-X) | `computation/NOVA-X` | – | 11 | 1 | 0 | 0 | 2026-12-09 |
-| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.33.0 | 84 | 2 | 0 | 18 | 2026-12-16 |
-| [FRACTALS](https://github.com/clickbytes/FRACTALS) | `computation/FRACTALS` | – | 12 | 0 | 0 | 0 | 2026-12-15 |
+| [MATTER](https://github.com/clickbytes/MATTER) | `computation/MATTER` | 0.33.0 | 84 | 2 | 1 | 18 | 2026-12-16 |
+| [FRACTALS](https://github.com/clickbytes/FRACTALS) | `computation/FRACTALS` | – | 12 | 0 | 1 | 0 | 2026-12-16 |
 | [LAMB](https://github.com/clickbytes/LAMB) | `computation/LAMB` | 0.1.0 (in progress) | 0 | 0 | 0 | 0 | 2026-12-11 |
 
 ## [NOVA](https://github.com/clickbytes/NOVA)

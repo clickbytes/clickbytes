@@ -1,0 +1,125 @@
+{
+  "schema": "clickbytes-findings/1",
+  "title": "Alive: live views in a running micro-CRM",
+  "repository": "https://github.com/clickbytes/ui-ai-builder",
+  "version": null,
+  "state": null,
+  "released": null,
+  "hypothesis": "A user of a running business application can create, at runtime and with an AI copilot, a view that nobody programmed, save it on their own account, and use it like any built-in screen without a ticket, a developer or a deployment. This holds if the copilot never produces code or queries, but a spec (JSON data) limited to what the user's role may read, and that spec passes two independent checks: a validator that explains refusals and a data layer that enforces the ACL whatever reaches it. The user's ACL is proposed as a sufficient boundary.",
+  "counts": null,
+  "claims": [
+    {
+      "id": "F-01",
+      "path": "CONCEPT.md",
+      "title": "The same sentence yields role-specific views from one spec",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The same sentence gives three different views (HR, manager, employee) from the same spec; only the ACL differs. In the README example, HR sees three people with the leave type, the IT manager is refused with an explanation, and an employee sees only herself with her own type."
+    },
+    {
+      "id": "F-02",
+      "path": "CONCEPT.md",
+      "title": "A manager asking for annual and maternity leave gets an explanatory refusal",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A manager asking for \"annual and maternity leave\" gets a refusal that explains why and what is possible, not an empty list."
+    },
+    {
+      "id": "F-03",
+      "path": "CONCEPT.md",
+      "title": "Bypassing the validator gains nothing",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Bypassing the validator gains nothing: hidden columns throw, rows outside the scope never appear, masked values stay masked, and filters on them find nothing."
+    },
+    {
+      "id": "F-04",
+      "path": "CONCEPT.md",
+      "title": "Masked fields need a validator rule",
+      "type": "summary",
+      "status": "supported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "Masking in the data layer protects values but not meaning: a filter on a masked type silently returns nothing, which reads as \"nobody is on leave\". The validator therefore refuses such filters and offers a view without the distinction; the repository says this was found by a failing test in the TypeScript prototype."
+    },
+    {
+      "id": "F-05",
+      "path": "CONCEPT.md",
+      "title": "Views are private to their owner",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A user's view is private to its owner; another user's view id answers 404, even for an admin."
+    },
+    {
+      "id": "F-06",
+      "path": "CONCEPT.md",
+      "title": "The copilot uses structured output, not forced tool use",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The copilot uses structured output (output_config.format with a JSON Schema built from the catalog slice), not forced tool use, which current models reject. The plan is flat, with filter values as JSON text, and is converted to a spec; the conversion checks nothing and the validator does."
+    },
+    {
+      "id": "F-07",
+      "path": "CONCEPT.md",
+      "title": "Screens have a minimum scope",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "A screen is offered only when the role's read scope reaches its MinScope; for example the payroll list needs All, so a manager who sees only their own payslips does not get it, though a live view of their own payslips is allowed."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "The default copilot sends user input to remotely hosted models",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The default opencode models are hosted remotely (the CLI is local, the model is not); the sentence typed, the text pasted and the part of the data model the role may see are sent to the model provider."
+    }
+  ],
+  "overturned": [],
+  "last_iteration": null,
+  "open_questions": [
+    {
+      "id": "",
+      "title": "Inference through other columns: a manager cannot see the absence type but sees from, to and days, so a 140-day absence is almost surely maternity or parental leave; possible rules include marking sensitive field sets, coarsening dates, or showing only \"absent until X\".",
+      "needs": []
+    },
+    {
+      "id": "",
+      "title": "Authentication is simulated via the X-User header; a real deployment needs real sign-in, and the user context must come only from it.",
+      "needs": []
+    }
+  ],
+  "source": "summary",
+  "_index": {
+    "sha": "16a92032057942a93d3f56245cd91a375a536b68",
+    "generator": 3,
+    "name": "ui-ai-builder",
+    "url": "https://github.com/clickbytes/ui-ai-builder",
+    "description": "Experiment: a micro-CRM where users describe missing views and dialogs and a copilot builds them inside their permissions",
+    "pushed": "2026-12-17",
+    "stale": false,
+    "read_sha": "16a92032057942a93d3f56245cd91a375a536b68"
+  }
+}

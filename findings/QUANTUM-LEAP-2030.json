@@ -5,118 +5,118 @@
   "version": null,
   "state": null,
   "released": null,
-  "hypothesis": "QUANTUM-LEAP 2030 proposes pooling the knowledge, time and computing power spread across millions of people to bring more hard problems within reach. It envisions a network of independent labs and individuals that request or lend spare computing power, with browser participation and a shared exchange matching jobs to opted-in resources. The repository calls the concept highly speculative and says similar projects already exist, including BOINC and Science United.",
+  "hypothesis": "The project proposes a shared research network where people lend their browser to scan the sky and help finish their own research, using credits for compute, verification, direction and data. It is presented as an unofficial fan concept, with job exchange, real data, accounts and credits listed as proposed, not built.",
   "counts": null,
   "claims": [
     {
       "id": "F-01",
       "path": "README.md",
-      "title": "Repository presents no empirical result: the walkthrough is fictional and its numbers are examples",
+      "title": "Only a walkthrough, design document, synthetic demo and example sample exist today",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The README states that the walkthrough is fictional, that no software runs from the page, and that the measurements, deadlines and credits are examples. It calls QUANTUM-LEAP 2030 a highly speculative concept and says similar projects already exist, including BOINC and Science United."
+      "statement": "The repository lists this walkthrough, a design document, a synthetic demo and an example sample as existing today. Job exchange, real data, accounts and credits are listed as proposed, not built."
     },
     {
-      "id": "AE-042",
+      "id": "F-02",
       "path": "README.md",
-      "title": "Fictional batch AE-042 records a three-day dimming pattern whose cause is unresolved",
+      "title": "Example mission Another Earth checks 10,000 stars in batches of 100",
       "type": "summary",
-      "status": "open",
+      "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "In the example, the console for batch AE-042 shows 78 of 100 stars checked and one signal flagged; star 78 gets a little dimmer on days 2, 5 and 8, with dips three days apart and brightness falling from about 100% to 99% three times in ten days. The tab flags the pattern and a second computer repeats the calculation, but the repository notes that agreement does not confirm a planet and that eclipsing stars or a faulty measurement could also explain the dips. The lab can look for more observations, including day 11."
+      "statement": "In the example story, Another Earth must check 10,000 stars before morning in batches of 100. It sends 40 batches, with 60 staying in the lab, 28 going to a partner lab and 12 to a browser, at one research credit per verified batch."
     },
     {
       "id": "F-03",
       "path": "README.md",
-      "title": "Fictional one-hour session returns 12 batches, with 10 of 12 verified and 10 credits earned",
+      "title": "Example browser batches finish with 10 verified, 10 credits and 2 pending",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "In the fictional one-hour session, the computer returned 12 batches covering 1,200 stars; ten of the 12 passed verification and two were still being checked. The contributor earned 10 credits at one credit per verified batch, and only one star stood out. A batch that finds nothing still earns credit when verified."
+      "statement": "In the example, the 12 browser batches end as 10 verified, 10 credits and 2 pending. The repository states that no planet is confirmed."
     },
     {
       "id": "F-04",
       "path": "README.md",
-      "title": "Partner lab's 28 of 28 batches passed; 38 credits paid, 2 reserved, 10 uncommitted",
+      "title": "Simulated star 78 has three short dips three days apart",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "A partner lab returned the other 28 batches and all 28 passed verification. Sky Survey Lab paid 38 credits, held 2 for the contributor's pending results, and left 10 of its 50-credit budget uncommitted; the image caption caps spending on the order at 40 credits. A retry after a failed check uses the same reservation, and failed checks are reviewed from both reports before settlement."
+      "statement": "The simulated brightness of star 78 shows three short dips, three days apart. The repository says this could be a large planet, two stars eclipsing each other, or a fault, and that two computers agreeing does not identify the cause."
     },
     {
       "id": "F-05",
       "path": "README.md",
-      "title": "Example order divides 100 batches of 100 stars between local and network work",
+      "title": "The browser demo scans synthetic stars and keeps data local",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "Sky Survey Lab divides the work into 100 batches of 100 stars each, keeps 60 batches locally, and offers the remaining 40 to the network under a 50-credit spending limit at one credit per verified batch. The exchange routes 28 batches to a partner lab and 12 to the browser."
+      "statement": "The demo looks for repeating dips in starlight on synthetic stars, does not send data anywhere, and can load a user's own CSV. The mockup of a browser worker is not today's demo, which has only a pace slider and one batch."
     },
     {
       "id": "F-06",
       "path": "README.md",
-      "title": "Browser contribution uses example limits of 10% CPU, 512 MB RAM and GPU off",
+      "title": "Credits are not money or cryptocurrency and negative results count",
       "type": "summary",
       "status": "reported",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "In the walkthrough, the contributor gives the research tab a 10% CPU target, allows 512 MB of RAM for its data and keeps the GPU off. The repository also warns that heavy workloads can slow other apps and increase energy use. It says browser settings are approximate and a tab cannot guarantee a fixed share of the whole computer."
+      "statement": "The repository states that credits are not money or cryptocurrency. It also states that a negative result counts."
     },
     {
       "id": "F-07",
       "path": "README.md",
-      "title": "Proposed exchange matches opt-in labs and people while labs keep control of data",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The proposed exchange is a shared job board that matches requests with people and labs that have opted in. Each lab keeps its own computers, projects and rules, can work offline and connect only when it wants to share or request work, and only approved data and instructions leave the lab. If a contributor closes the tab halfway, the network can offer the unfinished job to someone else."
-    },
-    {
-      "id": "F-08",
-      "path": "README.md",
-      "title": "Four proposed browser missions cover planets, asteroids, Collatz and particle collisions",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository lists four browser missions: Another Earth for planetary transits, Sky Watch for asteroids, The Unsolved for Collatz ranges, and Inside Matter for particle-collision simulations. Contributors could split research time among missions."
-    },
-    {
-      "id": "F-09",
-      "path": "README.md",
-      "title": "Earned credits could be spent on outside checks when contributor and lab roles switch",
-      "type": "summary",
-      "status": "reported",
-      "novelty": "unknown",
-      "statement_check": "not compared",
-      "introduced": "",
-      "statement": "The repository supposes a contributor could start a small lab and spend the 10 earned credits on up to 10 outside checks at the same rate. Sky Survey Lab could volunteer its computers, and a participating lab might offer a discount on its services."
-    },
-    {
-      "id": "F-10",
-      "path": "README.md",
-      "title": "Proposed AI-agent extension would test the three-day pattern under two noisy-data methods",
+      "title": "Robotics first question asks whether one sensor can deliver colour and depth in full sunlight",
       "type": "summary",
       "status": "open",
       "novelty": "unknown",
       "statement_check": "not compared",
       "introduced": "",
-      "statement": "The repository proposes asking an AI agent to test whether the three-day pattern survives two different ways of handling noisy data, giving it two runs or ten minutes, whichever comes first. The agent would choose the next test and return its evidence, with the user approving data and spending limit before work goes to an outside agent."
+      "statement": "For robotics, the repository asks how a robot can see, touch and move better. Its first question is whether one sensor can deliver both colour and depth in full sunlight."
+    },
+    {
+      "id": "F-08",
+      "path": "README.md",
+      "title": "No known physics can send a person through time",
+      "type": "summary",
+      "status": "open",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that nobody knows how to send a person through time, and proposes checking which doors are closed. For loops in time it lists Deutsch and post-selection models as models only and proposes simulating the grandfather paradox in both."
+    },
+    {
+      "id": "F-09",
+      "path": "README.md",
+      "title": "Entanglement alone sends no information, with numerical reproduction proposed",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that entanglement alone sends no information. Its first task is to reproduce this numerically."
+    },
+    {
+      "id": "F-10",
+      "path": "README.md",
+      "title": "Wormholes need exotic matter and Hawking conjectured time machines are prevented",
+      "type": "summary",
+      "status": "reported",
+      "novelty": "unknown",
+      "statement_check": "not compared",
+      "introduced": "",
+      "statement": "The repository states that traversable wormholes need exotic matter and that Hawking conjectured time machines are prevented. Its first task is to list what each route requires."
     }
   ],
   "overturned": [],
@@ -124,39 +124,39 @@
   "open_questions": [
     {
       "id": "",
-      "title": "What would happen on day 11 for star 78 in batch AE-042?",
+      "title": "Can one sensor deliver both colour and depth in full sunlight?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Are the dips caused by a planet, by eclipsing stars, or by a faulty measurement?",
+      "title": "What caused the dips in star 78: a large planet, two stars eclipsing each other, or a fault?",
       "needs": []
     },
     {
       "id": "",
-      "title": "Would the three-day pattern survive two different ways of handling noisy data?",
+      "title": "Is there any physics that could bring Sam home?",
       "needs": []
     },
     {
       "id": "",
-      "title": "How would the proposed AI agent choose its next test and return evidence within two runs or ten minutes?",
+      "title": "Can the grandfather paradox be simulated in both Deutsch and post-selection models?",
       "needs": []
     },
     {
       "id": "",
-      "title": "How would approximate browser resource targets behave when a tab is suspended or discarded?",
+      "title": "Can the no-information result for entanglement be reproduced numerically?",
       "needs": []
     }
   ],
   "source": "summary",
   "_index": {
-    "sha": "9e1a69f2dfc8d6ede2992bd5e083ade457ab2c68",
+    "sha": "ff520cff92a407a4802a7aff3baa9d515b0d6eb9",
     "generator": 3,
     "name": "QUANTUM-LEAP-2030",
     "url": "https://github.com/clickbytes/QUANTUM-LEAP-2030",
     "description": "",
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-17",
     "stale": false,
-    "read_sha": "9e1a69f2dfc8d6ede2992bd5e083ade457ab2c68"
+    "read_sha": "ff520cff92a407a4802a7aff3baa9d515b0d6eb9"
   }
 }

@@ -193,12 +193,11 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [POSTPAPER](https://github.com/clickbytes/POSTPAPER) | – | 8 | 4 | 2026-12-09 | summary |
 | [PRISM — Physical Relations, Invariants & Scale Mapping](https://github.com/clickbytes/PRISM) | – | 12 | 0 | 2026-12-15 | summary |
 | [PULSE · Research Studio](https://github.com/clickbytes/PULSE) | – | 8 | 0 | 2026-12-15 | summary |
-| [QUANTUM-LEAP 2030](https://github.com/clickbytes/QUANTUM-LEAP-2030) | – | 10 | 0 | 2026-12-15 | summary |
+| [QUANTUM-LEAP 2030](https://github.com/clickbytes/QUANTUM-LEAP-2030) | – | 10 | 0 | 2026-12-17 | summary |
 | [RELIVE](https://github.com/clickbytes/RELIVE) | – | 12 | 0 | 2026-12-09 | summary |
 | [SEED](https://github.com/clickbytes/SEED) | – | 11 | 1 | 2026-12-16 | summary |
 | [SEED-G](https://github.com/clickbytes/SEED-G) | 0.1.0 (in progress) | 2 | 0 | 2026-12-14 | project |
 | [SENSILICA](https://github.com/clickbytes/SENSILICA) | 0.32.0 | 55 | 1 | 2026-12-09 | project |
-| [SIRA · Static Information Recovery and Analysis](https://github.com/clickbytes/SIRA) | – | 10 | 2 | 2026-12-16 | summary |
 | [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | – | 12 | 0 | 2026-12-16 | summary |
 | [SYNAPSE](https://github.com/clickbytes/SYNAPSE) | 0.7.0 | 153 | 0 | 2026-12-15 | project |
 | [TRUTH — Tracer Reconstruction Using Tunable Hyperspectroscopy](https://github.com/clickbytes/TRUTH) | – | 12 | 0 | 2026-12-11 | summary |
@@ -222,6 +221,7 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 | [HRCM: the relational time of matter](https://github.com/clickbytes/time-matters) | 0.10.66 | 246 | 2 | 2026-12-15 | project |
 | [Time Matters Paradox Studies](https://github.com/clickbytes/time-matters-paradox-studies) | 0.3.0 | 6 | 0 | 2026-12-09 | project |
 | [Time Will Tell](https://github.com/clickbytes/time-will-tell) | 0.1.0 (in progress) | 0 | 0 | 2026-12-09 | project |
+| [Alive: live views in a running micro-CRM](https://github.com/clickbytes/ui-ai-builder) | – | 8 | 0 | 2026-12-17 | summary |
 
 ### [AMPERES](https://github.com/clickbytes/AMPERES)
 
@@ -435,13 +435,13 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [QUANTUM-LEAP 2030](https://github.com/clickbytes/QUANTUM-LEAP-2030)
 
-> QUANTUM-LEAP 2030 proposes pooling the knowledge, time and computing power spread across millions of people to bring more hard problems within reach. It envisions a network of independent labs and individuals that request or lend spare computing power, with browser participation and a shared exchange matching jobs to opted-in resources. The repository calls the concept highly speculative and says similar projects already exist, including BOINC and Science United.
+> The project proposes a shared research network where people lend their browser to scan the sky and help finish their own research, using credits for compute, verification, direction and data. It is presented as an unofficial fan concept, with job exchange, real data, accounts and credits listed as proposed, not built.
 
-- [F-01](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Repository presents no empirical result: the walkthrough is fictional and its numbers are examples
-- [AE-042](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · open · Fictional batch AE-042 records a three-day dimming pattern whose cause is unresolved
-- [F-03](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Fictional one-hour session returns 12 batches, with 10 of 12 verified and 10 credits earned
-- [F-04](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Partner lab's 28 of 28 batches passed; 38 credits paid, 2 reserved, 10 uncommitted
-- [F-05](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Example order divides 100 batches of 100 stars between local and network work
+- [F-01](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Only a walkthrough, design document, synthetic demo and example sample exist today
+- [F-02](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Example mission Another Earth checks 10,000 stars in batches of 100
+- [F-03](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Example browser batches finish with 10 verified, 10 credits and 2 pending
+- [F-04](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · Simulated star 78 has three short dips three days apart
+- [F-05](https://github.com/clickbytes/QUANTUM-LEAP-2030/blob/HEAD/README.md) · reported · The browser demo scans synthetic stars and keeps data local
 - *This entry is a machine summary of the repository, not computed from records.*
 
 ### [RELIVE](https://github.com/clickbytes/RELIVE)
@@ -484,18 +484,6 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 - [C-0011](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0011.md) · computed · Exact delta cuts counted MACs 13 to 500 times on noise-free synthetic streams but only 1.5 times at 0.8 LSB of sensor noise
 - [C-0012](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0012.md) · computed · Dense with int4 weights moves as few bytes as exact delta on synthetic audio and touch streams
 - **Overturned:** [C-0010](https://github.com/clickbytes/SENSILICA/blob/HEAD/claims/C-0010.md) On three synthetic streams no delta operator lowers the worst-case step below the dense one
-
-### [SIRA · Static Information Recovery and Analysis](https://github.com/clickbytes/SIRA)
-
-> Given a static description and one quantity to recover, SIRA proposes to find a tested representation that meets an error limit within the available budget. It starts with pressure P when applicable and uses Ψ as a placeholder for whichever observables prove useful, with time stamps absent from physical inputs.
-
-- [N10](https://github.com/clickbytes/SIRA/blob/HEAD/README.md) · refuted · Registered expectation that the density route would be half as wide as the pressure route was refuted
-- [A150](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/A149-virial.md) · refuted · Prediction that all four L-1 quasars have virial masses was refuted
-- [V51; R52](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/A70-analysis.md) · supported · Pressure-route and density-route bounds are correct as coded
-- [F-02](https://github.com/clickbytes/SIRA/blob/HEAD/README.md) · supported · Supplied profile enclosure brackets the exact mass in three known test cases
-- [A71](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/A71-between.md) · supported · The evidence supports the gravitational potential as the scalar between pressure and density
-- **Overturned:** [N10](https://github.com/clickbytes/SIRA/blob/HEAD/README.md) Registered expectation that the density route would be half as wide as the pressure route was refuted; [A150](https://github.com/clickbytes/SIRA/blob/HEAD/research/notes/A149-virial.md) Prediction that all four L-1 quasars have virial masses was refuted
-- *This entry is a machine summary of the repository, not computed from records.*
 
 ### [Objectivity: the Special Theory of Objectivity](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY)
 
@@ -736,6 +724,17 @@ Anything else in the workspace folder (private repositories, data, drafts) is ig
 
 ### [Time Will Tell](https://github.com/clickbytes/time-will-tell)
 
+
+### [Alive: live views in a running micro-CRM](https://github.com/clickbytes/ui-ai-builder)
+
+> A user of a running business application can create, at runtime and with an AI copilot, a view that nobody programmed, save it on their own account, and use it like any built-in screen without a ticket, a developer or a deployment. This holds if the copilot never produces code or queries, but a spec (JSON data) limited to what the user's role may read, and that spec passes two independent checks: a validator that explains refusals and a data layer that enforces the ACL whatever reaches it. The user's ACL is proposed as a sufficient boundary.
+
+- [F-01](https://github.com/clickbytes/ui-ai-builder/blob/HEAD/CONCEPT.md) · supported · The same sentence yields role-specific views from one spec
+- [F-02](https://github.com/clickbytes/ui-ai-builder/blob/HEAD/CONCEPT.md) · supported · A manager asking for annual and maternity leave gets an explanatory refusal
+- [F-03](https://github.com/clickbytes/ui-ai-builder/blob/HEAD/CONCEPT.md) · supported · Bypassing the validator gains nothing
+- [F-04](https://github.com/clickbytes/ui-ai-builder/blob/HEAD/CONCEPT.md) · supported · Masked fields need a validator rule
+- [F-05](https://github.com/clickbytes/ui-ai-builder/blob/HEAD/CONCEPT.md) · reported · Views are private to their owner
+- *This entry is a machine summary of the repository, not computed from records.*
 
 <!-- findings:end -->
 

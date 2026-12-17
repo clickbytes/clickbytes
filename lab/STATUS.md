@@ -9,7 +9,7 @@ Back to [all domains](../STATUS.md).
 | Project | Folder | Version | Claims standing | Overturned | Open PRs | Open issues | Last push |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [research-boilerplate](https://github.com/clickbytes/research-boilerplate) | `lab/research-boilerplate` | – | – | – | 0 | 0 | 2026-12-15 |
-| [LINKZ](https://github.com/clickbytes/LINKZ) | `lab/LINKZ` | – | 12 | 0 | 0 | 0 | 2026-12-15 |
+| [LINKZ](https://github.com/clickbytes/LINKZ) | `lab/LINKZ` | – | 12 | 0 | 1 | 0 | 2026-12-16 |
 
 ## [research-boilerplate](https://github.com/clickbytes/research-boilerplate)
 
