@@ -291,7 +291,13 @@
       },
       "depth_scope": {
         "focused": 324,
-        "full_plan": 1984
+        "full_plan": 1984,
+        "checkpoint": {
+          "computed": 93,
+          "pending": 231,
+          "source_commit": "d6b9b1c1a8bbdaffdd47f093e0dd5b094cec087a",
+          "source_merge": "3c79c93221ecc4e2ff685225752f144e5aee5363"
+        }
       }
     },
     "A4_checkpoint": {
