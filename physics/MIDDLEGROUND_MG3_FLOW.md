@@ -1,0 +1,73 @@
+# MG-REL-03 — execution flow
+
+The next iteration takes the scoped MG2-G1 stability result and the negative MG2-G2 matched-benefit result as premises. The active question is finite mixed-grammar stability, followed by matched order sensitivity.
+
+```mermaid
+flowchart TD
+    A["MG3-00 — Freeze protocols, seeds, genealogy"] --> B["MG3-01 — Broad p-grid, four sizes, 0/10% switches"]
+    A --> C["MG3-02 — Exploratory lineage / shuffled matched counts"]
+    B --> D{"Cheap G1 prerequisites ≥4/6?"}
+    D -- "No / undefined" --> E["Retain failures or missing fits"]
+    D -- "Yes" --> F["MG3-03 — SLQ, complete modes, T/random controls"]
+    F --> G{"Two adjacent interior p pass ≥4/6?"}
+    G -- "No / unavailable" --> H["Scoped negative or incomplete geometry screen"]
+    G -- "Yes" --> I["MG3-04 — Independent confirmation histories"]
+    I --> J{"Interior region repeats?"}
+    J -- "No" --> H
+    J -- "Yes" --> K["MG3-05 — Full matched-lineage test"]
+    C --> K
+    C --> L["Report paired order effects and uncertainty"]
+    K --> L
+    E --> M["MG3-06 — Findings, limitations and next model"]
+    H --> M
+    L --> M
+    M --> N["New protocol if a local selector is justified"]
+```
+
+Source protocol: `SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-rel-03/PROTOCOL.md`. This diagram is an execution dependency graph; arrows are not mathematical implications. Missing prerequisites remain explicit. The initial MG2 pending cell list is unchanged.
+
+## Adaptive deepening after completed breadth
+
+The original grid recorded all 336 cheap geometry rows and 288 exploratory lineage rows. No interior p reached four of six cheap qualifications, largely owing to g5 volume windows; pure D repeated the full G1 screen with 5/6 passes. Exploratory lineage ordering at p=.75 produced a favorable matched F64 effect above .10 in all six histories at 10% perturbation. These observations motivate a separately frozen addendum.
+
+```mermaid
+flowchart TD
+    B["Original broad grid: 624/624 cheap rows"] --> P["Pure D full G1: 5/6"]
+    B --> V["Interior: g5 volume windows often unavailable"]
+    B --> L["Lineage p=.75: all 6 paired F64 benefits >.10"]
+    V --> A1["A1 — Fresh histories, g7 = 223,950 vertices"]
+    L --> A1
+    L --> A2["A2 — Independent multi-scale trap displacement audit"]
+    A1 --> A2
+    A1 --> C{"New finite-window cheap gate"}
+    C --> R["Review eligible future spectrum/mode validation"]
+    A2 --> R
+    P --> R
+    R --> F["Checkpoint scoped findings and preserved pending experiments"]
+```
+
+Source [larger-scale addendum](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/research/mg-rel-03-2026-12-19/docs/material-time/mg-rel-03/ADDENDUM-01.md). This adds a new finite-size test without changing the original success rule.
+
+## Depth and mechanism branches
+
+```mermaid
+flowchart TD
+    A["A1 — 223,950-vertex fresh histories: 420 rows"] --> B["Cheap g6/g7 screen: interior p=.75/.90/.95 all 6/6"]
+    A --> C["Independent lineage p=.75, q=.75: mean F64 benefit .1195 after 10%"]
+    C --> D["A2 — 216 independent bridge audits: benefits through 5% of N"]
+    C --> E["A3 — q dose-response, 480 matched rows"]
+    E --> F["q=0 null; q=.25/.50 smaller; q=.75 favorable; q=.90 more variable"]
+    D --> G["A4 — Focused g6/g7 SLQ and complete projectors"]
+    B --> G
+    G --> H{"Fully verified joint histories ≥4/6?"}
+    H -- "Yes" --> I["Scoped larger-window G1 for tested branch"]
+    H -- "Pending / unavailable" --> J["Retain partial evidence, continue exact pending cells"]
+    I --> K["Follow-on: freeze an endogenous selection test"]
+    J --> K
+```
+
+All A1/A2/A3 statistics are computed finite-model observations. The half-graph trap-cut interval includes zero, and actual q-dependent composition differs across strengths; each paired benefit uses exact matched composition. A4 is in progress under its separate frozen protocol. A cheap gate is not a full spectral geometry gate.
+
+## Session checkpoint
+
+Primary depth 40/40, A1 420/420, A2 216/216, A3 480/480. A4 completes 84/144 separate diagnostic tasks: all 72 g6 tasks and history 101's 12 g7 tasks. Three tasks interrupted at the scheduling boundary, 57 pending. Both branches pass the new full two-size screen for the one complete history, with five unavailable histories per branch. G6 six-history rank-16 participation benefit +.066423 and low-mode trap-share reduction +.102789 after perturbation. Preserve the 60 unfinished g7 tasks. Full larger-window gate remains open. See [source readout](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/main/docs/material-time/mg-rel-03/READOUT.md).
