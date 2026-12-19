@@ -1103,7 +1103,47 @@
         "PRISM": "workflow build/check passed, 17 records and 15 checks",
         "SEED-G": "build/check, 37 records and 15 checks; 2 graph documents; integration pins verified",
         "FRACTALS": "graph validator 57 nodes, 65 edges, depth<=6"
-      }
+      },
+      "integration_results": {
+        "SPECIAL-THEORY-OF-OBJECTIVITY": {
+          "pull_request": 38,
+          "target": "main",
+          "merge_commit": "9d238431567719183b23e13e94aebb0f53a014bf",
+          "status": "MERGED"
+        },
+        "objectivity": {
+          "pull_request": 18,
+          "target": "main",
+          "merge_commit": "e0c5b03e873f92a324a1dd7df87c7953d7d72ed3",
+          "status": "MERGED"
+        },
+        "time-matters": {
+          "pull_request": 57,
+          "target": "main",
+          "merge_commit": "35553ffa06dcf06bfe90c5f173d5d4e08f5406d4",
+          "status": "MERGED"
+        },
+        "PRISM": {
+          "pull_request": 9,
+          "target": "main",
+          "merge_commit": "7ec586d0e3ef183df67d58a6912dc24dddeee345",
+          "status": "MERGED"
+        },
+        "SEED-G": {
+          "pull_request": 11,
+          "target": "version/0.1",
+          "merge_commit": "0603f3e25134d0b46bb65c5d51bbedaf5d385488",
+          "status": "MERGED"
+        },
+        "FRACTALS": {
+          "pull_request": 7,
+          "target": "main",
+          "merge_commit": "a3afee01405ba066520e82033ac80fe45ef4bdc5",
+          "status": "MERGED"
+        }
+      },
+      "coordinator_pull_request": 62,
+      "hosted_ci": "jobs not started: account locked due to billing; local verification recorded"
     }
   }
 }

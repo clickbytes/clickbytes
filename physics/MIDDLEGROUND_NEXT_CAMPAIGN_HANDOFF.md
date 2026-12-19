@@ -46,3 +46,16 @@ The author requested merging completed work. Seven pull requests were opened.
 | clickbytes | [#62](https://github.com/clickbytes/clickbytes/pull/62) | main |
 
 GitHub Actions check annotations for STO, Time Matters, SEED-G and clickbytes state that jobs were not started because the account is locked due to a billing issue. Thus those remote checks provide no test-execution evidence. Local tests and structural checks provide the recorded verification. Additional local PRISM workflow tests passed (16 tests and the release/initialization and malformed-source controls). SEED-G framework tests passed (44 tests and release self-test), and the independent JSON Schema fixture check accepted both fixtures. Local clickbytes compilation/status/findings/contract/export/claim/source/snapshot test suites and public dependency replay passed after installing the specified schema dependency in an isolated directory. The open SEED-G version receives the documentation without closing or releasing the iteration.
+
+## Verified integration results
+
+| Repository | Target | Merge commit | GitHub status |
+| --- | --- | --- | --- |
+| SPECIAL-THEORY-OF-OBJECTIVITY | main | [9d23843](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/commit/9d238431567719183b23e13e94aebb0f53a014bf) | MERGED |
+| objectivity | main | [e0c5b03](https://github.com/clickbytes/objectivity/commit/e0c5b03e873f92a324a1dd7df87c7953d7d72ed3) | MERGED |
+| time-matters | main | [35553ff](https://github.com/clickbytes/time-matters/commit/35553ffa06dcf06bfe90c5f173d5d4e08f5406d4) | MERGED |
+| PRISM | main | [7ec586d](https://github.com/clickbytes/PRISM/commit/7ec586d0e3ef183df67d58a6912dc24dddeee345) | MERGED |
+| SEED-G | version/0.1 | [0603f3e](https://github.com/clickbytes/SEED-G/commit/0603f3e25134d0b46bb65c5d51bbedaf5d385488) | MERGED |
+| FRACTALS | main | [a3afee0](https://github.com/clickbytes/FRACTALS/commit/a3afee01405ba066520e82033ac80fe45ef4bdc5) | MERGED |
+
+The six source and recipient pull requests are merged. The coordinator pull request includes these results and the durable author instruction under AGENTS.md.
