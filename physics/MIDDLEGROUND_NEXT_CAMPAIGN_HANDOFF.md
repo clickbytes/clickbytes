@@ -1,0 +1,32 @@
+# MG-REL-02 — approved first-session documentation handoff
+
+The author requested complete documentation and publication of the research branches. The source STO session checkpoint is `2cbeb2ccd2e48b80dd60ed3a2625638687d2baf3`. Its eleven packet protocols and 1,755-artifact evidence inventory provide the canonical results and resume state. Prior campaign sources remain pinned by their separate 66-item manifest.
+
+| Project | Canonical record | Approved relevance |
+|---|---|---|
+| SPECIAL-THEORY-OF-OBJECTIVITY | `docs/material-time.md`, `docs/material-time/mg-next/MG2-10/READOUT.md`, `session-01-intake.json` | All evidence, controls, negative results, code, provenance, independent reviews and resume state |
+| clickbytes | [Campaign plan](MIDDLEGROUND_NEXT_CAMPAIGN_PLAN.md), [checkpoint](MIDDLEGROUND_NEXT_CAMPAIGN_READOUT.md), [DAG](MIDDLEGROUND_GRAPH.json) | Reviewed gates, open diagnostics, source provenance and coordination |
+| objectivity | `docs/mg-rel-02-session-01.md` | Scoped geometry, matter, coherence, reversible energy bookkeeping and unequal linearized sectors |
+| time-matters | `reviews/middleground-mg2-08-2026-12-19.md` | Reproduced calibration-transfer archive, source trace arithmetic and unresolved physical calibration |
+| PRISM | `research/middleground-2026-12-19/mg-rel-02-session-01.md`, T-0003 | Known-outcome observation equivalence and version-sensitive inference controls |
+| SEED-G | `docs/mg-rel-02-session-01.md`, `integrations/mg-rel-02-session-01.json`, T-0013 | Candidate typed multi-premise relations, evidence classes and negative implications |
+| FRACTALS | `research/middleground-2026-12-19/mg-rel-02-session-01.md` | Proposed CPU graph robustness reference, complete diagnostics and explicit missing data |
+
+All receiving projects retain their existing hypothesis and version statuses. The source outcome G1 passes the finite screen 4/6, G2 fails its frozen improvement target, criticality remains underdetermined, and G3 and Lorentz-specific stages remain gated. External evidence intake is not a native independent scientific result.
+
+The checkpoint contains six pending T geometry cells, twelve unverified random projectors, and 230 pending nonzero expensive robustness cells. Source packet commands enable resumption without regenerating completed observations. No GERG changes.
+
+## Publication verification
+
+All six source and recipient branches were pushed and their remote heads compared with local commits. Native documentation/structural checks and the applicable scientific test suites were run before publication.
+
+| Repository | Verified remote revision | Validation |
+| --- | --- | --- |
+| SPECIAL-THEORY-OF-OBJECTIVITY | [c9f059a](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/commit/c9f059a02aacb49c0598ebeb75d691acd5f6d81d) | 212 passed, 2 skipped; final link check 1 passed |
+| objectivity | [4b807d8](https://github.com/clickbytes/objectivity/commit/4b807d83b51b5223bec2ef29e0e71e20fac675ad) | 13 passed |
+| time-matters | [2aa2569](https://github.com/clickbytes/time-matters/commit/2aa256994a02243d3aaa7b7ba413e70c91a350b5) | full suite exit 0, 813 collected with skips; locked NumPy/SciPy; build --check passed |
+| PRISM | [7f0806c](https://github.com/clickbytes/PRISM/commit/7f0806cf0e4507f1aebbf9cfadbff3c41f7a53f6) | workflow build/check passed, 17 records and 15 checks |
+| SEED-G | [cf3629f](https://github.com/clickbytes/SEED-G/commit/cf3629f0bb387295d3f097e405cfbd2b0910cfaf) | build/check, 37 records and 15 checks; 2 graph documents; integration pins verified |
+| FRACTALS | [cc264cf](https://github.com/clickbytes/FRACTALS/commit/cc264cf2504b5ec2dc55ba45b0fa93ab3f79a247) | graph validator 57 nodes, 65 edges, depth<=6 |
+
+The coordinator records this handoff in its own documentation branch. The first HTTP push using the existing ppotepa login was denied; the authorized existing clickbytes login completed publication. No default branch, native hypothesis, release version, or submodule pin was changed.
