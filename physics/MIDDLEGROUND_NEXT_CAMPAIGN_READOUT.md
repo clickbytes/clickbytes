@@ -23,3 +23,7 @@ The initial worktree and source hashes remain inventoried, including all previou
 The packet-local READOUT and run.py files contain live reproduction and resume commands. Review packet results before updating the DAG and use frozen thresholds even when data are negative or unavailable. The author approved the cross-project documentation handoff after this checkpoint.
 
 All research processes have stopped at the session checkpoint. The remaining explicit cells and exact resume commands are in MG2-01 and MG2-03. MG2-06/07/09 full stages remain gated by the numerical and physical prerequisites. The source remains authoritative for all scientific results.
+
+## Selected next research direction
+
+The author requested selection of the next direction. [Stability of mixed D/T relational growth](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/main/docs/material-time/mg-mixed-geometry-direction.md) is OPEN. The question is whether G1 survives in a verified interior region of the mixture, followed conditionally by a local lineage-correlation test at matched composition. Freeze a separate next protocol before execution. The MG-REL-02 pending diagnostic and physical gate status remains unchanged.
