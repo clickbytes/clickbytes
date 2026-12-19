@@ -1,0 +1,1149 @@
+{
+  "schema": "clickbytes-middleground-research-graph/1",
+  "date": "2026-12-19",
+  "status": "MG-REL-02_first_session_checkpoint",
+  "purpose": "Focused scheduling DAG extending MASTER_GRAPH.json; no scientific implication or change of evidence grade.",
+  "source_revisions": {
+    "clickbytes": "c96ad181cee165a08cd98fbbf6365627efd26bcc",
+    "SPECIAL-THEORY-OF-OBJECTIVITY": "f958ecc3deb1ab7de682359d01733fb88bff01ce",
+    "objectivity": "78ab6cd83ff4f8e8df2e3447f556b11f5f439306",
+    "time-matters": "8042e316fd88268da5f8646624f7337155e86ede",
+    "SIRA": "c3aba9c3d5674c2bb3574b4199a6ba1ce8501b3f",
+    "HARMONY": "b55bd9e581ad992ba4fad318665142d454b8605f",
+    "SEED": "04680c8c23ed664c83dd51f4ec4219f6e90e0322",
+    "SEED-G": "82e26171e497316cfe1476108a5b18db5456cf46",
+    "PRISM": "82f2cac6533bb5a1a7cbfe1850a26c6f37c3d48d",
+    "AVED": "d0c3abf0d28dc68f0f5ee1108fb281f089aaf7ba",
+    "dessert": "ca4f395968666a4548548bcbb0a237887258c121",
+    "mass-confusion": "81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f",
+    "time-matters-paradox-studies": "97ea8133e48d7b4c514d20a0c0700c259fab92c8"
+  },
+  "resource_observation": {
+    "cpu_logical": 16,
+    "memory_gib_approx": 30,
+    "gpu": "not detected by nvidia-smi command"
+  },
+  "nodes": [
+    {
+      "id": "MG00",
+      "wave": 0,
+      "lane": "coordination",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [],
+      "title": "Pin sources and audit branch/CI state",
+      "deliverable": "Revision manifest, CI and submodule inventory, scope and resource limits",
+      "acceptance": "No inference from coordinator cache; distinguish unavailable CI.",
+      "stage": "closed_positive",
+      "reviewed_outcome": "All 13 local branch heads equal remote at audit; CI failures and uninitialized pins recorded.",
+      "artifacts": [
+        "clickbytes/physics/MIDDLEGROUND_ITERATION_2026-12-19.md"
+      ]
+    },
+    {
+      "id": "MG01",
+      "wave": 1,
+      "lane": "geometry",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Reproduce relational and joint dynamics",
+      "deliverable": "Replay organization, graph-spin, topology, graph symmetry and projected-cone JSON; quantify discrepancies; independent small-N checks",
+      "acceptance": "Retain 0/120 geometry failures and compact/bottleneck controls.",
+      "stage": "closed_positive",
+      "reviewed_outcome": "14 replays complete; 0/120 preserved; positive gaps survive with incomplete multiplets identified.",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-reproduction-2026-12-19.md"
+      ]
+    },
+    {
+      "id": "MG02",
+      "wave": 1,
+      "lane": "clock",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "MG00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Audit order, scale and clock identifiability",
+      "deliverable": "Review D1-074/082/127 and D1-077; reproduce conformal-density ambiguity, path twins, shell and pressure controls",
+      "acceptance": "Record assumptions; distinguish index, coordinate time and calibrated phase.",
+      "stage": "closed_positive",
+      "reviewed_outcome": "Scoped analytic and clock review complete; general clock question remains open.",
+      "artifacts": [
+        "time-matters/reviews/middleground-mg02-2026-12-19.md",
+        "time-matters/reviews/middleground-mg02-multiband-2026-12-19.md"
+      ]
+    },
+    {
+      "id": "MG03",
+      "wave": 1,
+      "lane": "literature",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Map prior art and alternatives",
+      "deliverable": "Source ledger for causal sets, graphity, CDT, LQG/spin networks, GFT, tensor networks, criticality/RG, analogue gravity, EFT, relational QM and thermodynamic spacetime",
+      "acceptance": "Identify known results and scope; no novelty claim without comparison.",
+      "stage": "review",
+      "reviewed_outcome": "Focused primary literature review usable; remaining broader topic list still open.",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-literature-2026-12-19.md"
+      ]
+    },
+    {
+      "id": "MG04",
+      "wave": 2,
+      "lane": "geometry",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG01",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "MG03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Freeze rival coherent relational rules",
+      "deliverable": "Size-independent bounded-support graph/internal-state Hamiltonian; RK baseline, non-RK perturbations, causal-growth and tensor alternatives; fixed parameter grid and untouched sizes",
+      "acceptance": "No target geometry, hidden metric or universal speed; prove Hermiticity, connectivity and applicable positivity.",
+      "stage": "closed_positive",
+      "reviewed_outcome": "Explicit graph-spin coherent rules and frozen finite screen with alternative mechanisms.",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/coherent-selection-protocol.md"
+      ]
+    },
+    {
+      "id": "MG05",
+      "wave": 3,
+      "lane": "geometry",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG04",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Exact small-system discrimination",
+      "deliverable": "Enumerate feasible graph-state spaces, verify spectra and residuals independently; derive kinetic identifiability and compare identical equilibrium with distinct rates",
+      "acceptance": "Require explicit operational observables; reject numerical failures; configuration gaps alone insufficient.",
+      "stage": "closed_positive",
+      "reviewed_outcome": "Exact finite screening passes algebraic/numerical controls; selection changes but no geometry pass.",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/coherent-selection-readout.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/coherent-size-readout.md"
+      ]
+    },
+    {
+      "id": "MG06",
+      "wave": 4,
+      "lane": "geometry",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG05",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Extended geometry and finite-size selection",
+      "deliverable": "At three or more feasible held-out sizes, joint distance/diameter scaling, volume growth, heat-kernel plateau and delocalization against expander, bottleneck, compact-product and cospectral controls",
+      "acceptance": "Freeze tolerances before execution; retain previous plateau criteria; no target spatial dimension.",
+      "stage": "review",
+      "reviewed_outcome": "OPEN full geometry gate. Restricted D/T have persistent plateaux, trap and conditional wave scaling remain counter-controls; no common physical cone.",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/relational-growth-grammar-readout.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/grammar-spectral-readout.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/grammar-transport-readout.md"
+      ]
+    },
+    {
+      "id": "MG07",
+      "wave": 5,
+      "lane": "scale",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Physical criticality and scale",
+      "deliverable": "Spatial correlations, susceptibility, finite-size collapse, dimensionless ratios, independently measured mode gaps and z; compare z=2 and z=1 controls",
+      "acceptance": "Separate generator relaxation gap from physical excitation; require scaling stability across sizes and protocols.",
+      "stage": "blocked",
+      "reviewed_outcome": "Await required usable geometry/scale/calibration/integration evidence; no positive physical gate assumed.",
+      "artifacts": []
+    },
+    {
+      "id": "MG08",
+      "wave": 6,
+      "lane": "causality",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "MG07",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Common cone across matter sectors",
+      "deliverable": "Derive actual kinetic/gradient tensors of at least two independent modes with unequal microscopic speeds, all directions; symmetry-preserving and generic breaking controls",
+      "acceptance": "Require common tensor within preregistered uncertainty, delocalized modes, robust low-k limit; distinguish group and front velocity.",
+      "stage": "blocked",
+      "reviewed_outcome": "Await required usable geometry/scale/calibration/integration evidence; no positive physical gate assumed.",
+      "artifacts": []
+    },
+    {
+      "id": "MG09",
+      "wave": 7,
+      "lane": "lorentz",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG08",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Test Lorentz emergence",
+      "deliverable": "Dispersion including mass terms, independent z, isotropy, boost transformations/Ward identities, interaction corrections and residual violating operators; compare physical bounds",
+      "acceptance": "Common cone and z=1 alone insufficient; require quantitative domain and calibration.",
+      "stage": "blocked",
+      "reviewed_outcome": "Await required usable geometry/scale/calibration/integration evidence; no positive physical gate assumed.",
+      "artifacts": []
+    },
+    {
+      "id": "MG10",
+      "wave": 2,
+      "lane": "clock",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "MG02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Independent clock and volume calibration design",
+      "deliverable": "Explicit data/nuisance rank, path versus endpoints, independent speed, two channels/two settings and calibrated volume/phase; null and alternative models",
+      "acceptance": "Existing incomplete collider/clock cells remain missing; no empirical bound from synthetic fixtures.",
+      "stage": "review",
+      "reviewed_outcome": "Synthetic calibration design completed; actual independently calibrated path, rate, volume and detector/loss evidence missing.",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/clock-volume-tomography-readout.md"
+      ]
+    },
+    {
+      "id": "MG11",
+      "wave": 8,
+      "lane": "integration",
+      "owner": "clickbytes/objectivity",
+      "dependencies": [
+        {
+          "id": "MG09",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "MG10",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Coupled matter and geometry consistency",
+      "deliverable": "Conservation, backreaction observables, curvature test, independent clock calibration and invariant predictions against GR/SR",
+      "acceptance": "No inference of gravity from graph-spin feedback; require distinct measurable prediction.",
+      "stage": "blocked",
+      "reviewed_outcome": "Await required usable geometry/scale/calibration/integration evidence; no positive physical gate assumed.",
+      "artifacts": []
+    },
+    {
+      "id": "MG12",
+      "wave": 9,
+      "lane": "identifiability",
+      "owner": "clickbytes/PRISM",
+      "dependencies": [
+        {
+          "id": "MG11",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Discriminate physical models",
+      "deliverable": "Observable rank/covariance and shared-input audit; scoped comparison to mass-confusion, SEED, dessert and AVED; test on held-out observables",
+      "acceptance": "Require fewer identifiable assumptions or a new falsifiable prediction; respect native scope and authorization.",
+      "stage": "blocked",
+      "reviewed_outcome": "Await required usable geometry/scale/calibration/integration evidence; no positive physical gate assumed.",
+      "artifacts": []
+    },
+    {
+      "id": "MG13",
+      "wave": 10,
+      "lane": "coordination",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG12",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Independent review and next iteration",
+      "deliverable": "Reviewed evidence/status ledger, scoped conclusions and owner-authorized handoff to relevant projects; typed dependency/implication candidates for SEED-G",
+      "acceptance": "Record negative and blocked results; no automatic scientific status or pin changes.",
+      "stage": "blocked",
+      "reviewed_outcome": "Await required usable geometry/scale/calibration/integration evidence; no positive physical gate assumed.",
+      "artifacts": []
+    },
+    {
+      "id": "MGX-05",
+      "wave": 4,
+      "lane": "review",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG05",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "activation": "on negative, inconclusive or blocked outcome",
+      "title": "Review failed gate MG05",
+      "deliverable": "Scoped exclusion or missing-evidence record; independent review; select alternate model or park branch",
+      "acceptance": "Retain original protocol; new campaign gets a new ID and declared ancestry/depth; no entry into downstream positive gate without usable artifact.",
+      "stage": "planned"
+    },
+    {
+      "id": "MGX-06",
+      "wave": 5,
+      "lane": "review",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG06",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "activation": "on negative, inconclusive or blocked outcome",
+      "title": "Review failed gate MG06",
+      "deliverable": "Scoped exclusion or missing-evidence record; independent review; select alternate model or park branch",
+      "acceptance": "Retain original protocol; new campaign gets a new ID and declared ancestry/depth; no entry into downstream positive gate without usable artifact.",
+      "stage": "review",
+      "reviewed_outcome": "Graph and causal alternatives retained; restricted-growth mechanism under independent geometry/transport tests.",
+      "artifacts": []
+    },
+    {
+      "id": "MGX-07",
+      "wave": 6,
+      "lane": "review",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG07",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "activation": "on negative, inconclusive or blocked outcome",
+      "title": "Review failed gate MG07",
+      "deliverable": "Scoped exclusion or missing-evidence record; independent review; select alternate model or park branch",
+      "acceptance": "Retain original protocol; new campaign gets a new ID and declared ancestry/depth; no entry into downstream positive gate without usable artifact.",
+      "stage": "planned"
+    },
+    {
+      "id": "MGX-08",
+      "wave": 7,
+      "lane": "review",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG08",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "activation": "on negative, inconclusive or blocked outcome",
+      "title": "Review failed gate MG08",
+      "deliverable": "Scoped exclusion or missing-evidence record; independent review; select alternate model or park branch",
+      "acceptance": "Retain original protocol; new campaign gets a new ID and declared ancestry/depth; no entry into downstream positive gate without usable artifact.",
+      "stage": "planned"
+    },
+    {
+      "id": "MGX-09",
+      "wave": 8,
+      "lane": "review",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG09",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "activation": "on negative, inconclusive or blocked outcome",
+      "title": "Review failed gate MG09",
+      "deliverable": "Scoped exclusion or missing-evidence record; independent review; select alternate model or park branch",
+      "acceptance": "Retain original protocol; new campaign gets a new ID and declared ancestry/depth; no entry into downstream positive gate without usable artifact.",
+      "stage": "planned"
+    },
+    {
+      "id": "MGX-11",
+      "wave": 9,
+      "lane": "review",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG11",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "activation": "on negative, inconclusive or blocked outcome",
+      "title": "Review failed gate MG11",
+      "deliverable": "Scoped exclusion or missing-evidence record; independent review; select alternate model or park branch",
+      "acceptance": "Retain original protocol; new campaign gets a new ID and declared ancestry/depth; no entry into downstream positive gate without usable artifact.",
+      "stage": "planned"
+    },
+    {
+      "id": "MGX-12",
+      "wave": 10,
+      "lane": "review",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG12",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "activation": "on negative, inconclusive or blocked outcome",
+      "title": "Review failed gate MG12",
+      "deliverable": "Scoped exclusion or missing-evidence record; independent review; select alternate model or park branch",
+      "acceptance": "Retain original protocol; new campaign gets a new ID and declared ancestry/depth; no entry into downstream positive gate without usable artifact.",
+      "stage": "planned"
+    },
+    {
+      "id": "MG05A",
+      "wave": 4,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG05",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Complete coherent graph-only catalogue n=8\u201314",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/coherent-size-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG05B",
+      "wave": 4,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG05",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Real-time state preparation and same-diagonal controls",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/coherent-evolution-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06A",
+      "wave": 2,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Finite-temperature hyperfinite geometry concentration excluded under intensive/full-space assumptions",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/hyperfinite-entropy-bound.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06B",
+      "wave": 3,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06A",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "High-entropy preparation obstruction and ancillary entropy budget",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/relational-state-entropy-bound.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06C",
+      "wave": 5,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG05A",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Exact bounded-component cut diagnostic on all 618 classes",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/decomposition-profile-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06D",
+      "wave": 3,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06A",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Free fermion fixed-family preference fails 84/120 gate",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/fermion-geometry-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06E",
+      "wave": 4,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06D",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Thermodynamic fixed-family reversal at low temperature, scope-limited",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/fermion-thermodynamic-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06F",
+      "wave": 5,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG05A",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Signed finite-size extension reverses at n14; gauge/full-sector distinction",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/signed-coherent-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06G",
+      "wave": 5,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG05A",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Nonreversible drive with weak finite geometric response",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/driven-geometry-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06H",
+      "wave": 2,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG03",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Four fixed CSG rules fail combined order invariants",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/causal-csg-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06I",
+      "wave": 3,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06H",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Gaussian CSG asymptotic chain relation incompatible with 1+1 pair/triple limits for every gamma",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/causal-csg-logarithmic-limit.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06J",
+      "wave": 3,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06A",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Restricted grammar asynchronous fails synchronous exponent match; finite spectral signal motivates distinct study",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/relational-growth-grammar-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06K",
+      "wave": 4,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06J",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Analytic change of update-schedule scaling and resistance bounds",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/relational-growth-grammar-bounds.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06L",
+      "wave": 4,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06J",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Held-out larger spectral trace and trap controls",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/grammar-spectral-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate.",
+      "reviewed_outcome": "18 measured rows, 6 gated; two D and T histories each retain 9.125/7.25 octave validated plateaux at n37326; trap control also persistent."
+    },
+    {
+      "id": "MG06M",
+      "wave": 4,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06J",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Conditional scalar-wave/transport scaling on supplied restricted geometry",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/grammar-transport-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate.",
+      "reviewed_outcome": "Supplied harmonic wave proxy shows async D z\u22481.52, T\u22482.11; geometry plateau does not supply relativistic propagation; finite fit only."
+    },
+    {
+      "id": "MG10A",
+      "wave": 2,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG02",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Exact finite conformal/clock Jacobian and nonlinear calibration nulls",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/clock-volume-tomography-readout.md"
+      ],
+      "acceptance": "Scoped packet outcome; does not advance full physical geometry or scale gate."
+    },
+    {
+      "id": "MG06N",
+      "wave": 5,
+      "lane": "focused_followup",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG06L",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Higher-order spectral quadrature convergence control on same histories",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/grammar-spectral-order-readout.md"
+      ],
+      "acceptance": "Numerical convergence only; no independent history replication or geometry promotion.",
+      "reviewed_outcome": "All previous windows retained; same-history high-order quadrature gives D 11.125/12.5 and T 10.375/10.375 octaves. Extension cutoff statistical or finite-return; no independent history or physical geometry claim."
+    },
+    {
+      "id": "MG2-00",
+      "wave": 6,
+      "lane": "coordination",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [],
+      "title": "Freeze audit and protocols",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-00/PROTOCOL.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-00"
+    },
+    {
+      "id": "MG2-01",
+      "wave": 7,
+      "lane": "geometry",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG2-00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Geometry perturbation robustness",
+      "stage": "in_progress",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/READOUT.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-01",
+      "reviewed_outcome": "270/276 mandatory grid cells recorded. Remaining T g6 histories 35/36 at 2%,10%,25%. All twelve g6 D/T random geometry/spectral controls complete, projectors unverified. G1 scoped pass 4/6."
+    },
+    {
+      "id": "MG2-02",
+      "wave": 7,
+      "lane": "matter",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG2-00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Exact local matter coupling",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-02/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-02/READOUT.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-02/REVIEW.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-02",
+      "reviewed_outcome": "All 96 terminal/parameter cases and controls pass; independent 192-partition scalar comparison max relative error 6.192e-16. Local coupling established conditionally."
+    },
+    {
+      "id": "MG2-04",
+      "wave": 7,
+      "lane": "quantum",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG2-00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Coherent local dynamics",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-04/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-04/READOUT.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-04",
+      "reviewed_outcome": "Twenty full labelled Hilbert cells, 140 time points; maximum pure/mixed D probability difference 0.268853. Independent block solver, symmetry, gauge, residual and conservation checks pass. Initial energy differs; geometry not inferred."
+    },
+    {
+      "id": "MG2-G1",
+      "wave": 8,
+      "lane": "gate",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG2-01",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Stable geometry gate",
+      "stage": "closed_positive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/G1.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-G1",
+      "reviewed_outcome": "Four of six independent D histories (31,33,35,36) pass joint scoped gate at g5/g6, including held-out power prediction, volume and exit fits, spectral plateaux, D/T complete projectors and trap/degree-matched random distinction. Remaining two lack qualifying g5 volume windows. At g6 D plateaux 11.375\u201312.375 octaves, T 6\u201310.375, random 1.0; mean D trap F64 .000982 baseline and .002809 after 10%. Random lower-mode projectors may remain unavailable."
+    },
+    {
+      "id": "MG2-03",
+      "wave": 8,
+      "lane": "matter",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG2-02",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Matter-coupled growth",
+      "stage": "in_progress",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-03/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-03/READOUT.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-03",
+      "reviewed_outcome": "560/560 growth, 160/160 unperturbed full geometry, 320/320 basic perturb cells, 10/240 nonzero expensive perturb observations complete (230 explicit pending). G2 fails frozen threshold."
+    },
+    {
+      "id": "MG2-G2",
+      "wave": 9,
+      "lane": "gate",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG2-03",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Matter feedback gate",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-03/results.json",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-03/robustness-results.json"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-G2",
+      "reviewed_outcome": "All eight histories fail +0.10 F64 improvement vs matched composition. Baseline mean -0.003402 (95% [-0.006956,+0.000157]); at 10% net edge change uniform mean -0.004374 [-0.007743,-0.001366], energy-accepted mean -0.004692 [-0.008098,-0.002143]. Local conditional coupling passes; geometry improvement screen fails."
+    },
+    {
+      "id": "MG2-05",
+      "wave": 9,
+      "lane": "matter",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG2-G1",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "MG2-G2",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Critical scaling",
+      "stage": "closed_inconclusive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-05/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-05/READOUT.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-05",
+      "reviewed_outcome": "All 216 conditional fixed-graph cells recorded. 23 at beta=.1 pass all chain controls; 193 remain underdetermined after one allowed doubling. No qualified critical region at higher beta; mechanism not established, phase exclusion unsupported."
+    },
+    {
+      "id": "MG2-06",
+      "wave": 10,
+      "lane": "matter",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG2-04",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "MG2-05",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Field and graph energy balance",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-06/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-06/READOUT.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-06",
+      "reviewed_outcome": "Exact six-vertex forces, shifts, reversible reservoir operations, all 32 controls pass. Fixed graph energy drift exceeds 1e-4 at dt=.02 (0/32 pass), .01 (8/32), .005 (32/32); larger Poisson dynamics blocked."
+    },
+    {
+      "id": "MG2-07",
+      "wave": 11,
+      "lane": "geometry",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG2-06",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Independent sector propagation",
+      "stage": "closed_inconclusive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-07/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-07/READOUT.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-07",
+      "reviewed_outcome": "Exact harmonic fixed 174-vertex D/T/path independent excitations reproduce frequency and rescaled response ratio 2. Nonlinear evolving-graph and dynamic exponent experiment gated."
+    },
+    {
+      "id": "MG2-G3",
+      "wave": 12,
+      "lane": "gate",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG2-07",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Common scaling gate",
+      "stage": "blocked",
+      "artifacts": [],
+      "acceptance": "Frozen campaign plan, section for MG2-G3",
+      "reviewed_outcome": "Upstream nonlinear large-graph dynamics unavailable. Bare harmonic ratio 2 on fixed graphs; no common-scale inference."
+    },
+    {
+      "id": "MG2-08",
+      "wave": 9,
+      "lane": "clock",
+      "owner": "clickbytes/time-matters",
+      "dependencies": [
+        {
+          "id": "MG2-00",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Time, scale and identifiability",
+      "stage": "closed_inconclusive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-08/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-08/READOUT.md",
+        "time-matters/reviews/middleground-mg2-08-2026-12-19.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-08",
+      "reviewed_outcome": "Locked NumPy/SciPy reproduces seed 30 and all 100 records; system versions fail due to different generated observations. Targeted native test passes locked. Physical identifiability remains OPEN without actual independent trajectory and clock calibration."
+    },
+    {
+      "id": "MG2-09",
+      "wave": 13,
+      "lane": "quantum",
+      "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+      "dependencies": [
+        {
+          "id": "MG2-G3",
+          "gate": "usable_artifact"
+        },
+        {
+          "id": "MG2-08",
+          "gate": "usable_artifact"
+        }
+      ],
+      "title": "Effective Lorentz tests",
+      "stage": "blocked",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-09/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-09/READOUT.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-09",
+      "reviewed_outcome": "Physical identifiability input absent, MG2-08. All Lorentz-specific stages remain unexecuted."
+    },
+    {
+      "id": "MG2-ALT",
+      "wave": 13,
+      "lane": "coordination",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG2-G1",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "MG2-G2",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "MG2-G3",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Scoped negative or alternative mechanism review",
+      "stage": "closed_negative",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-06/READOUT.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-ALT",
+      "reviewed_outcome": "Through tested rules, G1 restricted graph stability is established, G2 improvement screen fails under matched growth/perturbation, criticality remains underdetermined, bare harmonic sectors retain ratio 2 and physical calibration is missing. A next model requires separate preregistration. This is a scoped negative result on simultaneous mechanism, not universal exclusion."
+    },
+    {
+      "id": "MG2-10",
+      "wave": 14,
+      "lane": "coordination",
+      "owner": "clickbytes/clickbytes",
+      "dependencies": [
+        {
+          "id": "MG2-09",
+          "gate": "reviewed_outcome"
+        },
+        {
+          "id": "MG2-ALT",
+          "gate": "reviewed_outcome"
+        }
+      ],
+      "title": "Independent review and documentation",
+      "stage": "closed_inconclusive",
+      "artifacts": [
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-10/PROTOCOL.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-10/READOUT.md",
+        "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-10/REVIEW.md"
+      ],
+      "acceptance": "Frozen campaign plan, section for MG2-10",
+      "reviewed_outcome": "First session checkpoint reviewed with native STO 212 pass/2 skip and link check pass. Supplemental MG2-01/03 observations pending, gated MG2-06/07/09 experiments unavailable. All status and artifact hashes audited."
+    }
+  ],
+  "iteration_record": "MIDDLEGROUND_ITERATION_2026-12-19.md",
+  "campaign_start_utc": "2026-12-19T10:49:29Z",
+  "baseline_node_count": 21,
+  "next_wave": {
+    "owner": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+    "priority": "MG06",
+    "question": "Is spectral persistence of the restricted asynchronous grammar stable under predeclared degree-preserving relational perturbations, while volume scaling, conductance and complete spectral-projector/transport diagnostics remain compatible?",
+    "prerequisite": "Review grammar spectral and transport evidence, freeze matched controls and perturbations, no retuning to z=1.",
+    "parallel": "MG10 independent physical clock/volume calibration data; native time-matters calibration-transfer mismatch audit."
+  },
+  "documentation_handoff": {
+    "status": "local_prepared",
+    "approved_repositories": [
+      "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "clickbytes",
+      "objectivity",
+      "time-matters",
+      "SEED-G",
+      "PRISM",
+      "FRACTALS"
+    ],
+    "record": "MIDDLEGROUND_DOCUMENTATION_HANDOFF_2026-12-19.md",
+    "source_manifest_sha256": "9fbd67941f208ea970d08d7e19976967dc17001b9893fd9250a0f9033075b7b6"
+  },
+  "active_campaign": {
+    "id": "MG-REL-02",
+    "prior_nodes": 38,
+    "plan": "MIDDLEGROUND_NEXT_CAMPAIGN_PLAN.md",
+    "protocol_checkpoint": "65e45aa",
+    "conditional_edges": {
+      "MG2-05": "If geometry gate fails, only conditional controls on frozen graphs; usable geometry artifacts required for promotion.",
+      "MG2-ALT": "Activate for negative gate outcomes, preserve unresolved gates.",
+      "MG2-09": "Requires positive G1/G3 plus real identifiability artifacts.",
+      "MG2-10": "Review completed and blocked paths."
+    },
+    "model_genealogy": "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-00/model-genealogy.json",
+    "checkpoint": "First approximately 30-minute session; scoped gate decisions reviewed, explicit supplemental pending cells resumable.",
+    "publication": {
+      "status": "source_and_recipient_heads_verified",
+      "remote_revisions": {
+        "SPECIAL-THEORY-OF-OBJECTIVITY": "c9f059a02aacb49c0598ebeb75d691acd5f6d81d",
+        "objectivity": "4b807d83b51b5223bec2ef29e0e71e20fac675ad",
+        "time-matters": "2aa256994a02243d3aaa7b7ba413e70c91a350b5",
+        "PRISM": "7f0806cf0e4507f1aebbf9cfadbff3c41f7a53f6",
+        "SEED-G": "cf3629f0bb387295d3f097e405cfbd2b0910cfaf",
+        "FRACTALS": "cc264cf2504b5ec2dc55ba45b0fa93ab3f79a247"
+      },
+      "validations": {
+        "SPECIAL-THEORY-OF-OBJECTIVITY": "212 passed, 2 skipped; final link check 1 passed",
+        "objectivity": "13 passed",
+        "time-matters": "full suite exit 0, 813 collected with skips; locked NumPy/SciPy; build --check passed",
+        "PRISM": "workflow build/check passed, 17 records and 15 checks",
+        "SEED-G": "build/check, 37 records and 15 checks; 2 graph documents; integration pins verified",
+        "FRACTALS": "graph validator 57 nodes, 65 edges, depth<=6"
+      },
+      "integration_results": {
+        "SPECIAL-THEORY-OF-OBJECTIVITY": {
+          "pull_request": 38,
+          "target": "main",
+          "merge_commit": "9d238431567719183b23e13e94aebb0f53a014bf",
+          "status": "MERGED"
+        },
+        "objectivity": {
+          "pull_request": 18,
+          "target": "main",
+          "merge_commit": "e0c5b03e873f92a324a1dd7df87c7953d7d72ed3",
+          "status": "MERGED"
+        },
+        "time-matters": {
+          "pull_request": 57,
+          "target": "main",
+          "merge_commit": "35553ffa06dcf06bfe90c5f173d5d4e08f5406d4",
+          "status": "MERGED"
+        },
+        "PRISM": {
+          "pull_request": 9,
+          "target": "main",
+          "merge_commit": "7ec586d0e3ef183df67d58a6912dc24dddeee345",
+          "status": "MERGED"
+        },
+        "SEED-G": {
+          "pull_request": 11,
+          "target": "version/0.1",
+          "merge_commit": "0603f3e25134d0b46bb65c5d51bbedaf5d385488",
+          "status": "MERGED"
+        },
+        "FRACTALS": {
+          "pull_request": 7,
+          "target": "main",
+          "merge_commit": "a3afee01405ba066520e82033ac80fe45ef4bdc5",
+          "status": "MERGED"
+        }
+      },
+      "coordinator_pull_request": 62,
+      "hosted_ci": "jobs not started: account locked due to billing; local verification recorded"
+    }
+  }
+}
