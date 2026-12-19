@@ -173,8 +173,8 @@
       "depends_on": [
         "MG4-EXT"
       ],
-      "title": "Conditional full spectral/projector validation",
-      "stage": "in_progress"
+      "title": "Focused full spectral/projector validation (broader scope retained)",
+      "stage": "closed_positive"
     }
   ],
   "gates": {
@@ -244,7 +244,7 @@
     }
   },
   "session_status": "checkpointed",
-  "next_direction": "Finish focused MG4 full-depth validation for the unique pair meeting both cheap common-composition and matched F64 screens, preserve all other eligible depth tasks.",
+  "next_direction": "Independent fresh paired histories and full symmetric controls; deterministic replay of existing sequences to decompose the small interface bias. Preserve 1660 other eligible depth cells.",
   "continuation": {
     "previous_A4_checkpoint": {
       "completed": 84,
@@ -267,7 +267,7 @@
         "T",
         "D"
       ],
-      "stage": "focused_depth_in_progress",
+      "stage": "focused_depth_complete",
       "cheap_stage": {
         "histories": 204,
         "rows": 2040,
@@ -337,6 +337,36 @@
           },
           "source_commit": "47a09b5990738fc506db94b074d26a6aa7837bba",
           "source_merge": "f305a4ca2527e8f8ee9342b759f1cc8c8143a939"
+        },
+        "final": {
+          "computed": 324,
+          "pending_focused": 0,
+          "pending_full_plan": 1660,
+          "candidate_gate": {
+            "T": {
+              "pass": 6
+            },
+            "D": {
+              "pass": 6
+            }
+          },
+          "shuffle_gate": {
+            "T": {
+              "pass": 6
+            },
+            "D": {
+              "pass": 6
+            }
+          },
+          "interior_geometry_criteria_met": true,
+          "common_composition_criteria_met": true,
+          "ordering_criteria_met": true,
+          "g7_after10_low_mode_trap_share_reductions": [
+            0.11001592464360878,
+            0.12423125812331115
+          ],
+          "source_commit": "81922aeb1a4fe403b5dc95cd1d76a871e7dfd3dd",
+          "source_merge": "a274bdaf5e70f516a1e4d4f3ef10cc8326d8fc54"
         }
       }
     },

@@ -137,3 +137,21 @@ Focused depth checkpoint: 93/324 computed, 231 focused tasks remain. All 54 comp
 Second focused checkpoint (192/324): candidate T-root 6/6 full G1 and D-root 4/6, two pending. Both predeclared mixed interior and common-composition tests reach their thresholds under the frozen rule. Matched-shuffle full G1 remains pending. [Source checkpoint and structural mechanism review](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/c2b598dbe73058505d580104d6522a9d899186b2/docs/material-time/mg-rel-04/DEPTH-FOCUS.md).
 
 Third focused checkpoint (292/324): candidate 6/6 full G1 in each root class, shuffle T 6/6 and D 2/6 with four pending histories. Thirty-two cells remain. [Immutable checkpoint](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/47a09b5990738fc506db94b074d26a6aa7837bba/docs/material-time/mg-rel-04/DEPTH-FOCUS.md).
+
+### Focused full depth complete
+
+324/324 focused tasks, 192 spectra and 264 complete projector ranks independently audited. Both candidate and matched shuffle pass full G1 in 6/6 paired histories from each pure root. Mixed-interior, common finite-window composition and matched ordering criteria all fulfilled. After 10% perturbation at g7, low-mode trap-share reduction +.110016 T-root and +.124231 D-root, with PR uncertainty including zero. The full denominator preserves 1,660 other pending cells.
+
+```mermaid
+flowchart TD
+  A["A4: 144/144, both branches 6/6"] --> B["MG4: 2040 cheap, 816 audits"]
+  B --> C["q=.50, epsilon=.25 uniquely passes both cheap screens"]
+  C --> D["324/324 focused depth, all independently audited"]
+  D --> E["Candidate and shuffle: 6/6 each root"]
+  E --> F["All three scoped criteria fulfilled"]
+  F --> G["Fresh independent replication and full symmetric controls"]
+  F --> H["Replay saved sequences: interface scarcity vs cancellation"]
+  B --> I["1660 other eligible depth cells retained"]
+```
+
+[Final immutable MG4 full-depth evidence](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/81922aeb1a4fe403b5dc95cd1d76a871e7dfd3dd/docs/material-time/mg-rel-04/DEPTH-FOCUS.md) · [Structural mechanism analysis](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/c2b598dbe73058505d580104d6522a9d899186b2/docs/material-time/mg-rel-04/MECHANISM-REVIEW.md).
