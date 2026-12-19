@@ -314,6 +314,29 @@
           "common_composition_criteria_met": true,
           "source_commit": "c2b598dbe73058505d580104d6522a9d899186b2",
           "source_merge": "7029b2b11890ee59815e5e5310c11e670f4f74a0"
+        },
+        "checkpoint_3": {
+          "computed": 292,
+          "pending": 32,
+          "candidate_gate": {
+            "T": {
+              "pass": 6
+            },
+            "D": {
+              "pass": 6
+            }
+          },
+          "shuffle_gate": {
+            "T": {
+              "pass": 6
+            },
+            "D": {
+              "pass": 2,
+              "unavailable": 4
+            }
+          },
+          "source_commit": "47a09b5990738fc506db94b074d26a6aa7837bba",
+          "source_merge": "f305a4ca2527e8f8ee9342b759f1cc8c8143a939"
         }
       }
     },
