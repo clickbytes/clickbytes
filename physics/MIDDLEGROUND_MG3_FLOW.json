@@ -115,7 +115,7 @@
         "MG3-A2"
       ],
       "title": "Focused g6/g7 lineage and shuffle spectral depth",
-      "stage": "in_progress"
+      "stage": "closed_positive"
     },
     {
       "id": "MG3-A4-NUM",
@@ -133,7 +133,7 @@
         "MG3-A4-NUM"
       ],
       "title": "Complete remaining 60 g7 diagnostics and audit",
-      "stage": "in_progress"
+      "stage": "closed_positive"
     },
     {
       "id": "MG4-DRAFT",
@@ -150,7 +150,7 @@
         "MG4-DRAFT"
       ],
       "title": "Freeze successor protocol and launch only after A4 review",
-      "stage": "blocked"
+      "stage": "closed_positive"
     },
     {
       "id": "MG4-BREADTH",
@@ -158,7 +158,7 @@
         "MG4-00"
       ],
       "title": "Breadth g3–g6 all 204 branch histories",
-      "stage": "blocked"
+      "stage": "in_progress"
     },
     {
       "id": "MG4-EXT",
@@ -244,7 +244,7 @@
     }
   },
   "session_status": "checkpointed",
-  "next_direction": "Finish all 60 pending A4 diagnostics, review the complete two-size gate, then run the separately frozen local selector with no supplied fraction.",
+  "next_direction": "MG4: frozen local tag-copy and symmetric innovation, full cheap breadth and g7 extension before conditional full depth.",
   "continuation": {
     "previous_A4_checkpoint": {
       "completed": 84,
@@ -267,7 +267,7 @@
         "T",
         "D"
       ],
-      "stage": "prepared"
+      "stage": "breadth_in_progress"
     },
     "A4_checkpoint": {
       "completed": 123,
@@ -286,6 +286,23 @@
       "status": "checkpointed",
       "source_commit": "285e94940a8e7b4acc26a1a4dcd9c2765df797d7",
       "source_merge": "1b77e507480f202fa4a28dd60afdd44b32578c76"
+    },
+    "A4_final": {
+      "completed": 144,
+      "original_60_completed": 60,
+      "pending": 0,
+      "gate_counts": {
+        "lineage": {
+          "pass": 6
+        },
+        "shuffle": {
+          "pass": 6
+        }
+      },
+      "source_commit": "9ff4d7cd6b528bb14bfa2e7f25f18c02862b35b0",
+      "source_merge": "af0a32cbfa11ad2952ebd17465310ae6ae41f58e",
+      "g7_after10_rank16_PR_benefit": 0.04728239598840952,
+      "g7_after10_rank16_trap_share_benefit": 0.11746715046406796
     }
   }
 }
