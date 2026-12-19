@@ -158,7 +158,7 @@
         "MG4-00"
       ],
       "title": "Breadth g3–g6 all 204 branch histories",
-      "stage": "in_progress"
+      "stage": "closed_positive"
     },
     {
       "id": "MG4-EXT",
@@ -166,7 +166,7 @@
         "MG4-BREADTH"
       ],
       "title": "Unconditional g7 extension and root-class review",
-      "stage": "blocked"
+      "stage": "closed_positive"
     },
     {
       "id": "MG4-DEPTH",
@@ -174,7 +174,7 @@
         "MG4-EXT"
       ],
       "title": "Conditional full spectral/projector validation",
-      "stage": "blocked"
+      "stage": "in_progress"
     }
   ],
   "gates": {
@@ -244,7 +244,7 @@
     }
   },
   "session_status": "checkpointed",
-  "next_direction": "MG4: frozen local tag-copy and symmetric innovation, full cheap breadth and g7 extension before conditional full depth.",
+  "next_direction": "Finish focused MG4 full-depth validation for the unique pair meeting both cheap common-composition and matched F64 screens, preserve all other eligible depth tasks.",
   "continuation": {
     "previous_A4_checkpoint": {
       "completed": 84,
@@ -267,7 +267,32 @@
         "T",
         "D"
       ],
-      "stage": "breadth_in_progress"
+      "stage": "focused_depth_in_progress",
+      "cheap_stage": {
+        "histories": 204,
+        "rows": 2040,
+        "bridge_audits": 816,
+        "local_gate_passes": 190,
+        "local_histories": 192,
+        "common_and_ordering_pair": [
+          0.5,
+          0.25
+        ],
+        "active_D_root_means": [
+          0.4943207256896815,
+          0.5127939957704618
+        ],
+        "F64_benefit": [
+          0.12739227506139764,
+          0.13102031703505246
+        ],
+        "source_commit": "0e597aaafa02b561f5b089a44cd11fc94134200a",
+        "source_merge": "d0154099263259441c3e21e063a5b762d4161e6d"
+      },
+      "depth_scope": {
+        "focused": 324,
+        "full_plan": 1984
+      }
     },
     "A4_checkpoint": {
       "completed": 123,

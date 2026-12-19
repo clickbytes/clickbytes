@@ -112,3 +112,22 @@ flowchart TD
 ```
 
 [Final immutable source review](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/9ff4d7cd6b528bb14bfa2e7f25f18c02862b35b0/docs/material-time/mg-rel-03/CONTINUATION-READOUT.md) · [Frozen MG4 protocol](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/285e94940a8e7b4acc26a1a4dcd9c2765df797d7/docs/material-time/mg-rel-04/PROTOCOL.md).
+
+### MG4 cheap-stage result
+
+All 204 branch histories, 2,040 cheap observations, and 816 bridge audits complete and independently verified. All four parameter pairs and all control branches qualify for full-stage consideration; 190/192 local histories pass. Only q=.50, ε=.25 jointly passes root equivalence and +.10 matched F64 benefit in both root classes. The faster innovation pair passes root equivalence but misses F64; the two strong-memory pairs retain root dependence.
+
+```mermaid
+flowchart TD
+  A["2040/2040 cheap, 816 audits verified"] --> B["All four pairs cheap-qualified"]
+  B --> C["q=.75, both epsilon: root dependence"]
+  B --> D["q=.25, epsilon=.50: root equivalence, F64 <.10"]
+  B --> E["q=.50, epsilon=.25: root equivalence and F64 >.10"]
+  E --> F["324-cell focused full G1 scope"]
+  C --> G["Retained full plan of 1984 cells"]
+  D --> G
+  F --> G
+  F --> H["Review full geometry and low-mode differences"]
+```
+
+[Immutable cheap-stage source](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/0e597aaafa02b561f5b089a44cd11fc94134200a/docs/material-time/mg-rel-04/READOUT.md).
