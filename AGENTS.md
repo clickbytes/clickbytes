@@ -14,6 +14,10 @@ Where a findings exporter exists, run its documented validation and check that t
 
 For a project with no established record location, use a root FINDINGS.md with dated entries and evidence links. When maintaining instructions in an independently cloned repository, include this recording requirement in its own AGENTS.md and make CLAUDE.md reference it so the requirement is available outside this Labs checkout.
 
+## Merge completed authorized work
+
+The author requests that completed, authorized work be committed, pushed, and merged into each repository’s designated integration branch as part of the task. Use its native review and validation procedure and verify the resulting merge remotely. Preserve explicitly pending work and report actual blockers. An open version iteration is merged into its designated version branch according to that repository’s release workflow.
+
 ## Frozen projects
 
 GERG is frozen by explicit user instruction. Exclude GERG from modification tasks until the user explicitly reopens it. This includes its files, agent instructions, commits, branches and submodule pin. Apply this exclusion before batch operations.
