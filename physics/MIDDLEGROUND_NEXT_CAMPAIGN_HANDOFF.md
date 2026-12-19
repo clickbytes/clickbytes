@@ -30,3 +30,19 @@ All six source and recipient branches were pushed and their remote heads compare
 | FRACTALS | [cc264cf](https://github.com/clickbytes/FRACTALS/commit/cc264cf2504b5ec2dc55ba45b0fa93ab3f79a247) | graph validator 57 nodes, 65 edges, depth<=6 |
 
 The coordinator records this handoff in its own documentation branch. The first HTTP push using the existing ppotepa login was denied; the authorized existing clickbytes login completed publication. No default branch, native hypothesis, release version, or submodule pin was changed.
+
+## Merge-stage verification and CI availability
+
+The author requested merging completed work. Seven pull requests were opened.
+
+| Repository | Pull request | Integration target |
+|---|---|---|
+| SPECIAL-THEORY-OF-OBJECTIVITY | [#38](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/38) | main |
+| objectivity | [#18](https://github.com/clickbytes/objectivity/pull/18) | main |
+| time-matters | [#57](https://github.com/clickbytes/time-matters/pull/57) | main |
+| PRISM | [#9](https://github.com/clickbytes/PRISM/pull/9) | main |
+| SEED-G | [#11](https://github.com/clickbytes/SEED-G/pull/11) | version/0.1 |
+| FRACTALS | [#7](https://github.com/clickbytes/FRACTALS/pull/7) | main |
+| clickbytes | [#62](https://github.com/clickbytes/clickbytes/pull/62) | main |
+
+GitHub Actions check annotations for STO, Time Matters, SEED-G and clickbytes state that jobs were not started because the account is locked due to a billing issue. Thus those remote checks provide no test-execution evidence. Local tests and structural checks provide the recorded verification. Additional local PRISM workflow tests passed (16 tests and the release/initialization and malformed-source controls). SEED-G framework tests passed (44 tests and release self-test), and the independent JSON Schema fixture check accepted both fixtures. Local clickbytes compilation/status/findings/contract/export/claim/source/snapshot test suites and public dependency replay passed after installing the specified schema dependency in an isolated directory. The open SEED-G version receives the documentation without closing or releasing the iteration.
