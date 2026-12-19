@@ -116,13 +116,75 @@
       ],
       "title": "Focused g6/g7 lineage and shuffle spectral depth",
       "stage": "in_progress"
+    },
+    {
+      "id": "MG3-A4-NUM",
+      "depends_on": [
+        "MG3-A1",
+        "MG3-A2"
+      ],
+      "title": "Exact-prefix solver validation",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG3-A4-CONT",
+      "depends_on": [
+        "MG3-A4",
+        "MG3-A4-NUM"
+      ],
+      "title": "Complete remaining 60 g7 diagnostics and audit",
+      "stage": "in_progress"
+    },
+    {
+      "id": "MG4-DRAFT",
+      "depends_on": [
+        "MG3-A3"
+      ],
+      "title": "Local neighbor-copy mechanism derivation and controls",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG4-00",
+      "depends_on": [
+        "MG3-A4-CONT",
+        "MG4-DRAFT"
+      ],
+      "title": "Freeze successor protocol and launch only after A4 review",
+      "stage": "blocked"
+    },
+    {
+      "id": "MG4-BREADTH",
+      "depends_on": [
+        "MG4-00"
+      ],
+      "title": "Breadth g3–g6 all 204 branch histories",
+      "stage": "blocked"
+    },
+    {
+      "id": "MG4-EXT",
+      "depends_on": [
+        "MG4-BREADTH"
+      ],
+      "title": "Unconditional g7 extension and root-class review",
+      "stage": "blocked"
+    },
+    {
+      "id": "MG4-DEPTH",
+      "depends_on": [
+        "MG4-EXT"
+      ],
+      "title": "Conditional full spectral/projector validation",
+      "stage": "blocked"
     }
   ],
   "gates": {
     "MG3-03": "p with >=4/6 cheap-qualified histories; work may remain unverified",
     "MG3-04": "two adjacent interior primary p pass the full G1 criterion",
     "MG3-05": "confirmed interior region and matching proposed lineage-grid value",
-    "MG3-06": "review positive, negative, blocked and pending outcomes"
+    "MG3-06": "review positive, negative, blocked and pending outcomes",
+    "MG3-A4-CONT": "144/144 recorded outcomes, review branch-specific four-of-six joint gate with unavailable states retained",
+    "MG4-00": "A4 completion and review, no scientific successor run before this gate",
+    "MG4-DEPTH": "At least 4/6 cheap passes in both root classes, depth independently budgeted"
   },
   "source_protocol": "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-rel-03/PROTOCOL.md",
   "adaptation": {
@@ -182,5 +244,48 @@
     }
   },
   "session_status": "checkpointed",
-  "next_direction": "Finish g7 modes/spectra under unchanged A4, then preregister endogenous local selector if joint gate established."
+  "next_direction": "Finish all 60 pending A4 diagnostics, review the complete two-size gate, then run the separately frozen local selector with no supplied fraction.",
+  "continuation": {
+    "previous_A4_checkpoint": {
+      "completed": 84,
+      "expected": 144,
+      "missing_spectra": 35,
+      "missing_modes": 25
+    },
+    "exact_prefix": {
+      "accepted": true,
+      "archived_controls": 4,
+      "g7_lineage_seconds": 170.958,
+      "original_seconds": 263.517,
+      "fused_C": "rejected on frozen full-grid tolerance"
+    },
+    "successor": {
+      "protocol": "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-rel-04/PROTOCOL.md",
+      "planned_cheap_rows": 2040,
+      "histories": 204,
+      "root_classes": [
+        "T",
+        "D"
+      ],
+      "stage": "prepared"
+    },
+    "A4_checkpoint": {
+      "completed": 123,
+      "pending": 21,
+      "original_60_completed": 39,
+      "gate_counts": {
+        "lineage": {
+          "pass": 4,
+          "unavailable": 2
+        },
+        "shuffle": {
+          "pass": 4,
+          "unavailable": 2
+        }
+      },
+      "status": "checkpointed",
+      "source_commit": "285e94940a8e7b4acc26a1a4dcd9c2765df797d7",
+      "source_merge": "1b77e507480f202fa4a28dd60afdd44b32578c76"
+    }
+  }
 }

@@ -71,3 +71,24 @@ All A1/A2/A3 statistics are computed finite-model observations. The half-graph t
 ## Session checkpoint
 
 Primary depth 40/40, A1 420/420, A2 216/216, A3 480/480. A4 completes 84/144 separate diagnostic tasks: all 72 g6 tasks and history 101's 12 g7 tasks. Three tasks interrupted at the scheduling boundary, 57 pending. Both branches pass the new full two-size screen for the one complete history, with five unavailable histories per branch. G6 six-history rank-16 participation benefit +.066423 and low-mode trap-share reduction +.102789 after perturbation. Preserve the 60 unfinished g7 tasks. Full larger-window gate remains open. See [source readout](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/main/docs/material-time/mg-rel-03/READOUT.md).
+
+## Continuation requested by the author
+
+The next execution priority is all 60 remaining g7 A4 tasks, then a separate endogenous local-memory rule without a prescribed D/T proportion. Keep the existing spectral gate frozen. Equivalent numerical acceleration may be considered only after independent verification. The local rule design can be prepared in parallel, and new scientific runs begin only after the pending A4 coverage is reviewed.
+
+```mermaid
+flowchart TD
+  A["A4 checkpoint 84/144"] --> B["Complete 35 spectra and 25 projector tasks"]
+  B --> C{"Reviewed full g6/g7 gate ≥4/6?"}
+  C -- "Pass" --> D["Record scoped geometry candidate"]
+  C -- "Fail or unavailable" --> E["Record evidence and limits"]
+  F["Independent numerical equivalence check"] --> B
+  G["Draft endogenous local selection rule"] --> H["Freeze new rule and controls"]
+  D --> H
+  E --> H
+  H --> I["Run new mechanism only after A4 reviewed"]
+```
+
+### 30-minute continuation checkpoint
+
+123/144 A4 tasks complete, 39/60 newly measured, 21 g7 diagnostics pending. Both branches reach four fully passing histories of six, with two pending histories apiece. All 73 recorded spectra and 100 projector ranks pass the independent stored-diagnostic audit. The exact-prefix optimization passes four complete comparisons, with all recorded arrays identical, and the fused C candidate was rejected on the prespecified numerical tolerance. The successor protocol specifies 204 branch histories and 2,040 cheap rows, both root tags, balanced/identity/matched shuffle controls, and a conditional full G1 stage. No successor runs begin before A4 completion review.
