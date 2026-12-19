@@ -92,3 +92,23 @@ flowchart TD
 ### 30-minute continuation checkpoint
 
 123/144 A4 tasks complete, 39/60 newly measured, 21 g7 diagnostics pending. Both branches reach four fully passing histories of six, with two pending histories apiece. All 73 recorded spectra and 100 projector ranks pass the independent stored-diagnostic audit. The exact-prefix optimization passes four complete comparisons, with all recorded arrays identical, and the fused C candidate was rejected on the prespecified numerical tolerance. The successor protocol specifies 204 branch histories and 2,040 cheap rows, both root tags, balanced/identity/matched shuffle controls, and a conditional full G1 stage. No successor runs begin before A4 completion review.
+
+### Complete A4 review
+
+All 144/144 tasks are complete, including the original 60 unfinished g7 tasks. Both branches pass the full G1 gate, 6/6 each. Independent audit checks all 84 spectra and 120 complete projector ranks. G7 rank-16 trap-share reduction after perturbation is +.117467 [.109262,.126024] and PR benefit +.047282 [.011840,.080554]. The full mixed geometry criterion and +.10 matched F64 benefit hold at the supplied p=.75, with the half-graph uncertainty and broader interior region unresolved.
+
+```mermaid
+flowchart TD
+  A["A4 complete 144/144"] --> B["Lineage 6/6 and shuffle 6/6 G1"]
+  B --> C["Matched F64 +.1195, low-mode trap share +.1175"]
+  C --> D["MG4: local copy and symmetric innovation"]
+  D --> E["204 branch histories, both roots, four pairs"]
+  E --> F["1,632 g3–g6 rows"]
+  F --> G["408 g7 rows, all histories"]
+  G --> H{"Cheap gate ≥4/6 in both root classes?"}
+  H -- "Eligible" --> I["Separately budgeted full G1"]
+  H -- "Ineligible" --> J["Record limiting geometry and composition"]
+  I --> K["Review common composition and matched ordering"]
+```
+
+[Final immutable source review](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/9ff4d7cd6b528bb14bfa2e7f25f18c02862b35b0/docs/material-time/mg-rel-03/CONTINUATION-READOUT.md) · [Frozen MG4 protocol](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/285e94940a8e7b4acc26a1a4dcd9c2765df797d7/docs/material-time/mg-rel-04/PROTOCOL.md).
