@@ -18,3 +18,11 @@ Next action: keep unresolved cells explicit and assess a separately frozen mixed
 ## 2026-12-19 — selected next research direction
 
 **MG3-L01 — OPEN.** Prioritize the finite geometry-stability screen over a grid of mixed D/T asynchronous substitutions, followed conditionally by a local lineage-correlation test at fixed gadget composition. This tests the structural input behind the G1 positive result and connects to the negative G2 result. [Proposed source direction](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/main/docs/material-time/mg-mixed-geometry-direction.md). No new experiment has been executed. The existing MG-REL-02 pending diagnostics and gated stages retain their status.
+
+## 2026-12-19 — MG-REL-03, first iteration
+
+- **MG3-L02 — COMPUTED / CONDITIONAL.** Pure D repeats the full G1 screen 5/6. The original interior mixture grid is often missing the required g5 volume windows; a separate larger-window experiment records all 420 cheap rows through 223,950 vertices. At p=.75/.90/.95 the new cheap g6/g7 qualification passes 6/6; this is not full G1.
+- **MG3-L03 — COMPUTED / CONDITIONAL.** Local lineage memory at nominal p=.75 and q=.75 gives matched after-perturbation F64 benefit .122698 initially and .119527 in six fresh g7 histories, all six above .10 in the latter. Favorable multi-scale trap effects persist to 5% of the graph; half-graph uncertainty includes zero.
+- **MG3-L04 — COMPUTED / DERIVED.** The 480-cell fresh q grid gives near-zero control effect at q=0 and favorable mean .104931 at q=.75 after 10% change. Exact conditional active-tag drift has been derived and checked by rational enumeration. All 72 g6 tasks and 12 g7 tasks complete. Six-history paired rank-16 PR benefit +.066423 and low-mode trap-share benefit +.102789 after perturbation. One g7 history passes both branches, five remain unavailable. 60 tasks pending/unverified.
+
+[Iteration flow and adaptive branches](physics/MIDDLEGROUND_MG3_FLOW.md) · [machine-readable graph](physics/MIDDLEGROUND_MG3_FLOW.json) · [source results and resume](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/main/docs/material-time/mg-rel-03/READOUT.md). Preserve the frozen original and addendum protocols, finite-size boundaries, measured uncertainty, negative or unavailable cells, and the explicit next hypothesis about endogenous selection.
