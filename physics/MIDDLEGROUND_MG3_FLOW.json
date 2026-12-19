@@ -297,6 +297,23 @@
           "pending": 231,
           "source_commit": "d6b9b1c1a8bbdaffdd47f093e0dd5b094cec087a",
           "source_merge": "3c79c93221ecc4e2ff685225752f144e5aee5363"
+        },
+        "checkpoint_2": {
+          "computed": 192,
+          "pending": 132,
+          "candidate_gate": {
+            "T": {
+              "pass": 6
+            },
+            "D": {
+              "pass": 4,
+              "unavailable": 2
+            }
+          },
+          "interior_geometry_criteria_met": true,
+          "common_composition_criteria_met": true,
+          "source_commit": "c2b598dbe73058505d580104d6522a9d899186b2",
+          "source_merge": "7029b2b11890ee59815e5e5310c11e670f4f74a0"
         }
       }
     },

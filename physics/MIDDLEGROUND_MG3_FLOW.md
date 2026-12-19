@@ -133,3 +133,5 @@ flowchart TD
 [Immutable cheap-stage source](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/0e597aaafa02b561f5b089a44cd11fc94134200a/docs/material-time/mg-rel-04/READOUT.md).
 
 Focused depth checkpoint: 93/324 computed, 231 focused tasks remain. All 54 completed spectra and 78 projector ranks independently verified; pure D control repeats full G1 6/6. Local candidate/shuffle root-class screen remains unavailable pending complete histories. [Immutable focused checkpoint](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/d6b9b1c1a8bbdaffdd47f093e0dd5b094cec087a/docs/material-time/mg-rel-04/DEPTH-FOCUS.md).
+
+Second focused checkpoint (192/324): candidate T-root 6/6 full G1 and D-root 4/6, two pending. Both predeclared mixed interior and common-composition tests reach their thresholds under the frozen rule. Matched-shuffle full G1 remains pending. [Source checkpoint and structural mechanism review](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/c2b598dbe73058505d580104d6522a9d899186b2/docs/material-time/mg-rel-04/DEPTH-FOCUS.md).
