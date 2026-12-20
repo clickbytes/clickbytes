@@ -1,0 +1,305 @@
+{
+  "schema": "mgrel-research-decisions/1",
+  "date": "2026-12-20",
+  "type": "planning_only",
+  "source_revision": "aa0be4ccf9a2e67019d4bded891362b905517b30",
+  "source_root": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/aa0be4ccf9a2e67019d4bded891362b905517b30/docs/material-time/mg-rel-05/",
+  "history_window": "window-evidence/history-1797798434918000476.json",
+  "pilot_window": "window-evidence/pilot-1797798998803157709.json",
+  "coordinator": "Q",
+  "initial_assignments": {
+    "A": "G",
+    "B": "M",
+    "C": "N"
+  },
+  "suggested_order": {
+    "A": [
+      "G",
+      "T",
+      "U"
+    ],
+    "B": [
+      "M",
+      "R",
+      "P"
+    ],
+    "C": [
+      "N",
+      "D",
+      "S"
+    ],
+    "Q": [
+      "X"
+    ]
+  },
+  "constraints": [
+    "One active assignment per agent. Q may prioritize a newly cleared gate over the advisory order.",
+    "Individual preparation is allowed on public inputs and synthetic controls. Every real experiment requires its own signed-off gate and fresh allocation.",
+    "A review of another lane is scheduled after the author's output and never changes author files.",
+    "A failed measurement blocks its descendants only. An audited negative conclusion is reportable."
+  ],
+  "dependencies": {
+    "receipt_checks": [],
+    "public_preparation": [
+      "receipt_checks"
+    ],
+    "separate_design_review": [
+      "public_preparation"
+    ],
+    "exploratory_release": [
+      "separate_design_review"
+    ],
+    "pilot_coverage": [
+      "receipt_checks"
+    ],
+    "power_and_E4_freeze": [
+      "pilot_coverage"
+    ],
+    "measurement_validation": [
+      "public_preparation"
+    ],
+    "family51": [
+      "power_and_E4_freeze",
+      "measurement_validation",
+      "separate_design_review"
+    ],
+    "family52": [
+      "family51",
+      "blind_prediction_freeze"
+    ],
+    "blind_prediction_freeze": [
+      "family51"
+    ],
+    "final_scoring": [
+      "family52"
+    ]
+  },
+  "decisions": {
+    "U0": [
+      "historical reconstruction"
+    ],
+    "U1": [
+      "H1",
+      "H2",
+      "G1"
+    ],
+    "U2": [
+      "H4",
+      "blind geometry transfer"
+    ],
+    "U3": [
+      "U2",
+      "H7"
+    ],
+    "U4": [
+      "U3",
+      "H5",
+      "common critical scaling transfer"
+    ],
+    "standalone": [
+      "H3",
+      "H6"
+    ]
+  },
+  "threads": [
+    {
+      "id": "G",
+      "owner": "A",
+      "reviewer": "B",
+      "question": "Why do some long links slow the graph?",
+      "input": "Published A4r2 and cut8pilot, development only",
+      "prepare": "Reconstruct the switches. Score several low-conductance cuts derived from the untreated graph. Separate edit selection from prefix prediction.",
+      "gate": "A separately reviewed matched pilot, new streams, powered fixed sample and readout. Independent gap checks.",
+      "measure": "Paired difference in squared log-ratio loss on new histories. Audit F below S cases and false alarms separately.",
+      "supported": "Advance a replicated predictive gain to a controlled intervention.",
+      "contradicted": "Keep the simpler predictor when it dominates. Retain all missed reversals.",
+      "inconclusive": "If support, precision or rare-event counts fail, report the covered strata and redesign prospectively.",
+      "output": "geometry/forecasts.csv",
+      "sources": [
+        "deduction/size-transfer/README.md",
+        "runs/NEXT-96/hour1/A/A4r2/RESULTS.md",
+        "runs/NEXT-96/hour1/A/cut8pilot/RESULTS.md",
+        "runs/NEXT-96/hour1/Q/cheeger/README.md",
+        "runs/NEXT-96/hour1/A/A4r2/PROTOCOL.md"
+      ]
+    },
+    {
+      "id": "M",
+      "owner": "B",
+      "reviewer": "Q",
+      "question": "Which structural memory survives growth?",
+      "input": "Conditional g9 archive, proof and complexity table",
+      "prepare": "Audit the sampler on tiny exact cases. Write separate forecasts for new g3 starts and for the fixed 32 starts.",
+      "gate": "A new precision and dependence design. Specify joint sampling for any paired time or root claims.",
+      "measure": "Simultaneous errors of signed bridge fraction and separating-bridge count, split by root and conditioning set.",
+      "supported": "Test transfer beyond the original starts and then active growth with a new derivation.",
+      "contradicted": "Trace discrepancies through allocation, coupling, or violated birth assumptions.",
+      "inconclusive": "Keep analytic forecasts and mark insufficient precision or missing joint sampler.",
+      "output": "memory/moments.json",
+      "sources": [
+        "runs/NEXT-96/hour1/B/canonical/README.md",
+        "runs/NEXT-96/hour1/B/complexity/README.md",
+        "runs/NEXT-96/hour1/B/variance/README.md",
+        "deduction/README.md"
+      ]
+    },
+    {
+      "id": "N",
+      "owner": "C",
+      "reviewer": "A",
+      "question": "Which computed observables are trustworthy?",
+      "input": "B0, near-pole failure fixtures and known spectra",
+      "prepare": "Reproduce missed zero modes and near-pole errors. Stress-test return masks, residuals, source selection and event energy.",
+      "gate": "Independent operator construction and gap-index reference, reviewed corrections and resource parity for each domain.",
+      "measure": "Full observable-by-fixture matrix with numeric discrepancy, failure, time and memory.",
+      "supported": "Recommend a versioned method only for passed domains.",
+      "contradicted": "Quarantine the affected metric and retain the failing case.",
+      "inconclusive": "Keep g8 or any unsupported graph class on hold. Publish reliable metrics separately.",
+      "output": "numerics/admissibility.csv",
+      "sources": [
+        "e5-trace-scratch-d839/REVIEW.md",
+        "OPERATIONAL-ADDENDUM-07.md",
+        "runs/NEXT-96/hour1/C/reduction-audit/README.md",
+        "runs/NEXT-96/hour1/C/capacity-g8/README.md",
+        "runs/NEXT-96/hour1/Q/ancestral-transport/README.md"
+      ]
+    },
+    {
+      "id": "R",
+      "owner": "B",
+      "reviewer": "A",
+      "question": "Does order reduce trapping at fixed composition?",
+      "input": "E1 pilot, eight paired histories",
+      "prepare": "Reconcile 80 growth and 752 depth tasks. Review G1 counted successes and both root contrasts.",
+      "gate": "Complete E1 pilot, power and analysis freeze, authorized family 51 then separate 52.",
+      "measure": "Joint H1 composition, H2 F64 improvement and eight G1 success bounds.",
+      "supported": "Record U1 in the tested range after both releases agree.",
+      "contradicted": "Keep H1 and H2 separate and document the failing arm and endpoint.",
+      "inconclusive": "Flag unresolved, insufficient power or missing coverage by arm.",
+      "output": "replication/arms.csv",
+      "sources": [
+        "E1-GROWTH-READOUT.md",
+        "E1-G1-STATUS-INDEPENDENT-REVIEW.md",
+        "E1-PRIMARY-POWER-PLAN.md",
+        "PROTOCOL.md"
+      ]
+    },
+    {
+      "id": "T",
+      "owner": "A",
+      "reviewer": "B",
+      "question": "Does neighbor copying add an effect?",
+      "input": "E2 and E3 source audit",
+      "prepare": "Validate drift decomposition and distinguish low interface mass from cancellation. Compare rank and quantile couplings.",
+      "gate": "Powered E2/E3 paired continuations in the authorized pools with age, composition and symmetry controls.",
+      "measure": "Registered sign reversal, integrated interfaces and active-share difference at 0.01 resolution.",
+      "supported": "Isolate the incremental topology term using active and passive controls.",
+      "contradicted": "Prefer the simpler explanation within the resolved margin or record a reversed sign.",
+      "inconclusive": "Leave evolving feedback unresolved when intervals overlap decision boundaries.",
+      "output": "topology/drift.csv",
+      "sources": [
+        "e2-e3-readout/COMPLETE-PILOT-656-REVIEW.md",
+        "deduction/feedback/README.md",
+        "deduction/README.md"
+      ]
+    },
+    {
+      "id": "P",
+      "owner": "B",
+      "reviewer": "C",
+      "question": "Transition, crossover or memory decay?",
+      "input": "E4 complete-grid metadata and synthetic fixtures",
+      "prepare": "Check coverage, ranking code, coincident crossings, degenerate cells and ancestral null.",
+      "gate": "All required grid arms verified before ranking. Freeze two edges, controls and sizes. Authorize new pools and large-size outputs.",
+      "measure": "Held-size prediction errors for transition, crossover, memory and analytic decay, with Binder and correlation diagnostics.",
+      "supported": "Retain a candidate transition for independent transfer.",
+      "contradicted": "Report the winning simpler model and failure of the tested transition.",
+      "inconclusive": "Report drifting or censored peaks and ambiguous crossings.",
+      "output": "phase/edges-and-models.csv",
+      "sources": [
+        "E4-R01-FREEZE.md",
+        "E4-PHASE-DIAGNOSTICS-ADDENDUM.md",
+        "models.json"
+      ]
+    },
+    {
+      "id": "U",
+      "owner": "A",
+      "reviewer": "C",
+      "question": "Do different microscopic rules share a geometry?",
+      "input": "Training A/B and known-geometry fixtures",
+      "prepare": "Audit the pre-saturation windows and finite-size bias independently on known controls.",
+      "gate": "Calibrated H4 estimators, complete training cells, verified larger-size measurements and blind grammar C release.",
+      "measure": "All required dH, ds, dw and normalized curve intervals across schedules and starts.",
+      "supported": "Record U2 only on complete successful transfer.",
+      "contradicted": "Retain the first robust out-of-margin contrast against the full class, with an independent estimator.",
+      "inconclusive": "Flag missing common domain, biased estimator or boundary overlap by cell.",
+      "output": "universality/matrix.csv",
+      "sources": [
+        "PROTOCOL.md",
+        "E5-STOCHASTIC-RESOLUTION.md",
+        "E5-TRACE-FAMILY50-METADATA-PROJECTION.md",
+        "E5-FSS-MARGIN-CALIBRATION-REVIEW.md",
+        "deduction/README.md"
+      ]
+    },
+    {
+      "id": "D",
+      "owner": "C",
+      "reviewer": "B",
+      "question": "Do different probes share the same dynamics?",
+      "input": "ARC-C3 and A4r2 return studies, distinct samples",
+      "prepare": "Reproduce local versus slow behavior and design source-distance strata with independent random sampling.",
+      "gate": "Verified propagation numerics and sources. Separate event release for growing graphs and independent grammar transfer for H7.",
+      "measure": "Held-out front slopes and curves, arrival intervals, energy or mass quantiles and tail sensitivity.",
+      "supported": "Evaluate H7 for the stated probes. U3 additionally requires U2.",
+      "contradicted": "Localize failure by process, source, growth rule and duration.",
+      "inconclusive": "Withhold poorly resolved fronts, unstable numerics or absent event replay.",
+      "output": "dynamics/fronts.csv",
+      "sources": [
+        "runs/NEXT-96/hour1/C/modes/README.md",
+        "runs/NEXT-96/hour1/Q/replication-clock/README.md",
+        "E7-SYNTHETIC-DIAGNOSTIC-ADDENDUM.md",
+        "E7-EVENT-GROWTH-SYNTHETIC-REVIEW.md"
+      ]
+    },
+    {
+      "id": "S",
+      "owner": "C",
+      "reviewer": "A",
+      "question": "Is there a characteristic graph scale?",
+      "input": "E6 synthetic boundary cases and two grouping rules",
+      "prepare": "Test censoring, repeated history keys, zero denominators and missing ancestry.",
+      "gate": "Verified measurements for the chosen scale, two grouping checks and an independent observable. Verify all relaxation gaps separately.",
+      "measure": "Out-of-sample comparison of constant, diameter-linked and unresolved scale, with 10% relative margin.",
+      "supported": "Predict another observable from the frozen scale before dimensional calibration.",
+      "contradicted": "Classify size dependence or sensitivity to the measurement window.",
+      "inconclusive": "Record censored ranges and missing independent measurements.",
+      "output": "scale/transfer.csv",
+      "sources": [
+        "E6-SCALE-CANDIDATE-INDEPENDENT-REVIEW.md",
+        "e5-trace-scratch-d839/REVIEW.md",
+        "PROTOCOL.md"
+      ]
+    },
+    {
+      "id": "X",
+      "owner": "Q",
+      "reviewer": "B",
+      "question": "What could link the graph to physical data?",
+      "input": "Existing cross-project intake and native open questions",
+      "prepare": "Specify a measured quantity, units, nuisance controls, a null prediction and a possible falsifier.",
+      "gate": "Independent dimensional anchor plus unseen second observable, native scope and protocol. A quantum graph study needs a separate operator and release.",
+      "measure": "Predeclared independent residual against the simpler calibrated control.",
+      "supported": "Seek native replication of a successful forecast.",
+      "contradicted": "Bound or reject the tested mapping under its assumptions.",
+      "inconclusive": "Keep dimensionless results and state which measurement is absent.",
+      "output": "transfer/measurement-design.md",
+      "sources": [
+        "flow-next/README.md",
+        "runs/NEXT-96/hour1/FINAL.md",
+        "hypotheses.csv"
+      ]
+    }
+  ]
+}
