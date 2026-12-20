@@ -39,5 +39,5 @@ universality claim. Keep methods and negative results in the owning project,
 routing here and a pointer in the workspace register.
 
 From the [source manifest directory](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/896953ef08228dce845e3eff25bd09767f60a553/docs/material-time/mg-rel-05/deduction/next-decision-Q-e1/SHA256SUMS)
-run  on the pinned merge. Verify this note with
- in physics.
+run `bash replay.sh --power` on the pinned merge. Verify this note with
+`sha256sum -c MIDDLEGROUND_NEXT96_E1_DECISION.sha256` in physics.
