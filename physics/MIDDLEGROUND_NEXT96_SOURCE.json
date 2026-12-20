@@ -1,0 +1,76 @@
+{
+  "schema": "mgrel-next96-source-intake/1",
+  "source_repository": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
+  "source_commit": "b2cf8aead20ab0be6336b4ef6f2e6670b248f11f",
+  "manifest_path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/FINAL.sha256",
+  "manifest_sha256": "e65eafe35f4fc985b535f50a201f0cf03faa171bde9c45cc4bd2884f55f51808",
+  "manifest_entries": 709,
+  "cited_artifacts": [
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/A/A4r2/RESULTS.md",
+      "sha256": "f59cdb15a1eb547b01abf08807aeb88d235775772e4b7f9c700633e08659d54d"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/A/cut8pilot/RESULTS.md",
+      "sha256": "c7cfb9c9f9ddcf157dc4c2fd03246fbb40c7e3986928f3d036d58bdbc9fe990f"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/B/canonical/PROOF.md",
+      "sha256": "128da6a196dd9a3a9ae9ab16e6aad5d2a449aaa160ad5c0469b733df86353cf5"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/B/canonical/README.md",
+      "sha256": "cef250bca3aebc8dfb44cd38053c0d65992215ed261713d000d381d39f0c839a"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/B/complexity/README.md",
+      "sha256": "5a281e0abd0f8e295a5d37ab0ede6c84646c5a6aa882c8e2080b773c527bebb8"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/B/g8/README.md",
+      "sha256": "0e2eee07fbec9efc0b10425c7bf6081fab6bd28517a3379380c1b638c31d9fd7"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/C/capacity-g8/README.md",
+      "sha256": "1818f0a2d6206a2fbcf678d9f6b392063d0425d1abc4088e04324381c97b3fe5"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/C/modes/README.md",
+      "sha256": "85ef7cefa74bac4a3230773e5fed6df1ed1bc00395ad7974db2b2adfa2c71789"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/C/reduction-audit/README.md",
+      "sha256": "918e006f19fac9962929a3536803971b331290eb39edd7f05d35120b968c7804"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/C/replication-clock-audit/README.md",
+      "sha256": "b8c2176f47fccadcaca79ddd3e98c223e1c6ac6176b9d1e16f048771f7896648"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/FINAL.md",
+      "sha256": "3ae61f0ee2489e480b32f7a339ef41e15e11ebb46e539e6fbf467bd85aac201e"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/Q/ancestral-transport/README.md",
+      "sha256": "bb802c2ee44bafa1c866894e56b5192798525b5a146fca8c9fd4a9cace56af89"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/Q/replication-clock/README.md",
+      "sha256": "232da31660f98cb0dae0b1c16847a70be23b8672edb3ce618ed5b82791d42cb9"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/Q/replication-sensitivity/README.md",
+      "sha256": "cbb765d86337277b7998228965d0cfad4f2ba417468bbfa9757eb8b1d8798eaa"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/QUEUE.md",
+      "sha256": "a8ef66e22947b10466f62d89cc51d4255291c1cbea48fc53c9bdfc9d2d5c3e0a"
+    },
+    {
+      "path": "docs/material-time/mg-rel-05/runs/NEXT-96/hour1/VALIDATION.md",
+      "sha256": "342637e0a6c7e1ee35f08ccadbe6606d7536b8c0fcba33531ea925e1124a1fa9"
+    }
+  ],
+  "status": "external_source_intake",
+  "native_replication": false
+}
