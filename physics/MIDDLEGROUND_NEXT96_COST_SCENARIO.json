@@ -1,0 +1,79 @@
+{
+  "source_commit": "5b94ff25339bb34ebaf9a9264c2ab7e4d09f1fcc",
+  "input_sha256": {
+    "tasks.jsonl": "aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed",
+    "tasks-addendum.jsonl": "3f93ab3e5e3e0b4e9bbfa3883fbd05b6fe93b0b9f3d5077cd2755bb45f3324cd",
+    "deduction/next-decision-N-correction/benchmark.json": "296840f8d0fd79db090011576a1e7eee131265c56f6abb3b6e235b6ad2c43b98",
+    "deduction/next-decision-N-supplement/benchmark-large.json": "6ae53db7840d337913f5a4591e80a517c9a877fc7d9fc1a0a725f367af9d65c9"
+  },
+  "assumption": "one representative fixture median per task at that size, serial propagation plus summaries only",
+  "scenarios": [
+    {
+      "g": 3,
+      "probe_ids": 1536,
+      "scope": "synthetic",
+      "benchmark_instances_per_method": 4,
+      "legacy_median_s": 0.053927050495985895,
+      "corrected_median_s": 0.055407954001566395,
+      "illustrative_legacy_hours": 0.023008874878287316,
+      "illustrative_corrected_hours": 0.02364072704066833,
+      "legacy_summary_bytes": 53849856.0,
+      "corrected_summary_bytes": 138486528.0
+    },
+    {
+      "g": 4,
+      "probe_ids": 1536,
+      "scope": "synthetic",
+      "benchmark_instances_per_method": 4,
+      "legacy_median_s": 0.19880279849166982,
+      "corrected_median_s": 0.08738519647158682,
+      "illustrative_legacy_hours": 0.08482252735644578,
+      "illustrative_corrected_hours": 0.03728435049454371,
+      "legacy_summary_bytes": 53919744.0,
+      "corrected_summary_bytes": 138561024.0
+    },
+    {
+      "g": 5,
+      "probe_ids": 1536,
+      "scope": "synthetic",
+      "benchmark_instances_per_method": 4,
+      "legacy_median_s": 1.2296917689964175,
+      "corrected_median_s": 0.28512262701406144,
+      "illustrative_legacy_hours": 0.5246684881051381,
+      "illustrative_corrected_hours": 0.12165232085933288,
+      "legacy_summary_bytes": 53879808.0,
+      "corrected_summary_bytes": 138443520.0
+    },
+    {
+      "g": 6,
+      "probe_ids": 1536,
+      "scope": "one native history, both roots/tags",
+      "benchmark_instances_per_method": 4,
+      "legacy_median_s": 16.60552208352601,
+      "corrected_median_s": 3.441256666003028,
+      "illustrative_legacy_hours": 7.085022755637765,
+      "illustrative_corrected_hours": 1.4682695108279586,
+      "legacy_summary_bytes": 53932800.0,
+      "corrected_summary_bytes": 138887424.0
+    },
+    {
+      "g": 7,
+      "probe_ids": 1536,
+      "scope": "one native history, both roots/tags",
+      "benchmark_instances_per_method": 4,
+      "legacy_median_s": 119.18308504499146,
+      "corrected_median_s": 21.54902876849519,
+      "illustrative_legacy_hours": 50.85144961919636,
+      "illustrative_corrected_hours": 9.194252274557948,
+      "legacy_summary_bytes": 53971968.0,
+      "corrected_summary_bytes": 138898944.0
+    }
+  ],
+  "totals": {
+    "illustrative_legacy_hours": 58.568972265174,
+    "illustrative_corrected_hours": 10.845099183780452,
+    "legacy_summary_bytes": 269554176.0,
+    "corrected_summary_bytes": 693277440.0
+  },
+  "legacy_g7_fraction": 0.8682318922886991
+}
