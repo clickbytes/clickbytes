@@ -30,6 +30,7 @@ Every project belongs to one domain. Each domain has a status file with its proj
 - [Independent sign and equal-rate transfer](physics/MIDDLEGROUND_NEXT96_EQUAL_FLIP.md). Fresh finite reversal, same-rate equivalence and audited growth handoff.
 - [Exact global geometry counterexample and variant recovery](physics/MIDDLEGROUND_NEXT96_GEOMETRY_RECOVERY.md). Local transfer limits, actual R3 executor and isolated failure repair.
 - [Identity regime validation and actual recovery](physics/MIDDLEGROUND_NEXT96_IDENTITY_LIVE_RECOVERY.md). Fresh half-flip null, persistence/parity signs and preserved failed-state evidence.
+- [MG-REL recovery and R4 calibration](physics/MIDDLEGROUND_NEXT96_DRAIN_R4.md). All 47 failures recovered, 832 separate probe results and numerical calibration limits.
 - [400 corrected probes and rare forecast limits](physics/MIDDLEGROUND_NEXT96_R3_RARE.md). Audited numerical coverage, independent second-validator repair and prospective rare-classification uncertainty.
 
 <!-- domains:start -->
