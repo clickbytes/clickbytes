@@ -8,6 +8,7 @@ Solid lines are declared and are printed in both projects' READMEs; dotted lines
 ```mermaid
 flowchart LR
   SEED["SEED"]
+  SEED_G["SEED-G"]
   dessert["DESSERT"]
   SPECIAL_THEORY_OF_OBJECTIVITY["SPECIAL-THEORY-OF-OBJECTIVITY"]
   time_matters["HRCM (time-matters)"]
@@ -80,7 +81,8 @@ flowchart LR
 
 | Project | Field | What it asks | Declared relations |
 |---|---|---|---|
-| [SEED](https://github.com/clickbytes/SEED) | Fundamental physics | What the constants and formulas of physics have in common, measured against chance; the FOUNDATION as the one candidate relation, with sealed predictions. | 5 |
+| [SEED](https://github.com/clickbytes/SEED) | Fundamental physics | Searches for minimal generative structures of physical parameters, laws and admissible histories; FOUNDATION is an optional candidate. | 5 |
+| [SEED-G](https://github.com/clickbytes/SEED-G) | Fundamental physics | Typed genealogy of physical laws, provenance and independent-input accounting; compares candidate generators. | none yet |
 | [DESSERT](https://github.com/clickbytes/dessert) | Fundamental physics | Tests the one hidden assumption behind the FOUNDATION rows: that the desert between the top quark and the Planck scale is empty. | 4 |
 | [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | Fundamental physics | The proposal that a statement is objective when it survives every admissible change of description; holds the sibling projects as submodules. | 5 |
 | [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | Fundamental physics | The relational time of matter: clock rates can be assigned to matter, the causal structure cannot. | 6 |
